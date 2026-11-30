@@ -721,6 +721,22 @@ class PathsTest(unittest.TestCase):
         self.assertIn("jalur-pengukuran.html", build.page_names(site()))
         self.assertIn("jalur-vektor.html", build.page_names(site()))
 
+    def test_path_teacher_guide_is_published_and_linked(self):
+        guide = build.path_guide_pdf("gerak")
+        self.assertIsNotNone(guide, "print/jalur-gerak-guru.pdf is missing")
+        local = build.path_pages(self.paths, self.maps, {})["jalur-gerak.html"]
+        hosted = build.path_pages(self.paths, self.maps, build.hosted_links(site()))["jalur-gerak.html"]
+        self.assertEqual(payload(local, "J")["guru_pdf"], "jalur-gerak-guru.pdf")
+        self.assertEqual(payload(hosted, "J")["guru_pdf"], f"{build.PAGES_URL}jalur-gerak-guru.pdf")
+        self.assertNotIn("guru_pdf", payload(build.path_pages(self.paths, self.maps, {})["jalur-vektor.html"], "J"))
+        self.assertEqual(build.site_files(site())["jalur-gerak-guru.pdf"], guide.read_bytes())
+
+    def test_teacher_view_reads_codes_of_every_path(self):
+        """The teacher view finds the code by the path's own kode, so a pasted share text works for every path."""
+        template = build.read_template("_jalur.html")
+        self.assertIn('new RegExp(J.kode + "\\\\d\\\\|.*")', template)
+        self.assertNotIn("UKUR", template)
+
     def test_template_draws_every_widget_and_figure(self):
         template = build.read_template("_jalur.html")
         for name in build.jalur.WIDGETS:
