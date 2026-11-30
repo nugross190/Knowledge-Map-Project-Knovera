@@ -19,8 +19,8 @@ FORMATS = ("isian", "bertahap", "pilihan-ganda", "pilihan-ganda-kompleks", "bena
 STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilot: in a classroom trial
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
-           "panah", "jumlah-vektor", "rute")
-FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor")
+           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik")
+FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
 
@@ -772,6 +772,338 @@ GEN.update({
     "tka-drone": g_tka_drone, "tka-dua-rute": g_tka_dua_rute, "tka-kurir": g_tka_kurir,
 })
 
+
+
+# ---------- gerak lurus (data/jalur/gerak.json) ----------
+# Convention: positive = east (right). Positions in m (or km), times in s (or as stated), velocities with a sign.
+# Graph items carry p.titik = [[t, y], ...]: a piecewise linear x-t or v-t graph; segment k joins points k and k+1
+# and is called Ruas A, B, C, ... on the figure.
+
+TOL_GR = 0.01
+RUAS = "ABCDEFGH"
+
+
+def _legs(p):
+    return [D(l) for l in p["legs"]]
+
+
+def g_gr_posisi(p):
+    """Position of the point labelled p.benda measured from the reference p.acuan (a coordinate) on a line marked with
+    p.titik [{di, label}] (the same keys as the 'garis' figure)."""
+    t = {q["label"]: D(q["di"]) for q in p["titik"]}
+    x = t[p["benda"]] - D(p["acuan"])
+    return {"kunci": num(x), "salah": _salah((-x, "M02"), (t[p["benda"]], "M03"), avoid=[x])}
+
+
+def _lintasan(p):
+    legs, x0 = _legs(p), D(p.get("mulai", 0))
+    dist, dx = sum(abs(l) for l in legs), sum(legs)
+    return legs, x0, x0 + dx, dist, dx
+
+
+def g_gr_lintasan_tahap(p):
+    """Steps of a trip on a line from p.mulai with signed legs p.legs: final position, distance, displacement."""
+    legs, x0, x1, dist, dx = _lintasan(p)
+    return {"langkah": [
+        {"kunci": num(x1), "salah": _salah((x0 + dist, "M05"), avoid=[x1])},
+        {"kunci": num(dist), "salah": _salah((abs(dx), "M04"), (dx, "M05"), avoid=[dist])},
+        {"kunci": num(dx), "salah": _salah((dist, "M04"), (abs(dx), "M05"), (x0 - x1, "M06"), avoid=[dx])}]}
+
+
+def g_gr_lintasan(p):
+    """Distance or displacement (p.tanya) of a trip on a line."""
+    legs, x0, x1, dist, dx = _lintasan(p)
+    if p["tanya"] == "jarak":
+        return {"kunci": num(dist), "salah": _salah((abs(dx), "M04"), (dx, "M05"), avoid=[dist])}
+    return {"kunci": num(dx), "salah": _salah((dist, "M04"), (abs(dx), "M05"), (x0 - x1, "M06"), (x1, "M03") if x0 else (dist, "M04"), avoid=[dx])}
+
+
+def g_gr_dx(p):
+    """Displacement from position p.awal to p.akhir."""
+    a, b = D(p["awal"]), D(p["akhir"])
+    dx = b - a
+    return {"kunci": num(dx), "salah": _salah((a - b, "M06"), (abs(dx), "M05"), (b, "M03"), avoid=[dx])}
+
+
+def g_gr_laju_tahap(p):
+    """Steps of a trip with signed legs p.legs in time p.t: distance, displacement, average speed, average velocity."""
+    legs, x0, x1, dist, dx = _lintasan(p)
+    t = D(p["t"])
+    sp, v = _quot(dist, t), _quot(dx, t)
+    return {"langkah": [
+        {"kunci": num(dist), "salah": _salah((abs(dx), "M04"), avoid=[dist])},
+        {"kunci": num(dx), "salah": _salah((dist, "M04"), (abs(dx), "M05"), avoid=[dx])},
+        {"kunci": num(sp), "toleransi": TOL_GR, "salah": _salah((_quot(abs(dx), t), "M07"), (dist * t, "M08"), avoid=[sp])},
+        {"kunci": num(v), "toleransi": TOL_GR, "salah": _salah((sp, "M07"), (dx, "M08"), (abs(v), "M05"), avoid=[v])}]}
+
+
+def g_gr_laju(p):
+    """Average speed or average velocity (p.tanya) of a trip with signed legs in time p.t."""
+    legs, x0, x1, dist, dx = _lintasan(p)
+    t = D(p["t"])
+    sp, v = _quot(dist, t), _quot(dx, t)
+    if p["tanya"] == "kelajuan":
+        return {"kunci": num(sp), "toleransi": TOL_GR, "salah": _salah((_quot(abs(dx), t), "M07"), (dist, "M08"), avoid=[sp])}
+    return {"kunci": num(v), "toleransi": TOL_GR, "salah": _salah((sp, "M07"), (abs(v), "M05"), (dx, "M08"), avoid=[v])}
+
+
+def g_gr_kmjam(p):
+    """Speed conversion: p {v, ke}; ke 'ms' turns km/jam into m/s (÷ 3,6), ke 'kmjam' turns m/s into km/jam (× 3,6)."""
+    v = D(p["v"])
+    key, wrong = (_quot(v, D("3.6")), v * D("3.6")) if p["ke"] == "ms" else (v * D("3.6"), _quot(v, D("3.6")))
+    return {"kunci": num(key), "toleransi": TOL_GR, "salah": _salah((wrong, "M09"), avoid=[key])}
+
+
+def g_gr_jarak_menit(p):
+    """Distance in km covered at p.v km/jam for p.menit minutes."""
+    v, m = D(p["v"]), D(p["menit"])
+    key = _quot(v * m, 60)
+    return {"kunci": num(key), "toleransi": TOL_GR, "salah": _salah((v * m, "M20"), (_quot(v, m), "M08"), avoid=[key])}
+
+
+JENIS = ("bertambah cepat (dipercepat)", "bertambah lambat (diperlambat)", "kecepatan tetap")
+
+
+def g_gr_jenis(p):
+    """Speeding up, slowing down or constant velocity from the signs of p.v0 and p.a, as a choice."""
+    v0, a = D(p["v0"]), D(p["a"])
+    if v0 == 0:
+        raise ValueError("v0 must not be zero")
+    key = 2 if a == 0 else (0 if v0 * a > 0 else 1)
+    entries = [(JENIS[key], None)]
+    for k in range(3):
+        if k != key:  # speeding up and slowing down swapped: the sign of a read as the effect; a = 0 confused with v
+            entries.append((JENIS[k], "M10" if key != 2 and k != 2 else "M11"))
+    return _choice(entries, p["posisi"])
+
+
+def g_gr_tabel_a(p):
+    """Acceleration from a velocity table p.v at equal steps p.dt (default 1 s)."""
+    v, dt = [D(x) for x in p["v"]], D(p.get("dt", 1))
+    steps = {v[k + 1] - v[k] for k in range(len(v) - 1)}
+    if len(steps) != 1:
+        raise ValueError("velocity must change by the same amount each step")
+    a = _quot(steps.pop(), dt)
+    T = dt * (len(v) - 1)
+    return {"kunci": num(a), "toleransi": TOL_GR, "salah": _salah((_quot(v[-1], T), "M13"), (abs(a), "M05"), (v[-1] - v[0], "M08"), avoid=[a])}
+
+
+def _v_ms(p, key):
+    v = D(p[key])
+    return _quot(v, D("3.6")) if p.get("kmjam") else v
+
+
+def g_gr_a(p):
+    """Acceleration a = (v1 − v0) / t; with p.kmjam the velocities are in km/jam and are converted first."""
+    v0, v1, t = _v_ms(p, "v0"), _v_ms(p, "v1"), D(p["t"])
+    a = _quot(v1 - v0, t)
+    wrong = [(_quot(v0 - v1, t), "M12"), (_quot(v1, t), "M13"), (v1 - v0, "M08")]
+    if p.get("kmjam"):
+        wrong.append((_quot(D(p["v1"]) - D(p["v0"]), t), "M09"))
+    return {"kunci": num(a), "toleransi": TOL_GR, "salah": _salah(*wrong, avoid=[a])}
+
+
+def g_gr_a_tahap(p):
+    """Steps: Δv, then a = Δv / t."""
+    v0, v1, t = D(p["v0"]), D(p["v1"]), D(p["t"])
+    dv, a = v1 - v0, _quot(v1 - v0, t)
+    return {"langkah": [{"kunci": num(dv), "salah": _salah((v0 - v1, "M12"), (v1, "M13"), avoid=[dv])},
+                        {"kunci": num(a), "toleransi": TOL_GR, "salah": _salah((_quot(v0 - v1, t), "M12"), (_quot(v1, t), "M13"), (dv, "M08"), avoid=[a])}]}
+
+
+def g_gr_v1(p):
+    """Final velocity v = v0 + a·t (signs carried)."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    v = v0 + a * t
+    return {"kunci": num(v), "salah": _salah((v0 - a * t, "M05"), (a * t, "M13"), (v0 + a, "M08"), avoid=[v])}
+
+
+def _pts(p, key="titik"):
+    return [(D(t), D(y)) for t, y in p[key]]
+
+
+def _seg(pts, k):
+    (t0, y0), (t1, y1) = pts[k], pts[k + 1]
+    return t0, y0, t1, y1
+
+
+def _ruas_text(pts, k):
+    t0, _, t1, _ = _seg(pts, k)
+    return f"Ruas {RUAS[k]} (t = {fmt(t0)} s sampai {fmt(t1)} s)"
+
+
+def _at(pts, t):
+    t = D(t)
+    for k in range(len(pts) - 1):
+        t0, y0, t1, y1 = _seg(pts, k)
+        if t0 <= t <= t1:
+            return y0 + (y1 - y0) * (t - t0) / (t1 - t0)
+    raise ValueError(f"t = {t} is outside the graph")
+
+
+def g_graf_baca(p):
+    """Value of the graph at time p.baca (exact to two decimals)."""
+    pts = _pts(p)
+    y = _at(pts, p["baca"])
+    if _quot(y, 1) != y:
+        raise ValueError("reading must be exact")
+    return {"kunci": num(y), "salah": _salah((D(p["baca"]), "M21"), avoid=[y])}
+
+
+def _slope_salah(pts, k):
+    t0, y0, t1, y1 = _seg(pts, k)
+    m = _quot(y1 - y0, t1 - t0)
+    wrong = [(_quot(y1, t1), "M14")]
+    if y1 != y0:
+        wrong.append((_quot(t1 - t0, y1 - y0), "M15"))
+    wrong.append((abs(m), "M05"))
+    return m, _salah(*wrong, avoid=[m])
+
+
+def g_graf_kemiringan(p):
+    """Slope of segment p.ruas: velocity on an x-t graph, acceleration on a v-t graph."""
+    m, sal = _slope_salah(_pts(p), p["ruas"])
+    return {"kunci": num(m), "toleransi": TOL_GR, "salah": sal}
+
+
+def g_graf_kemiringan_tahap(p):
+    """Steps of the slope of segment p.ruas: Δy, Δt, slope."""
+    pts = _pts(p)
+    t0, y0, t1, y1 = _seg(pts, p["ruas"])
+    m, sal = _slope_salah(pts, p["ruas"])
+    return {"langkah": [{"kunci": num(y1 - y0), "salah": _salah((y1, "M14"), (y0 - y1, "M12"), avoid=[y1 - y0])},
+                        {"kunci": num(t1 - t0), "salah": _salah((t1, "M14"), avoid=[t1 - t0])},
+                        {"kunci": num(m), "toleransi": TOL_GR, "salah": sal}]}
+
+
+def g_xt_jarak(p):
+    """Distance (sum of |Δx|) or displacement (x_end − x_start) over a whole x-t graph (p.tanya)."""
+    pts = _pts(p)
+    dist = sum(abs(pts[k + 1][1] - pts[k][1]) for k in range(len(pts) - 1))
+    dx = pts[-1][1] - pts[0][1]
+    if p["tanya"] == "jarak":
+        return {"kunci": num(dist), "salah": _salah((abs(dx), "M04"), (pts[-1][1], "M03"), avoid=[dist])}
+    return {"kunci": num(dx), "salah": _salah((dist, "M04"), (pts[-1][1], "M03"), (abs(dx), "M05"), avoid=[dx])}
+
+
+def _segments_matching(pts, test):
+    return [k for k in range(len(pts) - 1) if test(*_seg(pts, k))]
+
+
+def g_graf_pilih(p):
+    """Which segment of the graph (p.jenis 'x-t' or 'v-t') answers p.tanya, as a choice of segments.
+    x-t: diam (flat), mundur (x decreasing), tercepat (steepest). v-t: tetap (flat, v ≠ 0), dipercepat (|v| growing),
+    diperlambat (|v| shrinking), diam (v = 0)."""
+    pts, kind, q = _pts(p), p["jenis"], p["tanya"]
+    tests = {
+        ("x-t", "diam"): lambda t0, y0, t1, y1: y0 == y1,
+        ("x-t", "mundur"): lambda t0, y0, t1, y1: y1 < y0,
+        ("v-t", "tetap"): lambda t0, y0, t1, y1: y0 == y1 != 0,
+        ("v-t", "diam"): lambda t0, y0, t1, y1: y0 == y1 == 0,
+        ("v-t", "dipercepat"): lambda t0, y0, t1, y1: abs(y1) > abs(y0) and y0 * y1 >= 0,
+        ("v-t", "diperlambat"): lambda t0, y0, t1, y1: abs(y1) < abs(y0) and y0 * y1 >= 0,
+    }
+    if (kind, q) == ("x-t", "tercepat"):
+        slopes = [abs((y1 - y0) / (t1 - t0)) for t0, y0, t1, y1 in (_seg(pts, k) for k in range(len(pts) - 1))]
+        found = [k for k, s in enumerate(slopes) if s == max(slopes)]
+    else:
+        found = _segments_matching(pts, tests[(kind, q)])
+    if len(found) != 1:
+        raise ValueError(f"exactly one segment must answer '{q}': {found}")
+    mis = {"x-t": "M16", "v-t": "M19"}[kind]
+    if (kind, q) == ("x-t", "tercepat"):
+        mis = "M14"
+    n = len(pts) - 1
+    salah = {str(k): mis for k in range(n) if k != found[0]}
+    return {"opsi": [_ruas_text(pts, k) for k in range(n)], "kunci": found[0], "salah": salah}
+
+
+def _area(pts, k):
+    t0, y0, t1, y1 = _seg(pts, k)
+    return (y0 + y1) * (t1 - t0) / 2
+
+
+def g_vt_luas(p):
+    """Displacement from a v-t graph: the area under segments p.luas = [first, last] (inclusive)."""
+    pts = _pts(p)
+    a, b = p["luas"]
+    area = sum(_area(pts, k) for k in range(a, b + 1))
+    t0, t1 = pts[a][0], pts[b + 1][0]
+    vend = pts[b + 1][1]
+    vmax = max(y for _, y in pts[a:b + 2])
+    return {"kunci": num(area), "toleransi": TOL_GR,
+            "salah": _salah((vend * (t1 - t0), "M18"), (vmax * (t1 - t0), "M18"), (_quot(vend - pts[a][1], t1 - t0), "M22"), avoid=[area])}
+
+
+def g_vt_tahap(p):
+    """Steps for segment p.ruas of a v-t graph: acceleration, then the displacement in that segment."""
+    pts = _pts(p)
+    m, sal = _slope_salah(pts, p["ruas"])
+    t0, y0, t1, y1 = _seg(pts, p["ruas"])
+    area = _area(pts, p["ruas"])
+    return {"langkah": [{"kunci": num(m), "toleransi": TOL_GR, "salah": sal},
+                        {"kunci": num(area), "toleransi": TOL_GR, "salah": _salah((y1 * (t1 - t0), "M18"), (max(y0, y1) * (t1 - t0), "M18"), avoid=[area])}]}
+
+
+def g_tka_dua_mobil(p):
+    """Two cars start side by side at t = 0 (v-t graphs p.titik and p.titik2): gap between them at time p.t, as a choice."""
+    A, B, t = _pts(p, "titik"), _pts(p, "titik2"), D(p["t"])
+
+    def area_to(pts):
+        out = D(0)
+        for k in range(len(pts) - 1):
+            t0, y0, t1, y1 = _seg(pts, k)
+            if t0 >= t:
+                break
+            te = min(t1, t)
+            out += (y0 + _at(pts, te)) * (te - t0) / 2
+        return out
+    sa, sb = area_to(A), area_to(B)
+    gap = abs(sa - sb)
+    va, vb = _at(A, t), _at(B, t)
+    entries = [(fmt(gap) + " m", None), (fmt(abs(va - vb) * t) + " m", "M18"), (fmt(max(sa, sb)) + " m", "M26"), (fmt(abs(va - vb)) + " m", "M22")]
+    return _choice(entries, p["posisi"])
+
+
+def g_tka_henti(p):
+    """Stopping distance from a v-t graph: reaction (constant v0 until p.reaksi) then braking to zero at p.henti."""
+    v0, tr, th = D(p["v0"]), D(p["reaksi"]), D(p["henti"])
+    react, brake = v0 * tr, v0 * (th - tr) / 2
+    total = react + brake
+    entries = [(fmt(total) + " m", None), (fmt(brake) + " m", "M23"), (fmt(v0 * th) + " m", "M18"), (fmt(react) + " m", "M23")]
+    return _choice(entries, p["posisi"])
+
+
+def g_tka_jadwal(p):
+    """Tepat / Tidak Tepat per strategy: does a trip of p.km km finish within p.menit minutes?
+    Each strategy is a list of [speed km/jam, minutes] parts, the last part lasting until arrival."""
+    km, limit = D(p["km"]), D(p["menit"])
+    out = []
+    for parts in p["strategi"]:
+        left, used = km, D(0)
+        for k, (v, m) in enumerate(parts):
+            v = D(v)
+            m = D(m) if m is not None else None
+            if m is None or v * m / 60 >= left:
+                used += left * 60 / v
+                left = D(0)
+                break
+            left -= v * m / 60
+            used += m
+        if left > 0:
+            raise ValueError("a strategy must reach the destination")
+        out.append(used <= limit)
+    return {"kunci": out}
+
+
+GEN.update({
+    "gr-posisi": g_gr_posisi, "gr-lintasan-tahap": g_gr_lintasan_tahap, "gr-lintasan": g_gr_lintasan, "gr-dx": g_gr_dx,
+    "gr-laju-tahap": g_gr_laju_tahap, "gr-laju": g_gr_laju, "gr-kmjam": g_gr_kmjam, "gr-jarak-menit": g_gr_jarak_menit,
+    "gr-jenis": g_gr_jenis, "gr-tabel-a": g_gr_tabel_a, "gr-a": g_gr_a, "gr-a-tahap": g_gr_a_tahap, "gr-v1": g_gr_v1,
+    "graf-baca": g_graf_baca, "graf-kemiringan": g_graf_kemiringan, "graf-kemiringan-tahap": g_graf_kemiringan_tahap,
+    "xt-jarak": g_xt_jarak, "graf-pilih": g_graf_pilih, "vt-luas": g_vt_luas, "vt-tahap": g_vt_tahap,
+    "tka-dua-mobil": g_tka_dua_mobil, "tka-henti": g_tka_henti, "tka-jadwal": g_tka_jadwal,
+})
 
 # ---------- validation ----------
 

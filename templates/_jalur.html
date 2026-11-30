@@ -536,7 +536,115 @@ function figVektor(p, opt = {}){
   return '<svg viewBox="0 0 ' + W + " " + (y + 14) + '" style="max-width:' + Math.round(W * 1.3) + 'px;margin:0 auto;display:block" role="img" aria-label="Vektor pada kisi" font-family="Lato,system-ui,sans-serif" data-x0="' + x0 + '" data-y1="' + y1 + '" data-cell="' + cell + '" data-left="' + left + '" data-top="' + top + '">' + g + "</svg>";
 }
 
-const FIG = {"mistar": figMistar, "jangka-sorong": figJangka, "mikrometer": figMikro, "vektor": figVektor};
+// ---------- gerak lurus: number line (garis) and x-t / v-t graphs (grafik) ----------
+const r2 = v => Math.round(v * 100) / 100, n2 = v => nf(r2(v));
+const sgn2 = v => (v > 0 ? "+" : "") + n2(v);
+function arahKata(v, p){ const a = p && p.arah || ["barat", "timur"]; return v > 0 ? "ke " + a[1] : v < 0 ? "ke " + a[0] : "tidak berpindah"; }
+// Number line: p {min, max, langkah, satuan, nol (labelled 0), titik[{di, label}], acuan, legs[], mulai, ukur[dari, ke], arah[neg, pos]}.
+// Marks: legs -> 1 leg lengths and distance (blue), 2 displacement arrow and value (green); ukur -> 1 green arrow with the signed value.
+function figGaris(p, opt = {}){
+  const mk = opt.marks || 0, u = p.satuan ? " " + p.satuan : "", step = +(p.langkah || 1), nol = +(p.nol ?? p.acuan ?? 0);
+  const legs = (p.legs || []).map(Number), x0 = +(p.mulai || 0);
+  const ends = [x0]; legs.forEach(l => ends.push(ends[ends.length - 1] + l));
+  const lo = +(p.min ?? Math.min(...ends, ...(p.titik || []).map(t => +t.di)) - step), hi = +(p.max ?? Math.max(...ends, ...(p.titik || []).map(t => +t.di)) + step);
+  const W = 560, pad = 34, X = v => pad + (v - lo) / (hi - lo) * (W - 2 * pad);
+  const rowH = 30, rows = legs.length, top = 30 + rows * rowH + ((p.titik || []).length ? 26 : 0), lineY = top + 20;
+  let g = "";
+  const arrow = (xa, xb, y, color, w, label, lcolor) => {
+    if(xa === xb) return "";
+    const d = xb > xa ? 1 : -1, ax = X(xa), bx = X(xb), hx = bx - d * 11;
+    let s = LINE(ax, y, hx, y, w, color) + '<path d="M' + bx.toFixed(1) + " " + y + " L" + hx.toFixed(1) + " " + (y - 6) + " L" + hx.toFixed(1) + " " + (y + 6) + ' Z" fill="' + color + '"/>';
+    if(label) s += TXT((ax + bx) / 2, y - 8, label, 14, "middle", ' font-weight="800" fill="' + (lcolor || color) + '" paint-order="stroke" stroke="#fff" stroke-width="4"');
+    return s;
+  };
+  g += LINE(X(lo) - 14, lineY, X(hi) + 14, lineY, 2);
+  g += '<path d="M' + (X(hi) + 22) + " " + lineY + " l-9 -5 v10 z" + '" fill="currentColor"/>';
+  for(let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step){
+    const xx = X(v);
+    g += LINE(xx, lineY - 6, xx, lineY + 6, 1.4) + TXT(xx, lineY + 22, nf(r2(v - nol)), 12, "middle", ' fill="var(--muted)"');
+  }
+  const ar = p.arah || ["barat", "timur"];
+  g += TXT(X(lo) - 14, lineY + 40, "← " + ar[0], 12, "start", ' fill="var(--muted)"') + TXT(X(hi) + 14, lineY + 40, ar[1] + " →", 12, "end", ' fill="var(--muted)"');
+  if(p.satuan) g += TXT(W / 2, lineY + 40, "posisi (" + p.satuan + ")", 12, "middle", ' fill="var(--muted)"');
+  if(p.acuan !== undefined){ const xa = X(+p.acuan); g += '<path d="M' + xa + " " + (lineY - 4) + " l0 -22 l14 6 l-14 6" + '" fill="#C2410C" stroke="#C2410C" stroke-width="1.5"/>'; }
+  (p.titik || []).forEach(t => { const xx = X(+t.di); g += '<circle cx="' + xx + '" cy="' + lineY + '" r="5" fill="currentColor"/>' + TXT(xx, lineY - 32, esc(t.label), 13, "middle", ' font-weight="800" paint-order="stroke" stroke="#fff" stroke-width="4"'); });
+  legs.forEach((l, i) => { const y = 24 + i * rowH; g += arrow(ends[i], ends[i + 1], y, "currentColor", 2.4, mk >= 1 ? n2(Math.abs(l)) + u : String(i + 1), mk >= 1 ? C1 : null); g += LINE(X(ends[i]), y, X(ends[i]), lineY, 1, "var(--line)", ' stroke-dasharray="3 3"'); });
+  if(legs.length) g += LINE(X(ends[ends.length - 1]), 24 + (rows - 1) * rowH, X(ends[ends.length - 1]), lineY, 1, "var(--line)", ' stroke-dasharray="3 3"');
+  const under = [];
+  if(legs.length && mk >= 1){
+    const dist = legs.reduce((s, l) => s + Math.abs(l), 0);
+    under.push([C1, "Jarak = " + legs.map(l => n2(Math.abs(l))).join(" + ") + " = " + n2(dist) + u]);
+  }
+  if(legs.length && mk >= 2){
+    const dx = ends[ends.length - 1] - x0;
+    g += arrow(x0, ends[ends.length - 1], lineY, C3, 4);
+    under.push([C3, "Perpindahan Δx = " + legs.map((l, i) => i ? (l < 0 ? "(" + n2(l) + ")" : n2(l)) : n2(l)).join(" + ") + " = " + sgn2(dx) + u + " (" + arahKata(dx, p) + ")"]);
+  }
+  if(p.ukur && mk >= 1){
+    const [a, b] = p.ukur.map(Number), d = b - a;
+    g += arrow(a, b, lineY, C3, 4);
+    under.push([C3, (p.ukur_nama || "Posisi") + " = " + sgn2(d) + u + " (" + arahKata(d, p) + " dari titik acuan)"]);
+  }
+  let y = lineY + 46;
+  under.forEach(([c, t]) => { y += 26; g += TXT(W / 2, y, t, 17, "middle", ' font-weight="800" fill="' + c + '"'); });
+  return '<svg viewBox="0 0 ' + W + " " + (y + 12) + '" role="img" aria-label="Garis lintasan" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+}
+
+function niceStep(span){ for(const s of [0.5, 1, 2, 5, 10, 20, 25, 50, 100, 200, 500]) if(span / s <= 8) return s; return 1000; }
+// Graph: p {jenis "x-t" | "v-t", titik[[t, y]], titik2, nama[], sy, st, tmax, ymin, ymax, ruas, baca, luas[dari, sampai], label_ruas}.
+// Marks in order: baca (read lines, value), ruas (Δt blue, Δy orange, slope green), luas (shaded area, value).
+function figGrafik(p, opt = {}){
+  const mk = opt.marks || 0, vt = p.jenis === "v-t", sy = p.sy || (vt ? "m/s" : "m"), st = p.st || "s";
+  const P = p.titik.map(q => q.map(Number)), P2 = p.titik2 ? p.titik2.map(q => q.map(Number)) : null;
+  const all = P.concat(P2 || []);
+  const tmax = +(p.tmax ?? Math.max(...all.map(q => q[0])));
+  let ymin = +(p.ymin ?? Math.min(0, ...all.map(q => q[1]))), ymax = +(p.ymax ?? Math.max(0, ...all.map(q => q[1])));
+  const ts = +(p.tstep || niceStep(tmax)), ys = +(p.ystep || niceStep(ymax - ymin));
+  ymin = Math.floor(ymin / ys) * ys; ymax = Math.ceil(ymax / ys) * ys; if(ymax === ymin) ymax = ymin + ys;
+  const L = 58, R = 46, T = 26, H = 250, W = 560, gw = W - L - R, tm = Math.ceil(tmax / ts) * ts;
+  const X = t => L + t / tm * gw, Y = v => T + (ymax - v) / (ymax - ymin) * H;
+  let g = "";
+  for(let t = 0; t <= tm + 1e-9; t += ts) g += LINE(X(t), Y(ymax), X(t), Y(ymin), 1, "#D6DCE6") + TXT(X(t), Y(ymin) + 17, nf(r2(t)), 12, "middle", ' fill="var(--muted)"');
+  for(let v = ymin; v <= ymax + 1e-9; v += ys) g += LINE(X(0), Y(v), X(tm), Y(v), 1, "#D6DCE6") + TXT(X(0) - 7, Y(v) + 4, nf(r2(v)), 12, "end", ' fill="var(--muted)"');
+  g += LINE(X(0), Y(ymin), X(0), Y(ymax) - 8, 1.8) + LINE(X(0), Y(0), X(tm) + 8, Y(0), 1.8);
+  g += TXT(X(tm) + 12, Y(0) + 4, "t (" + st + ")", 13, "start", ' font-style="italic"') + TXT(X(0) + 6, T - 10, (vt ? "v" : "x") + " (" + sy + ")", 13, "start", ' font-style="italic"');
+  const shade = [], marks = [];
+  const parts = [];
+  if(p.baca !== undefined){
+    const tb = +p.baca, yb = (() => { for(let k = 0; k < P.length - 1; k++) if(P[k][0] <= tb && tb <= P[k + 1][0]) return P[k][1] + (P[k + 1][1] - P[k][1]) * (tb - P[k][0]) / (P[k + 1][0] - P[k][0]); return 0; })();
+    parts.push(() => { g += LINE(X(tb), Y(0), X(tb), Y(yb), 2, C1, ' stroke-dasharray="6 4"') + LINE(X(tb), Y(yb), X(0), Y(yb), 2, C1, ' stroke-dasharray="6 4"'); });
+    parts.push(() => marks.push([C3, "Pada t = " + n2(tb) + " " + st + ": " + (vt ? "v" : "x") + " = " + n2(yb) + " " + sy]));
+  }
+  if(p.ruas !== undefined){
+    const k = +p.ruas, [t0, y0] = P[k], [t1, y1] = P[k + 1], m = (y1 - y0) / (t1 - t0);
+    parts.push(() => { g += LINE(X(t0), Y(y0), X(t1), Y(y0), 2.6, C1, ' stroke-dasharray="6 4"'); marks.push([C1, "Δt = " + n2(t1) + " − " + n2(t0) + " = " + n2(t1 - t0) + " " + st]); });
+    parts.push(() => { g += LINE(X(t1), Y(y0), X(t1), Y(y1), 2.6, C2, ' stroke-dasharray="6 4"'); marks.push([C2, (vt ? "Δv" : "Δx") + " = " + n2(y1) + " − " + (y0 < 0 ? "(" + n2(y0) + ")" : n2(y0)) + " = " + n2(y1 - y0) + " " + sy]); });
+    parts.push(() => marks.push([C3, (vt ? "percepatan a = Δv : Δt" : "kecepatan v = Δx : Δt") + " = " + n2(y1 - y0) + " : " + n2(t1 - t0) + " = " + n2(m) + " " + (vt ? "m/s²" : sy + "/" + st)]));
+  }
+  if(p.luas){
+    const [a, b] = p.luas.map(Number);
+    parts.push(() => {
+      let area = 0, pieces = [];
+      for(let k = a; k <= b; k++){ const [t0, y0] = P[k], [t1, y1] = P[k + 1]; const s = (y0 + y1) * (t1 - t0) / 2; area += s; pieces.push(n2(s));
+        shade.push('<path d="M' + X(t0) + " " + Y(0) + " L" + X(t0) + " " + Y(y0) + " L" + X(t1) + " " + Y(y1) + " L" + X(t1) + " " + Y(0) + ' Z" fill="' + C3 + '" opacity="0.18"/>'); }
+      marks.push([C3, "Perpindahan = luas di bawah grafik = " + (pieces.length > 1 ? pieces.join(" + ") + " = " : "") + n2(area) + " m"]);
+    });
+  }
+  parts.slice(0, mk).forEach(f => f());
+  g = shade.join("") + g;
+  const line = (Q, color, dash) => '<polyline points="' + Q.map(q => X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join(" ") + '" fill="none" stroke="' + color + '" stroke-width="3" stroke-linejoin="round"' + (dash ? ' stroke-dasharray="9 6"' : "") + "/>";
+  g += line(P, "currentColor") + (P2 ? line(P2, "#7C3AED", true) : "");
+  P.forEach(q => { g += '<circle cx="' + X(q[0]) + '" cy="' + Y(q[1]) + '" r="3.5" fill="currentColor"/>'; });
+  if(p.label_ruas !== false && !P2 && P.length > 2)
+    for(let k = 0; k < P.length - 1; k++){ const mx = (X(P[k][0]) + X(P[k + 1][0])) / 2, my = (Y(P[k][1]) + Y(P[k + 1][1])) / 2, ly = my - 10 < T + 22 ? my + 24 : my - 10; g += TXT(mx, ly, RUAS_L[k], 15, "middle", ' font-weight="800" fill="var(--accent)" paint-order="stroke" stroke="#fff" stroke-width="4"'); }
+  let y = Y(ymin) + 24;
+  if(P2){ y += 18; g += LINE(W / 2 - 150, y - 5, W / 2 - 120, y - 5, 3) + TXT(W / 2 - 114, y, esc((p.nama || ["A"])[0]), 13, "start", ' font-weight="800"') + LINE(W / 2 + 20, y - 5, W / 2 + 50, y - 5, 3, "#7C3AED", ' stroke-dasharray="9 6"') + TXT(W / 2 + 56, y, esc((p.nama || ["A", "B"])[1]), 13, "start", ' font-weight="800" fill="#7C3AED"'); }
+  marks.forEach(([c, t]) => { y += 26; g += TXT(W / 2, y, esc(t), 17, "middle", ' font-weight="800" fill="' + c + '"'); });
+  return '<svg viewBox="0 0 ' + W + " " + (y + 12) + '" role="img" aria-label="Grafik ' + (vt ? "kecepatan" : "posisi") + ' terhadap waktu" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+}
+const RUAS_L = "ABCDEFGH";
+
+const FIG = {"mistar": figMistar, "jangka-sorong": figJangka, "mikrometer": figMikro, "vektor": figVektor, "garis": figGaris, "grafik": figGrafik};
 function figsHTML(it, v, opt){
   if(!it.fig) return "";
   const list = typeof it.fig === "string" ? [{jenis: it.fig}] : it.fig;
@@ -839,6 +947,103 @@ WIDGET["rute"] = (el, d) => {
   el.addEventListener("click", e => {
     const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); }
     if(e.target.closest("[data-show]")){ shown = !shown; draw(); }
+  });
+  draw();
+};
+
+WIDGET["acuan"] = (el, d) => {
+  let cur = d.acuan || 0;
+  const u = d.satuan ? " " + d.satuan : "", T = d.titik;
+  el.innerHTML = '<div class="w-title">Pilih titik acuan, lalu bandingkan posisi setiap tempat</div><div class="row pick">' +
+    T.map((t, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(t.label) + "</button>").join("") + '</div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const ref = T[cur], pr = d.pasangan ? d.pasangan.map(l => T.find(t => t.label === l)) : null;
+    el.querySelector(".w-fig").innerHTML = figGaris({min: d.min, max: d.max, langkah: d.langkah, satuan: d.satuan, titik: T, acuan: ref.di, nol: ref.di, arah: d.arah});
+    el.querySelector(".readout").innerHTML = "Titik acuan: <b>" + esc(ref.label) + "</b> (posisi 0)<br>" +
+      T.filter(t => t !== ref).map(t => esc(t.label) + ": " + sgn2(t.di - ref.di) + u).join(" · ") +
+      (pr ? "<br>Perpindahan dari " + esc(pr[0].label) + " ke " + esc(pr[1].label) + " = " + sgn2(pr[1].di - pr[0].di) + u + ", sama untuk titik acuan mana pun." : "");
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => { const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); } });
+  draw();
+};
+WIDGET["lintasan"] = (el, d) => {
+  let cur = 0, shown = false;
+  const L = d.perjalanan;
+  el.innerHTML = '<div class="w-title">Pilih perjalanan: bandingkan jarak dengan perpindahan</div><div class="row pick">' +
+    L.map((r, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(r.nama) + "</button>").join("") + '</div><div class="w-fig"></div>' +
+    '<div class="row"><button class="btn small" type="button" data-show>Tunjukkan jarak dan perpindahan</button></div><p class="readout"></p>';
+  function draw(){
+    const r = L[cur], u = r.satuan || "m", st = r.st || "s", legs = r.legs.map(Number);
+    const dist = legs.reduce((s, l) => s + Math.abs(l), 0), dx = legs.reduce((s, l) => s + l, 0);
+    el.querySelector(".w-fig").innerHTML = figGaris({min: r.min, max: r.max, langkah: r.langkah, satuan: u, titik: r.titik, mulai: r.mulai, legs, arah: r.arah}, {marks: shown ? 2 : 0});
+    el.querySelector(".readout").innerHTML = shown ? "Jarak = " + n2(dist) + " " + u + " · perpindahan = " + sgn2(dx) + " " + u + " (" + arahKata(dx, r) + ")" +
+      (r.t ? "<br>Waktu " + n2(r.t) + " " + st + " → kelajuan rata-rata = " + n2(dist / r.t) + " " + u + "/" + st + " · kecepatan rata-rata = " + sgn2(dx / r.t) + " " + u + "/" + st : "")
+      : "Hitung dulu jarak dan perpindahannya, lalu tekan tombol untuk memeriksa.";
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+    el.querySelector("[data-show]").setAttribute("aria-pressed", String(shown));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); }
+    if(e.target.closest("[data-show]")){ shown = !shown; draw(); }
+  });
+  draw();
+};
+WIDGET["jejak"] = (el, d) => {
+  const K = d.kasus, n = d.n || 5;
+  let v0 = +K[0].v0, a = +K[0].a, cur = 0;
+  el.innerHTML = '<div class="w-title">Jejak titik setiap 1 sekon: lihat jaraknya melebar atau menyempit</div><div class="row pick">' +
+    K.map((k, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(k.nama) + "</button>").join("") + "</div>" +
+    '<div class="row"><b>v₀</b><button class="btn small" type="button" data-s="v,-1">−</button><button class="btn small" type="button" data-s="v,1">+</button>' +
+    '<b style="margin-left:10px">a</b><button class="btn small" type="button" data-s="a,-1">−</button><button class="btn small" type="button" data-s="a,1">+</button></div>' +
+    '<div class="w-fig"></div><div class="tbl"></div><p class="readout"></p>';
+  function draw(){
+    const ts = [...Array(n + 1).keys()], xs = ts.map(t => v0 * t + a * t * t / 2), vs = ts.map(t => v0 + a * t);
+    const lo = Math.min(0, ...xs), hi = Math.max(0, ...xs), span = Math.max(hi - lo, 1), W = 560, pad = 30, X = x => pad + (x - lo) / span * (W - 2 * pad);
+    let g = LINE(pad - 10, 60, W - pad + 10, 60, 2) + '<path d="M' + (W - pad + 18) + ' 60 l-9 -5 v10 z" fill="currentColor"/>' + TXT(W - pad + 10, 88, "arah positif →", 12, "end", ' fill="var(--muted)"');
+    xs.forEach((x, t) => { g += '<circle cx="' + X(x).toFixed(1) + '" cy="60" r="6" fill="' + (t ? "currentColor" : "#C2410C") + '"/>' + TXT(X(x), t % 2 ? 44 : 30, "t=" + t, 11, "middle", ' fill="var(--muted)"'); });
+    el.querySelector(".w-fig").innerHTML = '<svg viewBox="0 0 ' + W + ' 96" role="img" aria-label="Jejak posisi tiap sekon" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    el.querySelector(".tbl").innerHTML = "<table><thead><tr><th>t (s)</th>" + ts.map(t => "<th>" + t + "</th>").join("") + "</tr></thead><tbody><tr><td>v (m/s)</td>" + vs.map(v => "<td>" + nf(v) + "</td>").join("") + "</tr></tbody></table>";
+    let msg;
+    if(a === 0) msg = "a = 0: kecepatan tetap, jarak antartitik sama.";
+    else if(v0 === 0) msg = "mulai dari diam: benda bergerak searah percepatan dan makin cepat.";
+    else if(v0 * a > 0) msg = "v dan a searah (tandanya sama): bertambah cepat, jarak antartitik melebar.";
+    else { const ts0 = -v0 / a; msg = "v dan a berlawanan (tandanya beda): bertambah lambat, jarak antartitik menyempit" + (ts0 < n ? "; berhenti sesaat pada t = " + n2(ts0) + " s, lalu berbalik arah dan makin cepat." : "."); }
+    el.querySelector(".readout").innerHTML = "v₀ = " + nf(v0) + " m/s, a = " + nf(a) + " m/s² → " + msg;
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; v0 = +K[cur].v0; a = +K[cur].a; draw(); return; }
+    const s = e.target.closest("[data-s]");
+    if(s){ const [w, dd] = s.dataset.s.split(","); cur = -1; if(w === "v") v0 = Math.max(-10, Math.min(10, v0 + 2 * dd)); else a = Math.max(-4, Math.min(4, a + +dd)); draw(); }
+  });
+  draw();
+};
+WIDGET["grafik"] = (el, d) => {
+  const G = d.grafik;
+  let gi = 0, k = 0;
+  el.innerHTML = '<div class="w-title">Pilih ruas grafik untuk melihat cara membacanya</div>' +
+    (G.length > 1 ? '<div class="row pick">' + G.map((x, i) => '<button class="btn small" type="button" data-gi="' + i + '">' + esc(x.nama) + "</button>").join("") + "</div>" : "") +
+    '<div class="row pick" data-ks></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const gr = G[gi], P = gr.titik.map(q => q.map(Number)), vt = gr.jenis === "v-t";
+    $("[data-ks]", el).innerHTML = P.slice(1).map((_, i) => '<button class="btn small" type="button" data-k="' + i + '" aria-pressed="' + (i === k) + '">Ruas ' + RUAS_L[i] + "</button>").join("");
+    const [t0, y0] = P[k], [t1, y1] = P[k + 1], m = (y1 - y0) / (t1 - t0);
+    el.querySelector(".w-fig").innerHTML = figGrafik(Object.assign({}, gr, vt ? {ruas: k, luas: [k, k]} : {ruas: k}), {marks: vt ? 4 : 3});
+    let msg;
+    if(vt){
+      const kind = m === 0 ? (y0 === 0 ? "diam (v = 0)" : "kecepatan tetap") : Math.abs(y1) > Math.abs(y0) ? "bertambah cepat" : "bertambah lambat";
+      msg = "Ruas " + RUAS_L[k] + ": a = " + n2(m) + " m/s² → " + kind + ". Perpindahan pada ruas ini = luas = " + n2((y0 + y1) * (t1 - t0) / 2) + " m.";
+    } else {
+      const kind = m === 0 ? "diam (posisi tetap)" : m > 0 ? "bergerak ke arah positif" : "bergerak ke arah negatif (kembali)";
+      msg = "Ruas " + RUAS_L[k] + ": v = kemiringan = " + n2(m) + " m/s → " + kind + ".";
+    }
+    el.querySelector(".readout").innerHTML = msg;
+    $$("[data-gi]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.gi === gi)));
+  }
+  el.addEventListener("click", e => {
+    const g = e.target.closest("[data-gi]"); if(g){ gi = +g.dataset.gi; k = 0; draw(); }
+    const b = e.target.closest("button[data-k]"); if(b){ k = +b.dataset.k; draw(); }
   });
   draw();
 };

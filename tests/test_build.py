@@ -674,6 +674,38 @@ class PathsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             j.g_vek_rute({"legs": [[1, 1]], "t": 1})                                     # a √2 leg has no exact length
 
+    def test_motion_generators_give_known_answers(self):
+        j = build.jalur
+        self.assertIn("gerak", self.paths)
+        pos = j.g_gr_posisi({"titik": [{"di": 1, "label": "P"}, {"di": 4, "label": "W"}], "acuan": 4, "benda": "P"})
+        self.assertEqual(pos["kunci"], -3)
+        self.assertIn({"nilai": 1, "m": "M03"}, pos["salah"])                              # the post number read as the position
+        trip = j.g_gr_laju_tahap({"legs": [-30, 10], "t": 10})["langkah"]
+        self.assertEqual([s["kunci"] for s in trip], [40, -20, 4, -2])
+        self.assertIn({"nilai": 2, "m": "M05"}, trip[3]["salah"])                          # velocity without its sign
+        self.assertEqual(j.g_gr_kmjam({"v": 90, "ke": "ms"})["kunci"], 25)
+        self.assertEqual(j.g_gr_jarak_menit({"v": 36, "menit": 20})["kunci"], 12)
+        kinds = [j.g_gr_jenis({"v0": v0, "a": a, "posisi": 0}) for v0, a in [(10, 2), (-8, -1), (-12, 3), (20, 0)]]
+        self.assertEqual([k["opsi"][k["kunci"]] for k in kinds], [j.JENIS[0], j.JENIS[0], j.JENIS[1], j.JENIS[2]])
+        self.assertEqual(j.g_gr_a({"v0": 54, "v1": 0, "t": 3, "kmjam": True})["kunci"], -5)
+        self.assertEqual(j.g_gr_v1({"v0": 6, "a": -2, "t": 5})["kunci"], -4)
+        xt = [[0, 0], [4, 20], [6, 20], [10, 8]]
+        self.assertEqual(j.g_graf_kemiringan({"titik": xt, "ruas": 2})["kunci"], -3)
+        self.assertEqual(j.g_graf_baca({"titik": xt, "baca": 2})["kunci"], 10)
+        self.assertEqual([j.g_xt_jarak({"titik": xt, "tanya": t})["kunci"] for t in ("jarak", "perpindahan")], [32, 8])
+        self.assertEqual(j.g_graf_pilih({"jenis": "x-t", "titik": xt, "tanya": "diam"})["kunci"], 1)
+        with self.assertRaises(ValueError):
+            j.g_graf_pilih({"jenis": "x-t", "titik": [[0, 0], [2, 4], [4, 8]], "tanya": "tercepat"})  # two segments equally steep
+        vt = [[0, 0], [4, 12], [10, 12], [13, 0]]
+        self.assertEqual(j.g_vt_luas({"titik": vt, "luas": [0, 2]})["kunci"], 114)
+        self.assertEqual([s["kunci"] for s in j.g_vt_tahap({"titik": [[0, 4], [5, 14]], "ruas": 0})["langkah"]], [2, 45])
+        cars = j.g_tka_dua_mobil({"titik": [[0, 0], [4, 16], [8, 16]], "titik2": [[0, 10], [8, 10]], "t": 8, "posisi": 0})
+        self.assertEqual(cars["opsi"][cars["kunci"]], "16 m")
+        stop = j.g_tka_henti({"v0": 20, "reaksi": "0.5", "henti": "4.5", "posisi": 0})
+        self.assertEqual(stop["opsi"][stop["kunci"]], "50 m")
+        plan = j.g_tka_jadwal({"km": 12, "menit": 20, "strategi": [[[36, None]], [[30, None]], [[48, 10], [24, None]], [[60, 5], [20, None]]]})
+        self.assertEqual(plan["kunci"], [True, False, True, False])                    # 60 then 20 km/jam averages 40 but takes 26 min
+
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})
         home = build.render_site(site(), {})["index.html"]
