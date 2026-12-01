@@ -594,7 +594,8 @@ function niceStep(span){ for(const s of [0.5, 1, 2, 5, 10, 20, 25, 50, 100, 200,
 // Graph: p {jenis "x-t" | "v-t", titik[[t, y]], titik2, nama[], sy, st, tmax, ymin, ymax, ruas, baca, luas[dari, sampai], label_ruas}.
 // Marks in order: baca (read lines, value), ruas (Δt blue, Δy orange, slope green), luas (shaded area, value).
 function figGrafik(p, opt = {}){
-  const mk = opt.marks || 0, vt = p.jenis === "v-t", sy = p.sy || (vt ? "m/s" : "m"), st = p.st || "s";
+  const mk = opt.marks || 0, vt = p.jenis === "v-t", at = p.jenis === "a-t", sy = p.sy || (vt ? "m/s" : at ? "m/s²" : "m"), st = p.st || "s";
+  const yname = vt ? "v" : at ? "a" : "x";
   const P = p.titik.map(q => q.map(Number)), P2 = p.titik2 ? p.titik2.map(q => q.map(Number)) : null;
   const all = P.concat(P2 || []);
   const tmax = +(p.tmax ?? Math.max(...all.map(q => q[0])));
@@ -607,13 +608,13 @@ function figGrafik(p, opt = {}){
   for(let t = 0; t <= tm + 1e-9; t += ts) g += LINE(X(t), Y(ymax), X(t), Y(ymin), 1, "#D6DCE6") + TXT(X(t), Y(ymin) + 17, nf(r2(t)), 12, "middle", ' fill="var(--muted)"');
   for(let v = ymin; v <= ymax + 1e-9; v += ys) g += LINE(X(0), Y(v), X(tm), Y(v), 1, "#D6DCE6") + TXT(X(0) - 7, Y(v) + 4, nf(r2(v)), 12, "end", ' fill="var(--muted)"');
   g += LINE(X(0), Y(ymin), X(0), Y(ymax) - 8, 1.8) + LINE(X(0), Y(0), X(tm) + 8, Y(0), 1.8);
-  g += TXT(X(tm) + 12, Y(0) + 4, "t (" + st + ")", 13, "start", ' font-style="italic"') + TXT(X(0) + 6, T - 10, (vt ? "v" : "x") + " (" + sy + ")", 13, "start", ' font-style="italic"');
+  g += TXT(X(tm) + 12, Y(0) + 4, "t (" + st + ")", 13, "start", ' font-style="italic"') + TXT(X(0) + 6, T - 10, yname + " (" + sy + ")", 13, "start", ' font-style="italic"');
   const shade = [], marks = [];
   const parts = [];
   if(p.baca !== undefined){
     const tb = +p.baca, yb = (() => { for(let k = 0; k < P.length - 1; k++) if(P[k][0] <= tb && tb <= P[k + 1][0]) return P[k][1] + (P[k + 1][1] - P[k][1]) * (tb - P[k][0]) / (P[k + 1][0] - P[k][0]); return 0; })();
     parts.push(() => { g += LINE(X(tb), Y(0), X(tb), Y(yb), 2, C1, ' stroke-dasharray="6 4"') + LINE(X(tb), Y(yb), X(0), Y(yb), 2, C1, ' stroke-dasharray="6 4"'); });
-    parts.push(() => marks.push([C3, "Pada t = " + n2(tb) + " " + st + ": " + (vt ? "v" : "x") + " = " + n2(yb) + " " + sy]));
+    parts.push(() => marks.push([C3, "Pada t = " + n2(tb) + " " + st + ": " + yname + " = " + n2(yb) + " " + sy]));
   }
   if(p.ruas !== undefined){
     const k = +p.ruas, [t0, y0] = P[k], [t1, y1] = P[k + 1], m = (y1 - y0) / (t1 - t0);
@@ -634,13 +635,13 @@ function figGrafik(p, opt = {}){
   g = shade.join("") + g;
   const line = (Q, color, dash) => '<polyline points="' + Q.map(q => X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join(" ") + '" fill="none" stroke="' + color + '" stroke-width="3" stroke-linejoin="round"' + (dash ? ' stroke-dasharray="9 6"' : "") + "/>";
   g += line(P, "currentColor") + (P2 ? line(P2, "#7C3AED", true) : "");
-  P.forEach(q => { g += '<circle cx="' + X(q[0]) + '" cy="' + Y(q[1]) + '" r="3.5" fill="currentColor"/>'; });
-  if(p.label_ruas !== false && !P2 && P.length > 2)
+  if(!p.halus) P.forEach(q => { g += '<circle cx="' + X(q[0]) + '" cy="' + Y(q[1]) + '" r="3.5" fill="currentColor"/>'; });
+  if(p.label_ruas !== false && !p.halus && !P2 && P.length > 2)
     for(let k = 0; k < P.length - 1; k++){ const mx = (X(P[k][0]) + X(P[k + 1][0])) / 2, my = (Y(P[k][1]) + Y(P[k + 1][1])) / 2, ly = my - 10 < T + 22 ? my + 24 : my - 10; g += TXT(mx, ly, RUAS_L[k], 15, "middle", ' font-weight="800" fill="var(--accent)" paint-order="stroke" stroke="#fff" stroke-width="4"'); }
   let y = Y(ymin) + 24;
   if(P2){ y += 18; g += LINE(W / 2 - 150, y - 5, W / 2 - 120, y - 5, 3) + TXT(W / 2 - 114, y, esc((p.nama || ["A"])[0]), 13, "start", ' font-weight="800"') + LINE(W / 2 + 20, y - 5, W / 2 + 50, y - 5, 3, "#7C3AED", ' stroke-dasharray="9 6"') + TXT(W / 2 + 56, y, esc((p.nama || ["A", "B"])[1]), 13, "start", ' font-weight="800" fill="#7C3AED"'); }
   marks.forEach(([c, t]) => { y += 26; g += TXT(W / 2, y, esc(t), 17, "middle", ' font-weight="800" fill="' + c + '"'); });
-  return '<svg viewBox="0 0 ' + W + " " + (y + 12) + '" role="img" aria-label="Grafik ' + (vt ? "kecepatan" : "posisi") + ' terhadap waktu" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+  return '<svg viewBox="0 0 ' + W + " " + (y + 12) + '" role="img" aria-label="Grafik ' + (vt ? "kecepatan" : at ? "percepatan" : "posisi") + ' terhadap waktu" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
 }
 const RUAS_L = "ABCDEFGH";
 
@@ -1044,6 +1045,31 @@ WIDGET["grafik"] = (el, d) => {
   el.addEventListener("click", e => {
     const g = e.target.closest("[data-gi]"); if(g){ gi = +g.dataset.gi; k = 0; draw(); }
     const b = e.target.closest("button[data-k]"); if(b){ k = +b.dataset.k; draw(); }
+  });
+  draw();
+};
+
+WIDGET["dua-benda"] = (el, d) => {
+  const K = d.kasus;
+  let cur = 0, t = 0;
+  el.innerHTML = '<div class="w-title">Dua benda bergerak lurus beraturan: geser waktunya</div><div class="row pick">' +
+    K.map((k, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(k.nama) + "</button>").join("") + "</div>" +
+    '<div class="row"><button class="btn small" type="button" data-t="-1">− 1 s</button><button class="btn small" type="button" data-t="1">+ 1 s</button><button class="btn small" type="button" data-t="0">t = 0</button></div>' +
+    '<div class="w-fig"></div><div class="w-fig2"></div><p class="readout"></p>';
+  function draw(){
+    const k = K[cur], [A, B] = k.benda, T = k.tmax, u = k.satuan || "m";
+    const xa = A.x0 + A.v * t, xb = B.x0 + B.v * t;
+    const lo = Math.min(A.x0, B.x0, A.x0 + A.v * T, B.x0 + B.v * T), hi = Math.max(A.x0, B.x0, A.x0 + A.v * T, B.x0 + B.v * T);
+    el.querySelector(".w-fig").innerHTML = figGaris({min: lo, max: hi, langkah: k.langkah || niceStep(hi - lo), satuan: u, titik: [{di: xa, label: A.nama}, {di: xb, label: B.nama}]});
+    el.querySelector(".w-fig2").innerHTML = figGrafik({jenis: "x-t", titik: [[0, A.x0], [T, A.x0 + A.v * T]], titik2: [[0, B.x0], [T, B.x0 + B.v * T]], nama: [A.nama, B.nama], baca: t, sy: u}, {marks: 1});
+    const dv = A.v - B.v, tm = dv ? (B.x0 - A.x0) / dv : null;
+    const meet = tm !== null && tm >= 0 && tm <= T ? "Bertemu pada t = " + n2(tm) + " s di x = " + n2(A.x0 + A.v * tm) + " " + u + " (garis x–t berpotongan)." : "Dalam waktu ini keduanya tidak bertemu.";
+    el.querySelector(".readout").innerHTML = "t = " + t + " s · " + esc(A.nama) + " di x = " + n2(xa) + " " + u + " · " + esc(B.nama) + " di x = " + n2(xb) + " " + u + " · jarak antara = " + n2(Math.abs(xa - xb)) + " " + u + "<br>" + meet;
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; t = 0; draw(); return; }
+    const s = e.target.closest("[data-t]"); if(s){ const dt = +s.dataset.t; t = dt ? Math.max(0, Math.min(K[cur].tmax, t + dt)) : 0; draw(); }
   });
   draw();
 };

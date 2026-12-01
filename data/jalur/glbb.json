@@ -1,0 +1,4776 @@
+{
+ "id": "glbb",
+ "kode": "GLBB",
+ "status": "draf",
+ "subject": "Fisika",
+ "map": "fisika",
+ "src": "Kelas X",
+ "title": "Jalur GLB dan GLBB",
+ "lead": "Belajar mandiri tentang gerak lurus beraturan dan gerak lurus berubah beraturan dalam kartu pendek: kecepatan tetap, berpapasan dan menyusul, persamaan GLBB, jarak pengereman, grafik, dan jatuh bebas.",
+ "blurb": "Draf jalur belajar mandiri Fisika kelas X: GLB, berpapasan dan menyusul, persamaan GLBB, jarak pengereman, grafik, dan jatuh bebas.",
+ "sesi_menit": 15,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Kuadrat dan akar",
+   "kenapa": "Rumus GLBB memuat t², v², dan akar. Hitungan ini harus lancar agar perhatianmu tetap pada fisikanya.",
+   "untuk": [
+    "U4",
+    "U5",
+    "U7"
+   ],
+   "cek": [
+    "GLBB-001",
+    "GLBB-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "a² = a × a: 3² = 9, 1,5² = 2,25.",
+       "√b adalah bilangan yang kuadratnya b: √49 = 7 karena 7² = 49.",
+       "Dalam rumus, kuadratkan dulu sebelum dikali: ½ × 2 × 3² = ½ × 2 × 9 = 9."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung ½ × 10 × 2².",
+       "langkah": [
+        "2² = 4.",
+        "½ × 10 × 4 = 20."
+       ]
+      }
+     }
+    ],
+    "soal": "GLBB-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Konversi km/jam dan menit",
+   "kenapa": "Kecepatan kendaraan sering diberikan dalam km/jam, padahal rumus dihitung dalam m dan s.",
+   "untuk": [
+    "U1",
+    "U2",
+    "U5"
+   ],
+   "cek": [
+    "GLBB-004",
+    "GLBB-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "1 km/jam = 1.000 m : 3.600 s, jadi km/jam ke m/s dibagi 3,6.",
+       "1 menit = 60 s; 1 jam = 3.600 s."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Ubah 90 km/jam ke m/s.",
+       "langkah": [
+        "90 : 3,6 = 25.",
+        "Jadi 25 m/s."
+       ]
+      }
+     }
+    ],
+    "soal": "GLBB-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Persamaan linear satu variabel",
+   "kenapa": "Waktu bertemu dua benda didapat dengan menyamakan posisi keduanya, lalu menyelesaikan persamaan dalam t.",
+   "untuk": [
+    "U2"
+   ],
+   "cek": [
+    "GLBB-007",
+    "GLBB-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Kumpulkan semua suku yang memuat t di satu ruas dan bilangan di ruas lain.",
+       "Bagi kedua ruas dengan bilangan di depan t."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Tentukan t jika 3t = 12 + t.",
+       "langkah": [
+        "3t − t = 12, jadi 2t = 12.",
+        "t = 6."
+       ]
+      }
+     }
+    ],
+    "soal": "GLBB-009"
+   }
+  },
+  {
+   "id": "P4",
+   "judul": "Kemiringan dan luas pada grafik",
+   "kenapa": "Pada grafik v–t, kemiringan adalah percepatan dan luas di bawah grafik adalah perpindahan.",
+   "untuk": [
+    "U3",
+    "U4",
+    "U6"
+   ],
+   "cek": [
+    "GLBB-010",
+    "GLBB-011"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Kemiringan sebuah garis = selisih nilai tegak : selisih nilai mendatar.",
+       "Luas di bawah garis lurus berbentuk segitiga (½ × alas × tinggi), persegi panjang, atau trapesium (½ × jumlah sisi sejajar × tinggi)."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Garis v–t naik dari 0 ke 6 m/s dalam 3 s. Berapa kemiringan dan luas di bawahnya?",
+       "langkah": [
+        "Kemiringan = 6 : 3 = 2 m/s².",
+        "Luas = ½ × 3 × 6 = 9 m."
+       ]
+      }
+     }
+    ],
+    "soal": "GLBB-012"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "GLB",
+   "unit": [
+    "U1",
+    "U2"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Persamaan GLBB",
+   "unit": [
+    "U3",
+    "U4",
+    "U5"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Grafik dan jatuh bebas",
+   "unit": [
+    "U6",
+    "U7"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "GLB: kecepatan tetap",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Kereta MRT melaju di rel lurus. Spidometer di kabin masinis menunjukkan angka yang sama terus-menerus: 20 m/s.",
+    "soal": "GLBB-013"
+   },
+   "media": {
+    "judul": "Gerak lurus beraturan",
+    "alat": [
+     "jejak"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "4 m/s",
+       "v0": 4,
+       "a": 0
+      },
+      {
+       "nama": "8 m/s",
+       "v0": 8,
+       "a": 0
+      },
+      {
+       "nama": "Ke arah negatif",
+       "v0": -4,
+       "a": 0
+      }
+     ],
+     "n": 5
+    },
+    "isi": [
+     {
+      "li": [
+       "GLB: lintasan lurus dan kecepatan tetap (besar dan arahnya), jadi percepatannya nol.",
+       "Dalam selang waktu yang sama, perpindahannya selalu sama: jarak antartitik pada jejak sama.",
+       "Jarak tempuh s = v × t. Posisi x = x₀ + v × t, dengan x₀ posisi awal dan v bertanda.",
+       "Grafik x–t berupa garis lurus miring; grafik v–t berupa garis mendatar."
+      ]
+     },
+     {
+      "jebakan": [
+       "Posisi bukan hanya v × t: tambahkan posisi awal x₀."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sepeda mula-mula di x = 20 m dan bergerak tetap 5 m/s ke arah positif. Di mana posisinya setelah 8 s?",
+    "fig": "grafik",
+    "p": {
+     "jenis": "x-t",
+     "titik": [
+      [
+       0,
+       20
+      ],
+      [
+       8,
+       60
+      ]
+     ],
+     "baca": 8
+    },
+    "langkah": [
+     "x = x₀ + v × t = 20 + 5 × 8.",
+     "x = 60 m. Pada grafik x–t, titik (8 s, 60 m) ada di garis lurus yang berawal di 20 m."
+    ]
+   },
+   "bersama": "GLBB-014",
+   "sendiri": [
+    "GLBB-015",
+    "GLBB-016",
+    "GLBB-017"
+   ],
+   "ringkas": [
+    "GLB: kecepatan tetap, percepatan nol.",
+    "s = v × t; x = x₀ + v × t.",
+    "Grafik x–t lurus miring, grafik v–t mendatar."
+   ],
+   "lanjut": "Bagaimana jika ada dua benda yang bergerak lurus beraturan? Kapan dan di mana mereka bertemu?"
+  },
+  {
+   "id": "U2",
+   "judul": "GLB dua benda: berpapasan dan menyusul",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Dua pesepeda berhadapan di jalan lurus, terpisah 300 m, lalu mulai mengayuh saling mendekat.",
+    "soal": "GLBB-018"
+   },
+   "media": {
+    "judul": "Bertemu dan menyusul",
+    "alat": [
+     "dua-benda"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Berpapasan",
+       "tmax": 10,
+       "satuan": "m",
+       "benda": [
+        {
+         "nama": "A",
+         "x0": 0,
+         "v": 4
+        },
+        {
+         "nama": "B",
+         "x0": 60,
+         "v": -6
+        }
+       ]
+      },
+      {
+       "nama": "Menyusul",
+       "tmax": 10,
+       "satuan": "m",
+       "benda": [
+        {
+         "nama": "A",
+         "x0": 0,
+         "v": 6
+        },
+        {
+         "nama": "B",
+         "x0": 20,
+         "v": 2
+        }
+       ]
+      },
+      {
+       "nama": "Sama cepat",
+       "tmax": 10,
+       "satuan": "m",
+       "benda": [
+        {
+         "nama": "A",
+         "x0": 0,
+         "v": 4
+        },
+        {
+         "nama": "B",
+         "x0": 20,
+         "v": 4
+        }
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Berpapasan (saling mendekat): jarak berkurang (vA + vB) tiap sekon, jadi t = d : (vA + vB).",
+       "Menyusul (searah, pengejar lebih cepat): jarak berkurang (vA − vB) tiap sekon, jadi t = d : (vA − vB).",
+       "Tempat bertemu dihitung dari jarak tempuh salah satu benda: vA × t. Tempatnya di tengah hanya jika kelajuan keduanya sama.",
+       "Pada grafik x–t, bertemu = titik potong kedua garis."
+      ]
+     },
+     {
+      "jebakan": [
+       "Saat menyusul, kelajuan dikurangkan; saat berpapasan, kelajuan dijumlahkan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Andi (A) dan Budi (B) terpisah 120 m dan berjalan saling mendekat dengan kelajuan tetap 5 m/s dan 3 m/s. Kapan dan di mana mereka bertemu?",
+    "fig": "grafik",
+    "p": {
+     "jenis": "x-t",
+     "titik": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       75
+      ]
+     ],
+     "titik2": [
+      [
+       0,
+       120
+      ],
+      [
+       15,
+       75
+      ]
+     ],
+     "nama": [
+      "Andi",
+      "Budi"
+     ],
+     "baca": 15
+    },
+    "langkah": [
+     "Jarak berkurang 5 + 3 = 8 m tiap sekon.",
+     "t = 120 : 8 = 15 s.",
+     "Andi menempuh 5 × 15 = 75 m; Budi 3 × 15 = 45 m (75 + 45 = 120). Mereka bertemu 75 m dari posisi awal Andi: titik potong kedua garis."
+    ]
+   },
+   "bersama": "GLBB-019",
+   "sendiri": [
+    "GLBB-020",
+    "GLBB-021",
+    "GLBB-022",
+    "GLBB-023"
+   ],
+   "ringkas": [
+    "Berpapasan: t = d : (vA + vB).",
+    "Menyusul: t = d : (vA − vB).",
+    "Tempat bertemu = vA × t; pada grafik x–t, titik potong."
+   ],
+   "lanjut": "Bagaimana jika kecepatan benda tidak tetap, tetapi bertambah atau berkurang secara teratur?"
+  },
+  {
+   "id": "U3",
+   "judul": "GLBB: kecepatan berubah beraturan",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Spidometer sebuah motor yang mulai melaju dicatat tiap detik: 0, 3, 6, 9 m/s.",
+    "soal": "GLBB-024"
+   },
+   "media": {
+    "judul": "Gerak lurus berubah beraturan",
+    "alat": [
+     "jejak"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Dipercepat",
+       "v0": 0,
+       "a": 2
+      },
+      {
+       "nama": "Diperlambat",
+       "v0": 10,
+       "a": -2
+      },
+      {
+       "nama": "GLB (a = 0)",
+       "v0": 6,
+       "a": 0
+      }
+     ],
+     "n": 5
+    },
+    "isi": [
+     {
+      "li": [
+       "GLBB: lintasan lurus dan percepatan tetap. Kecepatan berubah sama besar setiap sekon.",
+       "v = v₀ + a × t. Dipercepat: a searah v; diperlambat: a berlawanan dengan v.",
+       "Jarak antartitik pada jejak tiap sekon bertambah (atau berkurang) sama besar.",
+       "Grafik v–t berupa garis lurus miring; kemiringannya = a."
+      ]
+     },
+     {
+      "jebakan": [
+       "Kecepatan yang bertambah teratur bukan GLB; GLB berarti kecepatannya tidak berubah sama sekali."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Motor bergerak 4 m/s lalu dipercepat tetap 2 m/s². Berapa kecepatannya setelah 5 s?",
+    "fig": "grafik",
+    "p": {
+     "jenis": "v-t",
+     "titik": [
+      [
+       0,
+       4
+      ],
+      [
+       5,
+       14
+      ]
+     ],
+     "baca": 5
+    },
+    "langkah": [
+     "v = v₀ + a × t = 4 + 2 × 5.",
+     "v = 14 m/s, sesuai titik (5 s, 14 m/s) pada grafik v–t."
+    ]
+   },
+   "bersama": "GLBB-025",
+   "sendiri": [
+    "GLBB-026",
+    "GLBB-027",
+    "GLBB-028"
+   ],
+   "ringkas": [
+    "GLBB: percepatan tetap.",
+    "v = v₀ + a × t; berhenti saat v = 0.",
+    "Grafik v–t lurus miring; kemiringan = a."
+   ],
+   "lanjut": "Jika kecepatannya berubah, berapa jarak yang ditempuh? Bolehkah memakai s = v × t?"
+  },
+  {
+   "id": "U4",
+   "judul": "GLBB: perpindahan",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P1",
+    "P4"
+   ],
+   "kait": {
+    "teks": "Mobil mulai dari diam dan dipercepat tetap 2 m/s² selama 10 s; kecepatannya menjadi 20 m/s.",
+    "soal": "GLBB-029"
+   },
+   "media": {
+    "judul": "Perpindahan = luas di bawah grafik v–t",
+    "alat": [
+     "grafik"
+    ],
+    "data": {
+     "grafik": [
+      {
+       "nama": "Dari diam",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         20
+        ]
+       ]
+      },
+      {
+       "nama": "Dengan kecepatan awal",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         4
+        ],
+        [
+         6,
+         16
+        ]
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Perpindahan = luas di bawah grafik v–t. Untuk GLBB, bangunnya trapesium (atau segitiga jika v₀ = 0).",
+       "Luas trapesium = v₀ × t + ½ × (v − v₀) × t = v₀t + ½at², karena v − v₀ = at.",
+       "Jadi s = v₀t + ½at². Dari diam: s = ½at².",
+       "Saat mengerem, a negatif sehingga suku ½at² negatif."
+      ]
+     },
+     {
+      "jebakan": [
+       "s = v × t hanya untuk kecepatan tetap. Pada GLBB, ½ dan t² wajib ada."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Benda bergerak 3 m/s lalu dipercepat tetap 2 m/s² selama 4 s. Berapa perpindahannya?",
+    "fig": "grafik",
+    "p": {
+     "jenis": "v-t",
+     "titik": [
+      [
+       0,
+       3
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "luas": [
+      0,
+      0
+     ]
+    },
+    "langkah": [
+     "v₀t = 3 × 4 = 12 m (persegi panjang di bawah 3 m/s).",
+     "½at² = ½ × 2 × 4² = 16 m (segitiga di atasnya).",
+     "s = 12 + 16 = 28 m, sama dengan luas trapesium ½ × (3 + 11) × 4."
+    ]
+   },
+   "bersama": "GLBB-030",
+   "sendiri": [
+    "GLBB-031",
+    "GLBB-032"
+   ],
+   "ringkas": [
+    "s = v₀t + ½at² = luas di bawah grafik v–t.",
+    "Dari diam: s = ½at².",
+    "Jangan memakai s = v × t jika kecepatannya berubah."
+   ],
+   "lanjut": "Bagaimana menghitung jarak pengereman jika waktunya tidak diketahui?"
+  },
+  {
+   "id": "U5",
+   "judul": "GLBB tanpa waktu: v² = v₀² + 2as",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P1",
+    "P2"
+   ],
+   "kait": {
+    "teks": "Rambu di jalan tol mengingatkan: jaga jarak aman, makin cepat makin jauh jarak pengereman.",
+    "soal": "GLBB-033"
+   },
+   "media": {
+    "judul": "Persamaan tanpa waktu dan jarak pengereman",
+    "alat": [
+     "jejak"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Mengerem dari 10 m/s",
+       "v0": 10,
+       "a": -2
+      },
+      {
+       "nama": "Mengerem dari 8 m/s",
+       "v0": 8,
+       "a": -2
+      },
+      {
+       "nama": "Mengerem dari 4 m/s",
+       "v0": 4,
+       "a": -2
+      }
+     ],
+     "n": 5
+    },
+    "isi": [
+     {
+      "li": [
+       "Jika waktu tidak diketahui dan tidak ditanyakan: v² = v₀² + 2as.",
+       "Berhenti (v = 0) dengan perlambatan a: waktu t = v₀ : a dan jarak pengereman s = v₀² : (2a).",
+       "Jarak pengereman sebanding dengan v₀²: kecepatan 2 kali → jarak 4 kali; 3 kali → 9 kali."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Mobil melaju 20 m/s dan mengerem dengan perlambatan 5 m/s². Berapa jarak pengeremannya?",
+       "langkah": [
+        "s = v₀² : (2a) = 400 : 10.",
+        "s = 40 m."
+       ]
+      }
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Mobil melaju 20 m/s lalu mengerem dengan perlambatan tetap 5 m/s² sampai berhenti. Berapa waktu dan jarak pengeremannya?",
+    "langkah": [
+     "Waktu: 0 = 20 − 5t, jadi t = 4 s.",
+     "Jarak: 0 = 20² − 2 × 5 × s, jadi s = 400 : 10 = 40 m.",
+     "Cek dengan s = v₀t + ½at² = 20 × 4 − ½ × 5 × 16 = 80 − 40 = 40 m."
+    ]
+   },
+   "bersama": "GLBB-034",
+   "sendiri": [
+    "GLBB-035",
+    "GLBB-036",
+    "GLBB-037",
+    "GLBB-038"
+   ],
+   "ringkas": [
+    "v² = v₀² + 2as, dipakai bila waktu tidak ada di soal.",
+    "Jarak pengereman = v₀² : (2a); waktu pengereman = v₀ : a.",
+    "Jarak pengereman sebanding dengan kuadrat kecepatan awal."
+   ],
+   "lanjut": "Grafik apa yang dihasilkan GLB dan GLBB, dan bagaimana membedakannya sekilas?"
+  },
+  {
+   "id": "U6",
+   "judul": "Grafik GLB dan GLBB",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Grafik posisi–waktu sebuah mobil tidak lurus, tetapi melengkung ke atas.",
+    "soal": "GLBB-039"
+   },
+   "media": {
+    "judul": "Mengenali GLB dan GLBB dari grafik",
+    "alat": [
+     "grafik"
+    ],
+    "data": {
+     "grafik": [
+      {
+       "nama": "Angkot",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         10,
+         8
+        ],
+        [
+         12,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Grafik",
+        "GLB",
+        "GLBB"
+       ],
+       "rows": [
+        [
+         "x–t",
+         "garis lurus miring",
+         "garis melengkung"
+        ],
+        [
+         "v–t",
+         "garis mendatar",
+         "garis lurus miring"
+        ],
+        [
+         "a–t",
+         "garis di a = 0",
+         "garis mendatar di a ≠ 0"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Kemiringan x–t = kecepatan; kemiringan v–t = percepatan.",
+       "Luas di bawah v–t = perpindahan; luas di bawah a–t = perubahan kecepatan."
+      ]
+     },
+     {
+      "jebakan": [
+       "Selalu baca label sumbu tegak dulu. Garis mendatar berarti GLB pada grafik v–t, tetapi GLBB pada grafik a–t (jika tidak di nol)."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Grafik kecepatan–waktu di atas menunjukkan gerak sebuah angkot. Tentukan jenis gerak tiap ruas, percepatan ruas A, dan perpindahan selama 10 s.",
+    "fig": "grafik",
+    "p": {
+     "jenis": "v-t",
+     "titik": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       10,
+       8
+      ],
+      [
+       12,
+       0
+      ]
+     ],
+     "ruas": 0,
+     "luas": [
+      0,
+      1
+     ]
+    },
+    "langkah": [
+     "Ruas A: Δt = 4 s (A dan C miring: GLBB; B mendatar: GLB).",
+     "Δv = 8 − 0 = 8 m/s.",
+     "a = 8 : 4 = 2 m/s² (GLBB dipercepat).",
+     "Perpindahan 10 s = ½ × 4 × 8 + 8 × 6 = 16 + 48 = 64 m."
+    ]
+   },
+   "bersama": "GLBB-040",
+   "sendiri": [
+    "GLBB-041",
+    "GLBB-042",
+    "GLBB-043"
+   ],
+   "ringkas": [
+    "GLB: x–t lurus, v–t datar, a–t nol.",
+    "GLBB: x–t melengkung, v–t lurus miring, a–t datar tidak nol.",
+    "Baca label sumbu dulu sebelum menafsirkan bentuk grafik."
+   ],
+   "lanjut": "Benda yang dijatuhkan juga bergerak lurus dengan percepatan tetap. Berapa percepatannya?"
+  },
+  {
+   "id": "U7",
+   "judul": "Gerak jatuh bebas",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Di dalam tabung hampa udara, sebuah koin dan selembar bulu dilepas bersamaan.",
+    "soal": "GLBB-044"
+   },
+   "media": {
+    "judul": "Jatuh bebas adalah GLBB",
+    "alat": [
+     "jejak"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Jatuh bebas (a = g = 10 m/s²)",
+       "v0": 0,
+       "a": 10
+      }
+     ],
+     "n": 4
+    },
+    "isi": [
+     {
+      "li": [
+       "Jatuh bebas: dilepas tanpa kecepatan awal (v₀ = 0), hambatan udara diabaikan. Ini GLBB dengan a = g ≈ 10 m/s² ke bawah.",
+       "Arah ke bawah dipakai sebagai arah positif.",
+       "Jarak jatuh h = ½gt²; kecepatan v = g × t; tanpa waktu: v = √(2gh).",
+       "Tanpa hambatan udara, semua benda jatuh dengan percepatan sama, berapa pun massanya."
+      ]
+     },
+     {
+      "jebakan": [
+       "Benda berat tidak jatuh lebih cepat jika hambatan udara diabaikan; di udara, bulu lambat karena hambatan udara, bukan karena ringan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sebuah batu dijatuhkan dari ketinggian 45 m (g = 10 m/s²). Berapa lama sampai di tanah, dan berapa kecepatannya saat itu?",
+    "langkah": [
+     "45 = ½ × 10 × t², jadi t² = 9.",
+     "t = 3 s.",
+     "v = g × t = 10 × 3 = 30 m/s (cek: √(2 × 10 × 45) = √900 = 30)."
+    ]
+   },
+   "bersama": "GLBB-045",
+   "sendiri": [
+    "GLBB-046",
+    "GLBB-047",
+    "GLBB-048"
+   ],
+   "ringkas": [
+    "Jatuh bebas = GLBB dengan v₀ = 0 dan a = g = 10 m/s².",
+    "h = ½gt²; v = gt; v = √(2gh).",
+    "Tanpa hambatan udara, massa tidak memengaruhi gerak jatuh."
+   ],
+   "lanjut": "Semua unit selesai. Ujian akhir mencampur semua jenis soal, termasuk tiga soal setara TKA."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari ketiga paket diacak, termasuk tiga soal setara TKA. Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "GLBB-015",
+   "GLBB-020",
+   "GLBB-022",
+   "GLBB-026",
+   "GLBB-031",
+   "GLBB-032",
+   "GLBB-035",
+   "GLBB-036",
+   "GLBB-041",
+   "GLBB-043",
+   "GLBB-046",
+   "GLBB-049",
+   "GLBB-050",
+   "GLBB-051"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Posisi awal dilupakan",
+   "teks": "Posisi akhir = posisi awal + perpindahan: x = x₀ + v × t, bukan hanya v × t. Pada soal dua benda, jarak tempuh masing-masing dihitung dengan kelajuannya sendiri."
+  },
+  "M02": {
+   "judul": "Tanda arah atau tanda percepatan diabaikan",
+   "teks": "Kecepatan dan percepatan bertanda. Bergerak ke arah negatif atau mengerem membuat suku itu negatif."
+  },
+  "M03": {
+   "judul": "Hubungan s = v × t dipakai terbalik atau waktunya tidak dipakai",
+   "teks": "Jarak = kecepatan × waktu; waktu = jarak : kecepatan. Kecepatan saja bukan jarak, dan perubahan kecepatan perlu dikali waktu."
+  },
+  "M04": {
+   "judul": "Kelajuan dikurangkan saat berpapasan",
+   "teks": "Benda yang saling mendekat memperpendek jarak dengan jumlah kelajuan keduanya tiap sekon: t = d : (vA + vB)."
+  },
+  "M05": {
+   "judul": "Kelajuan dijumlahkan saat menyusul",
+   "teks": "Pada gerak searah, jarak berkurang hanya sebesar selisih kelajuan tiap sekon: t = d : (vA − vB)."
+  },
+  "M06": {
+   "judul": "Satuan tidak disamakan",
+   "teks": "Pakai detik dengan m/s dan jam dengan km/jam. 1 menit = 60 s; km/jam ke m/s dibagi 3,6."
+  },
+  "M07": {
+   "judul": "Faktor ½ dilupakan",
+   "teks": "Pada GLBB s = v₀t + ½at² dan jatuh bebas h = ½gt², faktor ½ berasal dari luas segitiga di bawah grafik v–t."
+  },
+  "M08": {
+   "judul": "Suku v₀t dilupakan",
+   "teks": "Jika benda sudah bergerak saat mulai dipercepat, jarak yang ditempuh juga memuat v₀ × t."
+  },
+  "M09": {
+   "judul": "Waktu tidak dikuadratkan",
+   "teks": "Suku percepatan memakai t²: ½at². Kuadratkan waktunya dulu, baru dikali."
+  },
+  "M10": {
+   "judul": "Perpindahan GLBB dihitung v × t",
+   "teks": "Jika kecepatan berubah, jangan mengalikan satu nilai kecepatan dengan seluruh waktu. Pakai s = v₀t + ½at² atau luas di bawah grafik v–t."
+  },
+  "M11": {
+   "judul": "Lupa menarik akar",
+   "teks": "Dari v² = … atau t² = …, langkah terakhir adalah menarik akar."
+  },
+  "M12": {
+   "judul": "Angka 2 dilupakan",
+   "teks": "Persamaannya v² = v₀² + 2as dan h = ½gt². Angka 2 ikut dibawa saat memindahkan ruas."
+  },
+  "M13": {
+   "judul": "Kecepatan awal dilupakan",
+   "teks": "v = v₀ + a × t. Hasil a × t hanya perubahan kecepatan; tambahkan kecepatan awalnya."
+  },
+  "M14": {
+   "judul": "GLB dan GLBB tertukar",
+   "teks": "GLB: kecepatan tetap (perpindahan tiap detik sama, v–t mendatar). GLBB: percepatan tetap (kecepatan berubah sama besar tiap detik, v–t miring, x–t melengkung)."
+  },
+  "M15": {
+   "judul": "Grafik dibaca seperti gambar lintasan",
+   "teks": "Grafik x–t atau v–t bukan gambar jalan. Garis naik atau melengkung tidak berarti menanjak; bacalah besaran pada sumbunya."
+  },
+  "M16": {
+   "judul": "Kemiringan dibaca dari nilai, bukan dari selisih",
+   "teks": "Kemiringan = selisih nilai tegak : selisih waktu pada ruas itu. Nilai di satu titik bukan kemiringan."
+  },
+  "M17": {
+   "judul": "Kemiringan dikira perpindahan",
+   "teks": "Pada grafik v–t, kemiringan adalah percepatan. Perpindahan adalah luas di bawah grafik."
+  },
+  "M18": {
+   "judul": "Benda berat dikira jatuh lebih cepat",
+   "teks": "Tanpa hambatan udara, semua benda jatuh dengan percepatan sama, g, berapa pun massanya."
+  },
+  "M19": {
+   "judul": "Kemiringan dihitung terbalik",
+   "teks": "Kemiringan = Δ(sumbu tegak) : Δt, bukan Δt : Δ(sumbu tegak)."
+  },
+  "M20": {
+   "judul": "Waktu pengereman dihitung terbalik",
+   "teks": "Waktu sampai berhenti t = v₀ : a, bukan a : v₀. Cek satuan: (m/s) : (m/s²) = s."
+  },
+  "M21": {
+   "judul": "Jarak pengereman dikira sebanding dengan kecepatan",
+   "teks": "Jarak pengereman = v₀² : (2a), sebanding dengan kuadrat kecepatan: kecepatan dua kali, jarak empat kali."
+  },
+  "M22": {
+   "judul": "Benda dikira bertemu di tengah atau di posisi awal yang dikejar",
+   "teks": "Tempat bertemu = jarak tempuh salah satu benda (v × t). Di tengah hanya jika kelajuannya sama; pengejar menempuh jarak awal ditambah jarak tempuh yang dikejar."
+  },
+  "M23": {
+   "judul": "Menyusul dikira terjadi saat kecepatan sama",
+   "teks": "Saat kecepatan keduanya sama, jarak antara keduanya paling besar. Menyusul terjadi saat posisinya sama: luas di bawah kedua grafik v–t sama."
+  },
+  "M24": {
+   "judul": "Jarak jatuh dikira bertambah sebanding dengan waktu",
+   "teks": "Pada jatuh bebas, jarak jatuh sebanding dengan t²: h = ½gt². Selisih jarak dua benda jatuh berubah dari waktu ke waktu."
+  }
+ },
+ "soal": [
+  {
+   "id": "GLBB-001",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "operasi",
+   "bantuan": [
+    "Kuadrat berarti bilangan dikali dirinya sendiri.",
+    "a² = a × a."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 12².",
+     "p": {
+      "a": 12,
+      "b": 12,
+      "op": "×"
+     },
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "12² = 12 × 12.",
+      "= 144."
+     ],
+     "kunci": 144
+    },
+    {
+     "soal": "Hitung 2,5².",
+     "p": {
+      "a": "2.5",
+      "b": "2.5",
+      "op": "×"
+     },
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "2,5² = 2,5 × 2,5.",
+      "= 6,25."
+     ],
+     "kunci": 6.25
+    }
+   ]
+  },
+  {
+   "id": "GLBB-002",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Cari bilangan yang jika dikuadratkan hasilnya bilangan di dalam akar.",
+    "Coba 10², 12², 14², 15²."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung √196.",
+     "kunci": 14,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 98,
+       "m": "M11"
+      }
+     ],
+     "pembahasan": [
+      "14 × 14 = 196.",
+      "Jadi √196 = 14."
+     ]
+    },
+    {
+     "soal": "Hitung √225.",
+     "kunci": 15,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 112.5,
+       "m": "M11"
+      }
+     ],
+     "pembahasan": [
+      "15 × 15 = 225.",
+      "Jadi √225 = 15."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-003",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Kuadratkan dulu, baru dikali."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung ½ × 4 × 3².",
+     "kunci": 18,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 36,
+       "m": "M07"
+      },
+      {
+       "nilai": 6,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "3² = 9.",
+      "½ × 4 × 9 = 18."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-004",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "operasi",
+   "bantuan": [
+    "km/jam ke m/s: bagi 3,6."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah 72 km/jam ke m/s.",
+     "p": {
+      "a": 72,
+      "b": "3.6",
+      "op": ":"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "72 : 3,6.",
+      "= 20 m/s."
+     ],
+     "kunci": 20
+    },
+    {
+     "soal": "Ubah 54 km/jam ke m/s.",
+     "p": {
+      "a": 54,
+      "b": "3.6",
+      "op": ":"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "54 : 3,6.",
+      "= 15 m/s."
+     ],
+     "kunci": 15
+    }
+   ]
+  },
+  {
+   "id": "GLBB-005",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "operasi",
+   "bantuan": [
+    "1 menit = 60 s."
+   ],
+   "varian": [
+    {
+     "soal": "Nyatakan 2 menit dalam sekon.",
+     "p": {
+      "a": 2,
+      "b": 60,
+      "op": "×"
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "2 × 60.",
+      "= 120 s."
+     ],
+     "kunci": 120
+    },
+    {
+     "soal": "Nyatakan 1,5 menit dalam sekon.",
+     "p": {
+      "a": "1.5",
+      "b": 60,
+      "op": "×"
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "1,5 × 60.",
+      "= 90 s."
+     ],
+     "kunci": 90
+    }
+   ]
+  },
+  {
+   "id": "GLBB-006",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "operasi",
+   "bantuan": [
+    "Bagi 3,6."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah 108 km/jam ke m/s.",
+     "p": {
+      "a": 108,
+      "b": "3.6",
+      "op": ":"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "108 : 3,6.",
+      "= 30 m/s."
+     ],
+     "kunci": 30
+    }
+   ]
+  },
+  {
+   "id": "GLBB-007",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Kumpulkan suku yang memuat t di satu ruas.",
+    "Lalu bagi kedua ruas dengan bilangan di depan t."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan t jika 5t = 60 + 2t.",
+     "kunci": 20,
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "5t − 2t = 60, jadi 3t = 60.",
+      "t = 20."
+     ]
+    },
+    {
+     "soal": "Tentukan t jika 8t = 90 + 2t.",
+     "kunci": 15,
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "8t − 2t = 90, jadi 6t = 90.",
+      "t = 15."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-008",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Jumlahkan atau kurangkan suku-suku t dulu.",
+    "Lalu bagi."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan t jika 12t − 7t = 40.",
+     "kunci": 8,
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "5t = 40.",
+      "t = 8."
+     ]
+    },
+    {
+     "soal": "Tentukan t jika 150 = 25t + 5t.",
+     "kunci": 5,
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "150 = 30t.",
+      "t = 5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-009",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Pindahkan 4t ke ruas kanan."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan t jika 20 + 4t = 6t.",
+     "kunci": 10,
+     "satuan": "(tanpa satuan)",
+     "pembahasan": [
+      "20 = 6t − 4t = 2t.",
+      "t = 10."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-010",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-kemiringan",
+   "fig": "grafik",
+   "bantuan": [
+    "Kemiringan = Δv : Δt.",
+    "Selisih kecepatan dibagi selisih waktu."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa kemiringan grafik kecepatan–waktu di atas (dalam m/s²)?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        2
+       ],
+       [
+        4,
+        10
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δv = 10 − 2 = 8 m/s; Δt = 4 s.",
+      "Kemiringan = 8 : 4 = 2 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 2.5,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.5,
+       "m": "M19"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Berapa kemiringan grafik kecepatan–waktu di atas (dalam m/s²)? Tulis tandanya.",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        12
+       ],
+       [
+        3,
+        3
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δv = 3 − 12 = −9 m/s; Δt = 3 s.",
+      "Kemiringan = −9 : 3 = −3 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": -3,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M16"
+      },
+      {
+       "nilai": -0.33,
+       "m": "M19"
+      },
+      {
+       "nilai": 3,
+       "m": "M02"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-011",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-luas",
+   "fig": "grafik",
+   "bantuan": [
+    "Luas segitiga = ½ × alas × tinggi; persegi panjang = panjang × lebar.",
+    "Alas pada sumbu t, tinggi pada sumbu v."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa luas daerah di bawah grafik kecepatan–waktu di atas (dalam m)?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "luas": [
+       0,
+       0
+      ]
+     },
+     "pembahasan": [
+      "Bangunnya segitiga dengan alas 6 s dan tinggi 12 m/s.",
+      "Luas = ½ × 6 × 12 = 36 m."
+     ],
+     "satuan": "m",
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 72,
+       "m": "M10"
+      },
+      {
+       "nilai": 2,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Berapa luas daerah di bawah grafik kecepatan–waktu di atas (dalam m)?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        4
+       ]
+      ],
+      "luas": [
+       0,
+       0
+      ]
+     },
+     "pembahasan": [
+      "Bangunnya persegi panjang 5 s × 4 m/s.",
+      "Luas = 20 m."
+     ],
+     "satuan": "m",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 0,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-012",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-luas",
+   "fig": "grafik",
+   "bantuan": [
+    "Segitiga: ½ × alas × tinggi."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa luas daerah di bawah grafik kecepatan–waktu di atas (dalam m)?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "luas": [
+       0,
+       0
+      ]
+     },
+     "pembahasan": [
+      "Segitiga dengan alas 4 s dan tinggi 8 m/s.",
+      "Luas = ½ × 4 × 8 = 16 m."
+     ],
+     "satuan": "m",
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 32,
+       "m": "M10"
+      },
+      {
+       "nilai": 2,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-013",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Jarak = kecepatan × waktu, dengan satuan yang sama."
+   ],
+   "varian": [
+    {
+     "soal": "Kereta MRT melaju lurus dengan kecepatan tetap 20 m/s. Berapa jauh kereta bergerak dalam 1 menit?",
+     "pembahasan": [
+      "1 menit = 60 s.",
+      "s = v × t = 20 × 60 = 1.200 m."
+     ],
+     "opsi": [
+      "20 m",
+      "1.200 m",
+      "0,33 m",
+      "80 m"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M03",
+      "2": "M06"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-014",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "s = v × t; posisi = posisi awal + v × t.",
+    "Untuk mencari waktu, samakan posisi dengan posisi yang dituju."
+   ],
+   "varian": [
+    {
+     "soal": "Bus berada 30 m di belakang halte (x = −30 m, halte di x = 0) dan melaju tetap 12 m/s ke arah halte.",
+     "langkah": [
+      {
+       "teks": "Jarak yang ditempuh dalam 10 s",
+       "satuan": "m",
+       "kunci": 120,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Posisi bus setelah 10 s (pakai tanda)",
+       "satuan": "m",
+       "kunci": 90,
+       "salah": [
+        {
+         "nilai": 120,
+         "m": "M01"
+        },
+        {
+         "nilai": -150,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai bus tiba di halte",
+       "satuan": "s",
+       "kunci": 2.5,
+       "salah": [
+        {
+         "nilai": 360,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "s = 12 × 10 = 120 m.",
+      "x = −30 + 120 = +90 m (90 m melewati halte).",
+      "0 = −30 + 12t, jadi t = 30 : 12 = 2,5 s."
+     ]
+    },
+    {
+     "soal": "Sepeda berada 40 m di belakang garis start (x = −40 m, garis start di x = 0) dan melaju tetap 8 m/s ke arah garis start.",
+     "langkah": [
+      {
+       "teks": "Jarak yang ditempuh dalam 10 s",
+       "satuan": "m",
+       "kunci": 80,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Posisi sepeda setelah 10 s (pakai tanda)",
+       "satuan": "m",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 80,
+         "m": "M01"
+        },
+        {
+         "nilai": -120,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai sepeda tiba di garis start",
+       "satuan": "s",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 320,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "s = 8 × 10 = 80 m.",
+      "x = −40 + 80 = +40 m.",
+      "0 = −40 + 8t, jadi t = 40 : 8 = 5 s."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-015",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-x",
+   "bantuan": [
+    "Posisi = posisi awal + kecepatan × waktu.",
+    "Perhatikan tanda kecepatan."
+   ],
+   "varian": [
+    {
+     "soal": "Pelari mula-mula di x = 10 m dan berlari tetap 6 m/s ke arah positif. Di mana posisinya setelah 7 s?",
+     "p": {
+      "x0": 10,
+      "v": 6,
+      "t": 7
+     },
+     "pembahasan": [
+      "x = x₀ + v × t.",
+      "x = 10 + 6 × 7 = +52 m."
+     ],
+     "satuan": "m",
+     "kunci": 52,
+     "salah": [
+      {
+       "nilai": 42,
+       "m": "M01"
+      },
+      {
+       "nilai": -32,
+       "m": "M02"
+      },
+      {
+       "nilai": 16,
+       "m": "M03"
+      }
+     ]
+    },
+    {
+     "soal": "Mobil mainan mula-mula di x = −20 m dan bergerak tetap 4 m/s ke arah positif. Di mana posisinya setelah 9 s? Tulis tandanya.",
+     "p": {
+      "x0": -20,
+      "v": 4,
+      "t": 9
+     },
+     "pembahasan": [
+      "x = x₀ + v × t.",
+      "x = (−20) + 4 × 9 = +16 m."
+     ],
+     "satuan": "m",
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 36,
+       "m": "M01"
+      },
+      {
+       "nilai": -56,
+       "m": "M02"
+      },
+      {
+       "nilai": -16,
+       "m": "M03"
+      }
+     ]
+    },
+    {
+     "soal": "Troli mula-mula di x = 50 m dan bergerak tetap 3 m/s ke arah negatif (v = −3 m/s). Di mana posisinya setelah 12 s?",
+     "p": {
+      "x0": 50,
+      "v": -3,
+      "t": 12
+     },
+     "pembahasan": [
+      "x = x₀ + v × t.",
+      "x = 50 + (−3) × 12 = +14 m."
+     ],
+     "satuan": "m",
+     "kunci": 14,
+     "salah": [
+      {
+       "nilai": -36,
+       "m": "M01"
+      },
+      {
+       "nilai": 86,
+       "m": "M02"
+      },
+      {
+       "nilai": 47,
+       "m": "M03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-016",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-t",
+   "bantuan": [
+    "Waktu = jarak : kecepatan.",
+    "Pakai satuan yang cocok (m dengan m/s, km dengan km/jam)."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang pelari menempuh 400 m dengan kelajuan tetap 8 m/s. Berapa lama ia berlari?",
+     "p": {
+      "s": 400,
+      "v": 8
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "t = s : v.",
+      "t = 400 : 8 = 50 s."
+     ],
+     "kunci": 50,
+     "salah": [
+      {
+       "nilai": 3200,
+       "m": "M03"
+      },
+      {
+       "nilai": 0.02,
+       "m": "M03"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Kereta menempuh 45 km dengan kelajuan tetap 90 km/jam. Berapa jam perjalanannya?",
+     "p": {
+      "s": 45,
+      "v": 90
+     },
+     "satuan": "jam",
+     "pembahasan": [
+      "t = s : v.",
+      "t = 45 : 90 = 0,5 jam (30 menit)."
+     ],
+     "kunci": 0.5,
+     "salah": [
+      {
+       "nilai": 4050,
+       "m": "M03"
+      },
+      {
+       "nilai": 2,
+       "m": "M03"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Suara merambat di udara dengan kelajuan tetap 340 m/s. Berapa lama suara menempuh 1.020 m?",
+     "p": {
+      "s": 1020,
+      "v": 340
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "t = s : v.",
+      "t = 1.020 : 340 = 3 s."
+     ],
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 346800,
+       "m": "M03"
+      },
+      {
+       "nilai": 0.33,
+       "m": "M03"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-017",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "GLB: dalam selang waktu yang sama, perpindahannya sama.",
+    "Hitung selisih posisi tiap detik."
+   ],
+   "varian": [
+    {
+     "soal": "Posisi sebuah sepeda tiap detik: t = 0, 1, 2, 3 s → x = 0, 5, 10, 15 m. Gerak sepeda adalah ....",
+     "pembahasan": [
+      "Selisih posisi tiap detik selalu 5 m.",
+      "Kecepatannya tetap 5 m/s: gerak lurus beraturan (GLB)."
+     ],
+     "opsi": [
+      "GLBB, karena posisinya terus bertambah",
+      "GLBB dengan percepatan 5 m/s²",
+      "GLB dengan kecepatan 5 m/s",
+      "Diam, karena kecepatannya tidak berubah"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M14",
+      "1": "M14"
+     }
+    },
+    {
+     "soal": "Posisi sebuah mobil tiap detik: t = 0, 1, 2, 3 s → x = 0, 2, 8, 18 m. Gerak mobil adalah ....",
+     "pembahasan": [
+      "Selisih posisi tiap detik: 2, 6, 10 m, makin besar.",
+      "Kecepatannya bertambah: bukan GLB, melainkan GLBB dipercepat."
+     ],
+     "opsi": [
+      "GLBB dipercepat, karena perpindahan tiap detik makin besar",
+      "GLB, karena posisinya bertambah teratur",
+      "GLB dengan kecepatan 6 m/s",
+      "GLBB diperlambat"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-018",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Saat berhadapan, jarak keduanya berkurang sebesar jumlah kelajuan tiap sekon."
+   ],
+   "varian": [
+    {
+     "soal": "Dua pesepeda berhadapan di jalan lurus, terpisah 300 m. Mereka bergerak saling mendekat dengan kelajuan tetap 4 m/s dan 6 m/s. Kapan mereka bertemu?",
+     "pembahasan": [
+      "Tiap sekon jarak berkurang 4 + 6 = 10 m.",
+      "t = 300 : 10 = 30 s."
+     ],
+     "opsi": [
+      "150 s",
+      "75 s",
+      "50 s",
+      "30 s"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-019",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gb-papasan-tahap",
+   "bantuan": [
+    "Berhadapan: jarak berkurang (vA + vB) tiap sekon.",
+    "Tempat bertemu: jarak tempuh A = vA × t."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil A dan mobil B terpisah 240 m di jalan lurus dan bergerak saling mendekat dengan kelajuan tetap 7 m/s (A) dan 5 m/s (B).",
+     "p": {
+      "d": 240,
+      "va": 7,
+      "vb": 5
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 7 + 5 = 12 m/s.",
+      "t = 240 : 12 = 20 s.",
+      "Jarak tempuh A = 7 × 20 = 140 m (B menempuh 100 m)."
+     ],
+     "langkah": [
+      {
+       "teks": "Jarak keduanya berkurang tiap sekon sebesar",
+       "satuan": "m/s",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai bertemu",
+       "satuan": "s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 120,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh A sampai bertemu",
+       "satuan": "m",
+       "kunci": 140,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 120,
+         "m": "M22"
+        },
+        {
+         "nilai": 100,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Andi (A) dan Budi (B) terpisah 90 m di jalan lurus dan bergerak saling mendekat dengan kelajuan tetap 2 m/s (A) dan 4 m/s (B).",
+     "p": {
+      "d": 90,
+      "va": 2,
+      "vb": 4
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 2 + 4 = 6 m/s.",
+      "t = 90 : 6 = 15 s.",
+      "Jarak tempuh A = 2 × 15 = 30 m (B menempuh 60 m)."
+     ],
+     "langkah": [
+      {
+       "teks": "Jarak keduanya berkurang tiap sekon sebesar",
+       "satuan": "m/s",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai bertemu",
+       "satuan": "s",
+       "kunci": 15,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 45,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh A sampai bertemu",
+       "satuan": "m",
+       "kunci": 30,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 45,
+         "m": "M22"
+        },
+        {
+         "nilai": 60,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-020",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-papasan",
+   "bantuan": [
+    "Berhadapan: jarak berkurang sebesar jumlah kelajuan tiap sekon.",
+    "t = jarak awal : (vA + vB)."
+   ],
+   "varian": [
+    {
+     "soal": "Dua kereta berhadapan di rel lurus yang sejajar, terpisah 1.500 m, bergerak saling mendekat dengan kelajuan tetap 20 m/s dan 30 m/s. Kapan kedua kepala kereta berpapasan?",
+     "p": {
+      "d": 1500,
+      "va": 20,
+      "vb": 30,
+      "tanya": "t"
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 20 + 30 = 50 m/s.",
+      "t = 1500 : 50 = 30 s."
+     ],
+     "satuan": "s",
+     "kunci": 30,
+     "salah": [
+      {
+       "nilai": 150,
+       "m": "M04"
+      },
+      {
+       "nilai": 75,
+       "m": "M04"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Dua pelari berhadapan di lintasan lurus, terpisah 180 m, berlari saling mendekat dengan kelajuan tetap 5 m/s dan 4 m/s. Kapan mereka bertemu?",
+     "p": {
+      "d": 180,
+      "va": 5,
+      "vb": 4,
+      "tanya": "t"
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 5 + 4 = 9 m/s.",
+      "t = 180 : 9 = 20 s."
+     ],
+     "satuan": "s",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 180,
+       "m": "M04"
+      },
+      {
+       "nilai": 36,
+       "m": "M04"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Dua robot berhadapan, terpisah 42 m, bergerak saling mendekat dengan kelajuan tetap 1,5 m/s dan 2 m/s. Kapan keduanya bertemu?",
+     "p": {
+      "d": 42,
+      "va": 1.5,
+      "vb": 2,
+      "tanya": "t"
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 1,5 + 2 = 3,5 m/s.",
+      "t = 42 : 3,5 = 12 s."
+     ],
+     "satuan": "s",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": 84,
+       "m": "M04"
+      },
+      {
+       "nilai": 28,
+       "m": "M04"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-021",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gb-susul-tahap",
+   "bantuan": [
+    "Searah: jarak berkurang sebesar selisih kelajuan tiap sekon.",
+    "Pengejar menempuh jarak awal ditambah jarak yang ditempuh yang dikejar."
+   ],
+   "varian": [
+    {
+     "soal": "Motor berada 60 m di belakang truk. Keduanya bergerak searah dengan kelajuan tetap: Motor 15 m/s dan truk 10 m/s.",
+     "p": {
+      "d": 60,
+      "va": 15,
+      "vb": 10
+     },
+     "pembahasan": [
+      "Searah: jarak berkurang 15 − 10 = 5 m/s.",
+      "t = 60 : 5 = 12 s.",
+      "Jarak tempuh Motor = 15 × 12 = 180 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Jarak keduanya berkurang tiap sekon sebesar",
+       "satuan": "m/s",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 25,
+         "m": "M05"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai Motor menyusul",
+       "satuan": "s",
+       "kunci": 12,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 2.4,
+         "m": "M05"
+        },
+        {
+         "nilai": 4,
+         "m": "M05"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh Motor sampai menyusul",
+       "satuan": "m",
+       "kunci": 180,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 60,
+         "m": "M22"
+        },
+        {
+         "nilai": 120,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Rina berada 20 m di belakang Sari. Keduanya bergerak searah dengan kelajuan tetap: Rina 5 m/s dan Sari 3 m/s.",
+     "p": {
+      "d": 20,
+      "va": 5,
+      "vb": 3
+     },
+     "pembahasan": [
+      "Searah: jarak berkurang 5 − 3 = 2 m/s.",
+      "t = 20 : 2 = 10 s.",
+      "Jarak tempuh Rina = 5 × 10 = 50 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Jarak keduanya berkurang tiap sekon sebesar",
+       "satuan": "m/s",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M05"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai Rina menyusul",
+       "satuan": "s",
+       "kunci": 10,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 2.5,
+         "m": "M05"
+        },
+        {
+         "nilai": 4,
+         "m": "M05"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh Rina sampai menyusul",
+       "satuan": "m",
+       "kunci": 50,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 20,
+         "m": "M22"
+        },
+        {
+         "nilai": 30,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-022",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-susul",
+   "bantuan": [
+    "Searah: t = jarak awal : (v pengejar − v yang dikejar).",
+    "Satuan jarak dan kelajuan harus cocok."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil polisi berada 200 m di belakang mobil yang melaju tetap 20 m/s, dan mengejar dengan kelajuan tetap 30 m/s. Kapan mobil polisi menyusul?",
+     "p": {
+      "d": 200,
+      "va": 30,
+      "vb": 20
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "Jarak berkurang 30 − 20 = 10 m/s.",
+      "t = 200 : 10 = 20 s."
+     ],
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M05"
+      },
+      {
+       "nilai": 6.67,
+       "m": "M05"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Bus berangkat dan berada 10 km di depan mobil. Bus melaju tetap 40 km/jam, mobil mengejar tetap 60 km/jam. Berapa jam sampai mobil menyusul?",
+     "p": {
+      "d": 10,
+      "va": 60,
+      "vb": 40
+     },
+     "satuan": "jam",
+     "pembahasan": [
+      "Jarak berkurang 60 − 40 = 20 km/jam.",
+      "t = 10 : 20 = 0,5 jam."
+     ],
+     "kunci": 0.5,
+     "salah": [
+      {
+       "nilai": 0.1,
+       "m": "M05"
+      },
+      {
+       "nilai": 0.17,
+       "m": "M05"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Seekor kucing berada 12 m di belakang tikus. Tikus lari tetap 3 m/s, kucing mengejar tetap 7 m/s. Kapan kucing menyusul?",
+     "p": {
+      "d": 12,
+      "va": 7,
+      "vb": 3
+     },
+     "satuan": "s",
+     "pembahasan": [
+      "Jarak berkurang 7 − 3 = 4 m/s.",
+      "t = 12 : 4 = 3 s."
+     ],
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 1.2,
+       "m": "M05"
+      },
+      {
+       "nilai": 1.71,
+       "m": "M05"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-023",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-papasan",
+   "bantuan": [
+    "Cari dulu waktu bertemu.",
+    "Tempat bertemu dari A = vA × t; tidak selalu di tengah."
+   ],
+   "varian": [
+    {
+     "soal": "Rumah Ani dan rumah Budi terpisah 600 m di jalan lurus. Ani bersepeda 4 m/s dan Budi berjalan 2 m/s, saling mendekat, berangkat bersamaan. Berapa jauh dari rumah Ani mereka bertemu?",
+     "p": {
+      "d": 600,
+      "va": 4,
+      "vb": 2,
+      "tanya": "xa"
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 4 + 2 = 6 m/s.",
+      "t = 600 : 6 = 100 s.",
+      "Jarak tempuh A = 4 × 100 = 400 m."
+     ],
+     "satuan": "m",
+     "kunci": 400,
+     "salah": [
+      {
+       "nilai": 300,
+       "m": "M22"
+      },
+      {
+       "nilai": 200,
+       "m": "M01"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Dua mobil berangkat bersamaan dari kota P dan kota Q yang terpisah 1.200 m, saling mendekat dengan kelajuan tetap 25 m/s (dari P) dan 15 m/s (dari Q). Berapa jauh dari P keduanya berpapasan?",
+     "p": {
+      "d": 1200,
+      "va": 25,
+      "vb": 15,
+      "tanya": "xa"
+     },
+     "pembahasan": [
+      "Kelajuan saling mendekat = 25 + 15 = 40 m/s.",
+      "t = 1200 : 40 = 30 s.",
+      "Jarak tempuh A = 25 × 30 = 750 m."
+     ],
+     "satuan": "m",
+     "kunci": 750,
+     "salah": [
+      {
+       "nilai": 600,
+       "m": "M22"
+      },
+      {
+       "nilai": 450,
+       "m": "M01"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-024",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Lihat perubahan kecepatan tiap detik."
+   ],
+   "varian": [
+    {
+     "soal": "Kecepatan sebuah motor tiap detik: t = 0, 1, 2, 3 s → v = 0, 3, 6, 9 m/s. Gerak motor adalah ....",
+     "pembahasan": [
+      "Kecepatan bertambah 3 m/s setiap detik: percepatannya tetap 3 m/s².",
+      "Gerak dengan percepatan tetap adalah GLBB."
+     ],
+     "opsi": [
+      "GLBB dengan percepatan 3 m/s²",
+      "GLB, karena kecepatannya bertambah teratur",
+      "GLB dengan kecepatan 3 m/s",
+      "GLBB dengan percepatan 9 m/s²"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14",
+      "3": "M16"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-025",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "v = v₀ + a × t; saat mengerem a negatif.",
+    "Berhenti berarti v = 0."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil melaju 20 m/s lalu mengerem dengan percepatan tetap −4 m/s².",
+     "langkah": [
+      {
+       "teks": "Kecepatan setelah 2 s",
+       "satuan": "m/s",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 28,
+         "m": "M02"
+        },
+        {
+         "nilai": -8,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai berhenti",
+       "satuan": "s",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 0.2,
+         "m": "M20"
+        },
+        {
+         "nilai": 80,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "v = 20 + (−4) × 2 = 12 m/s.",
+      "0 = 20 + (−4)t, jadi t = 20 : 4 = 5 s."
+     ]
+    },
+    {
+     "soal": "Sepeda melaju 9 m/s lalu mengerem dengan percepatan tetap −1,5 m/s².",
+     "langkah": [
+      {
+       "teks": "Kecepatan setelah 2 s",
+       "satuan": "m/s",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M02"
+        },
+        {
+         "nilai": -3,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai berhenti",
+       "satuan": "s",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 0.17,
+         "m": "M20"
+        },
+        {
+         "nilai": 13.5,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "v = 9 + (−1,5) × 2 = 6 m/s.",
+      "0 = 9 + (−1,5)t, jadi t = 9 : 1,5 = 6 s."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-026",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-v",
+   "bantuan": [
+    "v = v₀ + a × t.",
+    "Jangan lupa kecepatan awalnya; saat mengerem a negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Motor bergerak 4 m/s lalu dipercepat tetap 2 m/s². Berapa kecepatannya setelah 5 s?",
+     "p": {
+      "v0": 4,
+      "a": 2,
+      "t": 5
+     },
+     "pembahasan": [
+      "v = v₀ + a × t.",
+      "v = 4 + 2 × 5 = 14 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 14,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M13"
+      },
+      {
+       "nilai": -6,
+       "m": "M02"
+      },
+      {
+       "nilai": 6,
+       "m": "M03"
+      }
+     ]
+    },
+    {
+     "soal": "Pesawat di landasan mulai dari diam dan dipercepat tetap 3 m/s². Berapa kecepatannya setelah 20 s?",
+     "p": {
+      "v0": 0,
+      "a": 3,
+      "t": 20
+     },
+     "pembahasan": [
+      "v = v₀ + a × t.",
+      "v = 0 + 3 × 20 = 60 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 60,
+     "salah": [
+      {
+       "nilai": -60,
+       "m": "M02"
+      },
+      {
+       "nilai": 3,
+       "m": "M03"
+      }
+     ]
+    },
+    {
+     "soal": "Kereta melaju 25 m/s lalu mengerem dengan percepatan tetap −2 m/s². Berapa kecepatannya setelah 8 s?",
+     "p": {
+      "v0": 25,
+      "a": -2,
+      "t": 8
+     },
+     "pembahasan": [
+      "v = v₀ + a × t.",
+      "v = 25 + (−2) × 8 = 9 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": -16,
+       "m": "M13"
+      },
+      {
+       "nilai": 41,
+       "m": "M02"
+      },
+      {
+       "nilai": 23,
+       "m": "M03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-027",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-kemiringan",
+   "fig": "grafik",
+   "bantuan": [
+    "Percepatan = kemiringan grafik v–t = Δv : Δt.",
+    "Pakai selisih, bukan nilai di satu titik."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik kecepatan–waktu sebuah mobil ditunjukkan di atas. Berapa percepatannya?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        20
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δv = 20 − 5 = 15 m/s; Δt = 5 s.",
+      "a = 15 : 5 = 3 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.33,
+       "m": "M19"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah bus yang mengerem ditunjukkan di atas. Berapa percepatannya? Tulis tandanya.",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        18
+       ],
+       [
+        6,
+        6
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δv = 6 − 18 = −12 m/s; Δt = 6 s.",
+      "a = −12 : 6 = −2 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": -2,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M16"
+      },
+      {
+       "nilai": -0.5,
+       "m": "M19"
+      },
+      {
+       "nilai": 2,
+       "m": "M02"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah sepeda ditunjukkan di atas. Berapa percepatannya pada ruas B?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        6,
+        10
+       ]
+      ],
+      "ruas": 1
+     },
+     "pembahasan": [
+      "Ruas B: Δv = 10 − 2 = 8 m/s; Δt = 6 − 2 = 4 s.",
+      "a = 8 : 4 = 2 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 1.67,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.5,
+       "m": "M19"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-028",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "GLB: kecepatan tetap. GLBB: percepatan tetap, kecepatan berubah sama besar tiap detik."
+   ],
+   "varian": [
+    {
+     "soal": "Manakah yang merupakan contoh GLBB?",
+     "pembahasan": [
+      "Kelereng menggelinding menuruni papan miring yang lurus: kecepatannya bertambah teratur (percepatan tetap).",
+      "Pilihan lain: kecepatan tetap (GLB), atau lintasannya tidak lurus."
+     ],
+     "opsi": [
+      "Mobil melaju di jalan tol lurus dengan spidometer tetap 80 km/jam.",
+      "Kelereng menggelinding menuruni papan miring yang lurus.",
+      "Eskalator bergerak dengan kecepatan tetap.",
+      "Kipas angin berputar dengan putaran tetap."
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M14",
+      "2": "M14"
+     }
+    },
+    {
+     "soal": "Manakah yang merupakan contoh GLB?",
+     "pembahasan": [
+      "Kotak di ban berjalan bandara bergerak lurus dengan kecepatan tetap: GLB.",
+      "Benda yang dijatuhkan dan mobil yang mulai melaju mengalami percepatan (GLBB)."
+     ],
+     "opsi": [
+      "Batu yang dijatuhkan dari jembatan.",
+      "Mobil yang mulai melaju saat lampu hijau.",
+      "Motor yang mengerem sampai berhenti.",
+      "Kotak di ban berjalan bandara yang bergerak dengan kecepatan tetap."
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M14",
+      "1": "M14",
+      "2": "M14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-029",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Kecepatannya berubah dari 0 sampai 20 m/s; mana yang mewakili seluruh gerak?"
+   ],
+   "varian": [
+    {
+     "soal": "Mobil mulai dari diam dan dipercepat tetap 2 m/s² selama 10 s, sehingga kecepatannya menjadi 20 m/s. Seorang siswa menghitung jaraknya: s = v × t = 20 × 10 = 200 m. Bagaimana pendapatmu?",
+     "pembahasan": [
+      "v × t hanya berlaku bila kecepatannya tetap. Di sini kecepatan naik dari 0 ke 20 m/s.",
+      "s = ½ × 2 × 10² = 100 m, sama dengan luas segitiga di bawah grafik v–t (½ × 10 × 20)."
+     ],
+     "opsi": [
+      "Salah; jaraknya 100 m karena kecepatannya berubah dari 0 sampai 20 m/s.",
+      "Benar, jaraknya 200 m.",
+      "Salah; jaraknya 20 m.",
+      "Salah; jaraknya 10 m."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10",
+      "2": "M03",
+      "3": "M09"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-030",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gb-s-tahap",
+   "bantuan": [
+    "s = v₀t + ½at².",
+    "Kuadratkan t dulu, lalu kalikan dengan ½a."
+   ],
+   "varian": [
+    {
+     "soal": "Motor bergerak 5 m/s lalu dipercepat tetap 2 m/s² selama 6 s.",
+     "p": {
+      "v0": 5,
+      "a": 2,
+      "t": 6
+     },
+     "pembahasan": [
+      "v₀t = 5 × 6 = 30 m.",
+      "½at² = ½ × 2 × 6² = 36 m.",
+      "s = 30 + 36 = 66 m."
+     ],
+     "langkah": [
+      {
+       "teks": "v₀ × t",
+       "satuan": "m",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "½ × a × t² (pakai tanda)",
+       "satuan": "m",
+       "kunci": 36,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 72,
+         "m": "M07"
+        },
+        {
+         "nilai": 6,
+         "m": "M09"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan s",
+       "satuan": "m",
+       "kunci": 66,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 102,
+         "m": "M10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Mobil bergerak 10 m/s lalu mengerem dengan percepatan tetap −2 m/s² selama 4 s.",
+     "p": {
+      "v0": 10,
+      "a": -2,
+      "t": 4
+     },
+     "pembahasan": [
+      "v₀t = 10 × 4 = 40 m.",
+      "½at² = ½ × (−2) × 4² = −16 m.",
+      "s = 40 + (−16) = 24 m."
+     ],
+     "langkah": [
+      {
+       "teks": "v₀ × t",
+       "satuan": "m",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "½ × a × t² (pakai tanda)",
+       "satuan": "m",
+       "kunci": -16,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": -32,
+         "m": "M07"
+        },
+        {
+         "nilai": -4,
+         "m": "M09"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan s",
+       "satuan": "m",
+       "kunci": 24,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-031",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-s",
+   "bantuan": [
+    "s = v₀t + ½at².",
+    "Dari diam berarti v₀ = 0."
+   ],
+   "varian": [
+    {
+     "soal": "Sepeda motor mulai dari diam dan dipercepat tetap 4 m/s². Berapa jarak yang ditempuhnya dalam 5 s?",
+     "p": {
+      "v0": 0,
+      "a": 4,
+      "t": 5
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 0 × 5 + ½ × 4 × 5² = 0 + 50 = 50 m."
+     ],
+     "satuan": "m",
+     "kunci": 50,
+     "salah": [
+      {
+       "nilai": 100,
+       "m": "M07"
+      },
+      {
+       "nilai": 10,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Bola menggelinding 3 m/s dan dipercepat tetap 1 m/s² di bidang miring. Berapa perpindahannya dalam 6 s?",
+     "p": {
+      "v0": 3,
+      "a": 1,
+      "t": 6
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 3 × 6 + ½ × 1 × 6² = 18 + 18 = 36 m."
+     ],
+     "satuan": "m",
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 54,
+       "m": "M07"
+      },
+      {
+       "nilai": 18,
+       "m": "M08"
+      },
+      {
+       "nilai": 21,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Truk melaju 20 m/s lalu mengerem dengan percepatan tetap −3 m/s². Berapa perpindahannya dalam 4 s?",
+     "p": {
+      "v0": 20,
+      "a": -3,
+      "t": 4
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 20 × 4 + ½ × (−3) × 4² = 80 + (−24) = 56 m."
+     ],
+     "satuan": "m",
+     "kunci": 56,
+     "salah": [
+      {
+       "nilai": 32,
+       "m": "M07"
+      },
+      {
+       "nilai": -24,
+       "m": "M08"
+      },
+      {
+       "nilai": 74,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-032",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-luas",
+   "fig": "grafik",
+   "bantuan": [
+    "Perpindahan = luas di bawah grafik v–t.",
+    "Bagi menjadi segitiga, persegi panjang, atau trapesium."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik kecepatan–waktu sebuah mobil ditunjukkan di atas. Berapa perpindahannya selama 8 s?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        4
+       ],
+       [
+        8,
+        20
+       ]
+      ],
+      "luas": [
+       0,
+       0
+      ]
+     },
+     "pembahasan": [
+      "Perpindahan = luas di bawah grafik v–t.",
+      "Luas ruas A (trapesium) = ½ × (4 + 20) × 8 = 96 m."
+     ],
+     "satuan": "m",
+     "kunci": 96,
+     "salah": [
+      {
+       "nilai": 160,
+       "m": "M10"
+      },
+      {
+       "nilai": 2,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah kereta ditunjukkan di atas. Berapa perpindahannya selama 12 s?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        15
+       ],
+       [
+        12,
+        15
+       ]
+      ],
+      "luas": [
+       0,
+       1
+      ]
+     },
+     "pembahasan": [
+      "Perpindahan = luas di bawah grafik v–t.",
+      "Luas ruas A (segitiga) = ½ × 5 × 15 = 37,5 m.",
+      "Luas ruas B (persegi panjang) = 15 × 7 = 105 m.",
+      "Jumlah = 37,5 + 105 = 142,5 m."
+     ],
+     "satuan": "m",
+     "kunci": 142.5,
+     "salah": [
+      {
+       "nilai": 180,
+       "m": "M10"
+      },
+      {
+       "nilai": 1.25,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah motor ditunjukkan di atas. Berapa perpindahannya selama 10 s?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        12
+       ],
+       [
+        4,
+        12
+       ],
+       [
+        10,
+        0
+       ]
+      ],
+      "luas": [
+       0,
+       1
+      ]
+     },
+     "pembahasan": [
+      "Perpindahan = luas di bawah grafik v–t.",
+      "Luas ruas A (persegi panjang) = 12 × 4 = 48 m.",
+      "Luas ruas B (segitiga) = ½ × 6 × 12 = 36 m.",
+      "Jumlah = 48 + 36 = 84 m."
+     ],
+     "satuan": "m",
+     "kunci": 84,
+     "salah": [
+      {
+       "nilai": 120,
+       "m": "M10"
+      },
+      {
+       "nilai": -1.2,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-033",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Jarak pengereman sebanding dengan kuadrat kecepatan awal."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah mobil mengerem dengan perlambatan yang sama. Jika kecepatan awalnya dua kali lebih besar, jarak pengeremannya menjadi ....",
+     "pembahasan": [
+      "Jarak pengereman s = v₀² : (2a).",
+      "v₀ dua kali → v₀² empat kali → s empat kali."
+     ],
+     "opsi": [
+      "dua kali semula",
+      "sama saja",
+      "empat kali semula",
+      "setengah kali semula"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M21"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-034",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gb-henti-tahap",
+   "bantuan": [
+    "Berhenti: v = 0. Waktu = v₀ : a.",
+    "Jarak pengereman = v₀² : (2a)."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil melaju 30 m/s lalu mengerem dengan perlambatan tetap 6 m/s² sampai berhenti.",
+     "p": {
+      "v0": 30,
+      "a": 6
+     },
+     "pembahasan": [
+      "t = 30 : 6 = 5 s.",
+      "s = 30² : (2 × 6) = 900 : 12 = 75 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Waktu pengereman",
+       "satuan": "s",
+       "kunci": 5,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.2,
+         "m": "M20"
+        },
+        {
+         "nilai": 180,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak pengereman",
+       "satuan": "m",
+       "kunci": 75,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 150,
+         "m": "M12"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Motor melaju 15 m/s lalu mengerem dengan perlambatan tetap 3 m/s² sampai berhenti.",
+     "p": {
+      "v0": 15,
+      "a": 3
+     },
+     "pembahasan": [
+      "t = 15 : 3 = 5 s.",
+      "s = 15² : (2 × 3) = 225 : 6 = 37,5 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Waktu pengereman",
+       "satuan": "s",
+       "kunci": 5,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.2,
+         "m": "M20"
+        },
+        {
+         "nilai": 45,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak pengereman",
+       "satuan": "m",
+       "kunci": 37.5,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 75,
+         "m": "M12"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-035",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-v2",
+   "bantuan": [
+    "Tidak ada waktu di soal: pakai v² = v₀² + 2as.",
+    "Jangan lupa menarik akar di akhir."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil bergerak 10 m/s lalu dipercepat tetap 3 m/s² sejauh 50 m. Berapa kecepatannya sekarang?",
+     "p": {
+      "tanya": "v",
+      "v0": 10,
+      "a": 3,
+      "s": 50
+     },
+     "pembahasan": [
+      "v² = v₀² + 2as.",
+      "v² = 10² + 2 × 3 × 50 = 400.",
+      "v = √400 = 20 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 400,
+       "m": "M11"
+      },
+      {
+       "nilai": 15.81,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Kereta mulai dari diam dan dipercepat tetap 2 m/s² sejauh 100 m. Berapa kecepatannya?",
+     "p": {
+      "tanya": "v",
+      "v0": 0,
+      "a": 2,
+      "s": 100
+     },
+     "pembahasan": [
+      "v² = v₀² + 2as.",
+      "v² = 0² + 2 × 2 × 100 = 400.",
+      "v = √400 = 20 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 400,
+       "m": "M11"
+      },
+      {
+       "nilai": 14.14,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Motor bergerak 20 m/s lalu mengerem dengan percepatan tetap −4 m/s² sejauh 32 m. Berapa kecepatannya sekarang?",
+     "p": {
+      "tanya": "v",
+      "v0": 20,
+      "a": -4,
+      "s": 32
+     },
+     "pembahasan": [
+      "v² = v₀² + 2as.",
+      "v² = 20² + 2 × (−4) × 32 = 144.",
+      "v = √144 = 12 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": 144,
+       "m": "M11"
+      },
+      {
+       "nilai": 16.49,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-036",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-v2",
+   "bantuan": [
+    "s = (v² − v₀²) : (2a).",
+    "Saat mengerem a negatif, dan v² − v₀² juga negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Pesawat harus mencapai 60 m/s untuk lepas landas dari diam, dengan percepatan tetap 4 m/s². Berapa panjang landasan minimum?",
+     "p": {
+      "tanya": "s",
+      "v0": 0,
+      "v": 60,
+      "a": 4
+     },
+     "pembahasan": [
+      "s = (v² − v₀²) : (2a).",
+      "s = (60² − 0²) : (2 × 4) = 3600 : 8 = 450 m."
+     ],
+     "satuan": "m",
+     "kunci": 450,
+     "salah": [
+      {
+       "nilai": 900,
+       "m": "M12"
+      },
+      {
+       "nilai": 7.5,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Mobil mengerem dari 25 m/s sampai berhenti dengan percepatan tetap −5 m/s². Berapa jarak pengeremannya?",
+     "p": {
+      "tanya": "s",
+      "v0": 25,
+      "v": 0,
+      "a": -5
+     },
+     "pembahasan": [
+      "s = (v² − v₀²) : (2a).",
+      "s = (0² − 25²) : (2 × (−5)) = −625 : −10 = 62,5 m."
+     ],
+     "satuan": "m",
+     "kunci": 62.5,
+     "salah": [
+      {
+       "nilai": 125,
+       "m": "M12"
+      },
+      {
+       "nilai": 2.5,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Motor dipercepat tetap 2 m/s² dari 6 m/s sampai 14 m/s. Berapa jarak yang ditempuhnya?",
+     "p": {
+      "tanya": "s",
+      "v0": 6,
+      "v": 14,
+      "a": 2
+     },
+     "pembahasan": [
+      "s = (v² − v₀²) : (2a).",
+      "s = (14² − 6²) : (2 × 2) = 160 : 4 = 40 m."
+     ],
+     "satuan": "m",
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 80,
+       "m": "M12"
+      },
+      {
+       "nilai": 2,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-037",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-henti-banding",
+   "bantuan": [
+    "Jarak pengereman sebanding dengan v₀².",
+    "Kalikan jarak semula dengan kuadrat faktor kecepatan."
+   ],
+   "varian": [
+    {
+     "soal": "Pada kecepatan tertentu, sebuah mobil berhenti dalam jarak 12 m setelah direm. Dengan rem yang sama, berapa jarak pengeremannya jika kecepatan awalnya dua kali lebih besar?",
+     "p": {
+      "s1": 12,
+      "k": 2
+     },
+     "satuan": "m",
+     "pembahasan": [
+      "s ∝ v₀², jadi faktor jaraknya 2² = 4.",
+      "s = 12 × 4 = 48 m."
+     ],
+     "kunci": 48,
+     "salah": [
+      {
+       "nilai": 24,
+       "m": "M21"
+      },
+      {
+       "nilai": 14,
+       "m": "M21"
+      }
+     ]
+    },
+    {
+     "soal": "Pada kecepatan tertentu, sebuah motor berhenti dalam jarak 5 m setelah direm. Dengan rem yang sama, berapa jarak pengeremannya jika kecepatan awalnya tiga kali lebih besar?",
+     "p": {
+      "s1": 5,
+      "k": 3
+     },
+     "satuan": "m",
+     "pembahasan": [
+      "s ∝ v₀², jadi faktor jaraknya 3² = 9.",
+      "s = 5 × 9 = 45 m."
+     ],
+     "kunci": 45,
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M21"
+      },
+      {
+       "nilai": 8,
+       "m": "M21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-038",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-v2",
+   "bantuan": [
+    "a = (v² − v₀²) : (2s).",
+    "Tanda negatif berarti diperlambat."
+   ],
+   "varian": [
+    {
+     "soal": "Sepeda dipercepat dari 2 m/s sampai 8 m/s sejauh 15 m. Berapa percepatannya?",
+     "p": {
+      "tanya": "a",
+      "v0": 2,
+      "v": 8,
+      "s": 15
+     },
+     "pembahasan": [
+      "a = (v² − v₀²) : (2s).",
+      "a = (8² − 2²) : (2 × 15) = 60 : 30 = 2 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M12"
+      },
+      {
+       "nilai": 0.2,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Bus mengerem dari 20 m/s sampai berhenti sejauh 50 m. Berapa percepatannya? Tulis tandanya.",
+     "p": {
+      "tanya": "a",
+      "v0": 20,
+      "v": 0,
+      "s": 50
+     },
+     "pembahasan": [
+      "a = (v² − v₀²) : (2s).",
+      "a = (0² − 20²) : (2 × 50) = −400 : 100 = −4 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": -4,
+     "salah": [
+      {
+       "nilai": -8,
+       "m": "M12"
+      },
+      {
+       "nilai": -0.2,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-039",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "fig": "grafik",
+   "bantuan": [
+    "Garis lurus pada grafik x–t berarti kecepatan tetap. Bagaimana dengan garis melengkung?"
+   ],
+   "varian": [
+    {
+     "soal": "Grafik posisi–waktu sebuah mobil melengkung ke atas seperti di atas. Gerak mobil itu adalah ....",
+     "p": {
+      "jenis": "x-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.0625
+       ],
+       [
+        0.5,
+        0.25
+       ],
+       [
+        0.75,
+        0.5625
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1.25,
+        1.5625
+       ],
+       [
+        1.5,
+        2.25
+       ],
+       [
+        1.75,
+        3.0625
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2.25,
+        5.0625
+       ],
+       [
+        2.5,
+        6.25
+       ],
+       [
+        2.75,
+        7.5625
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        3.25,
+        10.5625
+       ],
+       [
+        3.5,
+        12.25
+       ],
+       [
+        3.75,
+        14.0625
+       ],
+       [
+        4,
+        16
+       ]
+      ],
+      "halus": true
+     },
+     "pembahasan": [
+      "Kemiringan grafik x–t (kecepatan) makin besar dari waktu ke waktu.",
+      "Kecepatan bertambah: GLBB dipercepat."
+     ],
+     "opsi": [
+      "GLB, karena posisinya terus bertambah",
+      "GLBB dipercepat",
+      "Mobil menanjak di jalan yang makin curam",
+      "Diam"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M14",
+      "2": "M15"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-040",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "fig": "grafik",
+   "bantuan": [
+    "Percepatan = kemiringan setiap ruas.",
+    "Perpindahan = luas: persegi panjang untuk ruas datar, trapesium untuk ruas miring."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik kecepatan–waktu sebuah angkot ditunjukkan di atas.",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        6
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        7,
+        14
+       ]
+      ],
+      "luas": [
+       0,
+       1
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Percepatan pada ruas A",
+       "satuan": "m/s²",
+       "kunci": 0,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan pada ruas B",
+       "satuan": "m/s²",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M16"
+        },
+        {
+         "nilai": 0.5,
+         "m": "M19"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan selama 7 s",
+       "satuan": "m",
+       "kunci": 58,
+       "salah": [
+        {
+         "nilai": 98,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Ruas A mendatar: a = 0 (GLB).",
+      "Ruas B: a = (14 − 6) : (7 − 3) = 2 m/s² (GLBB).",
+      "Luas = 6 × 3 + ½ × (6 + 14) × 4 = 18 + 40 = 58 m."
+     ]
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah sepeda ditunjukkan di atas.",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        6,
+        10
+       ]
+      ],
+      "luas": [
+       0,
+       1
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Percepatan pada ruas A",
+       "satuan": "m/s²",
+       "kunci": 0,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan pada ruas B",
+       "satuan": "m/s²",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 1.67,
+         "m": "M16"
+        },
+        {
+         "nilai": 0.33,
+         "m": "M19"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan selama 6 s",
+       "satuan": "m",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 60,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Ruas A mendatar: a = 0 (GLB).",
+      "Ruas B: a = (10 − 4) : (6 − 4) = 3 m/s² (GLBB).",
+      "Luas = 4 × 4 + ½ × (4 + 10) × 2 = 16 + 14 = 30 m."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-041",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "fig": "grafik",
+   "bantuan": [
+    "Baca label sumbu tegaknya dulu: x, v, atau a.",
+    "GLB: x–t lurus miring, v–t datar, a–t nol. GLBB: x–t melengkung, v–t lurus miring, a–t datar tidak nol."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik di atas menggambarkan gerak sebuah benda. Gerak benda itu adalah ....",
+     "p": {
+      "jenis": "x-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        18
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Grafik x–t berupa garis lurus miring: kemiringannya (kecepatan) tetap.",
+      "Kecepatan tetap: GLB dengan v = 18 : 6 = 3 m/s."
+     ],
+     "opsi": [
+      "GLB dengan kecepatan 3 m/s",
+      "GLBB dengan percepatan 3 m/s²",
+      "GLBB, karena garisnya naik",
+      "Benda menaiki tanjakan"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14",
+      "3": "M15"
+     }
+    },
+    {
+     "soal": "Grafik di atas menggambarkan gerak sebuah benda. Gerak benda itu adalah ....",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        2
+       ],
+       [
+        6,
+        14
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Grafik v–t berupa garis lurus miring: kecepatan bertambah sama besar tiap sekon.",
+      "Percepatan tetap (14 − 2) : 6 = 2 m/s²: GLBB."
+     ],
+     "opsi": [
+      "GLB dengan kecepatan 2 m/s",
+      "GLB, karena garisnya lurus",
+      "Benda menaiki tanjakan",
+      "GLBB dengan percepatan 2 m/s²"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M14",
+      "1": "M14",
+      "2": "M15"
+     }
+    },
+    {
+     "soal": "Grafik di atas menggambarkan gerak sebuah benda. Gerak benda itu adalah ....",
+     "p": {
+      "jenis": "a-t",
+      "titik": [
+       [
+        0,
+        2
+       ],
+       [
+        6,
+        2
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Grafik a–t mendatar di a = 2 m/s²: percepatannya tetap dan tidak nol.",
+      "Percepatan tetap: GLBB."
+     ],
+     "opsi": [
+      "GLB, karena garisnya mendatar",
+      "Diam, karena garisnya mendatar",
+      "GLBB dengan percepatan tetap 2 m/s²",
+      "GLB dengan kecepatan 2 m/s"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M14",
+      "1": "M14",
+      "3": "M14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-042",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-kemiringan",
+   "fig": "grafik",
+   "bantuan": [
+    "Pada grafik x–t, kecepatan = kemiringan = Δx : Δt."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik posisi–waktu sebuah pelari (GLB) ditunjukkan di atas. Berapa kecepatannya?",
+     "p": {
+      "jenis": "x-t",
+      "titik": [
+       [
+        0,
+        10
+       ],
+       [
+        5,
+        40
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δx = 40 − 10 = 30 m; Δt = 5 s.",
+      "v = 30 : 5 = 6 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.17,
+       "m": "M19"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik posisi–waktu sebuah troli (GLB) ditunjukkan di atas. Berapa kecepatannya? Tulis tandanya.",
+     "p": {
+      "jenis": "x-t",
+      "titik": [
+       [
+        0,
+        24
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "ruas": 0
+     },
+     "pembahasan": [
+      "Δx = 8 − 24 = −16 m; Δt = 8 s.",
+      "v = −16 : 8 = −2 m/s (bergerak ke arah negatif)."
+     ],
+     "satuan": "m/s",
+     "kunci": -2,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M16"
+      },
+      {
+       "nilai": -0.5,
+       "m": "M19"
+      },
+      {
+       "nilai": 2,
+       "m": "M02"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-043",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-luas",
+   "fig": "grafik",
+   "bantuan": [
+    "Perpindahan = luas di bawah grafik v–t.",
+    "Hitung tiap ruas, lalu jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Grafik kecepatan–waktu sebuah bus ditunjukkan di atas: dipercepat, melaju tetap, lalu mengerem. Berapa perpindahannya selama 16 s?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        16,
+        0
+       ]
+      ],
+      "luas": [
+       0,
+       2
+      ]
+     },
+     "pembahasan": [
+      "Perpindahan = luas di bawah grafik v–t.",
+      "Luas ruas A (segitiga) = ½ × 4 × 10 = 20 m.",
+      "Luas ruas B (persegi panjang) = 10 × 8 = 80 m.",
+      "Luas ruas C (segitiga) = ½ × 4 × 10 = 20 m.",
+      "Jumlah = 20 + 80 + 20 = 120 m."
+     ],
+     "satuan": "m",
+     "kunci": 120,
+     "salah": [
+      {
+       "nilai": 160,
+       "m": "M10"
+      },
+      {
+       "nilai": 0,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Grafik kecepatan–waktu sebuah mobil ditunjukkan di atas. Berapa perpindahannya selama 9 s?",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        9,
+        16
+       ]
+      ],
+      "luas": [
+       0,
+       1
+      ]
+     },
+     "pembahasan": [
+      "Perpindahan = luas di bawah grafik v–t.",
+      "Luas ruas A (persegi panjang) = 8 × 5 = 40 m.",
+      "Luas ruas B (trapesium) = ½ × (8 + 16) × 4 = 48 m.",
+      "Jumlah = 40 + 48 = 88 m."
+     ],
+     "satuan": "m",
+     "kunci": 88,
+     "salah": [
+      {
+       "nilai": 144,
+       "m": "M10"
+      },
+      {
+       "nilai": 0.89,
+       "m": "M17"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-044",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Tanpa hambatan udara, percepatan semua benda yang jatuh sama, yaitu g."
+   ],
+   "varian": [
+    {
+     "soal": "Di dalam tabung hampa udara, sebuah koin dan selembar bulu dijatuhkan bersamaan dari ketinggian yang sama. Mana yang lebih dulu sampai di dasar?",
+     "pembahasan": [
+      "Tanpa udara, tidak ada hambatan; keduanya mendapat percepatan yang sama, g.",
+      "Keduanya sampai bersamaan."
+     ],
+     "opsi": [
+      "Koin, karena lebih berat.",
+      "Keduanya sampai bersamaan.",
+      "Bulu, karena lebih ringan.",
+      "Koin, karena bentuknya lebih kecil."
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M18",
+      "3": "M18"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-045",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Jatuh bebas: v₀ = 0, a = g = 10 m/s².",
+    "h = ½gt² dan v = g × t; tinggi dari tanah = tinggi awal − jarak jatuh."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah bola dijatuhkan dari ketinggian 80 m tanpa kecepatan awal (g = 10 m/s², hambatan udara diabaikan).",
+     "langkah": [
+      {
+       "teks": "Waktu sampai di tanah",
+       "satuan": "s",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M11"
+        },
+        {
+         "nilai": 2.83,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "Kecepatan saat menyentuh tanah",
+       "satuan": "m/s",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 1600,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "Tinggi bola dari tanah 2 s setelah dijatuhkan",
+       "satuan": "m",
+       "kunci": 60,
+       "salah": [
+        {
+         "nilai": 20,
+         "m": "M24"
+        },
+        {
+         "nilai": 40,
+         "m": "M07"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "80 = ½ × 10 × t², jadi t² = 16 dan t = 4 s.",
+      "v = g × t = 10 × 4 = 40 m/s.",
+      "Dalam 2 s bola jatuh ½ × 10 × 2² = 20 m, jadi tingginya 80 − 20 = 60 m."
+     ]
+    },
+    {
+     "soal": "Sebuah batu dijatuhkan dari ketinggian 45 m tanpa kecepatan awal (g = 10 m/s², hambatan udara diabaikan).",
+     "langkah": [
+      {
+       "teks": "Waktu sampai di tanah",
+       "satuan": "s",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 9,
+         "m": "M11"
+        },
+        {
+         "nilai": 2.12,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "Kecepatan saat menyentuh tanah",
+       "satuan": "m/s",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 900,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "Tinggi batu dari tanah 1 s setelah dijatuhkan",
+       "satuan": "m",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M24"
+        },
+        {
+         "nilai": 35,
+         "m": "M07"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "45 = ½ × 10 × t², jadi t² = 9 dan t = 3 s.",
+      "v = 10 × 3 = 30 m/s.",
+      "Dalam 1 s batu jatuh ½ × 10 × 1² = 5 m, jadi tingginya 45 − 5 = 40 m."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-046",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-jatuh",
+   "bantuan": [
+    "h = ½gt², jadi t = √(2h : g).",
+    "Kalikan 2 dulu, bagi g, lalu tarik akar."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah kelapa jatuh dari pohon setinggi 20 m. Berapa lama kelapa sampai di tanah? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "t",
+      "h": 20
+     },
+     "pembahasan": [
+      "h = ½gt², jadi t = √(2h : g).",
+      "t = √(2 × 20 : 10) = √4 = 2 s."
+     ],
+     "satuan": "s",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M11"
+      },
+      {
+       "nilai": 1.41,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah batu dijatuhkan dari jembatan setinggi 125 m. Berapa lama batu sampai di air? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "t",
+      "h": 125
+     },
+     "pembahasan": [
+      "h = ½gt², jadi t = √(2h : g).",
+      "t = √(2 × 125 : 10) = √25 = 5 s."
+     ],
+     "satuan": "s",
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 25,
+       "m": "M11"
+      },
+      {
+       "nilai": 3.54,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah kunci terjatuh dari ketinggian 5 m. Berapa lama kunci sampai di lantai? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "t",
+      "h": 5
+     },
+     "pembahasan": [
+      "h = ½gt², jadi t = √(2h : g).",
+      "t = √(2 × 5 : 10) = √1 = 1 s."
+     ],
+     "satuan": "s",
+     "kunci": 1,
+     "salah": [
+      {
+       "nilai": 0.71,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-047",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-jatuh",
+   "bantuan": [
+    "v = √(2gh), atau cari t dulu lalu v = g × t."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah bola dijatuhkan dari ketinggian 20 m. Berapa kecepatannya saat menyentuh tanah? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "v",
+      "h": 20
+     },
+     "pembahasan": [
+      "v² = 2gh (v₀ = 0).",
+      "v = √(2 × 10 × 20) = √400 = 20 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 400,
+       "m": "M11"
+      },
+      {
+       "nilai": 14.14,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah buah mangga jatuh dari ketinggian 7,2 m. Berapa kecepatannya saat menyentuh tanah? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "v",
+      "h": 7.2
+     },
+     "pembahasan": [
+      "v² = 2gh (v₀ = 0).",
+      "v = √(2 × 10 × 7,2) = √144 = 12 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": 144,
+       "m": "M11"
+      },
+      {
+       "nilai": 8.49,
+       "m": "M12"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GLBB-048",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gb-jatuh",
+   "bantuan": [
+    "h = ½gt².",
+    "Kuadratkan waktunya dulu."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah batu dijatuhkan ke dalam sumur dan menyentuh air setelah 2 s. Berapa kedalaman permukaan air dari bibir sumur? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "h",
+      "t": 2
+     },
+     "pembahasan": [
+      "h = ½gt².",
+      "h = ½ × 10 × 2² = 20 m."
+     ],
+     "satuan": "m",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 40,
+       "m": "M07"
+      },
+      {
+       "nilai": 10,
+       "m": "M09"
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah bola jatuh bebas selama 3 s. Berapa jarak yang ditempuhnya? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "h",
+      "t": 3
+     },
+     "pembahasan": [
+      "h = ½gt².",
+      "h = ½ × 10 × 3² = 45 m."
+     ],
+     "satuan": "m",
+     "kunci": 45,
+     "salah": [
+      {
+       "nilai": 90,
+       "m": "M07"
+      },
+      {
+       "nilai": 15,
+       "m": "M09"
+      },
+      {
+       "nilai": 30,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah kerikil jatuh bebas selama 1,5 s. Berapa jarak yang ditempuhnya? (g = 10 m/s², hambatan udara diabaikan)",
+     "p": {
+      "tanya": "h",
+      "t": 1.5
+     },
+     "pembahasan": [
+      "h = ½gt².",
+      "h = ½ × 10 × 1,5² = 11,25 m."
+     ],
+     "satuan": "m",
+     "kunci": 11.25,
+     "salah": [
+      {
+       "nilai": 22.5,
+       "m": "M07"
+      },
+      {
+       "nilai": 7.5,
+       "m": "M09"
+      },
+      {
+       "nilai": 15,
+       "m": "M10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-049",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "gen": "tka-gb-susul",
+   "fig": "grafik",
+   "tka": {
+    "tipe": "FIS-GRAF",
+    "acuan": [
+     "FIS25-004"
+    ]
+   },
+   "bantuan": [
+    "Menyusul berarti posisi keduanya sama: ½at² = v × t.",
+    "Saat kecepatan keduanya sama, A belum menyusul."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil A mulai bergerak dari diam dengan percepatan tetap 2 m/s² tepat ketika mobil B melewatinya dengan kecepatan tetap 10 m/s searah. Grafik kecepatan–waktu keduanya ditunjukkan di atas. Mobil A akan menyusul mobil B setelah menempuh jarak ....",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        20
+       ]
+      ],
+      "titik2": [
+       [
+        0,
+        10
+       ],
+       [
+        10,
+        10
+       ]
+      ],
+      "nama": [
+       "Mobil A",
+       "Mobil B"
+      ],
+      "a": 2,
+      "v": 10,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Menyusul saat posisi sama: ½ × 2 × t² = 10t, jadi t = 10 s.",
+      "Jarak tempuh A = 10 × 10 = 100 m (sama dengan ½ × 2 × 10²).",
+      "Pada t = 5 s kecepatan keduanya sama, tetapi B masih 25 m di depan; itu bukan saat menyusul."
+     ],
+     "kunci": 2,
+     "opsi": [
+      "50 m",
+      "25 m",
+      "100 m",
+      "200 m"
+     ],
+     "salah": {
+      "0": "M23",
+      "1": "M23",
+      "3": "M07"
+     }
+    },
+    {
+     "soal": "Mobil A mulai bergerak dari diam dengan percepatan tetap 4 m/s² tepat ketika mobil B melewatinya dengan kecepatan tetap 8 m/s searah. Grafik kecepatan–waktu keduanya ditunjukkan di atas. Mobil A akan menyusul mobil B setelah menempuh jarak ....",
+     "p": {
+      "jenis": "v-t",
+      "titik": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        16
+       ]
+      ],
+      "titik2": [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nama": [
+       "Mobil A",
+       "Mobil B"
+      ],
+      "a": 4,
+      "v": 8,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Menyusul saat posisi sama: ½ × 4 × t² = 8t, jadi t = 4 s.",
+      "Jarak tempuh A = 8 × 4 = 32 m.",
+      "Pada t = 2 s kecepatan keduanya sama, tetapi B masih 8 m di depan."
+     ],
+     "kunci": 0,
+     "opsi": [
+      "32 m",
+      "16 m",
+      "8 m",
+      "64 m"
+     ],
+     "salah": {
+      "1": "M23",
+      "2": "M23",
+      "3": "M07"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GLBB-050",
+   "format": "benar-salah",
+   "simpul": "MEK-01",
+   "gen": "tka-gb-rem",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "FIS-STRATEGI",
+    "acuan": [
+     "FIS25-017"
+    ]
+   },
+   "bantuan": [
+    "Jarak henti = jarak selama reaksi (v₀ × waktu reaksi) + jarak pengereman (v₀² : 2a).",
+    "Bandingkan jarak henti dengan 30 m."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah kucing tiba-tiba diam di jalan, 30 m di depan kendaraan. Pengemudi butuh 0,5 s untuk bereaksi sebelum menginjak rem. Tentukan apakah kendaraan pada setiap pilihan dapat berhenti tanpa melewati 30 m.",
+     "p": {
+      "reaksi": "0.5",
+      "jarak": 30,
+      "pilihan": [
+       [
+        10,
+        5
+       ],
+       [
+        20,
+        5
+       ],
+       [
+        15,
+        "7.5"
+       ],
+       [
+        18,
+        6
+       ]
+      ]
+     },
+     "opsi": [
+      "Melaju 10 m/s (36 km/jam), rem memberi perlambatan 5 m/s².",
+      "Melaju 20 m/s (72 km/jam), rem memberi perlambatan 5 m/s².",
+      "Melaju 15 m/s (54 km/jam), rem memberi perlambatan 7,5 m/s².",
+      "Melaju 18 m/s (64,8 km/jam), rem memberi perlambatan 6 m/s²."
+     ],
+     "pembahasan": [
+      "10 m/s: 10 × 0,5 + 10² : 10 = 5 + 10 = 15 m. Tepat.",
+      "20 m/s: 20 × 0,5 + 20² : 10 = 10 + 40 = 50 m. Tidak Tepat.",
+      "15 m/s: 15 × 0,5 + 15² : 15 = 7,5 + 15 = 22,5 m. Tepat.",
+      "18 m/s: 18 × 0,5 + 18² : 12 = 9 + 27 = 36 m. Tidak Tepat."
+     ],
+     "kunci": [
+      true,
+      false,
+      true,
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GLBB-051",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "gen": "tka-gb-jatuh",
+   "tka": {
+    "tipe": "FIS-HITUNG",
+    "acuan": [
+     "FIS25-005"
+    ]
+   },
+   "bantuan": [
+    "Hitung jarak jatuh masing-masing bola sejak dilepas.",
+    "Bola kedua baru jatuh selama (t − 1) s."
+   ],
+   "varian": [
+    {
+     "soal": "Dari jendela gedung tinggi, bola A dijatuhkan, lalu 1 s kemudian bola B dijatuhkan dari titik yang sama (g = 10 m/s², hambatan udara diabaikan). Berapa jarak antara kedua bola 3 s setelah bola A dijatuhkan (keduanya belum menyentuh tanah)?",
+     "p": {
+      "t": 3,
+      "jeda": 1,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "A jatuh ½ × 10 × 3² = 45 m.",
+      "B jatuh ½ × 10 × 2² = 20 m.",
+      "Jarak = 45 − 20 = 25 m. Jarak ini terus bertambah karena A selalu lebih cepat."
+     ],
+     "kunci": 1,
+     "opsi": [
+      "5 m",
+      "25 m",
+      "45 m",
+      "10 m"
+     ],
+     "salah": {
+      "0": "M24",
+      "2": "M24",
+      "3": "M10"
+     }
+    },
+    {
+     "soal": "Dari jendela gedung tinggi, bola A dijatuhkan, lalu 1 s kemudian bola B dijatuhkan dari titik yang sama (g = 10 m/s², hambatan udara diabaikan). Berapa jarak antara kedua bola 4 s setelah bola A dijatuhkan (keduanya belum menyentuh tanah)?",
+     "p": {
+      "t": 4,
+      "jeda": 1,
+      "posisi": 3
+     },
+     "pembahasan": [
+      "A jatuh ½ × 10 × 4² = 80 m.",
+      "B jatuh ½ × 10 × 3² = 45 m.",
+      "Jarak = 80 − 45 = 35 m."
+     ],
+     "kunci": 3,
+     "opsi": [
+      "5 m",
+      "80 m",
+      "10 m",
+      "35 m"
+     ],
+     "salah": {
+      "0": "M24",
+      "1": "M24",
+      "2": "M10"
+     }
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Fisika kelas X, bab Gerak Lurus lanjutan: tiga paket (GLB; persamaan GLBB; grafik dan jatuh bebas), lalu ujian akhir.",
+    "Melanjutkan Jalur Gerak Lurus (titik acuan, jarak, kecepatan, percepatan, grafik). Simpul peta: MEK-01."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "Arah gerak positif kecuali disebut lain; pada jatuh bebas, arah ke bawah positif.",
+    "g = 10 m/s² dan hambatan udara diabaikan, seperti pada soal TKA 2025.",
+    "Gerak vertikal ke atas belum dilatih; ada di modul cetak Gerak Vertikal."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Angka dalam cerita (kecepatan kendaraan, jarak, tinggi) adalah angka contoh, bukan data sungguhan; jarak pengereman nyata bergantung pada ban, jalan, dan rem.",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Fisika 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}

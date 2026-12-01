@@ -706,6 +706,33 @@ class PathsTest(unittest.TestCase):
         plan = j.g_tka_jadwal({"km": 12, "menit": 20, "strategi": [[[36, None]], [[30, None]], [[48, 10], [24, None]], [[60, 5], [20, None]]]})
         self.assertEqual(plan["kunci"], [True, False, True, False])                    # 60 then 20 km/jam averages 40 but takes 26 min
 
+    def test_glbb_generators_give_known_answers(self):
+        j = build.jalur
+        self.assertIn("glbb", self.paths)
+        self.assertEqual(j.g_gb_x({"x0": 50, "v": -3, "t": 12})["kunci"], 14)
+        self.assertEqual([s["kunci"] for s in j.g_gb_papasan_tahap({"d": 240, "va": 7, "vb": 5})["langkah"]], [12, 20, 140])
+        chase = j.g_gb_susul_tahap({"d": 60, "va": 15, "vb": 10})["langkah"]
+        self.assertEqual([s["kunci"] for s in chase], [5, 12, 180])
+        self.assertIn({"nilai": 25, "m": "M05"}, chase[0]["salah"])                      # speeds added while overtaking
+        self.assertEqual(j.g_gb_v({"v0": 25, "a": -2, "t": 8})["kunci"], 9)
+        s = j.g_gb_s({"v0": 3, "a": 1, "t": 6})
+        self.assertEqual(s["kunci"], 36)
+        self.assertIn({"nilai": 54, "m": "M07"}, s["salah"])                             # the ½ dropped
+        self.assertEqual(j.g_gb_v2({"tanya": "v", "v0": 20, "a": -4, "s": 32})["kunci"], 12)
+        self.assertEqual(j.g_gb_v2({"tanya": "s", "v0": 25, "v": 0, "a": -5})["kunci"], 62.5)
+        self.assertEqual([x["kunci"] for x in j.g_gb_henti_tahap({"v0": 15, "a": 3})["langkah"]], [5, 37.5])
+        self.assertEqual(j.g_gb_henti_banding({"s1": 5, "k": 3})["kunci"], 45)
+        self.assertEqual([j.g_gb_jatuh(p)["kunci"] for p in ({"tanya": "t", "h": 125}, {"tanya": "v", "h": "7.2"}, {"tanya": "h", "t": "1.5"})], [5, 12, 11.25])
+        with self.assertRaises(ValueError):
+            j.g_gb_jatuh({"tanya": "t", "h": 30})                                        # √6 s is not exact
+        self.assertEqual(j.g_gb_luas({"titik": [[0, 0], [4, 10], [12, 10], [16, 0]], "luas": [0, 2]})["kunci"], 120)
+        catch = j.g_tka_gb_susul({"a": 2, "v": 10, "posisi": 0})
+        self.assertEqual(catch["opsi"][catch["kunci"]], "100 m")
+        self.assertIn("50 m", catch["opsi"])                                             # B's distance when the speeds are equal
+        self.assertEqual(j.g_tka_gb_rem({"reaksi": "0.5", "jarak": 30, "pilihan": [[10, 5], [20, 5], [15, "7.5"], [18, 6]]})["kunci"], [True, False, True, False])
+        drop = j.g_tka_gb_jatuh({"t": 3, "jeda": 1, "posisi": 0})
+        self.assertEqual(drop["opsi"][drop["kunci"]], "25 m")
+
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})
         home = build.render_site(site(), {})["index.html"]
