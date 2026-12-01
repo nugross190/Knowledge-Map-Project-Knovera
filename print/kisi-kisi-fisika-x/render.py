@@ -70,7 +70,7 @@ def build():
         ["Mata pelajaran", "Fisika, kelas X (Fase E)"],
         ["Cakupan materi", "; ".join(C.NAMA[n] for n in names)],
         ["Jumlah soal", "30 soal: Bagian A 20 soal (No 1–20) dan Bagian B 10 soal setara TKA (No 21–30)"],
-        ["Bentuk soal", "Pilihan ganda, pilihan ganda kompleks, benar–salah (Tepat/Tidak Tepat), isian singkat"],
+        ["Bentuk soal", "Pilihan ganda, pilihan ganda kompleks, benar–salah (Tepat/Tidak Tepat); tanpa isian singkat"],
         ["Waktu", f"{C.WAKTU} menit (saran)"],
         ["Sumber soal", "Bank soal empat jalur belajar di situs ini; setiap nomor menyebut kode soal dan variannya"]], "ident") + "</div><div>")
     comp = []
@@ -109,7 +109,7 @@ def build():
     # ---------------------------------------------------------------- scoring and notes
     h.append('<section class="page"><h1 class="sec">Pedoman Penskoran dan Catatan</h1><div class="grid2"><div>')
     h.append("<h2 style='margin-top:0'>Penskoran</h2>" + table(["Bentuk", "Skor"], [
-        ["Pilihan ganda, isian singkat", "1 jika benar, 0 jika salah. Isian angka diterima dengan koma atau titik; satuan tidak dinilai."],
+        ["Pilihan ganda", "1 jika benar, 0 jika salah."],
         ["Pilihan ganda kompleks", "1 jika semua pilihan benar dipilih dan tidak ada pilihan salah; 0 jika tidak."],
         ["Benar–salah (Tepat/Tidak Tepat)", "1 jika semua pernyataan dinilai benar; 0 jika tidak."]]))
     h.append("<p>Skor maksimum 30. <b>Nilai = skor : 30 × 100.</b> Batas tuntas (KKTP) mengikuti ketentuan sekolah.</p>")

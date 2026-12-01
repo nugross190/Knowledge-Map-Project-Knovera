@@ -18,23 +18,23 @@ WAKTU = 90  # minutes suggested for the whole test
 # The variant defaults to the first one (a).
 BAGIAN_A = [
     ("UKUR-020", 1, "Disajikan beberapa kelompok besaran dan satuan, peserta didik dapat memilih kelompok besaran pokok beserta satuan SI yang benar."),
-    ("UKUR-028", 2, "Disajikan gambar skala jangka sorong, peserta didik dapat menentukan hasil pengukuran dalam sentimeter."),
-    ("UKUR-033", 2, "Disajikan gambar skala mikrometer sekrup, peserta didik dapat menentukan hasil pengukuran dalam milimeter."),
-    ("UKUR-038", 2, "Disajikan dua hasil pengukuran panjang, peserta didik dapat menghitung luas sesuai aturan angka penting."),
+    ("UKUR-029", 1, "Disajikan benda yang akan diukur, peserta didik dapat menentukan bagian jangka sorong yang tepat untuk mengukurnya."),
+    ("UKUR-034", 2, "Disajikan benda dengan ukuran tertentu, peserta didik dapat memilih alat ukur yang paling tepat berdasarkan ketelitiannya."),
+    ("UKUR-058", 2, "Disajikan beberapa hasil pengukuran, peserta didik dapat menentukan hasil yang mempunyai banyak angka penting tertentu."),
     ("UKUR-048", 2, "Disajikan rumus usaha, peserta didik dapat menentukan dimensinya."),
     ("VEK-018", 1, "Disajikan beberapa kelompok besaran, peserta didik dapat memilih kelompok yang semuanya besaran vektor."),
-    ("VEK-028", 2, "Disajikan vektor dalam komponen i dan j, peserta didik dapat menghitung besarnya."),
+    ("VEK-030", 2, "Disajikan vektor dalam komponen i dan j, peserta didik dapat menentukan arahnya."),
     ("VEK-034", 2, "Disajikan gambar dua vektor berpangkal sama pada kisi, peserta didik dapat menentukan selisih kedua vektor dalam i dan j."),
     ("VEK-035", 3, "Disajikan besar dua vektor, peserta didik dapat menalar besar resultan yang tidak mungkin terjadi."),
     ("GRK-016", 1, "Disajikan peristiwa sehari-hari, peserta didik dapat menjelaskan gerak relatif terhadap titik acuan yang berbeda."),
-    ("GRK-021", 2, "Disajikan gerak bolak-balik pada lintasan lurus, peserta didik dapat menentukan perpindahan beserta tandanya."),
-    ("GRK-027", 2, "Disajikan gerak bolak-balik dan waktu tempuhnya, peserta didik dapat menghitung kecepatan rata-rata beserta tandanya."),
+    ("GRK-023", 2, "Disajikan pertanyaan tentang jarak dan perpindahan, peserta didik dapat menentukan keadaan saat keduanya sama besar."),
+    ("GRK-024", 2, "Disajikan dua pelari dengan lintasan lurus dan bolak-balik, peserta didik dapat membandingkan kecepatan rata-rata keduanya."),
     ("GRK-032", 3, "Disajikan benda yang bergerak ke arah negatif dengan percepatan negatif, peserta didik dapat menyimpulkan bahwa benda dipercepat.", 1),
     ("GRK-043", 2, "Disajikan grafik posisi–waktu beberapa ruas, peserta didik dapat menentukan ruas saat benda diam."),
     ("GLBB-017", 1, "Disajikan data posisi tiap detik, peserta didik dapat mengenali gerak lurus beraturan."),
-    ("GLBB-022", 2, "Disajikan dua benda yang bergerak searah dengan kelajuan tetap, peserta didik dapat menghitung waktu menyusul."),
-    ("GLBB-026", 2, "Disajikan kecepatan awal dan percepatan tetap, peserta didik dapat menghitung kecepatan setelah selang waktu tertentu."),
-    ("GLBB-031", 2, "Disajikan benda yang dipercepat beraturan dari diam, peserta didik dapat menghitung jarak tempuhnya."),
+    ("GLBB-018", 2, "Disajikan dua benda yang bergerak saling mendekat dengan kelajuan tetap, peserta didik dapat menentukan waktu berpapasan."),
+    ("GLBB-024", 2, "Disajikan data kecepatan tiap detik, peserta didik dapat menentukan jenis gerak dan percepatannya."),
+    ("GLBB-029", 3, "Disajikan perhitungan jarak GLBB yang memakai s = v × t, peserta didik dapat menilai kesalahannya dan menentukan jarak yang benar."),
     ("GLBB-033", 3, "Disajikan perubahan kecepatan awal kendaraan, peserta didik dapat menalar perubahan jarak pengereman."),
     ("GLBB-041", 1, "Disajikan grafik gerak, peserta didik dapat mengenali jenis gerak (GLB atau GLBB) dari bentuk grafiknya."),
 ]
@@ -51,7 +51,7 @@ BAGIAN_B = [
     ("GLBB-051", None, "Disajikan dua bola yang dijatuhkan dengan selang waktu, peserta didik dapat menghitung jarak antara keduanya pada waktu tertentu."),
 ]
 
-FORMAT = {"isian": "Isian singkat", "pilihan-ganda": "Pilihan ganda", "pilihan-ganda-kompleks": "PG kompleks", "benar-salah": "Benar–salah (Tepat/Tidak Tepat)"}
+FORMAT = {"pilihan-ganda": "Pilihan ganda", "pilihan-ganda-kompleks": "PG kompleks", "benar-salah": "Benar–salah (Tepat/Tidak Tepat)"}
 
 
 def tka_level(sid):
@@ -88,12 +88,12 @@ def check():
     assert all("tka" not in ITEM[r[0]][1] for r in BAGIAN_A)               # part A has no TKA-style items
     assert all("tka" in ITEM[r[0]][1] for r in BAGIAN_B)                   # part B only TKA-style items
     assert all(r[9] < len(r[8]["varian"]) for r in R)                      # the chosen variant exists
-    assert all(r[5] != "bertahap" for r in R)                              # paper formats only
+    assert all(r[5] in FORMAT for r in R)                                  # selected-response formats only (no short answer, no steps)
     per = {n: sum(r[2] == n for r in R) for n in JALUR}
     assert per == {"pengukuran": 7, "vektor": 6, "gerak": 8, "glbb": 9}, per
     tka = {n: sum(r[2] == n for r in R if r[6]) for n in JALUR}
     assert tka == {"pengukuran": 2, "vektor": 2, "gerak": 3, "glbb": 3}, tka
     lv = {k: sum(r[4] == k for r in R) for k in (1, 2, 3)}
-    assert lv == {1: 7, 2: 17, 3: 6}, lv
+    assert lv == {1: 8, 2: 15, 3: 7}, lv
     assert all(r[3] != "Prasyarat" for r in R)                             # every item comes from a unit or the exam
     return True
