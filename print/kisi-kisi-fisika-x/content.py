@@ -52,6 +52,38 @@ BAGIAN_B = [
     ("GLBB-051", None, "Disajikan dua bola yang dijatuhkan dengan selang waktu, peserta didik dapat menghitung jarak antara keduanya pada waktu tertentu."),
 ]
 
+# Extra wrong options so every multiple-choice item has five (A–E); Tepat/Tidak Tepat tables are left as they are.
+# Each is wrong for the item's chosen variant; most come from a typical mistake (noted). For No 9, which asks for the
+# impossible resultant, the extra option is a possible one.
+TAMBAHAN = {
+    "UKUR-020": ["panjang – meter; massa – kilogram; berat – newton"],      # berat is not a base quantity
+    "UKUR-029": ["sekrup pengunci"],
+    "UKUR-034": ["neraca Ohaus"],                                            # measures mass
+    "UKUR-058": ["0,0020"],                                                  # 2 significant figures
+    "UKUR-048": ["[M][L][T]⁻¹"],                                             # dimension of momentum
+    "VEK-018": ["gaya, massa, percepatan"],                                  # massa is a scalar
+    "VEK-030": ["tepat ke barat"],                                           # ignores the j component
+    "VEK-034": ["−3i − j"],
+    "VEK-035": ["3 satuan"],                                                 # possible: 1 ≤ R ≤ 7
+    "GRK-016": ["Penumpang bergerak terhadap sopir dan diam terhadap jalan."],
+    "GRK-023": ["Saat benda bergerak melingkar tepat satu putaran."],        # displacement 0, distance not
+    "GRK-024": ["Budi, 5 m/s; kecepatan rata-rata Ani 0 m/s."],
+    "GRK-032": ["berhenti", "bergerak ke timur makin cepat"],
+    "GRK-043": ["Ruas A dan ruas C", "Tidak ada ruas saat kucing diam"],
+    "GLBB-017": ["GLB dengan kecepatan 15 m/s"],                             # last position read as the velocity
+    "GLBB-018": ["60 s"],
+    "GLBB-024": ["GLBB diperlambat dengan percepatan 3 m/s²"],
+    "GLBB-029": ["Salah; jaraknya 50 m."],
+    "GLBB-033": ["delapan kali semula"],
+    "GLBB-041": ["Diam, karena grafiknya lurus"],
+    "UKUR-052": ["12,7 cm²"],
+    "VEK-048": ["42 km/jam"],                                                # (6 + 8) km in 1/3 jam: components added
+    "GRK-050": ["80 m"],                                                     # car B's distance taken as the gap
+    "GRK-051": ["45 m"],                                                     # one triangle from 20 m/s to 0 over 4,5 s
+    "GLBB-049": ["75 m"],
+    "GLBB-051": ["20 m"],                                                    # ball B's fall taken as the gap
+}
+
 FORMAT = {"pilihan-ganda": "Pilihan ganda", "pilihan-ganda-kompleks": "PG kompleks", "benar-salah": "Benar–salah (Tepat/Tidak Tepat)"}
 
 
@@ -91,6 +123,8 @@ def susun():
     out, used = {}, [0] * 5
     for no, sid, name, unit, level, fmt_, tipe, ind, it, vi in rows():
         v = dict(it["varian"][vi])
+        if fmt_ in ("pilihan-ganda", "pilihan-ganda-kompleks"):
+            v["opsi"] = v["opsi"] + TAMBAHAN.get(sid, [])                     # extra options go last, before rotation
         if fmt_ == "pilihan-ganda":
             k = len(v["opsi"])
             least = min(used[:k])
@@ -125,7 +159,10 @@ def check():
     for r in R:                                                             # rotation keeps the right answer
         v0, v1 = r[8]["varian"][r[9]], S[r[0]]
         if r[5] == "pilihan-ganda":
-            assert v1["opsi"][v1["kunci"]] == v0["opsi"][v0["kunci"]] and sorted(v1["opsi"]) == sorted(v0["opsi"])
+            assert v1["opsi"][v1["kunci"]] == v0["opsi"][v0["kunci"]] and sorted(v1["opsi"]) == sorted(v0["opsi"] + TAMBAHAN.get(r[1], []))
+        if r[5] != "benar-salah":
+            assert len(v1["opsi"]) == 5 and len(set(v1["opsi"])) == 5, r[1]     # five distinct options, A–E
     keys = [S[r[0]]["kunci"] for r in R if r[5] == "pilihan-ganda"]
-    assert max(keys.count(k) for k in range(4)) - min(keys.count(k) for k in range(4)) <= 2, keys  # spread evenly over A–D
+    assert max(keys.count(k) for k in range(5)) - min(keys.count(k) for k in range(5)) <= 2, keys  # spread evenly over A–E
+    assert set(TAMBAHAN) <= {r[1] for r in R if r[5] != "benar-salah"}
     return True
