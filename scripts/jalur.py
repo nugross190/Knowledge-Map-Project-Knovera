@@ -19,7 +19,7 @@ FORMATS = ("isian", "bertahap", "pilihan-ganda", "pilihan-ganda-kompleks", "bena
 STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilot: in a classroom trial
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
-           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik")
+           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda")
 FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -1104,6 +1104,231 @@ GEN.update({
     "xt-jarak": g_xt_jarak, "graf-pilih": g_graf_pilih, "vt-luas": g_vt_luas, "vt-tahap": g_vt_tahap,
     "tka-dua-mobil": g_tka_dua_mobil, "tka-henti": g_tka_henti, "tka-jadwal": g_tka_jadwal,
 })
+
+
+# ---------- GLB and GLBB (data/jalur/glbb.json) ----------
+# Positive = the direction of motion unless stated; g = 10 m/s². Misconception ids are those of glbb.json.
+
+G = Decimal(10)
+
+
+def _exact(x, what):
+    """A root or quotient that must be exact within two decimals (the item should not need rounding)."""
+    q = x.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if q != x:
+        raise ValueError(f"{what} {x} is not exact")
+    return q.normalize() if q != q.to_integral_value() else q.to_integral_value()
+
+
+def _root(x, what):
+    x = D(x)
+    if x < 0:
+        raise ValueError(f"{what}: negative under the root")
+    r = x.sqrt()
+    q = r.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if q * q != x:
+        raise ValueError(f"{what}: √{x} is not exact")
+    return q.normalize() if q != q.to_integral_value() else q.to_integral_value()
+
+
+def g_gb_x(p):
+    """GLB position x = x0 + v·t."""
+    x0, v, t = D(p["x0"]), D(p["v"]), D(p["t"])
+    x = x0 + v * t
+    return {"kunci": num(x), "salah": _salah((v * t, "M01"), (x0 - v * t, "M02"), (x0 + v, "M03"), avoid=[x])}
+
+
+def g_gb_t(p):
+    """GLB time t = s / v."""
+    s, v = D(p["s"]), D(p["v"])
+    t = _quot(s, v)
+    return {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah((s * v, "M03"), (_quot(v, s), "M03"), avoid=[t])}
+
+
+def _papasan(p):
+    d, va, vb = D(p["d"]), D(p["va"]), D(p["vb"])
+    t = _exact(d / (va + vb), "meeting time")
+    return d, va, vb, t
+
+
+def g_gb_papasan(p):
+    """Two objects d apart move toward each other at va and vb: meeting time (tanya t) or distance covered by A (tanya xa)."""
+    d, va, vb, t = _papasan(p)
+    if p["tanya"] == "t":
+        wrong = [(_quot(d, abs(va - vb)), "M04")] if va != vb else []
+        return {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah(*wrong, (_quot(d, va), "M04"), avoid=[t])}
+    xa = va * t
+    return {"kunci": num(xa), "toleransi": TOL_GR, "salah": _salah((d / 2, "M22"), (vb * t, "M01"), avoid=[xa])}
+
+
+def g_gb_papasan_tahap(p):
+    d, va, vb, t = _papasan(p)
+    xa = va * t
+    wrong = [(_quot(d, abs(va - vb)), "M04")] if va != vb else []
+    return {"langkah": [{"kunci": num(va + vb), "salah": _salah((abs(va - vb), "M04"), avoid=[va + vb])},
+                        {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah(*wrong, avoid=[t])},
+                        {"kunci": num(xa), "toleransi": TOL_GR, "salah": _salah((d / 2, "M22"), (vb * t, "M01"), avoid=[xa])}]}
+
+
+def _susul(p):
+    d, va, vb = D(p["d"]), D(p["va"]), D(p["vb"])
+    if va <= vb:
+        raise ValueError("the chaser must be faster")
+    return d, va, vb, _exact(d / (va - vb), "overtaking time")
+
+
+def g_gb_susul_tahap(p):
+    """A is d behind B, both moving the same way (va > vb): relative speed, time to catch up, distance covered by A."""
+    d, va, vb, t = _susul(p)
+    return {"langkah": [{"kunci": num(va - vb), "salah": _salah((va + vb, "M05"), avoid=[va - vb])},
+                        {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah((_quot(d, va + vb), "M05"), (_quot(d, va), "M05"), avoid=[t])},
+                        {"kunci": num(va * t), "toleransi": TOL_GR, "salah": _salah((d, "M22"), (vb * t, "M01"), avoid=[va * t])}]}
+
+
+def g_gb_susul(p):
+    """Time for A (d behind, faster) to catch B."""
+    d, va, vb, t = _susul(p)
+    return {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah((_quot(d, va + vb), "M05"), (_quot(d, va), "M05"), avoid=[t])}
+
+
+def g_gb_v(p):
+    """GLBB velocity v = v0 + a·t."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    v = v0 + a * t
+    return {"kunci": num(v), "salah": _salah((a * t, "M13"), (v0 - a * t, "M02"), (v0 + a, "M03"), avoid=[v])}
+
+
+def _s(v0, a, t):
+    return v0 * t + a * t * t / 2
+
+
+def g_gb_s(p):
+    """GLBB displacement s = v0·t + ½·a·t²."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    s = _s(v0, a, t)
+    wrong = [(v0 * t + a * t * t, "M07")]
+    if v0:
+        wrong.append((a * t * t / 2, "M08"))
+    wrong += [(v0 * t + a * t / 2, "M09"), ((v0 + a * t) * t, "M10")]
+    return {"kunci": num(s), "toleransi": TOL_GR, "salah": _salah(*wrong, avoid=[s])}
+
+
+def g_gb_s_tahap(p):
+    """Steps: v0·t, ½·a·t², their sum."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    s = _s(v0, a, t)
+    return {"langkah": [{"kunci": num(v0 * t), "salah": _salah((v0, "M03"), avoid=[v0 * t])},
+                        {"kunci": num(a * t * t / 2), "toleransi": TOL_GR, "salah": _salah((a * t * t, "M07"), (a * t / 2, "M09"), avoid=[a * t * t / 2])},
+                        {"kunci": num(s), "toleransi": TOL_GR, "salah": _salah(((v0 + a * t) * t, "M10"), avoid=[s])}]}
+
+
+def g_gb_v2(p):
+    """v² = v0² + 2·a·s, solved for p.tanya: v (from v0, a, s), s (from v0, v, a) or a (from v0, v, s)."""
+    q = p["tanya"]
+    if q == "v":
+        v0, a, s = D(p["v0"]), D(p["a"]), D(p["s"])
+        sq = v0 * v0 + 2 * a * s
+        v = _root(sq, "v")
+        return {"kunci": num(v), "toleransi": TOL_GR, "salah": _salah((sq, "M11"), (_quot(D(sq - a * s).sqrt(), 1), "M12"), avoid=[v])}
+    v0, v = D(p["v0"]), D(p["v"])
+    num_ = v * v - v0 * v0
+    if q == "s":
+        a = D(p["a"])
+        s = _exact(num_ / (2 * a), "s")
+        return {"kunci": num(s), "toleransi": TOL_GR, "salah": _salah((_quot(num_, a), "M12"), (_quot(v - v0, 2 * a), "M09"), avoid=[s])}
+    s = D(p["s"])
+    a = _exact(num_ / (2 * s), "a")
+    return {"kunci": num(a), "toleransi": TOL_GR, "salah": _salah((_quot(num_, s), "M12"), (_quot(v - v0, 2 * s), "M09"), avoid=[a])}
+
+
+def g_gb_henti_tahap(p):
+    """Braking from v0 with deceleration p.a (a positive number): stopping time, stopping distance."""
+    v0, a = D(p["v0"]), D(p["a"])
+    t = _exact(v0 / a, "stopping time")
+    s = _exact(v0 * v0 / (2 * a), "stopping distance")
+    return {"langkah": [{"kunci": num(t), "toleransi": TOL_GR, "salah": _salah((_quot(a, v0), "M20"), (v0 * a, "M03"), avoid=[t])},
+                        {"kunci": num(s), "toleransi": TOL_GR, "salah": _salah((_quot(v0 * v0, a), "M12"), (v0 * t, "M10"), avoid=[s])}]}
+
+
+def g_gb_henti_banding(p):
+    """Stopping distance s1 at some speed; the speed is multiplied by k with the same braking: new distance s1·k²."""
+    s1, k = D(p["s1"]), D(p["k"])
+    return {"kunci": num(s1 * k * k), "salah": _salah((s1 * k, "M21"), (s1 + k, "M21"), avoid=[s1 * k * k])}
+
+
+def g_gb_jatuh(p):
+    """Free fall from rest, g = 10 m/s²: p.tanya t (from h), v (from h) or h (from t)."""
+    q = p["tanya"]
+    if q == "h":
+        t = D(p["t"])
+        h = G * t * t / 2
+        return {"kunci": num(h), "salah": _salah((G * t * t, "M07"), (G * t / 2, "M09"), (G * t, "M10"), avoid=[h])}
+    h = D(p["h"])
+    if q == "t":
+        t = _root(2 * h / G, "fall time")
+        return {"kunci": num(t), "toleransi": TOL_GR, "salah": _salah((2 * h / G, "M11"), (_quot((h / G).sqrt(), 1), "M12"), avoid=[t])}
+    v = _root(2 * G * h, "landing speed")
+    return {"kunci": num(v), "toleransi": TOL_GR, "salah": _salah((2 * G * h, "M11"), (_quot((G * h).sqrt(), 1), "M12"), avoid=[v])}
+
+
+def g_gb_kemiringan(p):
+    """Slope of segment p.ruas of a graph (velocity on x-t, acceleration on v-t), with this path's misconception ids."""
+    pts = _pts(p)
+    t0, y0, t1, y1 = _seg(pts, p["ruas"])
+    m = _quot(y1 - y0, t1 - t0)
+    wrong = [(_quot(y1, t1), "M16")]
+    if y1 != y0:
+        wrong.append((_quot(t1 - t0, y1 - y0), "M19"))
+    wrong.append((abs(m), "M02"))
+    return {"kunci": num(m), "toleransi": TOL_GR, "salah": _salah(*wrong, avoid=[m])}
+
+
+def g_gb_luas(p):
+    """Displacement as the area under a v-t graph over segments p.luas = [first, last]."""
+    pts = _pts(p)
+    a, b = p["luas"]
+    area = sum(_area(pts, k) for k in range(a, b + 1))
+    t0, t1, vend = pts[a][0], pts[b + 1][0], pts[b + 1][1]
+    vmax = max(y for _, y in pts[a:b + 2])  # one speed (the largest) times the whole time
+    return {"kunci": num(area), "toleransi": TOL_GR,
+            "salah": _salah((vmax * (t1 - t0), "M10"), (_quot(vend - pts[a][1], t1 - t0), "M17"), avoid=[area])}
+
+
+def g_tka_gb_susul(p):
+    """Car A starts from rest with acceleration p.a just as car B passes it at constant p.v: distance A covers until it
+    catches B, as a choice. Distractors: the distance when their speeds are equal, the gap at that moment, A's
+    distance with the ½ dropped."""
+    a, v = D(p["a"]), D(p["v"])
+    t = _exact(2 * v / a, "catch-up time")
+    key = v * t
+    te = v / a
+    entries = [(fmt(key) + " m", None), (fmt(v * te) + " m", "M23"), (fmt(v * te - a * te * te / 2) + " m", "M23"), (fmt(a * t * t) + " m", "M07")]
+    return _choice(entries, p["posisi"])
+
+
+def g_tka_gb_rem(p):
+    """Tepat / Tidak Tepat: with reaction time p.reaksi, does each option (speed v0 m/s, deceleration a m/s²) stop within
+    p.jarak m? Stopping distance = v0·t_reaction + v0² / (2a)."""
+    tr, lim = D(p["reaksi"]), D(p["jarak"])
+    return {"kunci": [D(v0) * tr + D(v0) ** 2 / (2 * D(a)) <= lim for v0, a in p["pilihan"]]}
+
+
+def g_tka_gb_jatuh(p):
+    """Ball A is dropped; ball B is dropped from the same point p.jeda s later. Gap between them p.t s after A was dropped."""
+    t, dt = D(p["t"]), D(p["jeda"])
+    gap = G * t * t / 2 - G * (t - dt) ** 2 / 2
+    entries = [(fmt(gap) + " m", None), (fmt(G * dt * dt / 2) + " m", "M24"), (fmt(G * t * t / 2) + " m", "M24"), (fmt(G * dt) + " m", "M10")]
+    return _choice(entries, p["posisi"])
+
+
+GEN.update({
+    "gb-x": g_gb_x, "gb-t": g_gb_t, "gb-papasan": g_gb_papasan, "gb-papasan-tahap": g_gb_papasan_tahap,
+    "gb-susul": g_gb_susul, "gb-susul-tahap": g_gb_susul_tahap, "gb-v": g_gb_v, "gb-s": g_gb_s, "gb-s-tahap": g_gb_s_tahap,
+    "gb-v2": g_gb_v2, "gb-henti-tahap": g_gb_henti_tahap, "gb-henti-banding": g_gb_henti_banding, "gb-jatuh": g_gb_jatuh,
+    "gb-kemiringan": g_gb_kemiringan, "gb-luas": g_gb_luas,
+    "tka-gb-susul": g_tka_gb_susul, "tka-gb-rem": g_tka_gb_rem, "tka-gb-jatuh": g_tka_gb_jatuh,
+})
+
 
 # ---------- validation ----------
 
