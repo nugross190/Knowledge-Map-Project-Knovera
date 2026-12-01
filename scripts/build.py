@@ -4,11 +4,11 @@ Usage:  python scripts/build.py              # validate, print the report, and r
         python scripts/build.py --artifact   # also write build/*.fragment.html for the claude.ai copies
 Reads:  data/topics.json and data/questions.csv (history kit), data/maps/*.json, data/questions/*.csv,
         data/tka/*.json, data/tka-types.json, data/modules/*.json, data/jalur/*.json, data/subjects.json, data/cp/*.json,
-        print/<id>.pdf and print/<id>-guru.pdf, and
+        print/<id>.pdf, print/<id>-guru.pdf and print/jalur-<id>-guru.pdf, and
         templates/*.html with their shared parts: templates/_theme.css (added to every page), templates/_feed.css
         and _feed.js (the swipe feed, where a template includes them) and templates/_icons.json (subject icons).
 Writes: docs/: one page per template, peta-<id>.html per map, bank-<id>.html per subject bank, modul-<id>.html (and
-        modul-<id>.pdf, modul-<id>-guru.pdf) per module, jalur-<id>.html per learning path, questions.json and .nojekyll. Only files whose content changed are rewritten,
+        modul-<id>.pdf, modul-<id>-guru.pdf) per module, jalur-<id>.html (and jalur-<id>-guru.pdf) per learning path, questions.json and .nojekyll. Only files whose content changed are rewritten,
         and generated files that are no longer built are removed, so a second run changes nothing.
 Exits with status 1, writing nothing, if the data has errors.
 """
@@ -718,13 +718,19 @@ def module_pdf(mod_id, guide=False):
     return path if path.exists() else None
 
 
+def path_guide_pdf(path_id):
+    """Path of a learning path's printable teacher's guide (print/jalur-<id>-guru.pdf), or None."""
+    path = ROOT / "print" / f"jalur-{path_id}-guru.pdf"
+    return path if path.exists() else None
+
+
 def page_names(site):
     """The file name of every page and PDF the site publishes."""
     names = [p.name for p in sorted((ROOT / "templates").glob("*.html")) if not p.name.startswith("_")]
     names += [f"peta-{i}.html" for i in site.maps] + [f"bank-{i}.html" for i in site.banks]
     names += [f"modul-{i}.html" for i in site.modules] + [f"modul-{i}.pdf" for i in site.modules if module_pdf(i)]
     names += [f"modul-{i}-guru.pdf" for i in site.modules if module_pdf(i, guide=True)]
-    names += [f"jalur-{i}.html" for i in site.paths]
+    names += [f"jalur-{i}.html" for i in site.paths] + [f"jalur-{i}-guru.pdf" for i in site.paths if path_guide_pdf(i)]
     return names
 
 
@@ -828,6 +834,9 @@ def path_pages(paths, maps, links):
             m = maps[doc["map"]]
             data["map_page"] = links.get(f"peta-{m['id']}.html", f"peta-{m['id']}.html")
             data["topics"] = {t["code"]: t["title"] for d in m["domains"] for t in d["topics"]}
+        if path_guide_pdf(doc["id"]):
+            guide = f"jalur-{doc['id']}-guru.pdf"
+            data["guru_pdf"] = links.get(guide, guide)
         body = template.replace("__TITLE__", html.escape(doc["title"], quote=False))
         body = body.replace("/*__JALUR__*/", "const J = " + script_json(data) + ";")
         out[f"jalur-{doc['id']}.html"] = rewrite_links(body, links)
@@ -972,6 +981,9 @@ def site_files(site):
             files[f"modul-{mod_id}.pdf"] = module_pdf(mod_id).read_bytes()
         if module_pdf(mod_id, guide=True):
             files[f"modul-{mod_id}-guru.pdf"] = module_pdf(mod_id, guide=True).read_bytes()
+    for path_id in site.paths:
+        if path_guide_pdf(path_id):
+            files[f"jalur-{path_id}-guru.pdf"] = path_guide_pdf(path_id).read_bytes()
     files[".nojekyll"] = ""  # tells GitHub Pages to publish docs/ as-is instead of running it through Jekyll
     return files
 

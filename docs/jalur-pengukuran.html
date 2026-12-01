@@ -1577,7 +1577,7 @@ function renderHome(message){
     '<div class="legend">' + Object.keys(ST_NAME).map(k => '<span><span class="st s' + ST_NUM[k] + '">' + ST_NAME[k] + "</span>" + {belum: "belum dicoba", dibantu: "dicoba, belum dikuasai", bisa: "dua kali benar tanpa bantuan", kuat: "lolos dua ulangan berjarak"}[k] + "</span>").join("") + "</div></div></section>" +
     '<section><div class="sec-head"><h2>Kirim progres ke guru</h2></div><div class="panel stack"><p class="small">Tombol <b>Bagikan progres</b> membuat kartu bergambar dengan nama, kelas, dan waktu: kirim gambarnya atau tangkap layar. Untuk tabel kelas, guru memakai kode teks di bawah.</p>' +
     '<div class="row"><button class="btn" type="button" data-share' + (ok ? "" : " disabled") + '>Bagikan progres</button><button class="btn" type="button" id="mkcode"' + (ok ? "" : " disabled") + '>Buat kode teks</button><button class="btn" type="button" id="copy" hidden>Salin</button></div><p class="code" id="code" hidden></p>' +
-    '<p class="small"><a href="#guru" id="guruLink">Tampilan guru</a>: tempel kode dari satu kelas untuk melihat tabel dan miskonsepsi yang paling sering.</p></div></section>' +
+    '<p class="small"><a href="#guru" id="guruLink">Tampilan guru</a>: tempel kode dari satu kelas untuk melihat tabel dan miskonsepsi yang paling sering.' + (J.guru_pdf ? ' <a href="' + J.guru_pdf + '" download>Panduan guru (PDF)</a>: rencana pertemuan, kegiatan kelas, dan kunci jawaban.' : "") + "</p></div></section>" +
     '<section><details class="notes"><summary>Catatan untuk guru</summary><div class="stack" style="margin-top:10px">' + (J.catatan || []).map(n => '<div class="panel"><h3>' + esc(n.judul) + '</h3><ul class="body">' + n.items.map(i => "<li>" + tx(i) + "</li>").join("") + "</ul></div>").join("") +
     "</div></details><p style=\"margin-top:14px\"><button class=\"linklike\" type=\"button\" id=\"reset\">Hapus progres di perangkat ini</button></p></section>";
   $("#go").onclick = continueLearning;
@@ -1738,7 +1738,8 @@ function renderGuru(){
     '<textarea id="codes" aria-label="Kode progres" placeholder="' + J.kode + '2|Nama|Kelas|..."></textarea><div class="row"><button class="btn primary" type="button" id="show">Tampilkan</button></div><div id="out" class="stack"></div></div></section>';
   $("#back").onclick = e => { e.preventDefault(); history.replaceState(null, "", location.pathname + location.search); renderHome(); };
   $("#show").onclick = () => {
-    const rows = $("#codes").value.split(/\n+/).map(l => l.replace(/^.*?(UKUR\d\|)/, "$1")).filter(l => l.trim()).map(decode);
+    const mark = new RegExp(J.kode + "\\d\\|.*");  // the code itself; a pasted share text keeps only its "Kode untuk guru" line
+    const rows = $("#codes").value.split(/\n+/).map(l => (l.match(mark) || [""])[0]).filter(l => l.trim()).map(decode);
     const good = rows.filter(r => r && !r.bad), bad = rows.filter(r => !r || r.bad);
     if(!good.length){ $("#out").innerHTML = '<p class="note">Tidak ada kode yang terbaca.</p>'; return; }
     good.sort((a, b) => (a.kelas + a.nama).localeCompare(b.kelas + b.nama));

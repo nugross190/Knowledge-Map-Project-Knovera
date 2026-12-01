@@ -114,6 +114,8 @@ Default tolerance for a numeric key is 0,4 of its last decimal place (23,7 accep
 
 Progress lives in the student's browser (`localStorage`), like the other pages.
 
+**Teacher's guide.** A path MAY have a printable teacher's guide, `print/jalur-<id>-guru.pdf`, made from `print/jalur-<id>-guru/` (meeting plans, classroom activities, how to read the teacher view, a response to every named mistake, the exam, and a key for every variant). It reads units, misconceptions and keys from the path file; its `content.check()` checks its references and new numbers. The build copies it to `docs/jalur-<id>-guru.pdf`, and the home view links it next to *Tampilan guru*.
+
 ## 5. Writing rules
 
 - Module-spec §3 applies: compute every key and numerical distractor in a script, state every quantity the solution needs, Indonesian with decimal commas, Unicode formulas.
