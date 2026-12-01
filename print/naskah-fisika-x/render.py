@@ -7,6 +7,7 @@ Usage (from the repository root, after figs.json is current; see content.py):
     NODE_PATH="$(npm root -g)" node print/print.mjs print/naskah-fisika-x/kunci.html print/naskah-fisika-x-kunci.pdf "Kunci dan Pembahasan Ujian Fisika Kelas X · untuk guru"
 """
 import html
+import json
 import sys
 from pathlib import Path
 
@@ -141,6 +142,24 @@ def kunci():
     (HERE / "kunci.html").write_text("".join(h), encoding="utf-8")
 
 
+def soal_json():
+    """soal.json for docx.mjs: the same items, options and keys as the PDF, plus the key lines of the Word format
+    (a red "Jawaban: ..." line after each question)."""
+    out = []
+    for no, sid, name, it, v in C.items():
+        f = it["format"]
+        if f == "pilihan-ganda":
+            jawab = [f"{LET[v['kunci']]}. {v['opsi'][v['kunci']]}"]
+        elif f == "pilihan-ganda-kompleks":
+            jawab = [v["opsi"][k] for k in v["kunci"]]
+        else:
+            jawab = [f"Pernyataan {k + 1}: {'Tepat' if b else 'Tidak Tepat'}" for k, b in enumerate(v["kunci"])]
+        out.append({"no": no, "id": sid, "format": f, "soal": [x for x in v["soal"].split("\n") if x.strip()],
+                    "opsi": v["opsi"], "kolom": it.get("kolom", ["Tepat", "Tidak Tepat"]), "jawab": jawab, "fig": sid in FIGS})
+    (HERE / "soal.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 naskah()
 kunci()
+soal_json()
 print("naskah dan kunci: 30 soal")
