@@ -46,7 +46,7 @@ def unit_mis(uid):
 # alur rows: (minutes, teacher, students); minutes add up to MENIT.
 PERTEMUAN = [
     dict(judul="Orientasi, Cek Prasyarat, dan Paket 1",
-         paket="K1", unit=["U1", "U2", "U3"],
+         paket="K1", unit=["U1", "U2", "U3", "U8"],
          persiapan=["Pastikan setiap siswa memakai satu perangkat dan satu peramban yang sama sampai jalur selesai (progres tersimpan di peramban itu).",
                     "Buka halaman jalur sekali di setiap perangkat sebelum kelas bila sinyal lemah.",
                     "Selotip kertas untuk garis lurus di lantai (0 sampai 10 langkah) dan bendera kertas sebagai titik acuan.",
@@ -55,15 +55,15 @@ PERTEMUAN = [
                 "Membuka halaman, mengisi nama dan kelas."),
                (10, "Kegiatan pembuka Unit 1 (titik acuan di lantai), lihat bagian Kegiatan Kelas.", "Menjawab pertanyaan guru tentang posisi dari titik acuan berbeda."),
                (10, "Siswa mengerjakan Cek Prasyarat. Keliling; siswa yang mendapat kartu jembatan dibiarkan membacanya sendiri dulu.", "Mengerjakan cek prasyarat dan jembatan bila muncul."),
-               (45, "Siswa mengerjakan Paket 1 (Unit 1–3) dengan kecepatan masing-masing. Datangi siswa yang lama di satu kartu atau sering membuka contoh kembar.",
+               (45, "Siswa mengerjakan Paket 1 (Unit 1–4) dengan kecepatan masing-masing. Datangi siswa yang lama di satu kartu atau sering membuka contoh kembar. Unit 4 (konversi kelajuan) boleh diselesaikan di rumah.",
                 "Mengerjakan kartu: kait, media, contoh, kerjakan bersama, latihan mandiri, ringkasan."),
                (10, "Diskusi kelas: kait Unit 3 (Ani dan Budi). Tanyakan mengapa kecepatan rata-rata Budi nol.", "Menjelaskan perbedaan kelajuan dan kecepatan dengan kata sendiri."),
                (5, "Tiket keluar dan minta siswa mengirim kode teks progres.", "Menjawab tiket keluar, menekan Buat kode teks, mengirim ke grup.")],
          tiket=("Andi berjalan 8 m ke timur lalu 3 m ke barat dalam 10 s. Arah timur positif. Berapa kelajuan rata-rata dan kecepatan rata-ratanya?",
                 "Kelajuan rata-rata 1,1 m/s; kecepatan rata-rata +0,5 m/s (ke timur)."),
-         pantau=["Kolom Prasyarat: siswa dengan ✗ pada \"Bilangan negatif\" akan kesulitan di Unit 1–2; dampingi sejak awal.",
+         pantau=["Kolom Prasyarat: siswa dengan ✗ pada \"Bilangan negatif\" akan kesulitan di Unit 1–2; dampingi sejak awal. Siswa dengan ✗ pada \"Konversi satuan\" akan terbantu Unit 4.",
                  "Kolom Paket 1 di bawah separuh setelah 45 menit: minta siswa melanjutkan di rumah sebelum Pertemuan 2.",
-                 "Miskonsepsi yang sering muncul di paket ini: jarak dan perpindahan tertukar, tanda arah hilang, kelajuan dan kecepatan tertukar."],
+                 "Miskonsepsi yang sering muncul di paket ini: jarak dan perpindahan tertukar, tanda arah hilang, kelajuan dan kecepatan tertukar, konversi km/jam terbalik (M09), dan membandingkan angka tanpa menyamakan satuan (M27)."],
          rumah="Selesaikan Paket 1 bila belum selesai. Kerjakan ulangan yang muncul di beranda jalur."),
     dict(judul="Paket 2: Percepatan",
          paket="K2", unit=["U4", "U5"],
@@ -100,7 +100,7 @@ PERTEMUAN = [
          persiapan=["Pastikan semua siswa sudah menyelesaikan ketiga paket (cek tampilan guru). Siswa yang belum selesai tetap bisa membuka ujian, tetapi sebaiknya menyelesaikan paket dulu.",
                     "Daftar miskonsepsi kelas dari tampilan guru dan tabel Tanggapan Guru di panduan ini."],
          alur=[(5, "Jelaskan aturan ujian: satu kali jawab tiap soal, tanpa bantuan; Kartu materi boleh dibuka dan dicatat.", "Membuka ujian akhir."),
-               (30, "Ujian akhir (14 soal). Awasi agar siswa bekerja sendiri.", "Mengerjakan ujian."),
+               (30, f"Ujian akhir ({len(J['akhir']['soal'])} soal). Awasi agar siswa bekerja sendiri.", "Mengerjakan ujian."),
                (5, "Minta kode teks progres; tempel di tampilan guru.", "Mengirim kode."),
                (35, "Bagi kelas menurut hasil: kelompok remedial membahas miskonsepsi yang paling sering bersama guru; kelompok pengayaan mengerjakan tantangan.",
                 "Remedial: memperbaiki soal yang salah dengan bantuan guru. Pengayaan: membuat soal grafik sendiri lengkap dengan kunci."),
@@ -123,6 +123,10 @@ KEGIATAN = {
            ["Pakai garis lantai yang sama. Seorang siswa mulai di 0, berjalan 6 langkah ke timur lalu 2 langkah ke barat.",
             "Kelas menuliskan jarak (8 langkah) dan perpindahan (+4 langkah) di papan tulis kecil atau kertas.",
             "Ulangi dengan gerak yang kembali ke titik awal (perpindahan 0)."]),
+    "U8": ("Kelajuan jalan kaki dalam km/jam",
+           ["Ukur lintasan 10 m di lorong. Seorang siswa berjalan biasa; temannya mencatat waktunya dengan stopwatch.",
+            "Hitung kelajuannya dalam m/s, misalnya 10 m : 8 s = 1,25 m/s, lalu ubah ke km/jam: 1,25 × 3,6 = 4,5 km/jam.",
+            "Bandingkan dengan motor di jalan kompleks yang melaju 36 km/jam (10 m/s): berapa kali lebih cepat? Ingatkan: bandingkan setelah satuannya sama."]),
     "U3": ("Dua rute, satu waktu",
            ["Dua siswa berangkat bersamaan dari tanda yang sama: satu berjalan lurus 10 langkah, satu berjalan 10 langkah lalu kembali 5 langkah, keduanya dalam 10 s (pakai stopwatch).",
             "Hitung bersama kelajuan rata-rata dan kecepatan rata-rata keduanya dalam langkah/s.",
@@ -172,6 +176,8 @@ TANGGAPAN = {
     "M23": "Peragakan: tepuk tangan saat \"kucing muncul\", siswa baru boleh berhenti setelah bereaksi. Selama reaksi, kendaraan masih melaju.",
     "M24": "Ulangi kegiatan titik acuan: pindahkan bendera dan tunjukkan bahwa selisih dua posisi tidak berubah.",
     "M25": "Tanyakan: \"Saat mengerem, apakah kecepatannya berubah?\" Jika ya, ada percepatan, arahnya berlawanan dengan gerak.",
+    "M27": "Tulis kedua kelajuan dalam satuan yang sama sebelum membandingkan. Contoh di papan: 36 km/jam dan 12 m/s; tanyakan dulu mana yang lebih cepat, lalu ubah 36 km/jam menjadi 10 m/s.",
+    "M28": "Tulis rantainya: 1 jam = 60 menit = 3.600 s. Untuk m/s, waktu selalu dalam sekon.",
     "M26": "Gambar kedua mobil sebagai dua panah dari garis start; jarak antarmobil adalah selisih panjang kedua panah.",
 }
 
@@ -219,6 +225,7 @@ def check():
     # activities
     assert (8 - 2, 8 - 5) == (6, 3)                                        # U1: Sekolah from Rumah and from Masjid
     assert (6 + 2, 6 - 2) == (8, 4)                                        # U2
+    close(10 / 8 * 3.6, 4.5); close(36 / 3.6, 10)                       # U8 walking speed, motor in the activity
     close(4 * 12 / 2 + 12 * 6 + 4 * 12 / 2, 120)                          # U7 angkot
     assert math.isclose(3.6, 3600 / 1000)                                  # M09 note: 1 m/s = 3,6 km/jam
     return True

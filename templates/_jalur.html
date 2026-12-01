@@ -1049,6 +1049,33 @@ WIDGET["grafik"] = (el, d) => {
   draw();
 };
 
+WIDGET["konversi"] = (el, d) => {
+  const V = d.kmjam;
+  let cur = 0, dir = "ms";
+  el.innerHTML = '<div class="w-title">Pilih kelajuan, lalu lihat cara mengubah satuannya</div><div class="row pick">' +
+    V.map((v, i) => '<button class="btn small" type="button" data-r="' + i + '">' + nf(v) + " km/jam</button>").join("") + "</div>" +
+    '<div class="row pick"><button class="btn small" type="button" data-d="ms">km/jam → m/s</button><button class="btn small" type="button" data-d="kmjam">m/s → km/jam</button></div>' +
+    '<div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const k = V[cur], m = k / 3.6, W = 560, max = Math.max(...V), X = v => 20 + v / max * (W - 60);
+    let g = "";
+    g += TXT(20, 22, "km/jam", 13, "start", ' font-weight="800"') + '<rect x="20" y="30" width="' + (X(k) - 20).toFixed(1) + '" height="18" rx="4" fill="' + C2 + '"/>' + TXT(X(k) + 6, 44, nf(k), 14, "start", ' font-weight="800"');
+    g += TXT(20, 74, "m/s", 13, "start", ' font-weight="800"') + '<rect x="20" y="82" width="' + (X(m) - 20).toFixed(1) + '" height="18" rx="4" fill="' + C1 + '"/>' + TXT(X(m) + 6, 96, n2(m), 14, "start", ' font-weight="800"');
+    g += TXT(W / 2, 128, "Kelajuannya sama; hanya satuannya berbeda, jadi angkanya berbeda.", 13, "middle", ' fill="var(--muted)"');
+    el.querySelector(".w-fig").innerHTML = '<svg viewBox="0 0 ' + W + ' 140" role="img" aria-label="Perbandingan angka km/jam dan m/s" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    el.querySelector(".readout").innerHTML = dir === "ms"
+      ? nf(k) + " km/jam = " + nf(k) + " × 1.000 m : 3.600 s = " + (k * 1000).toLocaleString("id-ID") + " m : 3.600 s = <b>" + n2(m) + " m/s</b><br>Cara cepat: " + nf(k) + " : 3,6 = " + n2(m) + "."
+      : n2(m) + " m/s = " + n2(m) + " m tiap sekon = " + Math.round(m * 3600).toLocaleString("id-ID") + " m tiap jam = <b>" + nf(k) + " km/jam</b><br>Cara cepat: " + n2(m) + " × 3,6 = " + nf(k) + ".";
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+    $$("[data-d]", el).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.d === dir)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); }
+    const s = e.target.closest("[data-d]"); if(s){ dir = s.dataset.d; draw(); }
+  });
+  draw();
+};
+
 WIDGET["dua-benda"] = (el, d) => {
   const K = d.kasus;
   let cur = 0, t = 0;

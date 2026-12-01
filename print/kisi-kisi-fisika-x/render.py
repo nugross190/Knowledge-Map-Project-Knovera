@@ -16,6 +16,7 @@ from modlib import CSS, box, ul  # noqa: E402
 assert C.check()
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "kisi.html"
 LET = "ABCDE"
+SUSUN = C.susun()  # options as arranged on the paper
 
 EXTRA = """
 @page{size:A4 landscape;margin:12mm 12mm 14mm 12mm}
@@ -100,7 +101,7 @@ def build():
         body.append(f'<tr><td colspan="8" class="sub">{label}</td></tr>')
         for i in rng:
             no, sid, name, unit, level, fmt_, tipe, ind, it, vi = R[i]
-            v = it["varian"][vi]
+            v = SUSUN[no]
             src = f'<span class="src">{sid} · varian {"abcdefgh"[vi]}<br>({len(it["varian"])} varian)</span>'
             body.append("<tr>" + "".join(f"<td>{c}</td>" for c in [
                 no, f"{C.NAMA[name]}<br><span class='small'>{unit}</span>", ind, f"L{level}", C.FORMAT[fmt_], tipe or "–", src, f'<span class="k">{key_text(it, v)}</span>']) + "</tr>")
@@ -116,7 +117,7 @@ def build():
     h.append("<h2>Merakit naskah</h2>" + ul([
         "Ambil soal dari halaman jalur yang disebut, dengan kode dan varian pada kolom Sumber. Soal bergambar (jangka sorong, mikrometer, kisi vektor, grafik) memerlukan gambarnya.",
         "Bagian A memakai urutan materi; Bagian B dapat diletakkan di akhir atau dicampur.",
-        "Kunci di tabel ini untuk varian yang disebut. Jika varian diganti, ambil kuncinya dari panduan guru atau dari data jalur."]) + "</div><div>")
+        "Kunci di tabel ini mengikuti naskah soal (print/naskah-fisika-x): urutan pilihan pada soal pilihan ganda diputar agar kunci tersebar di semua huruf, sehingga hurufnya bisa berbeda dari halaman jalur. Jika varian diganti, ambil kuncinya dari data jalur."]) + "</div><div>")
     h.append(box("jebakan", "Penting sebelum dipakai", ul([
         "Semua soal ini juga dipakai sebagai latihan di jalur belajar, dan soal Bagian B adalah soal ujian akhir jalur. Siswa yang sudah mengerjakan jalur mungkin pernah melihatnya. Untuk ujian, pakai varian lain (kolom Sumber menyebut jumlah varian) atau ubah angkanya, lalu hitung ulang kuncinya.",
         "Kunci dan pembahasan setiap soal tersimpan di halaman jalur yang terbuka untuk umum. Kisi-kisi ini sebaiknya tidak dibagikan kepada siswa bersama kuncinya.",

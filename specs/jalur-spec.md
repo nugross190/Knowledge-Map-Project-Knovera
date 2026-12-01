@@ -57,6 +57,7 @@ The **material cards** (*kartu materi*) are built from this data, not written se
 | `acuan` | Landmarks on a straight road; the student picks the reference point and reads every position, while the displacement between two landmarks stays the same | `titik[]` ({di, label}), `acuan` (index), `min`, `max`, `langkah`, `satuan`, `pasangan` ([label, label]) |
 | `lintasan` | Named trips on a number line: distance against displacement and, with a time, average speed against average velocity (with sign) | `perjalanan[]` ({nama, mulai, legs[], t, st, satuan, min, max, langkah}) |
 | `jejak` | Positions every second for a chosen v₀ and a (presets and steppers), a velocity table, and whether the motion speeds up, slows down or turns back | `kasus[]` ({nama, v0, a}), `n` (seconds) |
+| `konversi` | One speed shown in km/jam and m/s as two bars, with the conversion written out from 1 km = 1.000 m and 1 jam = 3.600 s, in either direction | `kmjam[]` (speeds in km/jam to choose from) |
 | `dua-benda` | Two objects in uniform motion on a line and their x–t graphs; the student steps the time and sees positions, the gap, and when and where they meet | `kasus[]` ({nama, tmax, satuan, langkah, benda: [{nama, x0, v}, {nama, x0, v}]}) |
 | `grafik` | An x–t or v–t graph; the student picks a segment and sees Δt, Δy and the slope (velocity or acceleration), and on a v–t graph the area (displacement) | `grafik[]` ({nama, jenis, titik}) |
 

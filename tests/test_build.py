@@ -685,6 +685,14 @@ class PathsTest(unittest.TestCase):
         self.assertIn({"nilai": 2, "m": "M05"}, trip[3]["salah"])                          # velocity without its sign
         self.assertEqual(j.g_gr_kmjam({"v": 90, "ke": "ms"})["kunci"], 25)
         self.assertEqual(j.g_gr_jarak_menit({"v": 36, "menit": 20})["kunci"], 12)
+        self.assertEqual([s["kunci"] for s in j.g_gr_kmjam_tahap({"v": 54})["langkah"]], [54000, 3600, 15])
+        self.assertEqual(j.g_gr_kmjam({"v": "2.5", "ke": "kmjam"})["kunci"], 9)
+        self.assertEqual(j.g_gr_jarak_ms({"v": 72, "t": 30})["kunci"], 600)
+        faster = j.g_gr_banding({"a": [36, "km/jam"], "b": [12, "m/s"], "nama": ["Mobil", "Sepeda"], "posisi": 0})
+        self.assertEqual(faster["opsi"][faster["kunci"]], "Sepeda lebih cepat")
+        self.assertEqual(faster["opsi"][int(next(k for k, m in faster["salah"].items() if faster["opsi"][int(k)] == "Mobil lebih cepat"))], "Mobil lebih cepat")  # bare numbers: 36 > 12
+        same = j.g_gr_banding({"a": [15, "m/s"], "b": [54, "km/jam"], "nama": ["Burung", "Motor"], "posisi": 1})
+        self.assertEqual(same["opsi"][same["kunci"]], "Keduanya sama cepat")
         kinds = [j.g_gr_jenis({"v0": v0, "a": a, "posisi": 0}) for v0, a in [(10, 2), (-8, -1), (-12, 3), (20, 0)]]
         self.assertEqual([k["opsi"][k["kunci"]] for k in kinds], [j.JENIS[0], j.JENIS[0], j.JENIS[1], j.JENIS[2]])
         self.assertEqual(j.g_gr_a({"v0": 54, "v1": 0, "t": 3, "kmjam": True})["kunci"], -5)

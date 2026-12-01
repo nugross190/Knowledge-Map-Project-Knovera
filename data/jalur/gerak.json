@@ -160,7 +160,8 @@
    "unit": [
     "U1",
     "U2",
-    "U3"
+    "U3",
+    "U8"
    ]
   },
   {
@@ -526,6 +527,97 @@
     "Kelajuan rata-rata = jarak : waktu.",
     "Kecepatan rata-rata = perpindahan : waktu, dengan tanda arah.",
     "km/jam : 3,6 = m/s; menit : 60 = jam."
+   ],
+   "lanjut": "Kecepatan kendaraan biasanya tertulis dalam km/jam, padahal hitungan fisika memakai m/s. Bagaimana mengubahnya dengan cepat dan benar?"
+  },
+  {
+   "id": "U8",
+   "judul": "Konversi kelajuan: m/s dan km/jam",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Di jalan kompleks, sebuah mobil melaju 36 km/jam. Di sampingnya, seorang atlet sepeda melaju 12 m/s.",
+    "soal": "GRK-053"
+   },
+   "media": {
+    "judul": "Dari km/jam ke m/s dan sebaliknya",
+    "alat": [
+     "konversi"
+    ],
+    "data": {
+     "kmjam": [
+      18,
+      36,
+      54,
+      72,
+      90,
+      108
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "1 km = 1.000 m dan 1 jam = 60 menit = 3.600 s.",
+       "1 km/jam = 1.000 m : 3.600 s, jadi km/jam ke m/s: bagi 3,6.",
+       "1 m/s = 3.600 m tiap jam = 3,6 km/jam, jadi m/s ke km/jam: kali 3,6.",
+       "Cek cepat: untuk kelajuan yang sama, angka m/s selalu lebih kecil daripada angka km/jam."
+      ]
+     },
+     {
+      "tabel": {
+       "cols": [
+        "km/jam",
+        "18",
+        "36",
+        "54",
+        "72",
+        "90",
+        "108"
+       ],
+       "rows": [
+        [
+         "m/s",
+         "5",
+         "10",
+         "15",
+         "20",
+         "25",
+         "30"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Bandingkan dua kelajuan hanya setelah satuannya sama: 36 km/jam lebih lambat daripada 12 m/s.",
+       "Jika waktunya dalam sekon, kelajuan harus dalam m/s sebelum dikalikan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sebuah rambu menunjukkan batas kelajuan 36 km/jam. Sebuah motor melaju 12 m/s. Apakah motor itu melebihi batas?",
+    "langkah": [
+     "Samakan satuan. Ubah batas ke m/s: 36 km/jam = 36 × 1.000 m : 3.600 s = 10 m/s.",
+     "Bandingkan: 12 m/s lebih besar daripada 10 m/s, jadi motor melebihi batas.",
+     "Cek dari arah lain: 12 m/s × 3,6 = 43,2 km/jam, lebih dari 36 km/jam."
+    ]
+   },
+   "bersama": "GRK-054",
+   "sendiri": [
+    "GRK-055",
+    "GRK-056",
+    "GRK-057",
+    "GRK-058"
+   ],
+   "ringkas": [
+    "km/jam : 3,6 = m/s; m/s × 3,6 = km/jam.",
+    "Asalnya: 1 km = 1.000 m dan 1 jam = 3.600 s.",
+    "Samakan satuan sebelum membandingkan atau mengalikan dengan waktu."
    ],
    "lanjut": "Motor yang mulai melaju dan motor yang mengerem sama-sama berubah kecepatannya. Bagaimana menyatakan perubahan itu?"
   },
@@ -935,6 +1027,7 @@
    "GRK-021",
    "GRK-027",
    "GRK-029",
+   "GRK-057",
    "GRK-032",
    "GRK-037",
    "GRK-039",
@@ -1047,6 +1140,14 @@
   "M25": {
    "judul": "Percepatan dikira hanya terjadi saat bertambah cepat",
    "teks": "Percepatan terjadi setiap kali kecepatan berubah, termasuk saat mengerem. Saat mengerem, percepatannya berlawanan arah dengan gerak."
+  },
+  "M27": {
+   "judul": "Angka dibandingkan tanpa menyamakan satuan",
+   "teks": "36 km/jam dan 12 m/s tidak bisa dibandingkan dari angkanya saja. Ubah ke satuan yang sama dulu: 36 km/jam = 10 m/s, jadi 12 m/s lebih cepat."
+  },
+  "M28": {
+   "judul": "Jam diubah ke menit, bukan ke sekon",
+   "teks": "Untuk m/s, waktu harus dalam sekon: 1 jam = 60 menit = 3.600 s."
   },
   "M26": {
    "judul": "Jarak tempuh satu benda dikira jarak antarbenda",
@@ -5465,6 +5566,510 @@
       true,
       false
      ]
+    }
+   ]
+  },
+  {
+   "id": "GRK-053",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "gen": "gr-banding",
+   "bantuan": [
+    "Angka hanya bisa dibandingkan jika satuannya sama."
+   ],
+   "varian": [
+    {
+     "soal": "Di jalan kompleks, sebuah mobil melaju 36 km/jam. Di sampingnya, seorang atlet sepeda melaju 12 m/s. Siapa yang lebih cepat?",
+     "p": {
+      "a": [
+       36,
+       "km/jam"
+      ],
+      "b": [
+       12,
+       "m/s"
+      ],
+      "nama": [
+       "Mobil",
+       "Sepeda"
+      ],
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Samakan satuannya dulu, misalnya ke m/s.",
+      "Mobil: 36 km/jam = 36 : 3,6 = 10 m/s.",
+      "Sepeda: 12 m/s (sudah dalam m/s).",
+      "Bandingkan dalam satuan yang sama: Sepeda lebih cepat."
+     ],
+     "kunci": 2,
+     "opsi": [
+      "Mobil lebih cepat",
+      "Keduanya sama cepat",
+      "Sepeda lebih cepat",
+      "Tidak bisa dibandingkan karena satuannya berbeda"
+     ],
+     "salah": {
+      "0": "M27",
+      "3": "M27"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GRK-054",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gr-kmjam-tahap",
+   "bantuan": [
+    "Ubah km ke m (× 1.000) dan jam ke s (× 3.600) secara terpisah.",
+    "Lalu bagi meter dengan sekon."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah mobil melaju 72 km/jam. Ubah kelajuannya ke m/s langkah demi langkah.",
+     "p": {
+      "v": 72
+     },
+     "pembahasan": [
+      "72 km = 72 × 1.000 m = 72000 m.",
+      "1 jam = 60 × 60 s = 3.600 s.",
+      "72000 m : 3.600 s = 20 m/s (sama dengan 72 : 3,6)."
+     ],
+     "langkah": [
+      {
+       "teks": "72 km dalam meter",
+       "satuan": "m",
+       "kunci": 72000,
+       "salah": [
+        {
+         "nilai": 72,
+         "m": "M09"
+        },
+        {
+         "nilai": 7200,
+         "m": "M09"
+        }
+       ]
+      },
+      {
+       "teks": "1 jam dalam sekon",
+       "satuan": "s",
+       "kunci": 3600,
+       "salah": [
+        {
+         "nilai": 60,
+         "m": "M28"
+        }
+       ]
+      },
+      {
+       "teks": "Kelajuan dalam m/s",
+       "satuan": "m/s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 259.2,
+         "m": "M09"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah bus melaju 54 km/jam. Ubah kelajuannya ke m/s langkah demi langkah.",
+     "p": {
+      "v": 54
+     },
+     "pembahasan": [
+      "54 km = 54 × 1.000 m = 54000 m.",
+      "1 jam = 60 × 60 s = 3.600 s.",
+      "54000 m : 3.600 s = 15 m/s (sama dengan 54 : 3,6)."
+     ],
+     "langkah": [
+      {
+       "teks": "54 km dalam meter",
+       "satuan": "m",
+       "kunci": 54000,
+       "salah": [
+        {
+         "nilai": 54,
+         "m": "M09"
+        },
+        {
+         "nilai": 5400,
+         "m": "M09"
+        }
+       ]
+      },
+      {
+       "teks": "1 jam dalam sekon",
+       "satuan": "s",
+       "kunci": 3600,
+       "salah": [
+        {
+         "nilai": 60,
+         "m": "M28"
+        }
+       ]
+      },
+      {
+       "teks": "Kelajuan dalam m/s",
+       "satuan": "m/s",
+       "kunci": 15,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 194.4,
+         "m": "M09"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GRK-055",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gr-kmjam",
+   "bantuan": [
+    "km/jam ke m/s: bagi 3,6.",
+    "Cek: angka m/s harus lebih kecil daripada angka km/jam."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah bus melaju 18 km/jam. Berapa kelajuannya dalam m/s?",
+     "p": {
+      "v": 18,
+      "ke": "ms"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "Dari km/jam ke m/s: bagi 3,6.",
+      "18 : 3,6 = 5 m/s."
+     ],
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 64.8,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah bus melaju 90 km/jam. Berapa kelajuannya dalam m/s?",
+     "p": {
+      "v": 90,
+      "ke": "ms"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "Dari km/jam ke m/s: bagi 3,6.",
+      "90 : 3,6 = 25 m/s."
+     ],
+     "kunci": 25,
+     "salah": [
+      {
+       "nilai": 324,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah bus melaju 126 km/jam. Berapa kelajuannya dalam m/s?",
+     "p": {
+      "v": 126,
+      "ke": "ms"
+     },
+     "satuan": "m/s",
+     "pembahasan": [
+      "Dari km/jam ke m/s: bagi 3,6.",
+      "126 : 3,6 = 35 m/s."
+     ],
+     "kunci": 35,
+     "salah": [
+      {
+       "nilai": 453.6,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GRK-056",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gr-kmjam",
+   "bantuan": [
+    "m/s ke km/jam: kali 3,6.",
+    "1 m/s = 3.600 m tiap jam = 3,6 km/jam."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang pelari cepat berlari 15 m/s. Berapa kelajuannya dalam km/jam?",
+     "p": {
+      "v": 15,
+      "ke": "kmjam"
+     },
+     "satuan": "km/jam",
+     "pembahasan": [
+      "Dari m/s ke km/jam: kali 3,6.",
+      "15 × 3,6 = 54 km/jam."
+     ],
+     "kunci": 54,
+     "salah": [
+      {
+       "nilai": 4.17,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Seorang pelari cepat berlari 25 m/s. Berapa kelajuannya dalam km/jam?",
+     "p": {
+      "v": 25,
+      "ke": "kmjam"
+     },
+     "satuan": "km/jam",
+     "pembahasan": [
+      "Dari m/s ke km/jam: kali 3,6.",
+      "25 × 3,6 = 90 km/jam."
+     ],
+     "kunci": 90,
+     "salah": [
+      {
+       "nilai": 6.94,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Seorang pelari cepat berlari 2,5 m/s. Berapa kelajuannya dalam km/jam?",
+     "p": {
+      "v": 2.5,
+      "ke": "kmjam"
+     },
+     "satuan": "km/jam",
+     "pembahasan": [
+      "Dari m/s ke km/jam: kali 3,6.",
+      "2,5 × 3,6 = 9 km/jam."
+     ],
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": 0.69,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    }
+   ]
+  },
+  {
+   "id": "GRK-057",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "gen": "gr-banding",
+   "bantuan": [
+    "Ubah salah satu kelajuan agar satuannya sama.",
+    "km/jam : 3,6 = m/s."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah mobil melaju 72 km/jam, sedangkan sebuah kereta melaju 25 m/s. Pernyataan yang tepat adalah ....",
+     "p": {
+      "a": [
+       72,
+       "km/jam"
+      ],
+      "b": [
+       25,
+       "m/s"
+      ],
+      "nama": [
+       "Mobil",
+       "Kereta"
+      ],
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Samakan satuannya dulu, misalnya ke m/s.",
+      "Mobil: 72 km/jam = 72 : 3,6 = 20 m/s.",
+      "Kereta: 25 m/s (sudah dalam m/s).",
+      "Bandingkan dalam satuan yang sama: Kereta lebih cepat."
+     ],
+     "kunci": 0,
+     "opsi": [
+      "Kereta lebih cepat",
+      "Mobil lebih cepat",
+      "Keduanya sama cepat",
+      "Tidak bisa dibandingkan karena satuannya berbeda"
+     ],
+     "salah": {
+      "1": "M27",
+      "3": "M27"
+     }
+    },
+    {
+     "soal": "Seekor burung terbang 15 m/s, sedangkan sebuah motor melaju 54 km/jam. Pernyataan yang tepat adalah ....",
+     "p": {
+      "a": [
+       15,
+       "m/s"
+      ],
+      "b": [
+       54,
+       "km/jam"
+      ],
+      "nama": [
+       "Burung",
+       "Motor"
+      ],
+      "posisi": 1
+     },
+     "pembahasan": [
+      "Samakan satuannya dulu, misalnya ke m/s.",
+      "Burung: 15 m/s (sudah dalam m/s).",
+      "Motor: 54 km/jam = 54 : 3,6 = 15 m/s.",
+      "Bandingkan dalam satuan yang sama: Keduanya sama cepat."
+     ],
+     "kunci": 1,
+     "opsi": [
+      "Burung lebih cepat",
+      "Keduanya sama cepat",
+      "Motor lebih cepat",
+      "Tidak bisa dibandingkan karena satuannya berbeda"
+     ],
+     "salah": {
+      "2": "M27",
+      "3": "M27"
+     }
+    },
+    {
+     "soal": "Seorang pelari berlari 9 m/s, sedangkan sebuah sepeda melaju 36 km/jam. Pernyataan yang tepat adalah ....",
+     "p": {
+      "a": [
+       9,
+       "m/s"
+      ],
+      "b": [
+       36,
+       "km/jam"
+      ],
+      "nama": [
+       "Pelari",
+       "Sepeda"
+      ],
+      "posisi": 3
+     },
+     "pembahasan": [
+      "Samakan satuannya dulu, misalnya ke m/s.",
+      "Pelari: 9 m/s (sudah dalam m/s).",
+      "Sepeda: 36 km/jam = 36 : 3,6 = 10 m/s.",
+      "Bandingkan dalam satuan yang sama: Sepeda lebih cepat."
+     ],
+     "kunci": 3,
+     "opsi": [
+      "Pelari lebih cepat",
+      "Keduanya sama cepat",
+      "Tidak bisa dibandingkan karena satuannya berbeda",
+      "Sepeda lebih cepat"
+     ],
+     "salah": {
+      "2": "M27"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GRK-058",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gr-jarak-ms",
+   "bantuan": [
+    "Waktunya dalam sekon, jadi kelajuan harus dalam m/s.",
+    "Ubah dulu km/jam ke m/s, baru kalikan dengan waktu."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah mobil melaju tetap 72 km/jam. Berapa meter jarak yang ditempuhnya dalam 30 s?",
+     "p": {
+      "v": 72,
+      "t": 30
+     },
+     "pembahasan": [
+      "Waktunya dalam sekon, jadi ubah kelajuan ke m/s: 72 : 3,6 = 20 m/s.",
+      "Jarak = 20 × 30 = 600 m."
+     ],
+     "satuan": "m",
+     "kunci": 600,
+     "salah": [
+      {
+       "nilai": 2160,
+       "m": "M09"
+      },
+      {
+       "nilai": 7776,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah motor melaju tetap 54 km/jam. Berapa meter jarak yang ditempuhnya dalam 20 s?",
+     "p": {
+      "v": 54,
+      "t": 20
+     },
+     "pembahasan": [
+      "Waktunya dalam sekon, jadi ubah kelajuan ke m/s: 54 : 3,6 = 15 m/s.",
+      "Jarak = 15 × 20 = 300 m."
+     ],
+     "satuan": "m",
+     "kunci": 300,
+     "salah": [
+      {
+       "nilai": 1080,
+       "m": "M09"
+      },
+      {
+       "nilai": 3888,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
+    },
+    {
+     "soal": "Sebuah kereta melaju tetap 108 km/jam. Berapa meter jarak yang ditempuhnya dalam 15 s?",
+     "p": {
+      "v": 108,
+      "t": 15
+     },
+     "pembahasan": [
+      "Waktunya dalam sekon, jadi ubah kelajuan ke m/s: 108 : 3,6 = 30 m/s.",
+      "Jarak = 30 × 15 = 450 m."
+     ],
+     "satuan": "m",
+     "kunci": 450,
+     "salah": [
+      {
+       "nilai": 1620,
+       "m": "M09"
+      },
+      {
+       "nilai": 5832,
+       "m": "M09"
+      }
+     ],
+     "toleransi": 0.01
     }
    ]
   }
