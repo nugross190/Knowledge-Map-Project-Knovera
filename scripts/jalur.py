@@ -19,7 +19,7 @@ FORMATS = ("isian", "bertahap", "pilihan-ganda", "pilihan-ganda-kompleks", "bena
 STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilot: in a classroom trial
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
-           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda")
+           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi")
 FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -861,6 +861,41 @@ def g_gr_jarak_menit(p):
     return {"kunci": num(key), "toleransi": TOL_GR, "salah": _salah((v * m, "M20"), (_quot(v, m), "M08"), avoid=[key])}
 
 
+def g_gr_kmjam_tahap(p):
+    """Steps of km/jam to m/s from the definition: p.v km in metres, 1 jam in seconds, then m/s."""
+    v = D(p["v"])
+    ms = _quot(v, D("3.6"))
+    return {"langkah": [{"kunci": num(v * 1000), "salah": _salah((v, "M09"), (v * 100, "M09"), avoid=[v * 1000])},
+                        {"kunci": 3600, "salah": _salah((60, "M28"), avoid=[3600])},
+                        {"kunci": num(ms), "toleransi": TOL_GR, "salah": _salah((v * D("3.6"), "M09"), avoid=[ms])}]}
+
+
+def _ms(value, unit):
+    v = D(value)
+    return v / D("3.6") if unit == "km/jam" else v
+
+
+def g_gr_banding(p):
+    """Which of two speeds in different units is faster: p {a: [value, unit], b: [value, unit], nama: [A, B], posisi}.
+    The option a student gets by comparing the bare numbers is keyed to M27 when it differs from the answer."""
+    (va, ua), (vb, ub) = p["a"], p["b"]
+    na, nb = p["nama"]
+    sa, sb = _ms(va, ua), _ms(vb, ub)
+    texts = [f"{na} lebih cepat", f"{nb} lebih cepat", "Keduanya sama cepat"]
+    key = 0 if sa > sb else 1 if sb > sa else 2
+    raw = 0 if D(va) > D(vb) else 1 if D(vb) > D(va) else 2
+    entries = [(texts[key], None)] + [(texts[k], "M27" if k == raw else None) for k in range(3) if k != key]
+    entries.append(("Tidak bisa dibandingkan karena satuannya berbeda", "M27"))
+    return _choice(entries, p["posisi"])
+
+
+def g_gr_jarak_ms(p):
+    """Distance in m covered in p.t seconds at p.v km/jam: convert to m/s first."""
+    v, t = D(p["v"]), D(p["t"])
+    s = _quot(v * t, D("3.6"))
+    return {"kunci": num(s), "toleransi": TOL_GR, "salah": _salah((v * t, "M09"), (v * D("3.6") * t, "M09"), avoid=[s])}
+
+
 JENIS = ("bertambah cepat (dipercepat)", "bertambah lambat (diperlambat)", "kecepatan tetap")
 
 
@@ -1099,7 +1134,7 @@ def g_tka_jadwal(p):
 GEN.update({
     "gr-posisi": g_gr_posisi, "gr-lintasan-tahap": g_gr_lintasan_tahap, "gr-lintasan": g_gr_lintasan, "gr-dx": g_gr_dx,
     "gr-laju-tahap": g_gr_laju_tahap, "gr-laju": g_gr_laju, "gr-kmjam": g_gr_kmjam, "gr-jarak-menit": g_gr_jarak_menit,
-    "gr-jenis": g_gr_jenis, "gr-tabel-a": g_gr_tabel_a, "gr-a": g_gr_a, "gr-a-tahap": g_gr_a_tahap, "gr-v1": g_gr_v1,
+    "gr-kmjam-tahap": g_gr_kmjam_tahap, "gr-banding": g_gr_banding, "gr-jarak-ms": g_gr_jarak_ms, "gr-jenis": g_gr_jenis, "gr-tabel-a": g_gr_tabel_a, "gr-a": g_gr_a, "gr-a-tahap": g_gr_a_tahap, "gr-v1": g_gr_v1,
     "graf-baca": g_graf_baca, "graf-kemiringan": g_graf_kemiringan, "graf-kemiringan-tahap": g_graf_kemiringan_tahap,
     "xt-jarak": g_xt_jarak, "graf-pilih": g_graf_pilih, "vt-luas": g_vt_luas, "vt-tahap": g_vt_tahap,
     "tka-dua-mobil": g_tka_dua_mobil, "tka-henti": g_tka_henti, "tka-jadwal": g_tka_jadwal,
