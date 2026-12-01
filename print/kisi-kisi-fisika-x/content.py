@@ -5,6 +5,7 @@ Every row names a source item (family id, variant a), so the test can be assembl
 formats and TKA types are read from the path files; check() verifies the composition the blueprint promises.
 """
 import json
+import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -81,6 +82,30 @@ def rows():
     return out
 
 
+def susun():
+    """{no: variant} with the options of single-answer multiple-choice items rotated so the keys spread over the letters.
+
+    The paper (print/naskah-fisika-x) and this blueprint use the same arrangement. Rotation keeps the order of the
+    distractors; complex multiple-choice and Tepat/Tidak Tepat items keep their order. Deterministic (fixed seed)."""
+    rng = random.Random("kisi-kisi-fisika-x")
+    out, used = {}, [0] * 5
+    for no, sid, name, unit, level, fmt_, tipe, ind, it, vi in rows():
+        v = dict(it["varian"][vi])
+        if fmt_ == "pilihan-ganda":
+            k = len(v["opsi"])
+            least = min(used[:k])
+            target = rng.choice([i for i in range(k) if used[i] == least])  # the least-used letter so far
+            used[target] += 1
+            shift = (target - v["kunci"]) % k
+            opsi = [None] * k
+            for i, o in enumerate(v["opsi"]):
+                opsi[(i + shift) % k] = o
+            v["opsi"], v["kunci"] = opsi, target
+            v.pop("salah", None)  # option-index notes no longer match; the paper does not use them
+        out[no] = v
+    return out
+
+
 def check():
     R = rows()
     assert len(R) == 30 and len(BAGIAN_B) == 10
@@ -96,4 +121,11 @@ def check():
     lv = {k: sum(r[4] == k for r in R) for k in (1, 2, 3)}
     assert lv == {1: 8, 2: 15, 3: 7}, lv
     assert all(r[3] != "Prasyarat" for r in R)                             # every item comes from a unit or the exam
+    S = susun()
+    for r in R:                                                             # rotation keeps the right answer
+        v0, v1 = r[8]["varian"][r[9]], S[r[0]]
+        if r[5] == "pilihan-ganda":
+            assert v1["opsi"][v1["kunci"]] == v0["opsi"][v0["kunci"]] and sorted(v1["opsi"]) == sorted(v0["opsi"])
+    keys = [S[r[0]]["kunci"] for r in R if r[5] == "pilihan-ganda"]
+    assert max(keys.count(k) for k in range(4)) - min(keys.count(k) for k in range(4)) <= 2, keys  # spread evenly over A–D
     return True
