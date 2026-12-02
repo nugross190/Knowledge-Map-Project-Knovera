@@ -741,6 +741,51 @@ class PathsTest(unittest.TestCase):
         drop = j.g_tka_gb_jatuh({"t": 3, "jeda": 1, "posisi": 0})
         self.assertEqual(drop["opsi"][drop["kunci"]], "25 m")
 
+    def test_math_generators(self):
+        """Aljabar path: keys of exponents, roots, logarithms and linear programming are recomputed exactly."""
+        j = build.jalur
+        frac = j.GEN["pk-pecahan"]({"a": 4, "b": 6, "var": [["m", 1, 3], ["n", 2, 0]], "pos": 0})
+        self.assertEqual(frac["opsi"][frac["kunci"]], "[[2n²|3m²]]")
+        self.assertEqual(j.GEN["pk-negatif"]({"a": 5, "n": 2})["opsi"][0], "[[1|25]]")
+        self.assertEqual(j.GEN["pk-campur-tahap"]({"a": 3, "b": 2, "m": 2, "n": 2, "c": 3})["langkah"][-1]["kunci"], 24)
+        rat = j.GEN["ak-rasional"]({"k": 4, "a": 3, "c": 5, "pos": 2})
+        self.assertEqual(rat["opsi"][rat["kunci"]], "3 − √5")
+        self.assertEqual(j.GEN["ak-kali"]({"a": 5, "r1": 2, "b": 6, "r2": 3, "q": 6})["kunci"], 30)
+        with self.assertRaises(ValueError):
+            j.GEN["ak-rasional"]({"k": 5, "a": 3, "c": 5})  # 5/4 is not a whole coefficient
+        self.assertEqual(j.GEN["lg-tiga"]({"suku": [[2, 4], [3, 9], [5, 125]]})["kunci"], 7)
+        chain = j.GEN["lg-rantai"]({"a": 5, "b": 2, "c": [1, 5], "pos": 1})
+        self.assertEqual(chain["opsi"][chain["kunci"]], "−1")
+        cut = j.GEN["pl-potong"]({"a": 6, "b": -2, "c": 12, "pos": 0})
+        self.assertEqual(cut["opsi"][0], "(2, 0) dan (0, −6)")
+        region = [[2, 1, "≤", 16], [1, 2, "≤", 14], [1, 0, "≥", 0], [0, 1, "≥", 0]]
+        self.assertEqual(j._pojok(region), [(0, 0), (8, 0), (6, 4), (0, 7)])
+        self.assertEqual(j.GEN["pl-optimum"]({"pt": region, "f": [40, 30], "cari": "maks"})["kunci"], 360)
+        self.assertEqual(j.GEN["pl-optimum"]({"pt": region, "f": [1, 5], "cari": "maks"})["kunci"], 35)  # at (0, 7), not where the lines meet
+        model = j.GEN["pl-model"]({"kendala": [[1, 1, "≤", 100], [40000, 60000, "≤", 4800000]], "pos": 0})
+        self.assertEqual(model["opsi"][0], "{x + y ≤ 100; 2x + 3y ≤ 240; x ≥ 0; y ≥ 0}")
+        pick = j.GEN["pl-uji-titik"]({"pt": [[3, 2, "≥", 6], [1, 1, "<", 5]], "calon": [[2, 3], [1, 2]]})
+        self.assertEqual(pick["kunci"], 1)  # (2, 3) lies on the dashed line x + y = 5
+
+    def test_sequence_and_function_generators(self):
+        """Barisan-fungsi path: sequence, series, composition and inverse keys are recomputed exactly."""
+        g = build.jalur.GEN
+        self.assertEqual(g["ar-rumus"]({"a": -1, "b": 2, "pos": 0})["opsi"][0], "Uₙ = 2n − 3")
+        self.assertEqual([s["kunci"] for s in g["ar-dua-tahap"]({"p": 5, "up": 18, "q": 9, "uq": 6, "n": 3})["langkah"]], [-3, 30, 24])
+        self.assertEqual(g["ar-deret"]({"a": 3, "b": 4, "akhir": 43})["kunci"], 253)
+        with self.assertRaises(ValueError):
+            g["ar-deret"]({"a": 3, "b": 4, "akhir": 44})  # 44 is not a term
+        self.assertEqual(g["geo-dua"]({"p": 3, "up": 3, "q": 6, "uq": 81, "n": 8})["kunci"], 729)
+        self.assertEqual(g["geo-jumlah"]({"a": 32, "r": [1, 2], "n": 5})["kunci"], 62)
+        ratio = g["geo-rasio"]({"suku": [[16, 27], [8, 9], [4, 3], 2], "pos": 0})
+        self.assertEqual(ratio["opsi"][0], "[[3|2]]")
+        comp = g["fn-komposisi"]({"f": [1, 2], "g": [2, -3, 1], "urut": "gf", "pos": 0})
+        self.assertEqual(comp["opsi"][:3], ["4x² − 2x", "2x² − 6x + 5", "4x² − 6x"])  # right, f∘g, (2x + 1)² taken as 4x² + 1
+        self.assertEqual(g["fn-cari-dalam"]({"f": [-3, 2], "h": [5, -6, 4], "pos": 0})["opsi"][0], "2x² − 3x + 4")
+        self.assertEqual(g["fn-cari-luar"]({"g": [-1, 2], "h": [-3, 2, 4], "x": 2})["kunci"], 9)
+        self.assertEqual(g["inv-nilai"]({"a": 2, "b": 3, "c": 5, "y": 3})["kunci"], 6)
+        self.assertEqual(g["fn-bagi"]({"f": [-9, 0, 1], "g": [3, 1], "pos": 0})["opsi"][0], "x − 3")
+
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})
         home = build.render_site(site(), {})["index.html"]
@@ -751,7 +796,8 @@ class PathsTest(unittest.TestCase):
             self.assertIn('class="home-link" href="index.html"', body)
             data = payload(body, "J")
             self.assertEqual(data["map_page"], f"peta-{doc['map']}.html")
-            self.assertIn("DAS-01", data["topics"])
+            for code in {c for u in doc["unit"] for c in u.get("simpul", [])}:
+                self.assertIn(code, data["topics"], doc["id"])
             self.assertIn(f'href="jalur-{doc["id"]}.html"', home)
         self.assertIn("jalur-pengukuran.html", build.page_names(site()))
         self.assertIn("jalur-vektor.html", build.page_names(site()))

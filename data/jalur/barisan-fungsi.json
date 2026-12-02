@@ -1,0 +1,6388 @@
+{
+ "id": "barisan-fungsi",
+ "kode": "BDF",
+ "status": "draf",
+ "subject": "Matematika",
+ "map": "matematika",
+ "src": "Kelas XI",
+ "title": "Jalur Barisan, Deret, dan Fungsi",
+ "lead": "Belajar mandiri Matematika kelas XI dalam kartu pendek: barisan dan deret aritmetika, barisan dan deret geometri, operasi aljabar fungsi, fungsi komposisi, dan fungsi invers.",
+ "blurb": "Draf jalur belajar mandiri Matematika kelas XI: barisan dan deret aritmetika dan geometri, operasi fungsi, komposisi, dan invers.",
+ "sesi_menit": 15,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Bilangan negatif",
+   "kenapa": "Beda barisan bisa negatif, dan menghitung Uₙ = a + (n − 1)b sering melibatkan perkalian dengan bilangan negatif.",
+   "untuk": [
+    "U1",
+    "U2"
+   ],
+   "cek": [
+    "BDF-001",
+    "BDF-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Perkalian dan pembagian dikerjakan sebelum penjumlahan dan pengurangan.",
+       "Positif × negatif = negatif; negatif × negatif = positif.",
+       "Mengurangi bilangan negatif sama dengan menambah lawannya: 3 − (−5) = 3 + 5 = 8."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 4 + 9 × (−3).",
+       "langkah": [
+        "9 × (−3) = −27.",
+        "4 + (−27) = −23."
+       ]
+      }
+     }
+    ],
+    "soal": "BDF-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Pangkat dan pecahan",
+   "kenapa": "Rumus barisan geometri memakai pangkat, dan rasionya sering berupa pecahan.",
+   "untuk": [
+    "U4",
+    "U5"
+   ],
+   "cek": [
+    "BDF-004",
+    "BDF-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "aⁿ = a × a × … × a (n faktor): 2⁵ = 32, bukan 2 × 5.",
+       "([[a|b]])ⁿ = [[aⁿ|bⁿ]]: ([[1|3]])² = [[1|9]].",
+       "Pangkat dikerjakan sebelum perkalian: 2 × 3³ = 2 × 27 = 54."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 5 × ([[1|2]])³.",
+       "langkah": [
+        "([[1|2]])³ = [[1|8]].",
+        "5 × [[1|8]] = [[5|8]]."
+       ]
+      }
+     }
+    ],
+    "soal": "BDF-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Bentuk aljabar dan substitusi",
+   "kenapa": "Operasi dan komposisi fungsi berarti menjumlahkan suku sejenis, mengalikan ke dalam kurung, dan mengganti x dengan bilangan atau bentuk lain.",
+   "untuk": [
+    "U6",
+    "U7"
+   ],
+   "cek": [
+    "BDF-007",
+    "BDF-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Koefisien di depan kurung dikalikan ke setiap suku: 3(2x − 4) = 6x − 12.",
+       "(a + b)² = a² + 2ab + b²: (2x + 1)² = 4x² + 4x + 1, bukan 4x² + 1.",
+       "Substitusi: ganti x dengan bilangannya di dalam kurung, hitung pangkat dulu."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 2x² − 3x + 1 untuk x = −1.",
+       "langkah": [
+        "2(−1)² − 3(−1) + 1 = 2 × 1 + 3 + 1.",
+        "= 6."
+       ]
+      }
+     }
+    ],
+    "soal": "BDF-009"
+   }
+  },
+  {
+   "id": "P4",
+   "judul": "Persamaan linear",
+   "kenapa": "Mencari suku dari dua suku lain, mencari fungsi dari komposisi, dan mencari invers semuanya berujung pada persamaan linear.",
+   "untuk": [
+    "U2",
+    "U8",
+    "U9"
+   ],
+   "cek": [
+    "BDF-010",
+    "BDF-011"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Bilangan yang pindah ruas berubah tanda: 4x + 6 = 30 menjadi 4x = 24.",
+       "Lalu bagi dengan koefisien x: x = 6.",
+       "Menyatakan x dalam y: dari y = 2x − 6, 2x = y + 6, jadi x = [[y + 6|2]]."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Dari y = 3x + 4, nyatakan x dalam y.",
+       "langkah": [
+        "3x = y − 4.",
+        "x = [[y − 4|3]]."
+       ]
+      }
+     }
+    ],
+    "soal": "BDF-012"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "Barisan dan deret aritmetika",
+   "unit": [
+    "U1",
+    "U2",
+    "U3"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Barisan dan deret geometri",
+   "unit": [
+    "U4",
+    "U5"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Operasi, komposisi, dan invers fungsi",
+   "unit": [
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "Barisan aritmetika",
+   "simpul": [
+    "ALJ-03"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Kursi di gedung pertunjukan sering disusun makin ke belakang makin banyak, dengan tambahan yang sama setiap baris.",
+    "soal": "BDF-013"
+   },
+   "media": {
+    "judul": "Beda yang tetap",
+    "alat": [
+     "barisan"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "−1, 1, 3, …",
+       "jenis": "aritmetika",
+       "a": -1,
+       "d": 2
+      },
+      {
+       "nama": "4, 1, −2, …",
+       "jenis": "aritmetika",
+       "a": 4,
+       "d": -3
+      },
+      {
+       "nama": "−8, 0, 8, …",
+       "jenis": "aritmetika",
+       "a": -8,
+       "d": 8
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Barisan aritmetika: selisih dua suku berurutan selalu sama. Selisih ini disebut beda, b = U₂ − U₁.",
+       "Suku ke-n: Uₙ = a + (n − 1)b, dengan a = U₁. Dari U₁ ke Uₙ ada (n − 1) kali penambahan beda.",
+       "Rumus umum dijabarkan menjadi Uₙ = bn + (a − b). Cek dengan n = 1: hasilnya harus a.",
+       "Untuk mencari nomor suku dari nilainya, selesaikan a + (n − 1)b = nilai itu."
+      ]
+     },
+     {
+      "jebakan": [
+       "Uₙ = a + (n − 1)b, bukan a + nb.",
+       "Beda = suku dikurangi suku sebelumnya (U₂ − U₁), bukan sebaliknya: pada 4, 1, −2, … bedanya −3."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan rumus umum dan U₁₀ dari barisan 7, 11, 15, …",
+    "langkah": [
+     "a = 7, b = 11 − 7 = 4.",
+     "Uₙ = 7 + (n − 1) × 4 = 4n + 3.",
+     "U₁₀ = 4 × 10 + 3 = 43."
+    ]
+   },
+   "bersama": "BDF-014",
+   "sendiri": [
+    "BDF-015",
+    "BDF-016",
+    "BDF-017"
+   ],
+   "ringkas": [
+    "b = U₂ − U₁.",
+    "Uₙ = a + (n − 1)b = bn + (a − b).",
+    "Cek rumus dengan n = 1."
+   ],
+   "lanjut": "Bagaimana jika suku pertama dan bedanya tidak diberikan, tetapi dua suku di tengah diketahui?"
+  },
+  {
+   "id": "U2",
+   "judul": "Barisan aritmetika dari dua suku",
+   "simpul": [
+    "ALJ-03"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Kadang yang diketahui hanya dua suku, misalnya U₅ dan U₉. Dari keduanya, beda dan suku pertama tetap bisa ditemukan.",
+    "soal": "BDF-018"
+   },
+   "media": {
+    "judul": "Selisih suku dan selisih nomor",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Dari Uₚ ke U<sub>q</sub> ada (q − p) kali penambahan beda, jadi U<sub>q</sub> − Uₚ = (q − p)b.",
+       "b = [[U<sub>q</sub> − Uₚ|q − p]].",
+       "Setelah b diketahui, a = Uₚ − (p − 1)b.",
+       "Lalu suku mana pun: Uₙ = a + (n − 1)b."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "U₂ = 7 dan U₄ = 13. Tentukan b dan a.",
+       "langkah": [
+        "13 − 7 = (4 − 2)b, jadi 6 = 2b dan b = 3.",
+        "a = 7 − 1 × 3 = 4."
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "b bukan U<sub>q</sub> − Uₚ saja; selisihnya harus dibagi selisih nomor suku."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Pada barisan aritmetika, U₄ = 11 dan U₉ = 26. Tentukan U₂₀.",
+    "langkah": [
+     "26 − 11 = (9 − 4)b, jadi 15 = 5b dan b = 3.",
+     "a = 11 − 3 × 3 = 2.",
+     "U₂₀ = 2 + 19 × 3 = 59."
+    ]
+   },
+   "bersama": "BDF-019",
+   "sendiri": [
+    "BDF-020",
+    "BDF-021"
+   ],
+   "ringkas": [
+    "b = [[selisih suku|selisih nomor suku]].",
+    "a = Uₚ − (p − 1)b.",
+    "Setelah a dan b diketahui, semua suku bisa dihitung."
+   ],
+   "lanjut": "Bagaimana menjumlahkan banyak suku sekaligus, misalnya 3 + 7 + 11 + … + 43?"
+  },
+  {
+   "id": "U3",
+   "judul": "Deret aritmetika",
+   "simpul": [
+    "ALJ-03"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Konon Gauss kecil menjumlahkan 1 sampai 100 dalam beberapa detik dengan memasangkan suku depan dan suku belakang.",
+    "soal": "BDF-022"
+   },
+   "media": {
+    "judul": "Menjumlahkan suku-suku",
+    "alat": [
+     "barisan"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "−1, 1, 3, …",
+       "jenis": "aritmetika",
+       "a": -1,
+       "d": 2
+      },
+      {
+       "nama": "4, 1, −2, …",
+       "jenis": "aritmetika",
+       "a": 4,
+       "d": -3
+      },
+      {
+       "nama": "−8, 0, 8, …",
+       "jenis": "aritmetika",
+       "a": -8,
+       "d": 8
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Deret aritmetika adalah jumlah suku-suku barisan aritmetika.",
+       "Sₙ = [[n|2]](a + Uₙ) = [[n|2]](2a + (n − 1)b).",
+       "Banyak suku: n = [[Uₙ − a|b]] + 1.",
+       "Jika Sₙ dan a diketahui, suku terakhir Uₙ = [[2Sₙ|n]] − a."
+      ]
+     },
+     {
+      "jebakan": [
+       "Jangan lupa membagi 2: Sₙ = [[n|2]](a + Uₙ).",
+       "Banyak suku dari 3 sampai 43 dengan beda 4 adalah 11, bukan 10: tambahkan 1."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Hitung 2 + 5 + 8 + … + 32.",
+    "langkah": [
+     "b = 3, n = [[32 − 2|3]] + 1 = 11.",
+     "S₁₁ = [[11|2]] × (2 + 32) = 187."
+    ]
+   },
+   "bersama": "BDF-023",
+   "sendiri": [
+    "BDF-024",
+    "BDF-025",
+    "BDF-026"
+   ],
+   "ringkas": [
+    "Sₙ = [[n|2]](a + Uₙ) = [[n|2]](2a + (n − 1)b).",
+    "n = [[Uₙ − a|b]] + 1.",
+    "Yang ditanya jumlah atau suku? Baca soalnya lagi."
+   ],
+   "lanjut": "Bagaimana jika setiap suku didapat dengan mengalikan, bukan menambah?"
+  },
+  {
+   "id": "U4",
+   "judul": "Barisan geometri",
+   "simpul": [
+    "ALJ-03"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Ada barisan yang tidak bertambah tetap, tetapi berlipat tetap: setiap suku adalah suku sebelumnya dikali bilangan yang sama.",
+    "soal": "BDF-027"
+   },
+   "media": {
+    "judul": "Rasio yang tetap",
+    "alat": [
+     "barisan"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "3, 6, 12, …",
+       "jenis": "geometri",
+       "a": 3,
+       "d": 2
+      },
+      {
+       "nama": "9, 3, 1, …",
+       "jenis": "geometri",
+       "a": 9,
+       "d": [
+        1,
+        3
+       ]
+      },
+      {
+       "nama": "100, 20, 4, …",
+       "jenis": "geometri",
+       "a": 100,
+       "d": [
+        1,
+        5
+       ]
+      },
+      {
+       "nama": "−2, 6, −18, …",
+       "jenis": "geometri",
+       "a": -2,
+       "d": -3
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Barisan geometri: hasil bagi dua suku berurutan selalu sama. Hasil bagi ini disebut rasio, r = [[U₂|U₁]].",
+       "Suku ke-n: Uₙ = a · rⁿ⁻¹.",
+       "Rasio pecahan (0 < r < 1) membuat suku makin kecil; rasio negatif membuat tandanya berganti-ganti.",
+       "Dari dua suku: [[U<sub>q</sub>|Uₚ]] = r<sup>q − p</sup>."
+      ]
+     },
+     {
+      "jebakan": [
+       "r = U₂ : U₁, bukan U₁ : U₂.",
+       "Uₙ = a · rⁿ⁻¹; pangkatnya n − 1, bukan n."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan rasio dan U₆ dari barisan 2, 6, 18, …",
+    "langkah": [
+     "r = 6 : 2 = 3.",
+     "U₆ = 2 · 3⁵ = 2 × 243 = 486."
+    ]
+   },
+   "bersama": "BDF-028",
+   "sendiri": [
+    "BDF-029",
+    "BDF-030",
+    "BDF-031"
+   ],
+   "ringkas": [
+    "r = [[U₂|U₁]].",
+    "Uₙ = a · rⁿ⁻¹.",
+    "Dua suku diketahui: hasil baginya = r pangkat selisih nomor."
+   ],
+   "lanjut": "Bagaimana menjumlahkan suku-suku barisan geometri tanpa menuliskan semuanya?"
+  },
+  {
+   "id": "U5",
+   "judul": "Deret geometri",
+   "simpul": [
+    "ALJ-03"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Tabungan yang berlipat dua setiap hari tumbuh cepat sekali. Totalnya adalah jumlah suku-suku barisan geometri.",
+    "soal": "BDF-032"
+   },
+   "media": {
+    "judul": "Jumlah suku geometri",
+    "alat": [
+     "barisan"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "3, 6, 12, …",
+       "jenis": "geometri",
+       "a": 3,
+       "d": 2
+      },
+      {
+       "nama": "9, 3, 1, …",
+       "jenis": "geometri",
+       "a": 9,
+       "d": [
+        1,
+        3
+       ]
+      },
+      {
+       "nama": "100, 20, 4, …",
+       "jenis": "geometri",
+       "a": 100,
+       "d": [
+        1,
+        5
+       ]
+      },
+      {
+       "nama": "−2, 6, −18, …",
+       "jenis": "geometri",
+       "a": -2,
+       "d": -3
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Sₙ = [[a(rⁿ − 1)|r − 1]] untuk r ≠ 1.",
+       "Bentuk yang sama: Sₙ = [[a(1 − rⁿ)|1 − r]]; lebih nyaman dipakai jika r < 1.",
+       "Hitung rⁿ dulu, baru masukkan ke rumus."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Jumlah 5 suku pertama 32 + 16 + 8 + …",
+       "langkah": [
+        "a = 32, r = [[1|2]], r⁵ = [[1|32]].",
+        "S₅ = 32 × (1 − [[1|32]]) : (1 − [[1|2]]) = 31 : [[1|2]] = 62."
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Sₙ adalah jumlah n suku, bukan suku ke-n.",
+       "Pada rumus, pangkatnya n (rⁿ), berbeda dengan Uₙ yang memakai rⁿ⁻¹."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Hitung jumlah 6 suku pertama 2 + 6 + 18 + …",
+    "langkah": [
+     "a = 2, r = 3, r⁶ = 729.",
+     "S₆ = [[2(729 − 1)|3 − 1]] = 728."
+    ]
+   },
+   "bersama": "BDF-033",
+   "sendiri": [
+    "BDF-034",
+    "BDF-035"
+   ],
+   "ringkas": [
+    "Sₙ = [[a(rⁿ − 1)|r − 1]].",
+    "Untuk r < 1 boleh pakai [[a(1 − rⁿ)|1 − r]]; hasilnya sama.",
+    "Bedakan Sₙ (jumlah) dan Uₙ (satu suku)."
+   ],
+   "lanjut": "Barisan adalah fungsi dari nomor suku. Sekarang: bagaimana menjumlahkan, mengalikan, dan menyusun fungsi?"
+  },
+  {
+   "id": "U6",
+   "judul": "Operasi aljabar fungsi",
+   "simpul": [
+    "FUN-02"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Dua fungsi bisa dijumlahkan, dikurangkan, dikalikan, atau dibagi, seperti dua bilangan: hitung masing-masing, lalu operasikan.",
+    "soal": "BDF-036"
+   },
+   "media": {
+    "judul": "f + g, f − g, f · g, f : g",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "(f + g)(x) = f(x) + g(x); (f − g)(x) = f(x) − g(x).",
+       "Pada pengurangan, tulis g(x) dalam kurung: tanda minus mengenai setiap sukunya.",
+       "(f · g)(x) = f(x) × g(x); ([[f|g]])(x) = [[f(x)|g(x)]] dengan g(x) ≠ 0.",
+       "Daerah asal: nilai x yang boleh masuk. Kodomain: himpunan tujuan. Daerah hasil: nilai f(x) yang benar-benar keluar."
+      ]
+     },
+     {
+      "jebakan": [
+       "(f − g)(x) dengan g(x) = x² + 2x − 4: kurangkan semua suku, termasuk −4 menjadi + 4.",
+       "(f · g)(x) adalah perkalian, bukan f(g(x))."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "f(x) = x² + 2x dan g(x) = x − 4. Tentukan (f − g)(x) dan (f · g)(1).",
+    "langkah": [
+     "(f − g)(x) = x² + 2x − (x − 4) = x² + 2x − x + 4 = x² + x + 4.",
+     "f(1) = 3 dan g(1) = −3, jadi (f · g)(1) = 3 × (−3) = −9."
+    ]
+   },
+   "bersama": "BDF-037",
+   "sendiri": [
+    "BDF-038",
+    "BDF-039",
+    "BDF-040",
+    "BDF-042"
+   ],
+   "ringkas": [
+    "Operasi fungsi = operasi pada nilai atau rumusnya.",
+    "Kurung untuk g saat dikurangkan.",
+    "([[f|g]])(x): faktorkan dan coret faktor yang sama."
+   ],
+   "lanjut": "Bagaimana jika keluaran satu fungsi langsung menjadi masukan fungsi lain?"
+  },
+  {
+   "id": "U7",
+   "judul": "Fungsi komposisi",
+   "simpul": [
+    "FUN-02"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Bayangkan dua mesin berderet: keluaran mesin pertama langsung masuk ke mesin kedua. Itulah fungsi komposisi.",
+    "soal": "BDF-043"
+   },
+   "media": {
+    "judul": "Dua mesin berderet",
+    "alat": [
+     "komposisi"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "2x + 5 dan 3x − 4",
+       "f": [
+        5,
+        2
+       ],
+       "g": [
+        -4,
+        3
+       ]
+      },
+      {
+       "nama": "2x + 1 dan x² − 3x + 2",
+       "f": [
+        1,
+        2
+       ],
+       "g": [
+        2,
+        -3,
+        1
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "(f ∘ g)(x) = f(g(x)): g dikerjakan dulu, hasilnya dimasukkan ke f.",
+       "(g ∘ f)(x) = g(f(x)): sekarang f dulu. Umumnya f ∘ g ≠ g ∘ f.",
+       "Mencari rumusnya: ganti setiap x pada fungsi luar dengan seluruh fungsi dalam (pakai kurung), lalu jabarkan.",
+       "Mencari nilainya: hitung dari dalam ke luar; rumusnya tidak perlu dicari."
+      ]
+     },
+     {
+      "jebakan": [
+       "2(3x − 4) + 5 = 6x − 8 + 5 = 6x − 3: koefisien dikalikan ke setiap suku.",
+       "(2x + 1)² = 4x² + 4x + 1, bukan 4x² + 1."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "f(x) = x² − 2 dan g(x) = 3x + 1. Tentukan (f ∘ g)(x) dan (g ∘ f)(x).",
+    "langkah": [
+     "(f ∘ g)(x) = f(3x + 1) = (3x + 1)² − 2 = 9x² + 6x + 1 − 2 = 9x² + 6x − 1.",
+     "(g ∘ f)(x) = g(x² − 2) = 3(x² − 2) + 1 = 3x² − 5.",
+     "Hasilnya berbeda: urutan komposisi penting."
+    ]
+   },
+   "bersama": "BDF-044",
+   "sendiri": [
+    "BDF-045",
+    "BDF-046"
+   ],
+   "ringkas": [
+    "(f ∘ g)(x) = f(g(x)): fungsi kanan dulu.",
+    "Substitusikan seluruh fungsi dalam dengan kurung.",
+    "f ∘ g dan g ∘ f biasanya berbeda."
+   ],
+   "lanjut": "Jika hasil komposisi dan salah satu fungsinya diketahui, bisakah fungsi yang lain ditemukan?"
+  },
+  {
+   "id": "U8",
+   "judul": "Mencari fungsi dari komposisi",
+   "simpul": [
+    "FUN-02"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Ini seperti menebak isi mesin kedua dari masukan dan keluaran akhirnya.",
+    "soal": "BDF-047"
+   },
+   "media": {
+    "judul": "Membongkar komposisi",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Jika f(x) = ax + b dan (f ∘ g)(x) = h(x) diketahui: a · g(x) + b = h(x), jadi g(x) = [[h(x) − b|a]].",
+       "Jika g(x) = ax + b (fungsi luar) dan (g ∘ f)(x) = h(x): a · f(x) + b = h(x), jadi f(x) = [[h(x) − b|a]].",
+       "Untuk satu nilai, misalnya f(2): hitung h(2), lalu selesaikan a · f(2) + b = h(2)."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "f(x) = x + 2 dan (f ∘ g)(x) = 3x + 7. Tentukan g(x).",
+       "langkah": [
+        "g(x) + 2 = 3x + 7.",
+        "g(x) = 3x + 5."
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "g(x) bukan (f ∘ g)(x) − f(x): komposisi bukan pengurangan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "f(x) = 3x + 1 dan (f ∘ g)(x) = 6x² − 9x + 4. Tentukan g(x).",
+    "langkah": [
+     "f(g(x)) = 3 · g(x) + 1 = 6x² − 9x + 4.",
+     "3 · g(x) = 6x² − 9x + 3.",
+     "g(x) = 2x² − 3x + 1."
+    ]
+   },
+   "bersama": "BDF-048",
+   "sendiri": [
+    "BDF-049",
+    "BDF-050"
+   ],
+   "ringkas": [
+    "Tulis fungsi luar dengan fungsi dalam sebagai \"x\"-nya.",
+    "Selesaikan seperti persamaan linear: pindahkan b, bagi a.",
+    "Untuk satu nilai, substitusi bilangannya dulu."
+   ],
+   "lanjut": "Bagaimana membalik kerja sebuah fungsi, dari keluaran kembali ke masukan?"
+  },
+  {
+   "id": "U9",
+   "judul": "Fungsi invers",
+   "simpul": [
+    "FUN-02"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Fungsi invers adalah mesin yang berjalan mundur: memasukkan keluaran f dan mengembalikan masukannya.",
+    "soal": "BDF-051"
+   },
+   "media": {
+    "judul": "Membalik fungsi",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Langkah: tulis y = f(x), nyatakan x dalam y, lalu tukar y dengan x untuk mendapat f⁻¹(x).",
+       "f(x) = ax + b → f⁻¹(x) = [[x − b|a]].",
+       "f(x) = [[ax + b|c]] → f⁻¹(x) = [[cx − b|a]].",
+       "Cek: f(f⁻¹(x)) = x. Untuk satu nilai, f⁻¹(k) adalah x yang membuat f(x) = k."
+      ]
+     },
+     {
+      "jebakan": [
+       "f⁻¹(x) bukan [[1|f(x)]].",
+       "f⁻¹(3) bukan f(3): yang dicari x dengan f(x) = 3.",
+       "Urutan operasi dibalik: pada f dikali lalu ditambah, pada f⁻¹ dikurang lalu dibagi."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan invers dari f(x) = 5x − 2, lalu periksa dengan x = 3.",
+    "langkah": [
+     "y = 5x − 2, jadi 5x = y + 2 dan x = [[y + 2|5]].",
+     "f⁻¹(x) = [[x + 2|5]].",
+     "Cek: f(3) = 13 dan f⁻¹(13) = [[15|5]] = 3."
+    ]
+   },
+   "bersama": "BDF-052",
+   "sendiri": [
+    "BDF-053",
+    "BDF-054"
+   ],
+   "ringkas": [
+    "y = f(x) → x dalam y → tukar.",
+    "f(x) = ax + b ⇒ f⁻¹(x) = [[x − b|a]].",
+    "Cek dengan f(f⁻¹(x)) = x."
+   ],
+   "lanjut": "Semua unit selesai. Ujian akhir mencampur semua jenis soal, termasuk tiga soal setara TKA."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari ketiga paket diacak, termasuk tiga soal setara TKA. Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "BDF-015",
+   "BDF-016",
+   "BDF-020",
+   "BDF-024",
+   "BDF-025",
+   "BDF-026",
+   "BDF-029",
+   "BDF-030",
+   "BDF-034",
+   "BDF-038",
+   "BDF-039",
+   "BDF-041",
+   "BDF-045",
+   "BDF-049",
+   "BDF-050",
+   "BDF-053",
+   "BDF-054",
+   "BDF-055",
+   "BDF-056",
+   "BDF-057"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Uₙ dihitung a + nb",
+   "teks": "Dari U₁ ke Uₙ hanya ada (n − 1) kali penambahan beda: Uₙ = a + (n − 1)b. Pada rumus umum, konstantanya a − b, bukan a."
+  },
+  "M02": {
+   "judul": "Beda dihitung terbalik",
+   "teks": "b = suku dikurangi suku sebelumnya. Pada 4, 1, −2, … bedanya 1 − 4 = −3, bukan +3."
+  },
+  "M03": {
+   "judul": "Konstanta rumus umum salah",
+   "teks": "Uₙ = a + (n − 1)b = bn + (a − b). Cek dengan n = 1: hasilnya harus a."
+  },
+  "M04": {
+   "judul": "Jarak antarnomor suku diabaikan",
+   "teks": "Dari Uₚ ke U<sub>q</sub> ada (q − p) langkah. Aritmetika: b = selisih suku : (q − p). Geometri: hasil bagi suku = r<sup>q − p</sup>, jadi r adalah akarnya."
+  },
+  "M05": {
+   "judul": "Faktor [[1|2]] pada Sₙ dilupakan",
+   "teks": "Sₙ = [[n|2]](a + Uₙ): jumlah suku pertama dan terakhir dikali banyak pasangan, yaitu [[n|2]]."
+  },
+  "M06": {
+   "judul": "Banyak suku kurang satu",
+   "teks": "n = [[Uₙ − a|b]] + 1. Dari 3 sampai 43 dengan beda 4 ada 10 langkah, jadi 11 suku."
+  },
+  "M07": {
+   "judul": "Rasio dibalik",
+   "teks": "r = U₂ : U₁ (suku dibagi suku sebelumnya). Pada 9, 3, 1, … rasionya [[1|3]], bukan 3."
+  },
+  "M08": {
+   "judul": "Pangkat rasio n, bukan n − 1",
+   "teks": "Uₙ = a · rⁿ⁻¹: dari U₁ ke Uₙ ada (n − 1) kali perkalian dengan r."
+  },
+  "M09": {
+   "judul": "Barisan geometri dikira aritmetika",
+   "teks": "Periksa dulu: ditambah tetap (aritmetika) atau dikali tetap (geometri)? Pada 3, 6, 12, … setiap suku dikali 2, jadi suku berikutnya 48."
+  },
+  "M10": {
+   "judul": "Jumlah dikira suku terakhir",
+   "teks": "Sₙ adalah jumlah n suku pertama; Uₙ hanya satu suku. Jika soal bertanya total, pakai rumus Sₙ."
+  },
+  "M11": {
+   "judul": "Tanda minus tidak dikalikan ke semua suku g",
+   "teks": "(f − g)(x) = f(x) − (g(x)): setiap suku g berubah tanda. −(x² + 2x − 4) = −x² − 2x + 4."
+  },
+  "M12": {
+   "judul": "Perkalian fungsi dan komposisi tertukar",
+   "teks": "(f · g)(x) = f(x) × g(x), sedangkan (f ∘ g)(x) = f(g(x)). Keduanya berbeda."
+  },
+  "M13": {
+   "judul": "Urutan komposisi terbalik",
+   "teks": "(f ∘ g)(x) = f(g(x)): fungsi yang ditulis di kanan (g) dikerjakan lebih dulu."
+  },
+  "M14": {
+   "judul": "Kuadrat dijabarkan suku per suku",
+   "teks": "(ax + b)² = a²x² + 2abx + b², bukan a²x² + b². Suku tengah 2abx sering hilang."
+  },
+  "M15": {
+   "judul": "Pembagian fungsi tidak difaktorkan dengan benar",
+   "teks": "Faktorkan pembilang, lalu coret faktor yang sama dengan penyebut: [[x² − 9|x + 3]] = [[(x + 3)(x − 3)|x + 3]] = x − 3. Membagi suku per suku tidak boleh."
+  },
+  "M16": {
+   "judul": "Tanda tidak berubah saat pindah ruas",
+   "teks": "Bilangan yang pindah ruas berubah tanda: dari y = 3x + 5, 3x = y − 5. Karena itu f⁻¹(x) = [[x − 5|3]], bukan [[x + 5|3]]."
+  },
+  "M17": {
+   "judul": "Invers dikira kebalikan",
+   "teks": "f⁻¹(x) adalah fungsi yang membalik kerja f, bukan [[1|f(x)]]."
+  },
+  "M18": {
+   "judul": "f⁻¹(k) dihitung sebagai f(k)",
+   "teks": "f⁻¹(k) adalah x yang memenuhi f(x) = k. Selesaikan persamaannya, jangan substitusi k ke f."
+  },
+  "M19": {
+   "judul": "Daerah hasil tertukar dengan daerah asal atau kodomain",
+   "teks": "Daerah asal: x yang masuk. Kodomain: himpunan tujuan yang disediakan. Daerah hasil: nilai f(x) yang benar-benar keluar."
+  },
+  "M20": {
+   "judul": "Komposisi diurai seperti pengurangan",
+   "teks": "Dari (f ∘ g)(x) = h(x), g tidak didapat dengan h − f. Tulis f(g(x)) memakai rumus f, lalu selesaikan untuk g(x). Begitu pula f(2) bukan (g ∘ f)(2)."
+  },
+  "M21": {
+   "judul": "Koefisien tidak dikalikan ke setiap suku",
+   "teks": "a(px + q) = apx + aq. Pada f(g(x)) = 2(3x − 4) + 5, −4 juga dikali 2: 6x − 8 + 5 = 6x − 3."
+  },
+  "M22": {
+   "judul": "Operasi bilangan negatif salah",
+   "teks": "Kalikan dulu, baru jumlahkan; mengurangi bilangan negatif sama dengan menambah lawannya: −5 − (−8) = −5 + 8 = 3."
+  },
+  "M23": {
+   "judul": "Pangkat dikira perkalian",
+   "teks": "aⁿ adalah n faktor a: 3⁴ = 3 × 3 × 3 × 3 = 81, bukan 3 × 4. ([[1|2]])⁴ = [[1|16]], bukan [[4|2]]."
+  }
+ },
+ "soal": [
+  {
+   "id": "BDF-001",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Kerjakan perkalian sebelum penjumlahan.",
+    "Positif × negatif = negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 4 + 9 × (−3).",
+     "satuan": "(tanpa satuan)",
+     "kunci": -23,
+     "salah": [
+      {
+       "nilai": -39,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Perkalian dulu: 9 × (−3) = −27.",
+      "4 + (−27) = −23."
+     ]
+    },
+    {
+     "soal": "Hitung −6 + 5 × (−2).",
+     "satuan": "(tanpa satuan)",
+     "kunci": -16,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Perkalian dulu: 5 × (−2) = −10.",
+      "−6 + (−10) = −16."
+     ]
+    },
+    {
+     "soal": "Hitung 10 + 4 × (−4).",
+     "satuan": "(tanpa satuan)",
+     "kunci": -6,
+     "salah": [
+      {
+       "nilai": -56,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Perkalian dulu: 4 × (−4) = −16.",
+      "10 + (−16) = −6."
+     ]
+    },
+    {
+     "soal": "Hitung −3 + 7 × 2.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 11,
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Perkalian dulu: 7 × 2 = 14.",
+      "−3 + 14 = 11."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-002",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "a − (−b) = a + b.",
+    "Ubah dulu pengurangannya menjadi penjumlahan."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung −5 − (−8).",
+     "satuan": "(tanpa satuan)",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": -13,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Mengurangi bilangan negatif sama dengan menambah lawannya: −5 − (−8) = −5 + 8.",
+      "= 3."
+     ]
+    },
+    {
+     "soal": "Hitung 3 − (−6).",
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": -3,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Mengurangi bilangan negatif sama dengan menambah lawannya: 3 − (−6) = 3 + 6.",
+      "= 9."
+     ]
+    },
+    {
+     "soal": "Hitung −9 − (−2).",
+     "satuan": "(tanpa satuan)",
+     "kunci": -7,
+     "salah": [
+      {
+       "nilai": -11,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Mengurangi bilangan negatif sama dengan menambah lawannya: −9 − (−2) = −9 + 2.",
+      "= −7."
+     ]
+    },
+    {
+     "soal": "Hitung −4 − 7.",
+     "satuan": "(tanpa satuan)",
+     "kunci": -11,
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "Mengurangi bilangan negatif sama dengan menambah lawannya: −4 − 7 = −4 + −7.",
+      "= −11."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-003",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Perkalian dulu: 6 × (−2)."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 7 + 6 × (−2).",
+     "satuan": "(tanpa satuan)",
+     "kunci": -5,
+     "salah": [
+      {
+       "nilai": -26,
+       "m": "M22"
+      }
+     ],
+     "pembahasan": [
+      "6 × (−2) = −12.",
+      "7 + (−12) = −5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-004",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Pangkat n berarti n faktor yang sama dikalikan.",
+    "3⁴ = 3 × 3 × 3 × 3."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 3⁴.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 81,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "3⁴ = 3 × 3 × 3 × 3 = 81."
+     ]
+    },
+    {
+     "soal": "Hitung 2⁶.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 64,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64."
+     ]
+    },
+    {
+     "soal": "Hitung 5³.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 125,
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "5³ = 5 × 5 × 5 = 125."
+     ]
+    },
+    {
+     "soal": "Hitung 4³.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 64,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "4³ = 4 × 4 × 4 = 64."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-005",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Pangkatkan pembilang dan penyebutnya.",
+    "1 berpangkat berapa pun tetap 1."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung ([[1|2]])⁴. Tulis sebagai pecahan atau desimal.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 0.0625,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "([[1|2]])⁴ = [[1⁴|2⁴]] = [[1|16]].",
+      "= 0,0625."
+     ]
+    },
+    {
+     "soal": "Hitung ([[1|2]])³. Tulis sebagai pecahan atau desimal.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 0.125,
+     "salah": [
+      {
+       "nilai": 1.5,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "([[1|2]])³ = [[1³|2³]] = [[1|8]].",
+      "= 0,125."
+     ]
+    },
+    {
+     "soal": "Hitung ([[1|5]])². Tulis sebagai pecahan atau desimal.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 0.04,
+     "salah": [
+      {
+       "nilai": 0.4,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "([[1|5]])² = [[1²|5²]] = [[1|25]].",
+      "= 0,04."
+     ]
+    },
+    {
+     "soal": "Hitung ([[1|2]])⁵. Tulis sebagai pecahan atau desimal.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 0.03125,
+     "salah": [
+      {
+       "nilai": 2.5,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "([[1|2]])⁵ = [[1⁵|2⁵]] = [[1|32]].",
+      "= 0,03125."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-006",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Pangkat dulu, baru dikali."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 2 × 3³.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 54,
+     "salah": [
+      {
+       "nilai": 216,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "3³ = 27.",
+      "2 × 27 = 54."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-007",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "(a + b)² = a² + 2ab + b², bukan a² + b².",
+    "Tulis sebagai (a + b)(a + b) lalu kalikan setiap suku."
+   ],
+   "varian": [
+    {
+     "soal": "(2x + 1)² = …",
+     "opsi": [
+      "4x² + 4x + 1",
+      "4x² + 1",
+      "2x² + 4x + 1",
+      "4x² + 2x + 1"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14"
+     },
+     "pembahasan": [
+      "(2x + 1)² = (2x + 1)(2x + 1).",
+      "Kalikan setiap suku: (2x)² + 2 × (2x) × (1) + 1² = 4x² + 4x + 1."
+     ]
+    },
+    {
+     "soal": "(x + 3)² = …",
+     "opsi": [
+      "x² + 9",
+      "x² + 6x + 9",
+      "x² + 6x + 9",
+      "x² + 3x + 9"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M14"
+     },
+     "pembahasan": [
+      "(x + 3)² = (x + 3)(x + 3).",
+      "Kalikan setiap suku: (x)² + 2 × (x) × (3) + 3² = x² + 6x + 9."
+     ]
+    },
+    {
+     "soal": "(3x − 1)² = …",
+     "opsi": [
+      "9x² + 1",
+      "9x² − 6x + 1",
+      "3x² − 6x + 1",
+      "9x² − 3x + 1"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M14"
+     },
+     "pembahasan": [
+      "(3x − 1)² = (3x − 1)(3x − 1).",
+      "Kalikan setiap suku: (3x)² + 2 × (3x) × (−1) + (−1)² = 9x² − 6x + 1."
+     ]
+    },
+    {
+     "soal": "(2x − 5)² = …",
+     "opsi": [
+      "4x² + 25",
+      "2x² − 20x + 25",
+      "4x² − 10x + 25",
+      "4x² − 20x + 25"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M14"
+     },
+     "pembahasan": [
+      "(2x − 5)² = (2x − 5)(2x − 5).",
+      "Kalikan setiap suku: (2x)² + 2 × (2x) × (−5) + (−5)² = 4x² − 20x + 25."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-008",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Substitusi x, hitung pangkatnya dulu, lalu kalikan dengan koefisien.",
+    "Perhatikan tanda negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung nilai 2x² − 3x + 1 untuk x = 3.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 10,
+     "pembahasan": [
+      "Ganti x dengan 3: 2(3)² − 3(3) + 1.",
+      "= 10."
+     ]
+    },
+    {
+     "soal": "Hitung nilai x² + 2x − 4 untuk x = −2.",
+     "satuan": "(tanpa satuan)",
+     "kunci": -4,
+     "pembahasan": [
+      "Ganti x dengan (−2): (−2)² + 2(−2) − 4.",
+      "= −4."
+     ]
+    },
+    {
+     "soal": "Hitung nilai −x² + 5 untuk x = 4.",
+     "satuan": "(tanpa satuan)",
+     "kunci": -11,
+     "pembahasan": [
+      "Ganti x dengan 4: −(4)² + 5.",
+      "= −11."
+     ]
+    },
+    {
+     "soal": "Hitung nilai 3x² − 5x + 2 untuk x = 2.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "pembahasan": [
+      "Ganti x dengan 2: 3(2)² − 5(2) + 2.",
+      "= 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-009",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "3 dikalikan ke setiap suku di dalam kurung."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari 3(2x − 4) + 5 adalah ....",
+     "opsi": [
+      "6x − 7",
+      "6x + 1",
+      "6x − 12",
+      "5x − 7"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M21"
+     },
+     "pembahasan": [
+      "3(2x − 4) = 6x − 12.",
+      "6x − 12 + 5 = 6x − 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-010",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Pindahkan bilangan ke ruas kanan dengan tanda berubah.",
+    "Lalu bagi dengan koefisien x."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan x jika 4x + 6 = 30.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "4x = 30 − 6 = 24.",
+      "x = 24 : 4 = 6."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 3x + 3 = 27.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "3x = 27 − 3 = 24.",
+      "x = 24 : 3 = 8."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 5x + 5 = 45.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "5x = 45 − 5 = 40.",
+      "x = 40 : 5 = 8."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 2x + 4 = 20.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "2x = 20 − 4 = 16.",
+      "x = 16 : 2 = 8."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-011",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Kerjakan kebalikan operasinya dengan urutan terbalik: kurangi/tambah dulu, baru bagi.",
+    "Bilangan yang pindah ruas berubah tanda."
+   ],
+   "varian": [
+    {
+     "soal": "Dari y = 2x − 6, nyatakan x dalam y.",
+     "opsi": [
+      "x = [[y + 6|2]]",
+      "x = [[y − 6|2]]",
+      "x = [[y|2]] + 6",
+      "x = 2y − 6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M16",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "Pindahkan 6: 2x = y + 6.",
+      "Bagi dengan 2: x = [[y + 6|2]]."
+     ]
+    },
+    {
+     "soal": "Dari y = 3x + 4, nyatakan x dalam y.",
+     "opsi": [
+      "x = [[y + 4|3]]",
+      "x = [[y|3]] − 4",
+      "x = [[y − 4|3]]",
+      "x = 3y + 4"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M16",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "Pindahkan 4: 3x = y − 4.",
+      "Bagi dengan 3: x = [[y − 4|3]]."
+     ]
+    },
+    {
+     "soal": "Dari y = 5x − 1, nyatakan x dalam y.",
+     "opsi": [
+      "x = [[y − 1|5]]",
+      "x = [[y + 1|5]]",
+      "x = [[y|5]] + 1",
+      "x = 5y − 1"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M16",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "Pindahkan 1: 5x = y + 1.",
+      "Bagi dengan 5: x = [[y + 1|5]]."
+     ]
+    },
+    {
+     "soal": "Dari y = 4x + 7, nyatakan x dalam y.",
+     "opsi": [
+      "x = [[y + 7|4]]",
+      "x = [[y|4]] − 7",
+      "x = 4y + 7",
+      "x = [[y − 7|4]]"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M16",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "Pindahkan 7: 4x = y − 7.",
+      "Bagi dengan 4: x = [[y − 7|4]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-012",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Substitusi y = 21, lalu selesaikan."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui y = 5x + 1. Jika y = 21, nilai x adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "salah": [
+      {
+       "nilai": 106,
+       "m": "M18"
+      }
+     ],
+     "pembahasan": [
+      "21 = 5x + 1, jadi 5x = 20.",
+      "x = 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-013",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Tulis banyak kursi baris 1, 2, 3, ... satu per satu."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: baris pertama sebuah gedung berisi 10 kursi, dan setiap baris berikutnya 2 kursi lebih banyak. Berapa kursi di baris ke-5?",
+     "opsi": [
+      "18",
+      "20",
+      "50",
+      "16"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01"
+     },
+     "pembahasan": [
+      "Baris 1 sampai 5: 10, 12, 14, 16, 18.",
+      "Dari baris 1 ke baris 5 ada 4 kali penambahan, jadi 10 + 4 × 2 = 18, bukan 10 + 5 × 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-014",
+   "format": "bertahap",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Beda = suku mana pun dikurangi suku sebelumnya.",
+    "Uₙ = a + (n − 1)b; jabarkan untuk mendapat bentuk bn + c."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui barisan aritmetika −1, 1, 3, 5, …",
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": -2,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "U₂₀ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 37,
+       "salah": [
+        {
+         "nilai": 39,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "Rumus umum ditulis Uₙ = bn + c. c =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -3,
+       "salah": [
+        {
+         "nilai": -1,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 1 − (−1) = 2.",
+      "U₂₀ = a + (n − 1)b = −1 + 19 × 2 = 37.",
+      "Uₙ = −1 + (n − 1)(2) = 2n − 3, jadi c = −3."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika 7, 11, 15, 19, …",
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": -4,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₅ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 63,
+       "salah": [
+        {
+         "nilai": 67,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "Rumus umum ditulis Uₙ = bn + c. c =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 7,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 11 − 7 = 4.",
+      "U₁₅ = a + (n − 1)b = 7 + 14 × 4 = 63.",
+      "Uₙ = 7 + (n − 1)(4) = 4n + 3, jadi c = 3."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika 12, 7, 2, −3, …",
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -5,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₀ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -33,
+       "salah": [
+        {
+         "nilai": -38,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "Rumus umum ditulis Uₙ = bn + c. c =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 17,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 7 − 12 = −5.",
+      "U₁₀ = a + (n − 1)b = 12 + 9 × (−5) = −33.",
+      "Uₙ = 12 + (n − 1)(−5) = −5n + 17, jadi c = 17."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika −8, 0, 8, 16, …",
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": -8,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₂ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 80,
+       "salah": [
+        {
+         "nilai": 88,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "Rumus umum ditulis Uₙ = bn + c. c =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -16,
+       "salah": [
+        {
+         "nilai": -8,
+         "m": "M03"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 0 − (−8) = 8.",
+      "U₁₂ = a + (n − 1)b = −8 + 11 × 8 = 80.",
+      "Uₙ = −8 + (n − 1)(8) = 8n − 16, jadi c = −16."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-015",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "gen": "ar-rumus",
+   "bantuan": [
+    "Uₙ = a + (n − 1)b, lalu jabarkan.",
+    "Cek jawabanmu dengan n = 1: hasilnya harus suku pertama."
+   ],
+   "varian": [
+    {
+     "soal": "Rumus umum suku ke-n untuk barisan aritmetika −1, 1, 3, 5, … adalah ....",
+     "p": {
+      "a": -1,
+      "b": 2,
+      "pos": 1
+     },
+     "opsi": [
+      "Uₙ = 2n − 1",
+      "Uₙ = 2n − 3",
+      "Uₙ = −2n + 1",
+      "Uₙ = −n + 3"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M01",
+      "2": "M02"
+     },
+     "pembahasan": [
+      "a = −1, b = 1 − (−1) = 2.",
+      "Uₙ = −1 + (n − 1)(2) = 2n − 3.",
+      "Cek: n = 1 memberi −1."
+     ]
+    },
+    {
+     "soal": "Rumus umum suku ke-n untuk barisan aritmetika −8, 0, 8, 16, … adalah ....",
+     "p": {
+      "a": -8,
+      "b": 8,
+      "pos": 3
+     },
+     "opsi": [
+      "Uₙ = 8n − 8",
+      "Uₙ = −8n",
+      "Uₙ = −8n + 16",
+      "Uₙ = 8n − 16"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M01",
+      "1": "M02"
+     },
+     "pembahasan": [
+      "a = −8, b = 0 − (−8) = 8.",
+      "Uₙ = −8 + (n − 1)(8) = 8n − 16.",
+      "Cek: n = 1 memberi −8."
+     ]
+    },
+    {
+     "soal": "Rumus umum suku ke-n untuk barisan aritmetika 5, 8, 11, 14, … adalah ....",
+     "p": {
+      "a": 5,
+      "b": 3,
+      "pos": 0
+     },
+     "opsi": [
+      "Uₙ = 3n + 2",
+      "Uₙ = 3n + 5",
+      "Uₙ = −3n + 8",
+      "Uₙ = 5n − 2"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01",
+      "2": "M02"
+     },
+     "pembahasan": [
+      "a = 5, b = 8 − 5 = 3.",
+      "Uₙ = 5 + (n − 1)(3) = 3n + 2.",
+      "Cek: n = 1 memberi 5."
+     ]
+    },
+    {
+     "soal": "Rumus umum suku ke-n untuk barisan aritmetika 20, 16, 12, 8, … adalah ....",
+     "p": {
+      "a": 20,
+      "b": -4,
+      "pos": 2
+     },
+     "opsi": [
+      "Uₙ = −4n + 20",
+      "Uₙ = 4n + 16",
+      "Uₙ = −4n + 24",
+      "Uₙ = 20n − 24"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M01",
+      "1": "M02"
+     },
+     "pembahasan": [
+      "a = 20, b = 16 − 20 = −4.",
+      "Uₙ = 20 + (n − 1)(−4) = −4n + 24.",
+      "Cek: n = 1 memberi 20."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-016",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "ar-suku",
+   "bantuan": [
+    "Tentukan a dan b dulu.",
+    "Dari suku pertama ke suku ke-n ada (n − 1) kali penambahan beda."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui barisan aritmetika 4, 1, −2, −5, … . Suku ke-10 barisan tersebut adalah ....",
+     "p": {
+      "a": 4,
+      "b": -3,
+      "n": 10
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -23,
+     "salah": [
+      {
+       "nilai": -26,
+       "m": "M01"
+      },
+      {
+       "nilai": 31,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "a = 4, b = −3.",
+      "U₁₀ = 4 + (10 − 1) × (−3) = 4 + (−27) = −23."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika 2, 7, 12, 17, … . Suku ke-15 barisan tersebut adalah ....",
+     "p": {
+      "a": 2,
+      "b": 5,
+      "n": 15
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 72,
+     "salah": [
+      {
+       "nilai": 77,
+       "m": "M01"
+      },
+      {
+       "nilai": -68,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "a = 2, b = 5.",
+      "U₁₅ = 2 + (15 − 1) × 5 = 2 + 70 = 72."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika −6, −2, 2, 6, … . Suku ke-12 barisan tersebut adalah ....",
+     "p": {
+      "a": -6,
+      "b": 4,
+      "n": 12
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 38,
+     "salah": [
+      {
+       "nilai": 42,
+       "m": "M01"
+      },
+      {
+       "nilai": -50,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "a = −6, b = 4.",
+      "U₁₂ = −6 + (12 − 1) × 4 = −6 + 44 = 38."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan aritmetika 30, 23, 16, 9, … . Suku ke-8 barisan tersebut adalah ....",
+     "p": {
+      "a": 30,
+      "b": -7,
+      "n": 8
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -19,
+     "salah": [
+      {
+       "nilai": -26,
+       "m": "M01"
+      },
+      {
+       "nilai": 79,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "a = 30, b = −7.",
+      "U₈ = 30 + (8 − 1) × (−7) = 30 + (−49) = −19."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-017",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Tulis Uₙ = a + (n − 1)b = bilangan itu, lalu selesaikan untuk n.",
+    "Jangan lupa menambah 1 setelah mendapat n − 1."
+   ],
+   "varian": [
+    {
+     "soal": "Pada barisan aritmetika 3, 7, 11, 15, …, bilangan 83 adalah suku ke-berapa?",
+     "satuan": "(suku ke-)",
+     "kunci": 21,
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "Uₙ = 3 + (n − 1) × 4 = 83.",
+      "(n − 1) × 4 = 80, jadi n − 1 = 20 dan n = 21."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika 50, 47, 44, 41, …, bilangan 2 adalah suku ke-berapa?",
+     "satuan": "(suku ke-)",
+     "kunci": 17,
+     "salah": [
+      {
+       "nilai": 16,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "Uₙ = 50 + (n − 1) × (−3) = 2.",
+      "(n − 1) × (−3) = −48, jadi n − 1 = 16 dan n = 17."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika −7, −2, 3, 8, …, bilangan 58 adalah suku ke-berapa?",
+     "satuan": "(suku ke-)",
+     "kunci": 14,
+     "salah": [
+      {
+       "nilai": 13,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "Uₙ = −7 + (n − 1) × 5 = 58.",
+      "(n − 1) × 5 = 65, jadi n − 1 = 13 dan n = 14."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika 12, 18, 24, 30, …, bilangan 120 adalah suku ke-berapa?",
+     "satuan": "(suku ke-)",
+     "kunci": 19,
+     "salah": [
+      {
+       "nilai": 18,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "Uₙ = 12 + (n − 1) × 6 = 120.",
+      "(n − 1) × 6 = 108, jadi n − 1 = 18 dan n = 19."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-018",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Dari U₂ ke U₄ ada berapa kali penambahan beda?"
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: pada barisan aritmetika, U₂ = 7 dan U₄ = 13. Bedanya adalah ....",
+     "opsi": [
+      "3",
+      "6",
+      "2",
+      "10"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04"
+     },
+     "pembahasan": [
+      "Dari U₂ ke U₄ ada 2 kali penambahan beda: 13 − 7 = 6 = 2b.",
+      "b = 3, bukan 6."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-019",
+   "format": "bertahap",
+   "simpul": "ALJ-03",
+   "gen": "ar-dua-tahap",
+   "bantuan": [
+    "Selisih dua suku = (selisih nomor suku) × b.",
+    "Setelah b diketahui, cari a dari salah satu suku: Uₚ = a + (p − 1)b."
+   ],
+   "varian": [
+    {
+     "soal": "Suku ke-5 dan suku ke-9 suatu barisan aritmetika adalah 18 dan 6. Tentukan b, a, dan suku ke-3.",
+     "p": {
+      "p": 5,
+      "up": 18,
+      "q": 9,
+      "uq": 6,
+      "n": 3
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -3,
+       "salah": [
+        {
+         "nilai": -12,
+         "m": "M04"
+        },
+        {
+         "nilai": 12,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Suku pertama a =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 33,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "U₃ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 24,
+       "salah": [
+        {
+         "nilai": 21,
+         "m": "M01"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₉ − U₅ = (9 − 5)b: 6 − 18 = 4b, jadi b = −12 : 4 = −3.",
+      "U₅ = a + 4b: 18 = a + 4 × (−3), jadi a = 30.",
+      "U₃ = 30 + 2 × (−3) = 24."
+     ]
+    },
+    {
+     "soal": "Suku ke-3 dan suku ke-5 suatu barisan aritmetika adalah −5 dan −9. Tentukan b, a, dan suku ke-10.",
+     "p": {
+      "p": 3,
+      "up": -5,
+      "q": 5,
+      "uq": -9,
+      "n": 10
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -2,
+       "salah": [
+        {
+         "nilai": -4,
+         "m": "M04"
+        },
+        {
+         "nilai": 4,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Suku pertama a =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -1,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₀ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -19,
+       "salah": [
+        {
+         "nilai": -21,
+         "m": "M01"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₅ − U₃ = (5 − 3)b: −9 − (−5) = 2b, jadi b = −4 : 2 = −2.",
+      "U₃ = a + 2b: −5 = a + 2 × (−2), jadi a = −1.",
+      "U₁₀ = −1 + 9 × (−2) = −19."
+     ]
+    },
+    {
+     "soal": "Suku ke-2 dan suku ke-6 suatu barisan aritmetika adalah 8 dan 20. Tentukan b, a, dan suku ke-12.",
+     "p": {
+      "p": 2,
+      "up": 8,
+      "q": 6,
+      "uq": 20,
+      "n": 12
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M04"
+        },
+        {
+         "nilai": -12,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Suku pertama a =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₂ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 38,
+       "salah": [
+        {
+         "nilai": 41,
+         "m": "M01"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₆ − U₂ = (6 − 2)b: 20 − 8 = 4b, jadi b = 12 : 4 = 3.",
+      "U₂ = a + 1b: 8 = a + 1 × 3, jadi a = 5.",
+      "U₁₂ = 5 + 11 × 3 = 38."
+     ]
+    },
+    {
+     "soal": "Suku ke-4 dan suku ke-10 suatu barisan aritmetika adalah 10 dan −8. Tentukan b, a, dan suku ke-15.",
+     "p": {
+      "p": 4,
+      "up": 10,
+      "q": 10,
+      "uq": -8,
+      "n": 15
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -3,
+       "salah": [
+        {
+         "nilai": -18,
+         "m": "M04"
+        },
+        {
+         "nilai": 18,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Suku pertama a =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 19,
+       "salah": [
+        {
+         "nilai": 22,
+         "m": "M01"
+        }
+       ]
+      },
+      {
+       "teks": "U₁₅ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -23,
+       "salah": [
+        {
+         "nilai": -26,
+         "m": "M01"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₁₀ − U₄ = (10 − 4)b: −8 − 10 = 6b, jadi b = −18 : 6 = −3.",
+      "U₄ = a + 3b: 10 = a + 3 × (−3), jadi a = 19.",
+      "U₁₅ = 19 + 14 × (−3) = −23."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-020",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "ar-dua",
+   "bantuan": [
+    "Beda = selisih suku : selisih nomor suku.",
+    "Lalu cari a, baru suku yang ditanya."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui suku ke-4 dan suku ke-9 dari suatu barisan aritmetika adalah 11 dan 26. Suku ke-20 barisan tersebut adalah ....",
+     "p": {
+      "p": 4,
+      "up": 11,
+      "q": 9,
+      "uq": 26,
+      "n": 20
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 59,
+     "salah": [
+      {
+       "nilai": 251,
+       "m": "M04"
+      },
+      {
+       "nilai": 62,
+       "m": "M01"
+      }
+     ],
+     "pembahasan": [
+      "(9 − 4)b = 26 − 11 = 15, jadi b = 3.",
+      "a = 11 − 3 × 3 = 2.",
+      "U₂₀ = 2 + 19 × 3 = 59."
+     ]
+    },
+    {
+     "soal": "Diketahui suku ke-3 dan suku ke-7 dari suatu barisan aritmetika adalah 14 dan 2. Suku ke-12 barisan tersebut adalah ....",
+     "p": {
+      "p": 3,
+      "up": 14,
+      "q": 7,
+      "uq": 2,
+      "n": 12
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -13,
+     "salah": [
+      {
+       "nilai": -94,
+       "m": "M04"
+      },
+      {
+       "nilai": -16,
+       "m": "M01"
+      }
+     ],
+     "pembahasan": [
+      "(7 − 3)b = 2 − 14 = −12, jadi b = −3.",
+      "a = 14 − 2 × (−3) = 20.",
+      "U₁₂ = 20 + 11 × (−3) = −13."
+     ]
+    },
+    {
+     "soal": "Diketahui suku ke-2 dan suku ke-8 dari suatu barisan aritmetika adalah −3 dan 15. Suku ke-10 barisan tersebut adalah ....",
+     "p": {
+      "p": 2,
+      "up": -3,
+      "q": 8,
+      "uq": 15,
+      "n": 10
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 21,
+     "salah": [
+      {
+       "nilai": 141,
+       "m": "M04"
+      },
+      {
+       "nilai": 24,
+       "m": "M01"
+      }
+     ],
+     "pembahasan": [
+      "(8 − 2)b = 15 − (−3) = 18, jadi b = 3.",
+      "a = −3 − 1 × 3 = −6.",
+      "U₁₀ = −6 + 9 × 3 = 21."
+     ]
+    },
+    {
+     "soal": "Diketahui suku ke-6 dan suku ke-11 dari suatu barisan aritmetika adalah 40 dan 15. Suku ke-2 barisan tersebut adalah ....",
+     "p": {
+      "p": 6,
+      "up": 40,
+      "q": 11,
+      "uq": 15,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 60,
+     "salah": [
+      {
+       "nilai": 140,
+       "m": "M04"
+      },
+      {
+       "nilai": 55,
+       "m": "M01"
+      }
+     ],
+     "pembahasan": [
+      "(11 − 6)b = 15 − 40 = −25, jadi b = −5.",
+      "a = 40 − 5 × (−5) = 65.",
+      "U₂ = 65 + 1 × (−5) = 60."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-021",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Hitung selisih kedua suku dan selisih nomornya.",
+    "Bagi selisih suku dengan selisih nomor."
+   ],
+   "varian": [
+    {
+     "soal": "Pada barisan aritmetika, U₃ = 10 dan U₇ = 30. Beda barisan itu adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M04"
+      },
+      {
+       "nilai": -5,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "Dari U₃ ke U₇ ada 4 kali penambahan beda.",
+      "b = (30 − 10) : 4 = 5."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika, U₂ = 17 dan U₆ = 5. Beda barisan itu adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": -3,
+     "salah": [
+      {
+       "nilai": -12,
+       "m": "M04"
+      },
+      {
+       "nilai": 3,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "Dari U₂ ke U₆ ada 4 kali penambahan beda.",
+      "b = (5 − 17) : 4 = −3."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika, U₅ = −2 dan U₈ = 10. Beda barisan itu adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M04"
+      },
+      {
+       "nilai": -4,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "Dari U₅ ke U₈ ada 3 kali penambahan beda.",
+      "b = (10 − (−2)) : 3 = 4."
+     ]
+    },
+    {
+     "soal": "Pada barisan aritmetika, U₁ = 40 dan U₉ = 0. Beda barisan itu adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": -5,
+     "salah": [
+      {
+       "nilai": -40,
+       "m": "M04"
+      },
+      {
+       "nilai": 5,
+       "m": "M02"
+      }
+     ],
+     "pembahasan": [
+      "Dari U₁ ke U₉ ada 8 kali penambahan beda.",
+      "b = (0 − 40) : 8 = −5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-022",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Pasangkan 1 dengan 100, 2 dengan 99, dan seterusnya."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: berapa 1 + 2 + 3 + … + 100?",
+     "opsi": [
+      "5.050",
+      "10.100",
+      "5.000",
+      "101"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05"
+     },
+     "pembahasan": [
+      "Pasangan 1 + 100, 2 + 99, …, 50 + 51 masing-masing bernilai 101.",
+      "Ada 50 pasang, jadi jumlahnya 50 × 101 = 5.050. Inilah rumus Sₙ = [[n|2]](a + Uₙ)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-023",
+   "format": "bertahap",
+   "simpul": "ALJ-03",
+   "gen": "ar-deret-tahap",
+   "bantuan": [
+    "Banyak suku: n = [[Uₙ − a|b]] + 1.",
+    "Jumlah: Sₙ = [[n|2]](a + Uₙ)."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 3 + 7 + 11 + 15 + … + 43 langkah demi langkah.",
+     "p": {
+      "a": 3,
+      "b": 4,
+      "akhir": 43
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4
+      },
+      {
+       "teks": "Banyak suku n =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 11,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M06"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 253,
+       "salah": [
+        {
+         "nilai": 230,
+         "m": "M06"
+        },
+        {
+         "nilai": 506,
+         "m": "M05"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 4.",
+      "n = [[43 − 3|4]] + 1 = 10 + 1 = 11.",
+      "Sₙ = [[n|2]](a + Uₙ) = [[11|2]] × (3 + 43) = 253."
+     ]
+    },
+    {
+     "soal": "Hitung 5 + 8 + 11 + 14 + … + 50 langkah demi langkah.",
+     "p": {
+      "a": 5,
+      "b": 3,
+      "akhir": 50
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3
+      },
+      {
+       "teks": "Banyak suku n =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 15,
+         "m": "M06"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 440,
+       "salah": [
+        {
+         "nilai": 412.5,
+         "m": "M06"
+        },
+        {
+         "nilai": 880,
+         "m": "M05"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 3.",
+      "n = [[50 − 5|3]] + 1 = 15 + 1 = 16.",
+      "Sₙ = [[n|2]](a + Uₙ) = [[16|2]] × (5 + 50) = 440."
+     ]
+    },
+    {
+     "soal": "Hitung −7 + −3 + 1 + 5 + … + 37 langkah demi langkah.",
+     "p": {
+      "a": -7,
+      "b": 4,
+      "akhir": 37
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4
+      },
+      {
+       "teks": "Banyak suku n =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 11,
+         "m": "M06"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 180,
+       "salah": [
+        {
+         "nilai": 165,
+         "m": "M06"
+        },
+        {
+         "nilai": 360,
+         "m": "M05"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 4.",
+      "n = [[37 − (−7)|4]] + 1 = 11 + 1 = 12.",
+      "Sₙ = [[n|2]](a + Uₙ) = [[12|2]] × (−7 + 37) = 180."
+     ]
+    },
+    {
+     "soal": "Hitung 2 + 8 + 14 + 20 + … + 62 langkah demi langkah.",
+     "p": {
+      "a": 2,
+      "b": 6,
+      "akhir": 62
+     },
+     "langkah": [
+      {
+       "teks": "Beda b =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6
+      },
+      {
+       "teks": "Banyak suku n =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 11,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M06"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 352,
+       "salah": [
+        {
+         "nilai": 320,
+         "m": "M06"
+        },
+        {
+         "nilai": 704,
+         "m": "M05"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "b = 6.",
+      "n = [[62 − 2|6]] + 1 = 10 + 1 = 11.",
+      "Sₙ = [[n|2]](a + Uₙ) = [[11|2]] × (2 + 62) = 352."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-024",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "ar-jumlah",
+   "bantuan": [
+    "Sₙ = [[n|2]](2a + (n − 1)b).",
+    "Jika b belum diketahui, cari dulu dari suku yang diberikan."
+   ],
+   "varian": [
+    {
+     "soal": "Dari suatu deret aritmetika, diketahui suku pertama 20 dan suku ke-6 adalah 40. Jumlah 10 suku pertama deret tersebut adalah ....",
+     "p": {
+      "a": 20,
+      "p": 6,
+      "up": 40,
+      "n": 10
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 380,
+     "salah": [
+      {
+       "nilai": 760,
+       "m": "M05"
+      },
+      {
+       "nilai": 56,
+       "m": "M10"
+      }
+     ],
+     "pembahasan": [
+      "U₆ = a + 5b: 40 = 20 + 5b, jadi b = 4.",
+      "S₁₀ = [[10|2]](2 × 20 + 9 × 4) = 5 × 76 = 380."
+     ]
+    },
+    {
+     "soal": "Suku pertama suatu deret aritmetika 5 dan bedanya 3. Jumlah 20 suku pertamanya adalah ....",
+     "p": {
+      "a": 5,
+      "b": 3,
+      "n": 20
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 670,
+     "salah": [
+      {
+       "nilai": 1340,
+       "m": "M05"
+      },
+      {
+       "nilai": 62,
+       "m": "M10"
+      }
+     ],
+     "pembahasan": [
+      "S₂₀ = [[20|2]](2 × 5 + 19 × 3) = 10 × 67 = 670."
+     ]
+    },
+    {
+     "soal": "Dari suatu deret aritmetika, diketahui suku pertama −4 dan suku ke-5 adalah 12. Jumlah 12 suku pertama deret tersebut adalah ....",
+     "p": {
+      "a": -4,
+      "p": 5,
+      "up": 12,
+      "n": 12
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 216,
+     "salah": [
+      {
+       "nilai": 432,
+       "m": "M05"
+      },
+      {
+       "nilai": 40,
+       "m": "M10"
+      }
+     ],
+     "pembahasan": [
+      "U₅ = a + 4b: 12 = −4 + 4b, jadi b = 4.",
+      "S₁₂ = [[12|2]](2 × (−4) + 11 × 4) = 6 × 36 = 216."
+     ]
+    },
+    {
+     "soal": "Suku pertama suatu deret aritmetika 50 dan bedanya −6. Jumlah 15 suku pertamanya adalah ....",
+     "p": {
+      "a": 50,
+      "b": -6,
+      "n": 15
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 120,
+     "salah": [
+      {
+       "nilai": 240,
+       "m": "M05"
+      },
+      {
+       "nilai": -34,
+       "m": "M10"
+      }
+     ],
+     "pembahasan": [
+      "S₁₅ = [[15|2]](2 × 50 + 14 × (−6)) = [[15|2]] × 16 = 120."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-025",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "ar-akhir",
+   "bantuan": [
+    "Pakai Sₙ = [[n|2]](a + Uₙ); hanya Uₙ yang belum diketahui.",
+    "Kalikan dulu kedua ruas dengan [[2|n]]."
+   ],
+   "varian": [
+    {
+     "soal": "Jumlah 20 suku pertama suatu deret aritmetika adalah 500. Jika suku pertamanya 5, suku terakhir deret itu adalah ....",
+     "p": {
+      "n": 20,
+      "s": 500,
+      "a": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 45,
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "Sₙ = [[n|2]](a + Uₙ): 500 = [[20|2]](5 + U₂₀).",
+      "5 + U₂₀ = [[2 × 500|20]] = 50, jadi U₂₀ = 45."
+     ]
+    },
+    {
+     "soal": "Jumlah 10 suku pertama suatu deret aritmetika adalah 250. Jika suku pertamanya 7, suku terakhir deret itu adalah ....",
+     "p": {
+      "n": 10,
+      "s": 250,
+      "a": 7
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 43,
+     "salah": [
+      {
+       "nilai": 18,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "Sₙ = [[n|2]](a + Uₙ): 250 = [[10|2]](7 + U₁₀).",
+      "7 + U₁₀ = [[2 × 250|10]] = 50, jadi U₁₀ = 43."
+     ]
+    },
+    {
+     "soal": "Jumlah 16 suku pertama suatu deret aritmetika adalah 600. Jika suku pertamanya 15, suku terakhir deret itu adalah ....",
+     "p": {
+      "n": 16,
+      "s": 600,
+      "a": 15
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 60,
+     "salah": [
+      {
+       "nilai": 22.5,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "Sₙ = [[n|2]](a + Uₙ): 600 = [[16|2]](15 + U₁₆).",
+      "15 + U₁₆ = [[2 × 600|16]] = 75, jadi U₁₆ = 60."
+     ]
+    },
+    {
+     "soal": "Jumlah 25 suku pertama suatu deret aritmetika adalah 1000. Jika suku pertamanya 4, suku terakhir deret itu adalah ....",
+     "p": {
+      "n": 25,
+      "s": 1000,
+      "a": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 76,
+     "salah": [
+      {
+       "nilai": 36,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "Sₙ = [[n|2]](a + Uₙ): 1000 = [[25|2]](4 + U₂₅).",
+      "4 + U₂₅ = [[2 × 1000|25]] = 80, jadi U₂₅ = 76."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-026",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "ar-deret",
+   "bantuan": [
+    "Hitung dulu banyak sukunya: n = [[Uₙ − a|b]] + 1.",
+    "Jumlah = [[n|2]](suku pertama + suku terakhir)."
+   ],
+   "varian": [
+    {
+     "soal": "Hasil dari 1 + 4 + 7 + 10 + … + 40 adalah ....",
+     "p": {
+      "a": 1,
+      "b": 3,
+      "akhir": 40
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 287,
+     "salah": [
+      {
+       "nilai": 266.5,
+       "m": "M06"
+      },
+      {
+       "nilai": 574,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "b = 3; n = [[40 − 1|3]] + 1 = 14.",
+      "Jumlah = [[14|2]] × (1 + 40) = 287."
+     ]
+    },
+    {
+     "soal": "Hasil dari 6 + 10 + 14 + 18 + … + 62 adalah ....",
+     "p": {
+      "a": 6,
+      "b": 4,
+      "akhir": 62
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 510,
+     "salah": [
+      {
+       "nilai": 476,
+       "m": "M06"
+      },
+      {
+       "nilai": 1020,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "b = 4; n = [[62 − 6|4]] + 1 = 15.",
+      "Jumlah = [[15|2]] × (6 + 62) = 510."
+     ]
+    },
+    {
+     "soal": "Hasil dari −5 + −2 + 1 + 4 + … + 31 adalah ....",
+     "p": {
+      "a": -5,
+      "b": 3,
+      "akhir": 31
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 169,
+     "salah": [
+      {
+       "nilai": 156,
+       "m": "M06"
+      },
+      {
+       "nilai": 338,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "b = 3; n = [[31 − (−5)|3]] + 1 = 13.",
+      "Jumlah = [[13|2]] × (−5 + 31) = 169."
+     ]
+    },
+    {
+     "soal": "Hasil dari 8 + 14 + 20 + 26 + … + 68 adalah ....",
+     "p": {
+      "a": 8,
+      "b": 6,
+      "akhir": 68
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 418,
+     "salah": [
+      {
+       "nilai": 380,
+       "m": "M06"
+      },
+      {
+       "nilai": 836,
+       "m": "M05"
+      }
+     ],
+     "pembahasan": [
+      "b = 6; n = [[68 − 8|6]] + 1 = 11.",
+      "Jumlah = [[11|2]] × (8 + 68) = 418."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-027",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Bandingkan setiap suku dengan suku sebelumnya: ditambah atau dikali?"
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: suku berikutnya dari barisan 3, 6, 12, 24, … adalah ....",
+     "opsi": [
+      "48",
+      "30",
+      "36",
+      "27"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M09"
+     },
+     "pembahasan": [
+      "6 : 3 = 2, 12 : 6 = 2, 24 : 12 = 2: setiap suku dikali 2.",
+      "Suku berikutnya 24 × 2 = 48. Ini barisan geometri, bukan aritmetika."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-028",
+   "format": "bertahap",
+   "simpul": "ALJ-03",
+   "gen": "geo-dua-tahap",
+   "bantuan": [
+    "Hasil bagi dua suku = r pangkat (selisih nomor suku).",
+    "Dari suku yang diketahui, kalikan r sebanyak selisih nomornya."
+   ],
+   "varian": [
+    {
+     "soal": "Suku ke-3 dan suku ke-6 suatu barisan geometri adalah 3 dan 81 (rasionya positif). Tentukan r dan suku ke-8.",
+     "p": {
+      "p": 3,
+      "up": 3,
+      "q": 6,
+      "uq": 81,
+      "n": 8
+     },
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 27,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "U₈ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 729,
+       "salah": [
+        {
+         "nilai": 2187,
+         "m": "M08"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₆ : U₃ = r³: [[81|3]] = 27, jadi r³ = 27 dan r = 3.",
+      "U₈ = U₃ × r⁵ = 3 × 3⁵ = 729."
+     ]
+    },
+    {
+     "soal": "Suku ke-2 dan suku ke-5 suatu barisan geometri adalah 6 dan 48 (rasionya positif). Tentukan r dan suku ke-7.",
+     "p": {
+      "p": 2,
+      "up": 6,
+      "q": 5,
+      "uq": 48,
+      "n": 7
+     },
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "U₇ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 192,
+       "salah": [
+        {
+         "nilai": 384,
+         "m": "M08"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₅ : U₂ = r³: [[48|6]] = 8, jadi r³ = 8 dan r = 2.",
+      "U₇ = U₂ × r⁵ = 6 × 2⁵ = 192."
+     ]
+    },
+    {
+     "soal": "Suku ke-1 dan suku ke-4 suatu barisan geometri adalah 5 dan 40 (rasionya positif). Tentukan r dan suku ke-6.",
+     "p": {
+      "p": 1,
+      "up": 5,
+      "q": 4,
+      "uq": 40,
+      "n": 6
+     },
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "U₆ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 160,
+       "salah": [
+        {
+         "nilai": 320,
+         "m": "M08"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₄ : U₁ = r³: [[40|5]] = 8, jadi r³ = 8 dan r = 2.",
+      "U₆ = U₁ × r⁵ = 5 × 2⁵ = 160."
+     ]
+    },
+    {
+     "soal": "Suku ke-2 dan suku ke-4 suatu barisan geometri adalah −6 dan −24 (rasionya positif). Tentukan r dan suku ke-6.",
+     "p": {
+      "p": 2,
+      "up": -6,
+      "q": 4,
+      "uq": -24,
+      "n": 6
+     },
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "U₆ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -96,
+       "salah": [
+        {
+         "nilai": -192,
+         "m": "M08"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "U₄ : U₂ = r²: [[−24|−6]] = 4, jadi r² = 4 dan r = 2.",
+      "U₆ = U₂ × r⁴ = −6 × 2⁴ = −96."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-029",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "gen": "geo-rasio",
+   "bantuan": [
+    "Rasio = suku dibagi suku sebelumnya (U₂ : U₁), bukan sebaliknya.",
+    "Membagi pecahan = mengalikan dengan kebalikannya."
+   ],
+   "varian": [
+    {
+     "soal": "Rasio dari barisan [[16|27]], [[8|9]], [[4|3]], 2, … adalah ....",
+     "p": {
+      "suku": [
+       [
+        16,
+        27
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        4,
+        3
+       ],
+       2
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "[[2|3]]",
+      "[[3|2]]",
+      "[[8|27]]",
+      "−[[3|2]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M07",
+      "2": "M09"
+     },
+     "pembahasan": [
+      "r = U₂ : U₁ = [[8|9]] : [[16|27]] = [[3|2]].",
+      "Cek: U₃ : U₂ = [[3|2]], sama."
+     ]
+    },
+    {
+     "soal": "Rasio dari barisan 100, 20, 4, [[4|5]], … adalah ....",
+     "p": {
+      "suku": [
+       100,
+       20,
+       4,
+       [
+        4,
+        5
+       ]
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "5",
+      "−80",
+      "[[1|5]]",
+      "−[[1|5]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M07",
+      "1": "M09"
+     },
+     "pembahasan": [
+      "r = U₂ : U₁ = 20 : 100 = [[1|5]].",
+      "Cek: U₃ : U₂ = [[1|5]], sama."
+     ]
+    },
+    {
+     "soal": "Rasio dari barisan 9, 3, 1, [[1|3]], … adalah ....",
+     "p": {
+      "suku": [
+       9,
+       3,
+       1,
+       [
+        1,
+        3
+       ]
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "[[1|3]]",
+      "3",
+      "−6",
+      "−[[1|3]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M07",
+      "2": "M09"
+     },
+     "pembahasan": [
+      "r = U₂ : U₁ = 3 : 9 = [[1|3]].",
+      "Cek: U₃ : U₂ = [[1|3]], sama."
+     ]
+    },
+    {
+     "soal": "Rasio dari barisan −2, 6, −18, 54, … adalah ....",
+     "p": {
+      "suku": [
+       -2,
+       6,
+       -18,
+       54
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "−[[1|3]]",
+      "8",
+      "3",
+      "−3"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M07",
+      "1": "M09"
+     },
+     "pembahasan": [
+      "r = U₂ : U₁ = 6 : −2 = −3.",
+      "Cek: U₃ : U₂ = −3, sama."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-030",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "gen": "geo-suku",
+   "bantuan": [
+    "Uₙ = a · rⁿ⁻¹: pangkatnya n − 1, bukan n.",
+    "Untuk rasio pecahan, pangkatkan pembilang dan penyebutnya."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui barisan geometri 9, 3, 1, [[1|3]], … . Suku ke-7 adalah ....",
+     "p": {
+      "a": 9,
+      "r": [
+       1,
+       3
+      ],
+      "n": 7,
+      "pos": 2
+     },
+     "opsi": [
+      "[[1|243]]",
+      "[[1|27]]",
+      "[[1|81]]",
+      "6561"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "3": "M07"
+     },
+     "pembahasan": [
+      "a = 9, r = [[1|3]].",
+      "U₇ = a · r⁶ = 9 · ([[1|3]])⁶ = [[1|81]]."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan geometri 100, 20, 4, [[4|5]], … . Suku ke-5 adalah ....",
+     "p": {
+      "a": 100,
+      "r": [
+       1,
+       5
+      ],
+      "n": 5,
+      "pos": 0
+     },
+     "opsi": [
+      "[[4|25]]",
+      "[[4|125]]",
+      "[[4|5]]",
+      "62500"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "3": "M07"
+     },
+     "pembahasan": [
+      "a = 100, r = [[1|5]].",
+      "U₅ = a · r⁴ = 100 · ([[1|5]])⁴ = [[4|25]]."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan geometri 5, 10, 20, 40, … . Suku ke-7 adalah ....",
+     "p": {
+      "a": 5,
+      "r": 2,
+      "n": 7,
+      "pos": 3
+     },
+     "opsi": [
+      "640",
+      "160",
+      "[[5|64]]",
+      "320"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M08",
+      "2": "M07"
+     },
+     "pembahasan": [
+      "a = 5, r = 2.",
+      "U₇ = a · r⁶ = 5 · (2)⁶ = 320."
+     ]
+    },
+    {
+     "soal": "Diketahui barisan geometri 64, 32, 16, 8, … . Suku ke-8 adalah ....",
+     "p": {
+      "a": 64,
+      "r": [
+       1,
+       2
+      ],
+      "n": 8,
+      "pos": 1
+     },
+     "opsi": [
+      "[[1|4]]",
+      "[[1|2]]",
+      "1",
+      "8192"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M08",
+      "3": "M07"
+     },
+     "pembahasan": [
+      "a = 64, r = [[1|2]].",
+      "U₈ = a · r⁷ = 64 · ([[1|2]])⁷ = [[1|2]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-031",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "gen": "geo-rumus",
+   "bantuan": [
+    "Rumus barisan geometri selalu berbentuk a · rⁿ⁻¹.",
+    "Cek dengan n = 1: hasilnya harus suku pertama."
+   ],
+   "varian": [
+    {
+     "soal": "Rumus suku ke-n dari barisan geometri 100, 20, 4, [[4|5]], … adalah ....",
+     "p": {
+      "a": 100,
+      "r": [
+       1,
+       5
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "Uₙ = 100 · ([[1|5]])ⁿ",
+      "Uₙ = 100 · 5ⁿ⁻¹",
+      "Uₙ = −80n + 180",
+      "Uₙ = 100 · ([[1|5]])ⁿ⁻¹"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M08",
+      "1": "M07",
+      "2": "M09"
+     },
+     "pembahasan": [
+      "a = 100, r = 20 : 100 = [[1|5]].",
+      "Uₙ = a · rⁿ⁻¹ = 100 · ([[1|5]])ⁿ⁻¹."
+     ]
+    },
+    {
+     "soal": "Rumus suku ke-n dari barisan geometri 9, 3, 1, [[1|3]], … adalah ....",
+     "p": {
+      "a": 9,
+      "r": [
+       1,
+       3
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "Uₙ = 9 · ([[1|3]])ⁿ",
+      "Uₙ = 9 · ([[1|3]])ⁿ⁻¹",
+      "Uₙ = 9 · 3ⁿ⁻¹",
+      "Uₙ = −6n + 15"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M08",
+      "2": "M07",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "a = 9, r = 3 : 9 = [[1|3]].",
+      "Uₙ = a · rⁿ⁻¹ = 9 · ([[1|3]])ⁿ⁻¹."
+     ]
+    },
+    {
+     "soal": "Rumus suku ke-n dari barisan geometri 3, 6, 12, 24, … adalah ....",
+     "p": {
+      "a": 3,
+      "r": 2,
+      "pos": 0
+     },
+     "opsi": [
+      "Uₙ = 3 · 2ⁿ⁻¹",
+      "Uₙ = 3 · 2ⁿ",
+      "Uₙ = 3 · ([[1|2]])ⁿ⁻¹",
+      "Uₙ = 3n"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M07",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "a = 3, r = 6 : 3 = 2.",
+      "Uₙ = a · rⁿ⁻¹ = 3 · 2ⁿ⁻¹."
+     ]
+    },
+    {
+     "soal": "Rumus suku ke-n dari barisan geometri 80, 40, 20, 10, … adalah ....",
+     "p": {
+      "a": 80,
+      "r": [
+       1,
+       2
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "Uₙ = 80 · ([[1|2]])ⁿ",
+      "Uₙ = 80 · 2ⁿ⁻¹",
+      "Uₙ = 80 · ([[1|2]])ⁿ⁻¹",
+      "Uₙ = −40n + 120"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "1": "M07",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "a = 80, r = 40 : 80 = [[1|2]].",
+      "Uₙ = a · rⁿ⁻¹ = 80 · ([[1|2]])ⁿ⁻¹."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-032",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Tulis tabungan setiap hari, lalu jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: Rina menabung Rp1.000,00 pada hari pertama, dan setiap hari berikutnya dua kali lipat hari sebelumnya. Berapa total tabungannya setelah 5 hari?",
+     "opsi": [
+      "Rp31.000,00",
+      "Rp16.000,00",
+      "Rp32.000,00",
+      "Rp10.000,00"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "Hari 1 sampai 5: 1.000, 2.000, 4.000, 8.000, 16.000.",
+      "Jumlahnya Rp31.000,00. Rp16.000,00 hanya tabungan hari kelima (U₅), bukan jumlahnya."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-033",
+   "format": "bertahap",
+   "simpul": "ALJ-03",
+   "bantuan": [
+    "Sₙ = [[a(rⁿ − 1)|r − 1]]; rumus ini juga berlaku untuk r < 1.",
+    "Hitung rⁿ dulu, baru masukkan ke rumus."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung jumlah 5 suku pertama deret geometri 3 + 6 + 12 + … langkah demi langkah.",
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 0.5,
+         "m": "M07"
+        }
+       ]
+      },
+      {
+       "teks": "r⁵ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 32
+      },
+      {
+       "teks": "S₅ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 93,
+       "salah": [
+        {
+         "nilai": 48,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "r = 2.",
+      "r⁵ = (2)⁵ = 32.",
+      "S₅ = [[a(rⁿ − 1)|r − 1]] = [[3(32 − 1)|2 − 1]] = 93."
+     ]
+    },
+    {
+     "soal": "Hitung jumlah 5 suku pertama deret geometri 32 + 16 + 8 + … langkah demi langkah.",
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 0.5,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M07"
+        }
+       ]
+      },
+      {
+       "teks": "r⁵ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 0.03125
+      },
+      {
+       "teks": "S₅ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 62,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "r = [[1|2]].",
+      "r⁵ = ([[1|2]])⁵ = [[1|32]].",
+      "S₅ = [[a(rⁿ − 1)|r − 1]] = [[32([[1|32]] − 1)|[[1|2]] − 1]] = 62."
+     ]
+    },
+    {
+     "soal": "Hitung jumlah 6 suku pertama deret geometri 1 + 3 + 9 + … langkah demi langkah.",
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": []
+      },
+      {
+       "teks": "r⁶ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 729
+      },
+      {
+       "teks": "S₆ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 364,
+       "salah": [
+        {
+         "nilai": 243,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "r = 3.",
+      "r⁶ = (3)⁶ = 729.",
+      "S₆ = [[a(rⁿ − 1)|r − 1]] = [[1(729 − 1)|3 − 1]] = 364."
+     ]
+    },
+    {
+     "soal": "Hitung jumlah 4 suku pertama deret geometri 4 + 12 + 36 + … langkah demi langkah.",
+     "langkah": [
+      {
+       "teks": "Rasio r =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": []
+      },
+      {
+       "teks": "r⁴ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 81
+      },
+      {
+       "teks": "S₄ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 160,
+       "salah": [
+        {
+         "nilai": 108,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "r = 3.",
+      "r⁴ = (3)⁴ = 81.",
+      "S₄ = [[a(rⁿ − 1)|r − 1]] = [[4(81 − 1)|3 − 1]] = 160."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-034",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "geo-jumlah",
+   "bantuan": [
+    "Sₙ = [[a(rⁿ − 1)|r − 1]].",
+    "Jangan menjawab suku ke-n; yang ditanya jumlahnya."
+   ],
+   "varian": [
+    {
+     "soal": "Jumlah 6 suku pertama dari deret geometri 5 + 10 + 20 + … adalah ....",
+     "p": {
+      "a": 5,
+      "r": 2,
+      "n": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 315,
+     "salah": [
+      {
+       "nilai": 160,
+       "m": "M10"
+      },
+      {
+       "nilai": 155,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 5, r = 2.",
+      "S₆ = [[5((2)⁶ − 1)|2 − 1]] = [[5 × (63)|1]] = 315."
+     ]
+    },
+    {
+     "soal": "Jumlah 5 suku pertama dari deret geometri 81 + 27 + 9 + … adalah ....",
+     "p": {
+      "a": 81,
+      "r": [
+       1,
+       3
+      ],
+      "n": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 121,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M10"
+      },
+      {
+       "nilai": 120,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 81, r = [[1|3]].",
+      "S₅ = [[81(([[1|3]])⁵ − 1)|[[1|3]] − 1]] = [[81 × (−[[242|243]])|−[[2|3]]]] = 121."
+     ]
+    },
+    {
+     "soal": "Jumlah 5 suku pertama dari deret geometri 2 + 6 + 18 + … adalah ....",
+     "p": {
+      "a": 2,
+      "r": 3,
+      "n": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 242,
+     "salah": [
+      {
+       "nilai": 162,
+       "m": "M10"
+      },
+      {
+       "nilai": 80,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 2, r = 3.",
+      "S₅ = [[2((3)⁵ − 1)|3 − 1]] = [[2 × (242)|2]] = 242."
+     ]
+    },
+    {
+     "soal": "Jumlah 6 suku pertama dari deret geometri 64 + 32 + 16 + … adalah ....",
+     "p": {
+      "a": 64,
+      "r": [
+       1,
+       2
+      ],
+      "n": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 126,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M10"
+      },
+      {
+       "nilai": 124,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 64, r = [[1|2]].",
+      "S₆ = [[64(([[1|2]])⁶ − 1)|[[1|2]] − 1]] = [[64 × (−[[63|64]])|−[[1|2]]]] = 126."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-035",
+   "format": "isian",
+   "simpul": "ALJ-03",
+   "gen": "geo-jumlah",
+   "bantuan": [
+    "Tentukan a dan r dari cerita.",
+    "Totalnya adalah jumlah n suku pertama, Sₙ."
+   ],
+   "varian": [
+    {
+     "soal": "Ani menabung Rp2.000,00 pada minggu pertama, dan setiap minggu berikutnya dua kali lipat minggu sebelumnya. Berapa total tabungannya setelah 6 minggu, dalam ribu rupiah?",
+     "p": {
+      "a": 2,
+      "r": 2,
+      "n": 6
+     },
+     "satuan": "ribu rupiah",
+     "kunci": 126,
+     "salah": [
+      {
+       "nilai": 64,
+       "m": "M10"
+      },
+      {
+       "nilai": 62,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 2 (ribu), r = 2.",
+      "S₆ = [[2(2⁶ − 1)|2 − 1]] = 2 × 63 = 126 ribu rupiah."
+     ]
+    },
+    {
+     "soal": "Sebuah toko menerima pesanan 5 kotak pada hari pertama, dan setiap hari berikutnya pesanannya tiga kali lipat hari sebelumnya. Berapa kotak pesanan selama 4 hari?",
+     "p": {
+      "a": 5,
+      "r": 3,
+      "n": 4
+     },
+     "satuan": "kotak",
+     "kunci": 200,
+     "salah": [
+      {
+       "nilai": 135,
+       "m": "M10"
+      },
+      {
+       "nilai": 65,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 5, r = 3.",
+      "S₄ = [[5(3⁴ − 1)|3 − 1]] = [[5 × 80|2]] = 200 kotak."
+     ]
+    },
+    {
+     "soal": "Seutas tali dipotong menjadi 5 bagian yang panjangnya membentuk barisan geometri. Potongan terpendek 3 cm dan setiap potongan berikutnya dua kali potongan sebelumnya. Berapa panjang tali semula?",
+     "p": {
+      "a": 3,
+      "r": 2,
+      "n": 5
+     },
+     "satuan": "cm",
+     "kunci": 93,
+     "salah": [
+      {
+       "nilai": 48,
+       "m": "M10"
+      },
+      {
+       "nilai": 45,
+       "m": "M06"
+      }
+     ],
+     "pembahasan": [
+      "a = 3, r = 2, n = 5.",
+      "S₅ = [[3(2⁵ − 1)|2 − 1]] = 3 × 31 = 93 cm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-036",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Hitung f(3) dan g(3) sendiri-sendiri, lalu jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: f(x) = 2x dan g(x) = x + 1. Nilai f(3) + g(3) adalah ....",
+     "opsi": [
+      "10",
+      "8",
+      "24",
+      "7"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M12"
+     },
+     "pembahasan": [
+      "f(3) = 6 dan g(3) = 4.",
+      "f(3) + g(3) = 10. Ini yang ditulis (f + g)(3)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-037",
+   "format": "bertahap",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "(f + g)(x) = f(x) + g(x); (f · g)(x) = f(x) × g(x).",
+    "Hitung f dan g di titik itu dulu, baru dijumlah atau dikali."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x + 3 dan g(x) = x − 1. Hitung untuk x = 4.",
+     "langkah": [
+      {
+       "teks": "f(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 11
+      },
+      {
+       "teks": "g(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3
+      },
+      {
+       "teks": "(f + g)(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 14
+      },
+      {
+       "teks": "(f · g)(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 33,
+       "salah": [
+        {
+         "nilai": 9,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "f(4) = 2(4) + 3 = 11.",
+      "g(4) = (4) − 1 = 3.",
+      "(f + g)(4) = 11 + 3 = 14.",
+      "(f · g)(4) = 11 × 3 = 33."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 3x − 5 dan g(x) = x + 4. Hitung untuk x = 2.",
+     "langkah": [
+      {
+       "teks": "f(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1
+      },
+      {
+       "teks": "g(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6
+      },
+      {
+       "teks": "(f + g)(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 7
+      },
+      {
+       "teks": "(f · g)(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 13,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "f(2) = 3(2) − 5 = 1.",
+      "g(2) = (2) + 4 = 6.",
+      "(f + g)(2) = 1 + 6 = 7.",
+      "(f · g)(2) = 1 × 6 = 6."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 1 dan g(x) = x − 2. Hitung untuk x = 3.",
+     "langkah": [
+      {
+       "teks": "f(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10
+      },
+      {
+       "teks": "g(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1
+      },
+      {
+       "teks": "(f + g)(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 11
+      },
+      {
+       "teks": "(f · g)(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "f(3) = (3)² + 1 = 10.",
+      "g(3) = (3) − 2 = 1.",
+      "(f + g)(3) = 10 + 1 = 11.",
+      "(f · g)(3) = 10 × 1 = 10."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = −x + 6 dan g(x) = 2x. Hitung untuk x = 5.",
+     "langkah": [
+      {
+       "teks": "f(5) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1
+      },
+      {
+       "teks": "g(5) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10
+      },
+      {
+       "teks": "(f + g)(5) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 11
+      },
+      {
+       "teks": "(f · g)(5) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": -4,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "f(5) = −(5) + 6 = 1.",
+      "g(5) = 2(5) = 10.",
+      "(f + g)(5) = 1 + 10 = 11.",
+      "(f · g)(5) = 1 × 10 = 10."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-038",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "fn-operasi",
+   "bantuan": [
+    "Tulis g(x) di dalam kurung, lalu kumpulkan suku sejenis.",
+    "Pada (f − g), tanda minus berlaku untuk setiap suku g."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 3x − 5 dan g(x) = x + 4. Hasil dari (f + g)(x) adalah ....",
+     "p": {
+      "f": [
+       -5,
+       3
+      ],
+      "g": [
+       4,
+       1
+      ],
+      "op": "+",
+      "pos": 2
+     },
+     "opsi": [
+      "3x² + 7x − 20",
+      "2x − 9",
+      "4x − 1",
+      "3x − 1"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M12"
+     },
+     "pembahasan": [
+      "(f + g)(x) = (3x − 5) + (x + 4).",
+      "Jumlahkan suku sejenis: 4x − 1."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x² − 3x + 1 dan g(x) = x² + 2x − 4. Hasil dari (f − g)(x) adalah ....",
+     "p": {
+      "f": [
+       1,
+       -3,
+       2
+      ],
+      "g": [
+       -4,
+       2,
+       1
+      ],
+      "op": "-",
+      "pos": 0
+     },
+     "opsi": [
+      "x² − 5x + 5",
+      "x² − x − 3",
+      "3x² − x − 3",
+      "−x² + 5x − 5"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M11"
+     },
+     "pembahasan": [
+      "(f − g)(x) = (2x² − 3x + 1) − (x² + 2x − 4).",
+      "Tanda minus mengenai setiap suku g: (2x² − 3x + 1) + (−x² − 2x + 4).",
+      "= x² − 5x + 5."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 2x + 7 dan g(x) = x² + 5x − 3. Hasil dari (f − g)(x) adalah ....",
+     "p": {
+      "f": [
+       7,
+       2,
+       1
+      ],
+      "g": [
+       -3,
+       5,
+       1
+      ],
+      "op": "-",
+      "pos": 3
+     },
+     "opsi": [
+      "7x + 4",
+      "2x² + 7x + 4",
+      "3x − 10",
+      "−3x + 10"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M11",
+      "1": "M11"
+     },
+     "pembahasan": [
+      "(f − g)(x) = (x² + 2x + 7) − (x² + 5x − 3).",
+      "Tanda minus mengenai setiap suku g: (x² + 2x + 7) + (−x² − 5x + 3).",
+      "= −3x + 10."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = −4x + 2 dan g(x) = 3x² − 6. Hasil dari (f + g)(x) adalah ....",
+     "p": {
+      "f": [
+       2,
+       -4
+      ],
+      "g": [
+       -6,
+       0,
+       3
+      ],
+      "op": "+",
+      "pos": 1
+     },
+     "opsi": [
+      "−12x³ + 6x² + 24x − 12",
+      "3x² − 4x − 4",
+      "−3x² − 4x + 8",
+      "−4x − 4"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M12"
+     },
+     "pembahasan": [
+      "(f + g)(x) = (−4x + 2) + (3x² − 6).",
+      "Jumlahkan suku sejenis: 3x² − 4x − 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-039",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "gen": "fn-kali-nilai",
+   "bantuan": [
+    "(f · g)(x) = f(x) × g(x): perkalian biasa, bukan f(g(x)).",
+    "Hitung f dan g di titik itu, lalu kalikan."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x + 3 dan g(x) = x − 5. Nilai dari (f · g)(2) adalah ....",
+     "p": {
+      "f": [
+       3,
+       2
+      ],
+      "g": [
+       -5,
+       1
+      ],
+      "x": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -21,
+     "salah": [
+      {
+       "nilai": -3,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(2) = 2(2) + 3 = 7; g(2) = (2) − 5 = −3.",
+      "(f · g)(2) = 7 × (−3) = −21."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 4x − 1 dan g(x) = x + 2. Nilai dari (f · g)(3) adalah ....",
+     "p": {
+      "f": [
+       -1,
+       4
+      ],
+      "g": [
+       2,
+       1
+      ],
+      "x": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 55,
+     "salah": [
+      {
+       "nilai": 19,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(3) = 4(3) − 1 = 11; g(3) = (3) + 2 = 5.",
+      "(f · g)(3) = 11 × 5 = 55."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = −2x + 5 dan g(x) = 3x + 1. Nilai dari (f · g)(1) adalah ....",
+     "p": {
+      "f": [
+       5,
+       -2
+      ],
+      "g": [
+       1,
+       3
+      ],
+      "x": 1
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": -3,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(1) = −2(1) + 5 = 3; g(1) = 3(1) + 1 = 4.",
+      "(f · g)(1) = 3 × 4 = 12."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x + 4 dan g(x) = 2x − 6. Nilai dari (f · g)(4) adalah ....",
+     "p": {
+      "f": [
+       4,
+       1
+      ],
+      "g": [
+       -6,
+       2
+      ],
+      "x": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(4) = (4) + 4 = 8; g(4) = 2(4) − 6 = 2.",
+      "(f · g)(4) = 8 × 2 = 16."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-040",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "fn-bagi",
+   "bantuan": [
+    "Faktorkan pembilang; salah satu faktornya sama dengan penyebut.",
+    "a² − b² = (a − b)(a + b)."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = x² − 9 dan g(x) = x + 3. Hasil dari ([[f|g]])(x) untuk x ≠ −3 adalah ....",
+     "p": {
+      "f": [
+       -9,
+       0,
+       1
+      ],
+      "g": [
+       3,
+       1
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "x − 3",
+      "x + 3",
+      "x² − 3",
+      "x³ + 3x² − 9x − 27"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M15",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "([[f|g]])(x) = [[x² − 9|x + 3]].",
+      "Faktorkan pembilangnya: x² − 9 = (x + 3)(x − 3).",
+      "Coret faktor (x + 3) (boleh, karena x ≠ −3): hasilnya x − 3."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 7x + 12 dan g(x) = x + 3. Hasil dari ([[f|g]])(x) untuk x ≠ −3 adalah ....",
+     "p": {
+      "f": [
+       12,
+       7,
+       1
+      ],
+      "g": [
+       3,
+       1
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "x − 4",
+      "x + 3",
+      "x + 4",
+      "x² + 4"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M15",
+      "1": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "([[f|g]])(x) = [[x² + 7x + 12|x + 3]].",
+      "Faktorkan pembilangnya: x² + 7x + 12 = (x + 3)(x + 4).",
+      "Coret faktor (x + 3) (boleh, karena x ≠ −3): hasilnya x + 4."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² − 16 dan g(x) = x − 4. Hasil dari ([[f|g]])(x) untuk x ≠ 4 adalah ....",
+     "p": {
+      "f": [
+       -16,
+       0,
+       1
+      ],
+      "g": [
+       -4,
+       1
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "x − 4",
+      "x + 4",
+      "x² + 4",
+      "x³ − 4x² − 16x + 64"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M15",
+      "2": "M15",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "([[f|g]])(x) = [[x² − 16|x − 4]].",
+      "Faktorkan pembilangnya: x² − 16 = (x − 4)(x + 4).",
+      "Coret faktor (x − 4) (boleh, karena x ≠ 4): hasilnya x + 4."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 3x − 10 dan g(x) = x + 5. Hasil dari ([[f|g]])(x) untuk x ≠ −5 adalah ....",
+     "p": {
+      "f": [
+       -10,
+       3,
+       1
+      ],
+      "g": [
+       5,
+       1
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "x + 2",
+      "x + 5",
+      "x² − 2",
+      "x − 2"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M15",
+      "1": "M15",
+      "2": "M15"
+     },
+     "pembahasan": [
+      "([[f|g]])(x) = [[x² + 3x − 10|x + 5]].",
+      "Faktorkan pembilangnya: x² + 3x − 10 = (x + 5)(x − 2).",
+      "Coret faktor (x + 5) (boleh, karena x ≠ −5): hasilnya x − 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-041",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "gen": "fn-bagi-nilai",
+   "bantuan": [
+    "([[f|g]])(x) = [[f(x)|g(x)]].",
+    "Atau faktorkan dulu: x² + 7x + 12 = (x + 3)(x + 4)."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = x² + 7x + 12 dan g(x) = x + 3. Nilai ([[f|g]])(5) = ….",
+     "p": {
+      "f": [
+       12,
+       7,
+       1
+      ],
+      "g": [
+       3,
+       1
+      ],
+      "x": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": 132,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(5) = (5)² + 7(5) + 12 = 72; g(5) = (5) + 3 = 8.",
+      "([[f|g]])(5) = [[72|8]] = 9."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² − 9 dan g(x) = x + 3. Nilai ([[f|g]])(7) = ….",
+     "p": {
+      "f": [
+       -9,
+       0,
+       1
+      ],
+      "g": [
+       3,
+       1
+      ],
+      "x": 7
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "salah": [
+      {
+       "nilai": 91,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(7) = (7)² − 9 = 40; g(7) = (7) + 3 = 10.",
+      "([[f|g]])(7) = [[40|10]] = 4."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 3x − 10 dan g(x) = x + 5. Nilai ([[f|g]])(4) = ….",
+     "p": {
+      "f": [
+       -10,
+       3,
+       1
+      ],
+      "g": [
+       5,
+       1
+      ],
+      "x": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 98,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(4) = (4)² + 3(4) − 10 = 18; g(4) = (4) + 5 = 9.",
+      "([[f|g]])(4) = [[18|9]] = 2."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² + 5x + 6 dan g(x) = x + 2. Nilai ([[f|g]])(6) = ….",
+     "p": {
+      "f": [
+       6,
+       5,
+       1
+      ],
+      "g": [
+       2,
+       1
+      ],
+      "x": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": 110,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "f(6) = (6)² + 5(6) + 6 = 72; g(6) = (6) + 2 = 8.",
+      "([[f|g]])(6) = [[72|8]] = 9."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-042",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "fn-hasil",
+   "bantuan": [
+    "Daerah asal: nilai x yang boleh masuk. Daerah hasil: nilai f(x) yang benar-benar keluar.",
+    "Hitung f(x) untuk setiap anggota A."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui fungsi f: A → B dengan f(x) = 2x + 3. Jika A = {1, 2, 3, 4} dan kodomainnya himpunan bilangan bulat, daerah hasil (range) fungsi itu adalah ....",
+     "p": {
+      "a": 2,
+      "b": 3,
+      "A": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "{5, 7, 9, 11}",
+      "{1, 2, 3, 4}",
+      "himpunan semua bilangan bulat",
+      "{8, 10, 12, 14}"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M19",
+      "2": "M19"
+     },
+     "pembahasan": [
+      "Daerah hasil adalah himpunan semua nilai f(x) untuk x di daerah asal A.",
+      "f(1) = 5; f(2) = 7; f(3) = 9; f(4) = 11.",
+      "Daerah hasil = {5, 7, 9, 11}. Kodomainnya (bilangan bulat) lebih luas daripada daerah hasil."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f: A → B dengan f(x) = 3x − 1. Jika A = {0, 1, 2, 3} dan kodomainnya himpunan bilangan bulat, daerah hasil (range) fungsi itu adalah ....",
+     "p": {
+      "a": 3,
+      "b": -1,
+      "A": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "{0, 1, 2, 3}",
+      "himpunan semua bilangan bulat",
+      "{−1, 2, 5, 8}",
+      "{−3, 0, 3, 6}"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M19",
+      "1": "M19"
+     },
+     "pembahasan": [
+      "Daerah hasil adalah himpunan semua nilai f(x) untuk x di daerah asal A.",
+      "f(0) = -1; f(1) = 2; f(2) = 5; f(3) = 8.",
+      "Daerah hasil = {-1, 2, 5, 8}. Kodomainnya (bilangan bulat) lebih luas daripada daerah hasil."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f: A → B dengan f(x) = −2x + 5. Jika A = {1, 2, 3} dan kodomainnya himpunan bilangan bulat, daerah hasil (range) fungsi itu adalah ....",
+     "p": {
+      "a": -2,
+      "b": 5,
+      "A": [
+       1,
+       2,
+       3
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "{1, 2, 3}",
+      "{3, 1, −1}",
+      "himpunan semua bilangan bulat",
+      "{−12, −14, −16}"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M19"
+     },
+     "pembahasan": [
+      "Daerah hasil adalah himpunan semua nilai f(x) untuk x di daerah asal A.",
+      "f(1) = 3; f(2) = 1; f(3) = -1.",
+      "Daerah hasil = {3, 1, -1}. Kodomainnya (bilangan bulat) lebih luas daripada daerah hasil."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f: A → B dengan f(x) = 4x + 1. Jika A = {-1, 0, 1, 2} dan kodomainnya himpunan bilangan bulat, daerah hasil (range) fungsi itu adalah ....",
+     "p": {
+      "a": 4,
+      "b": 1,
+      "A": [
+       -1,
+       0,
+       1,
+       2
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "{−1, 0, 1, 2}",
+      "himpunan semua bilangan bulat",
+      "{0, 4, 8, 12}",
+      "{−3, 1, 5, 9}"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M19",
+      "1": "M19"
+     },
+     "pembahasan": [
+      "Daerah hasil adalah himpunan semua nilai f(x) untuk x di daerah asal A.",
+      "f(-1) = -3; f(0) = 1; f(1) = 5; f(2) = 9.",
+      "Daerah hasil = {-3, 1, 5, 9}. Kodomainnya (bilangan bulat) lebih luas daripada daerah hasil."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-043",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Kerjakan mesin pertama dulu, hasilnya masuk ke mesin kedua."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: mesin pertama mengalikan bilangan dengan 2, mesin kedua menambah 3. Jika 5 dimasukkan ke mesin pertama lalu hasilnya ke mesin kedua, keluarnya ....",
+     "opsi": [
+      "13",
+      "16",
+      "30",
+      "10"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "Mesin pertama: 5 × 2 = 10. Mesin kedua: 10 + 3 = 13.",
+      "Jika urutannya dibalik, (5 + 3) × 2 = 16: urutan mesin penting."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-044",
+   "format": "bertahap",
+   "simpul": "FUN-02",
+   "gen": "fn-komp-tahap",
+   "bantuan": [
+    "(f ∘ g)(x) = f(g(x)): hitung g dulu, hasilnya dimasukkan ke f.",
+    "(g ∘ f)(x) = g(f(x)): sekarang f dulu."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x + 5 dan g(x) = 3x − 4. Hitung (f ∘ g)(2) dan (g ∘ f)(2).",
+     "p": {
+      "f": [
+       5,
+       2
+      ],
+      "g": [
+       -4,
+       3
+      ],
+      "x": 2
+     },
+     "langkah": [
+      {
+       "teks": "g(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "(f ∘ g)(2) = f(g(2)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9,
+       "salah": [
+        {
+         "nilai": 18,
+         "m": "M12"
+        },
+        {
+         "nilai": 23,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "f(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9
+      },
+      {
+       "teks": "(g ∘ f)(2) = g(f(2)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 23,
+       "salah": [
+        {
+         "nilai": 9,
+         "m": "M13"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "g(2) = 3(2) − 4 = 2.",
+      "(f ∘ g)(2) = f(2) = 2(2) + 5 = 9.",
+      "f(2) = 2(2) + 5 = 9.",
+      "(g ∘ f)(2) = g(9) = 3(9) − 4 = 23. Hasilnya berbeda dari (f ∘ g)(2)."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x + 1 dan g(x) = x² − 3x + 2. Hitung (f ∘ g)(3) dan (g ∘ f)(3).",
+     "p": {
+      "f": [
+       1,
+       2
+      ],
+      "g": [
+       2,
+       -3,
+       1
+      ],
+      "x": 3
+     },
+     "langkah": [
+      {
+       "teks": "g(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "(f ∘ g)(3) = f(g(3)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 14,
+         "m": "M12"
+        },
+        {
+         "nilai": 30,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "f(3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 7
+      },
+      {
+       "teks": "(g ∘ f)(3) = g(f(3)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M13"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "g(3) = (3)² − 3(3) + 2 = 2.",
+      "(f ∘ g)(3) = f(2) = 2(2) + 1 = 5.",
+      "f(3) = 2(3) + 1 = 7.",
+      "(g ∘ f)(3) = g(7) = (7)² − 3(7) + 2 = 30. Hasilnya berbeda dari (f ∘ g)(3)."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x − 3 dan g(x) = x² + 1. Hitung (f ∘ g)(−1) dan (g ∘ f)(−1).",
+     "p": {
+      "f": [
+       -3,
+       2
+      ],
+      "g": [
+       1,
+       0,
+       1
+      ],
+      "x": -1
+     },
+     "langkah": [
+      {
+       "teks": "g(−1) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "(f ∘ g)(−1) = f(g(−1)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": -10,
+         "m": "M12"
+        },
+        {
+         "nilai": 26,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "f(−1) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -5
+      },
+      {
+       "teks": "(g ∘ f)(−1) = g(f(−1)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 26,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M13"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "g(−1) = (−1)² + 1 = 2.",
+      "(f ∘ g)(−1) = f(2) = 2(2) − 3 = 1.",
+      "f(−1) = 2(−1) − 3 = −5.",
+      "(g ∘ f)(−1) = g(−5) = (−5)² + 1 = 26. Hasilnya berbeda dari (f ∘ g)(−1)."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = −x + 4 dan g(x) = 2x². Hitung (f ∘ g)(2) dan (g ∘ f)(2).",
+     "p": {
+      "f": [
+       4,
+       -1
+      ],
+      "g": [
+       0,
+       0,
+       2
+      ],
+      "x": 2
+     },
+     "langkah": [
+      {
+       "teks": "g(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8
+      },
+      {
+       "teks": "(f ∘ g)(2) = f(g(2)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -4,
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M12"
+        },
+        {
+         "nilai": 8,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "f(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "(g ∘ f)(2) = g(f(2)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": -4,
+         "m": "M13"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "g(2) = 2(2)² = 8.",
+      "(f ∘ g)(2) = f(8) = −(8) + 4 = −4.",
+      "f(2) = −(2) + 4 = 2.",
+      "(g ∘ f)(2) = g(2) = 2(2)² = 8. Hasilnya berbeda dari (f ∘ g)(2)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-045",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "fn-komposisi",
+   "bantuan": [
+    "(f ∘ g)(x) = f(g(x)): seluruh g(x) dimasukkan ke tempat x pada f.",
+    "Pakai kurung, lalu jabarkan: koefisien dikalikan ke setiap suku, dan (ax + b)² = a²x² + 2abx + b²."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x + 5 dan g(x) = 3x − 4. Rumus fungsi (f ∘ g)(x) adalah ....",
+     "p": {
+      "f": [
+       5,
+       2
+      ],
+      "g": [
+       -4,
+       3
+      ],
+      "urut": "fg",
+      "pos": 1
+     },
+     "opsi": [
+      "6x + 11",
+      "6x − 3",
+      "6x + 1",
+      "6x² + 7x − 20"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M13",
+      "2": "M21",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "(f ∘ g)(x) = f(g(x)) = f(3x − 4): ganti setiap x di f(x) dengan (3x − 4).",
+      "= 2(3x − 4) + 5.",
+      "Jabarkan dan kumpulkan suku sejenis: 6x − 3."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x + 5 dan g(x) = 3x − 4. Rumus fungsi (g ∘ f)(x) adalah ....",
+     "p": {
+      "f": [
+       5,
+       2
+      ],
+      "g": [
+       -4,
+       3
+      ],
+      "urut": "gf",
+      "pos": 3
+     },
+     "opsi": [
+      "6x − 3",
+      "6x + 1",
+      "6x² + 7x − 20",
+      "6x + 11"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M13",
+      "1": "M21",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "(g ∘ f)(x) = g(f(x)) = g(2x + 5): ganti setiap x di g(x) dengan (2x + 5).",
+      "= 3(2x + 5) − 4.",
+      "Jabarkan dan kumpulkan suku sejenis: 6x + 11."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x + 1 dan g(x) = x² − 3x + 2. Rumus fungsi (g ∘ f)(x) adalah ....",
+     "p": {
+      "f": [
+       1,
+       2
+      ],
+      "g": [
+       2,
+       -3,
+       1
+      ],
+      "urut": "gf",
+      "pos": 0
+     },
+     "opsi": [
+      "4x² − 2x",
+      "2x² − 6x + 5",
+      "4x² − 6x",
+      "2x³ − 5x² + x + 2"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M14",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "(g ∘ f)(x) = g(f(x)) = g(2x + 1): ganti setiap x di g(x) dengan (2x + 1).",
+      "= (2x + 1)² − 3(2x + 1) + 2.",
+      "Jabarkan dan kumpulkan suku sejenis: 4x² − 2x."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x − 3 dan g(x) = x² + 1. Rumus fungsi (f ∘ g)(x) adalah ....",
+     "p": {
+      "f": [
+       -3,
+       2
+      ],
+      "g": [
+       1,
+       0,
+       1
+      ],
+      "urut": "fg",
+      "pos": 2
+     },
+     "opsi": [
+      "4x² − 12x + 10",
+      "2x² − 2",
+      "2x² − 1",
+      "2x³ − 3x² + 2x − 3"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M13",
+      "1": "M21",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "(f ∘ g)(x) = f(g(x)) = f(x² + 1): ganti setiap x di f(x) dengan (x² + 1).",
+      "= 2(x² + 1) − 3.",
+      "Jabarkan dan kumpulkan suku sejenis: 2x² − 1."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 3x + 1 dan g(x) = x² − 1. Rumus fungsi (g ∘ f)(x) adalah ....",
+     "p": {
+      "f": [
+       1,
+       3
+      ],
+      "g": [
+       -1,
+       0,
+       1
+      ],
+      "urut": "gf",
+      "pos": 1
+     },
+     "opsi": [
+      "3x² − 2",
+      "9x² + 6x",
+      "9x²",
+      "3x³ + x² − 3x − 1"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M13",
+      "2": "M14",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "(g ∘ f)(x) = g(f(x)) = g(3x + 1): ganti setiap x di g(x) dengan (3x + 1).",
+      "= (3x + 1)² − 1.",
+      "Jabarkan dan kumpulkan suku sejenis: 9x² + 6x."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-046",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Fungsi yang ditulis di kanan dikerjakan lebih dulu.",
+    "Tidak perlu mencari rumusnya: hitung saja dari dalam ke luar."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x + 5 dan g(x) = 3x − 4. Nilai (f ∘ g)(3) adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 29,
+       "m": "M13"
+      }
+     ],
+     "pembahasan": [
+      "g(3) = 3(3) − 4 = 5.",
+      "f(5) = 2(5) + 5 = 15."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x² − x + 2 dan g(x) = 2x + 1. Nilai (f ∘ g)(2) adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 22,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M13"
+      }
+     ],
+     "pembahasan": [
+      "g(2) = 2(2) + 1 = 5.",
+      "f(5) = (5)² − (5) + 2 = 22."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 3x − 1 dan g(x) = x². Nilai (g ∘ f)(−2) adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 49,
+     "salah": [
+      {
+       "nilai": 11,
+       "m": "M13"
+      }
+     ],
+     "pembahasan": [
+      "f(−2) = 3(−2) − 1 = −7.",
+      "g(−7) = (−7)² = 49."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = x + 3 dan g(x) = 4x − 2. Nilai (g ∘ f)(1) adalah ....",
+     "satuan": "(tanpa satuan)",
+     "kunci": 14,
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M13"
+      }
+     ],
+     "pembahasan": [
+      "f(1) = (1) + 3 = 4.",
+      "g(4) = 4(4) − 2 = 14."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-047",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "f(g(x)) = g(x) + 2 harus sama dengan 3x + 7."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: f(x) = x + 2 dan (f ∘ g)(x) = 3x + 7. Fungsi g(x) adalah ....",
+     "opsi": [
+      "3x + 5",
+      "3x + 9",
+      "3x + 7",
+      "x + 5"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "f(g(x)) = g(x) + 2 = 3x + 7.",
+      "g(x) = 3x + 7 − 2 = 3x + 5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-048",
+   "format": "bertahap",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "g(f(x)) = h(x); substitusi x dulu ke h.",
+    "Lalu selesaikan g(f(2)) = h(2) sebagai persamaan linear dengan f(2) sebagai yang dicari."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui g(x) = 3x + 2 dan (g ∘ f)(x) = 6x² − 3x + 5. Tentukan f(2) tanpa mencari rumus f.",
+     "langkah": [
+      {
+       "teks": "(g ∘ f)(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 23
+      },
+      {
+       "teks": "f(2) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 7,
+       "salah": [
+        {
+         "nilai": 23,
+         "m": "M20"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(2) = 6(2)² − 3(2) + 5 = 23.",
+      "g(f(2)) = 3f(2) + 2 = 23, jadi f(2) = [[23 − 2|3]] = 7."
+     ]
+    },
+    {
+     "soal": "Diketahui g(x) = 2x − 1 dan (g ∘ f)(x) = 2x + 5. Tentukan f(4) tanpa mencari rumus f.",
+     "langkah": [
+      {
+       "teks": "(g ∘ f)(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 13
+      },
+      {
+       "teks": "f(4) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 7,
+       "salah": [
+        {
+         "nilai": 13,
+         "m": "M20"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(4) = 2(4) + 5 = 13.",
+      "g(f(4)) = 2f(4) − 1 = 13, jadi f(4) = [[13 − (−1)|2]] = 7."
+     ]
+    },
+    {
+     "soal": "Diketahui g(x) = 3x + 5 dan (g ∘ f)(x) = 3x² + 6x + 5. Tentukan f(1) tanpa mencari rumus f.",
+     "langkah": [
+      {
+       "teks": "(g ∘ f)(1) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 14
+      },
+      {
+       "teks": "f(1) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 14,
+         "m": "M20"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(1) = 3(1)² + 6(1) + 5 = 14.",
+      "g(f(1)) = 3f(1) + 5 = 14, jadi f(1) = [[14 − 5|3]] = 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-049",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "fn-cari-dalam",
+   "bantuan": [
+    "Tulis f(g(x)) dengan rumus f: a · g(x) + b = (f ∘ g)(x).",
+    "Pindahkan b (tanda berubah), lalu bagi setiap suku dengan a."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 2x − 3 dan (f ∘ g)(x) = 4x² − 6x + 5. Rumus fungsi g(x) adalah ....",
+     "p": {
+      "f": [
+       -3,
+       2
+      ],
+      "h": [
+       5,
+       -6,
+       4
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "2x² − 3x + 4",
+      "2x² − 3x + 1",
+      "4x² − 8x + 8",
+      "2x² − 3x + [[5|2]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "f(g(x)) = 2 · g(x) − 3 = 4x² − 6x + 5.",
+      "2 · g(x) = 4x² − 6x + 8.",
+      "g(x) = 2x² − 3x + 4."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 3x + 1 dan (f ∘ g)(x) = 6x² − 9x + 4. Rumus fungsi g(x) adalah ....",
+     "p": {
+      "f": [
+       1,
+       3
+      ],
+      "h": [
+       4,
+       -9,
+       6
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "2x² − 3x + [[5|3]]",
+      "6x² − 12x + 3",
+      "2x² − 3x + 1",
+      "2x² − 3x + [[4|3]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M20"
+     },
+     "pembahasan": [
+      "f(g(x)) = 3 · g(x) + 1 = 6x² − 9x + 4.",
+      "3 · g(x) = 6x² − 9x + 3.",
+      "g(x) = 2x² − 3x + 1."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x + 5 dan (f ∘ g)(x) = 6x² + 3. Rumus fungsi g(x) adalah ....",
+     "p": {
+      "f": [
+       5,
+       2
+      ],
+      "h": [
+       3,
+       0,
+       6
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "3x² + 4",
+      "3x² − 1",
+      "6x² − 2x − 2",
+      "3x² + [[3|2]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "f(g(x)) = 2 · g(x) + 5 = 6x² + 3.",
+      "2 · g(x) = 6x² − 2.",
+      "g(x) = 3x² − 1."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 3x − 4 dan (f ∘ g)(x) = 3x² + 3x + 2. Rumus fungsi g(x) adalah ....",
+     "p": {
+      "f": [
+       -4,
+       3
+      ],
+      "h": [
+       2,
+       3,
+       3
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "x² + x − [[2|3]]",
+      "3x² + 6",
+      "x² + x + [[2|3]]",
+      "x² + x + 2"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M20"
+     },
+     "pembahasan": [
+      "f(g(x)) = 3 · g(x) − 4 = 3x² + 3x + 2.",
+      "3 · g(x) = 3x² + 3x + 6.",
+      "g(x) = x² + x + 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-050",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "gen": "fn-cari-luar",
+   "bantuan": [
+    "(g ∘ f)(2) = g(f(2)): hitung dulu ruas kanannya di x = 2.",
+    "Lalu selesaikan persamaan a · f(2) + b = nilai itu."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui g(x) = 2x − 1 dan (g ∘ f)(x) = 4x² + 2x − 3. Nilai dari f(2) adalah ....",
+     "p": {
+      "g": [
+       -1,
+       2
+      ],
+      "h": [
+       -3,
+       2,
+       4
+      ],
+      "x": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": 17,
+       "m": "M20"
+      },
+      {
+       "nilai": 8,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(2) = g(f(2)) = 4(2)² + 2(2) − 3 = 17.",
+      "2f(2) − 1 = 17, jadi f(2) = 9."
+     ]
+    },
+    {
+     "soal": "Diketahui g(x) = 3x + 4 dan (g ∘ f)(x) = 3x² − 6x + 4. Nilai dari f(3) adalah ....",
+     "p": {
+      "g": [
+       4,
+       3
+      ],
+      "h": [
+       4,
+       -6,
+       3
+      ],
+      "x": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 13,
+       "m": "M20"
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(3) = g(f(3)) = 3(3)² − 6(3) + 4 = 13.",
+      "3f(3) + 4 = 13, jadi f(3) = 3."
+     ]
+    },
+    {
+     "soal": "Diketahui g(x) = 2x − 5 dan (g ∘ f)(x) = 2x² + 2x + 1. Nilai dari f(1) adalah ....",
+     "p": {
+      "g": [
+       -5,
+       2
+      ],
+      "h": [
+       1,
+       2,
+       2
+      ],
+      "x": 1
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 0,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(1) = g(f(1)) = 2(1)² + 2(1) + 1 = 5.",
+      "2f(1) − 5 = 5, jadi f(1) = 5."
+     ]
+    },
+    {
+     "soal": "Diketahui g(x) = 4x + 1 dan (g ∘ f)(x) = 4x² − 7. Nilai dari f(−3) adalah ....",
+     "p": {
+      "g": [
+       1,
+       4
+      ],
+      "h": [
+       -7,
+       0,
+       4
+      ],
+      "x": -3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 29,
+       "m": "M20"
+      },
+      {
+       "nilai": 7.5,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "(g ∘ f)(−3) = g(f(−3)) = 4(−3)² − 7 = 29.",
+      "4f(−3) + 1 = 29, jadi f(−3) = 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-051",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "bantuan": [
+    "Invers membatalkan kerja f: dari keluaran kembali ke masukan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: f(x) = 3x + 5 mengubah 2 menjadi 11. Fungsi invers f⁻¹ mengubah 11 menjadi ....",
+     "opsi": [
+      "2",
+      "38",
+      "[[1|11]]",
+      "11"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M17"
+     },
+     "pembahasan": [
+      "f⁻¹ membalik kerja f: masukan 11 kembali menjadi 2.",
+      "f⁻¹(11) = [[11 − 5|3]] = 2. Bukan [[1|11]], dan bukan f(11) = 38."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-052",
+   "format": "bertahap",
+   "simpul": "FUN-02",
+   "gen": "inv-tahap",
+   "bantuan": [
+    "f⁻¹(y) adalah x yang memenuhi f(x) = y.",
+    "Bilangan yang pindah ruas berubah tanda, lalu bagi dengan koefisien x."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = 3x + 5. Tentukan f⁻¹(20) dengan menyelesaikan 20 = 3x + 5, lalu periksa hasilnya.",
+     "p": {
+      "a": 3,
+      "b": 5,
+      "y": 20
+     },
+     "langkah": [
+      {
+       "teks": "3x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 15,
+       "salah": [
+        {
+         "nilai": 25,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "x = f⁻¹(20) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 65,
+         "m": "M18"
+        }
+       ]
+      },
+      {
+       "teks": "Cek: f(f⁻¹(20)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 20
+      }
+     ],
+     "pembahasan": [
+      "20 = 3x + 5, jadi 3x = 20 − 5 = 15.",
+      "x = 15 : 3 = 5, jadi f⁻¹(20) = 5.",
+      "Cek: f(5) = 3 × 5 + 5 = 20."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 4x − 7. Tentukan f⁻¹(9) dengan menyelesaikan 9 = 4x − 7, lalu periksa hasilnya.",
+     "p": {
+      "a": 4,
+      "b": -7,
+      "y": 9
+     },
+     "langkah": [
+      {
+       "teks": "4x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "x = f⁻¹(9) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 29,
+         "m": "M18"
+        },
+        {
+         "nilai": 0.5,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Cek: f(f⁻¹(9)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9
+      }
+     ],
+     "pembahasan": [
+      "9 = 4x − 7, jadi 4x = 9 + 7 = 16.",
+      "x = 16 : 4 = 4, jadi f⁻¹(9) = 4.",
+      "Cek: f(4) = 4 × 4 − 7 = 9."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 2x + 9. Tentukan f⁻¹(1) dengan menyelesaikan 1 = 2x + 9, lalu periksa hasilnya.",
+     "p": {
+      "a": 2,
+      "b": 9,
+      "y": 1
+     },
+     "langkah": [
+      {
+       "teks": "2x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -8,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "x = f⁻¹(1) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -4,
+       "salah": [
+        {
+         "nilai": 11,
+         "m": "M18"
+        },
+        {
+         "nilai": 5,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Cek: f(f⁻¹(1)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1
+      }
+     ],
+     "pembahasan": [
+      "1 = 2x + 9, jadi 2x = 1 − 9 = −8.",
+      "x = −8 : 2 = −4, jadi f⁻¹(1) = −4.",
+      "Cek: f(−4) = 2 × (−4) + 9 = 1."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = 5x − 1. Tentukan f⁻¹(24) dengan menyelesaikan 24 = 5x − 1, lalu periksa hasilnya.",
+     "p": {
+      "a": 5,
+      "b": -1,
+      "y": 24
+     },
+     "langkah": [
+      {
+       "teks": "5x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 25,
+       "salah": [
+        {
+         "nilai": 23,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "x = f⁻¹(24) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 119,
+         "m": "M18"
+        },
+        {
+         "nilai": 4.6,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Cek: f(f⁻¹(24)) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 24
+      }
+     ],
+     "pembahasan": [
+      "24 = 5x − 1, jadi 5x = 24 + 1 = 25.",
+      "x = 25 : 5 = 5, jadi f⁻¹(24) = 5.",
+      "Cek: f(5) = 5 × 5 − 1 = 24."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-053",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "gen": "inv-linear",
+   "bantuan": [
+    "Tulis y = f(x), nyatakan x dalam y, lalu ganti y dengan x.",
+    "Urutan dibalik: pada f, x dikali dulu lalu ditambah; pada f⁻¹, dikurang dulu lalu dibagi."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui fungsi f(x) = 3x + 5. Invers dari fungsi f(x) adalah f⁻¹(x) = …",
+     "p": {
+      "a": 3,
+      "b": 5,
+      "pos": 0
+     },
+     "opsi": [
+      "[[x − 5|3]]",
+      "[[x + 5|3]]",
+      "[[x|3]] − 5",
+      "[[1|3x + 5]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M16",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Tulis y = 3x + 5.",
+      "3x = y − 5, jadi x = [[y − 5|3]].",
+      "Tukar y dengan x: f⁻¹(x) = [[x − 5|3]]."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f(x) = 4x − 7. Invers dari fungsi f(x) adalah f⁻¹(x) = …",
+     "p": {
+      "a": 4,
+      "b": -7,
+      "pos": 2
+     },
+     "opsi": [
+      "[[x − 7|4]]",
+      "[[x|4]] + 7",
+      "[[x + 7|4]]",
+      "[[1|4x − 7]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M16",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Tulis y = 4x − 7.",
+      "4x = y + 7, jadi x = [[y + 7|4]].",
+      "Tukar y dengan x: f⁻¹(x) = [[x + 7|4]]."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f(x) = 2x + 9. Invers dari fungsi f(x) adalah f⁻¹(x) = …",
+     "p": {
+      "a": 2,
+      "b": 9,
+      "pos": 3
+     },
+     "opsi": [
+      "[[x + 9|2]]",
+      "[[x|2]] − 9",
+      "[[1|2x + 9]]",
+      "[[x − 9|2]]"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M16",
+      "2": "M17"
+     },
+     "pembahasan": [
+      "Tulis y = 2x + 9.",
+      "2x = y − 9, jadi x = [[y − 9|2]].",
+      "Tukar y dengan x: f⁻¹(x) = [[x − 9|2]]."
+     ]
+    },
+    {
+     "soal": "Diketahui fungsi f(x) = 5x − 1. Invers dari fungsi f(x) adalah f⁻¹(x) = …",
+     "p": {
+      "a": 5,
+      "b": -1,
+      "pos": 1
+     },
+     "opsi": [
+      "[[x − 1|5]]",
+      "[[x + 1|5]]",
+      "[[x|5]] + 1",
+      "[[1|5x − 1]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M16",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Tulis y = 5x − 1.",
+      "5x = y + 1, jadi x = [[y + 1|5]].",
+      "Tukar y dengan x: f⁻¹(x) = [[x + 1|5]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-054",
+   "format": "isian",
+   "simpul": "FUN-02",
+   "gen": "inv-nilai",
+   "bantuan": [
+    "f⁻¹(3) = x yang membuat f(x) = 3.",
+    "Kalikan dulu kedua ruas dengan penyebutnya."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui f(x) = [[2x + 3|5]]. Nilai dari f⁻¹(3) adalah ....",
+     "p": {
+      "a": 2,
+      "b": 3,
+      "c": 5,
+      "y": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 1.8,
+       "m": "M18"
+      },
+      {
+       "nilai": 9,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "f⁻¹(3) adalah x yang memenuhi [[2x + 3|5]] = 3.",
+      "2x + 3 = 15, jadi 2x = 12 dan x = 6."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = [[3x − 1|4]]. Nilai dari f⁻¹(2) adalah ....",
+     "p": {
+      "a": 3,
+      "b": -1,
+      "c": 4,
+      "y": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 1.25,
+       "m": "M18"
+      }
+     ],
+     "pembahasan": [
+      "f⁻¹(2) adalah x yang memenuhi [[3x − 1|4]] = 2.",
+      "3x − 1 = 8, jadi 3x = 9 dan x = 3."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = [[4x + 6|2]]. Nilai dari f⁻¹(7) adalah ....",
+     "p": {
+      "a": 4,
+      "b": 6,
+      "c": 2,
+      "y": 7
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 17,
+       "m": "M18"
+      },
+      {
+       "nilai": 5,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "f⁻¹(7) adalah x yang memenuhi [[4x + 6|2]] = 7.",
+      "4x + 6 = 14, jadi 4x = 8 dan x = 2."
+     ]
+    },
+    {
+     "soal": "Diketahui f(x) = [[5x + 2|3]]. Nilai dari f⁻¹(4) adalah ....",
+     "p": {
+      "a": 5,
+      "b": 2,
+      "c": 3,
+      "y": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 2.8,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "f⁻¹(4) adalah x yang memenuhi [[5x + 2|3]] = 4.",
+      "5x + 2 = 12, jadi 5x = 10 dan x = 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-055",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-03",
+   "tka": {
+    "tipe": "MAT-MODEL",
+    "acuan": [
+     "MATW25-006"
+    ]
+   },
+   "bantuan": [
+    "Kenali barisannya: bertambah tetap (aritmetika) atau dikali tetap (geometri)?",
+    "Yang ditanya jumlah seluruhnya, jadi pakai Sₙ, bukan Uₙ."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah gedung pertunjukan memiliki 15 baris kursi. Baris paling depan berisi 20 kursi, dan setiap baris di belakangnya berisi 4 kursi lebih banyak daripada baris di depannya. Panitia ingin tahu kapasitas seluruh gedung. Banyak kursi seluruhnya adalah ....",
+     "opsi": [
+      "720 kursi",
+      "1.440 kursi",
+      "76 kursi",
+      "750 kursi"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05",
+      "2": "M10",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Banyak kursi per baris membentuk barisan aritmetika: a = 20, b = 4, n = 15.",
+      "Baris terakhir: U₁₅ = 20 + 14 × 4 = 76.",
+      "S₁₅ = [[15|2]](20 + 76) = 720 kursi."
+     ]
+    },
+    {
+     "soal": "Dimas menabung Rp50.000,00 pada bulan pertama. Setiap bulan berikutnya ia menabung Rp10.000,00 lebih banyak daripada bulan sebelumnya. Jumlah tabungannya setelah 12 bulan adalah ....",
+     "opsi": [
+      "Rp2.520.000,00",
+      "Rp160.000,00",
+      "Rp1.260.000,00",
+      "Rp1.320.000,00"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M05",
+      "1": "M10",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Tabungan per bulan membentuk barisan aritmetika: a = 50.000, b = 10.000, n = 12.",
+      "U₁₂ = 50.000 + 11 × 10.000 = 160.000.",
+      "S₁₂ = [[12|2]](50.000 + 160.000) = 6 × 210.000 = Rp1.260.000,00."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-056",
+   "format": "pilihan-ganda",
+   "simpul": "FUN-02",
+   "tka": {
+    "tipe": "MAT-FUNGSI",
+    "acuan": [
+     "MATW25-004"
+    ]
+   },
+   "bantuan": [
+    "Diskon 20% berarti harga dikali 0,8; voucher berarti dikurangi 10 (ribu).",
+    "Hitung kedua urutan: (g ∘ f)(150) dan (f ∘ g)(150)."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah toko daring memberi diskon 20% dan voucher potongan Rp10.000,00 untuk barang seharga Rp150.000,00. Dalam ribu rupiah, diskon dapat ditulis f(x) = 0,8x dan voucher g(x) = x − 10. Toko boleh memakai diskon dulu lalu voucher, atau voucher dulu lalu diskon. Pernyataan yang benar adalah ....",
+     "opsi": [
+      "Diskon dulu lebih murah, selisihnya Rp2.000,00.",
+      "Voucher dulu lebih murah, selisihnya Rp2.000,00.",
+      "Kedua urutan menghasilkan harga yang sama.",
+      "Diskon dulu lebih murah, selisihnya Rp10.000,00."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M13"
+     },
+     "pembahasan": [
+      "Diskon dulu, lalu voucher: (g ∘ f)(150) = g(120) = 110 ribu rupiah.",
+      "Voucher dulu, lalu diskon: (f ∘ g)(150) = f(140) = 112 ribu rupiah.",
+      "Diskon dulu lebih murah Rp2.000,00. Urutan komposisi mengubah hasil."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BDF-057",
+   "format": "benar-salah",
+   "simpul": "ALJ-03",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "MAT-NALAR",
+    "acuan": [
+     "MATW25-005"
+    ]
+   },
+   "bantuan": [
+    "Sebuah bilangan termasuk barisan aritmetika jika (bilangan − a) habis dibagi b.",
+    "Untuk barisan geometri, Uₙ = a · rⁿ⁻¹."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan apakah setiap pernyataan tentang barisan berikut Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Barisan 5, 9, 13, … memuat bilangan 101.",
+      "Barisan 5, 9, 13, … memuat bilangan 100.",
+      "Suku ke-6 barisan 3, 6, 12, … adalah 192.",
+      "Jumlah 10 suku pertama 5 + 9 + 13 + … adalah 230."
+     ],
+     "kunci": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "pembahasan": [
+      "(101 − 5) : 4 = 24, bulat, jadi 101 = U₂₅: Tepat.",
+      "(100 − 5) : 4 = 23,75, tidak bulat: Tidak Tepat.",
+      "U₆ = 3 · 2⁵ = 96, bukan 192 (192 = U₇): Tidak Tepat.",
+      "S₁₀ = [[10|2]](2 × 5 + 9 × 4) = 5 × 46 = 230: Tepat."
+     ]
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Matematika kelas XI (semester ganjil): barisan dan deret aritmetika, barisan dan deret geometri, lalu operasi, komposisi, dan invers fungsi; ditutup ujian akhir.",
+    "Simpul peta: ALJ-03 (barisan dan deret; di peta tercatat Kelas X, di sekolah ini dipelajari di kelas XI) dan FUN-02 (komposisi dan invers fungsi)."
+   ]
+  },
+  {
+   "judul": "Asal soal",
+   "items": [
+    "Disusun dari 30 soal ASAS Matematika Umum Ganjil 2026 kelas XI yang diberikan guru. Setiap soal itu punya keluarga soal yang setara di sini dengan bilangan baru; kunci dan pengecoh dihitung ulang oleh generator di scripts/jalur.py.",
+    "Soal yang terpotong (kodomain fungsi f: A → B) dijadikan soal daerah hasil."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "Pecahan ditulis bertumpuk; jawaban isian boleh ditulis sebagai pecahan (1/16) atau desimal dengan koma.",
+    "Jawaban isian yang besar ditulis tanpa titik ribuan; nilai uang dalam ribu rupiah.",
+    "Barisan geometri dengan dua suku diketahui memakai rasio positif kecuali disebut lain."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Deret geometri tak hingga belum dilatih.",
+    "Angka dalam cerita (kursi, tabungan, harga) adalah angka contoh.",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Matematika 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}
