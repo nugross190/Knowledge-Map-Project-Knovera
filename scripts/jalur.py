@@ -19,8 +19,9 @@ FORMATS = ("isian", "bertahap", "pilihan-ganda", "pilihan-ganda-kompleks", "bena
 STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilot: in a classroom trial
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
-           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi")
-FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik")
+           "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi",
+           "pangkat", "akar", "logaritma", "daerah")
+FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik", "daerah")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
 
@@ -1363,6 +1364,628 @@ GEN.update({
     "gb-kemiringan": g_gb_kemiringan, "gb-luas": g_gb_luas,
     "tka-gb-susul": g_tka_gb_susul, "tka-gb-rem": g_tka_gb_rem, "tka-gb-jatuh": g_tka_gb_jatuh,
 })
+
+
+# ---------- Matematika: eksponen, akar, logaritma, program linear (data/jalur/aljabar-x.json) ----------
+# Misconception ids are those of aljabar-x.json. Expressions are written with Unicode superscripts; a stacked fraction is
+# written [[top|bottom]] (the page draws it). Every value is exact (Fraction); a key that does not terminate is refused.
+
+def _fr(x):
+    if isinstance(x, Fraction):
+        return x
+    if isinstance(x, (list, tuple)):
+        return Fraction(_fr(x[0])) / _fr(x[1])
+    return Fraction(str(x).replace("−", "-").replace(",", "."))
+
+
+def _fnum(x, what="value"):
+    """A Fraction as a JSON number; refuses a value whose decimal does not terminate."""
+    x = _fr(x)
+    d = x.denominator
+    for f in (2, 5):
+        while d % f == 0:
+            d //= f
+    if d != 1:
+        raise ValueError(f"{what} {x} has no terminating decimal")
+    return num(Decimal(x.numerator) / Decimal(x.denominator))
+
+
+def _ft(x):
+    """Fraction as text: integer, or [[a|b]] (sign in front)."""
+    x = _fr(x)
+    if x.denominator == 1:
+        return fmt(x.numerator)
+    return ("−" if x < 0 else "") + f"[[{abs(x.numerator)}|{x.denominator}]]"
+
+
+def _sup(n):
+    return "" if n == 1 else str(n).translate(SUP)
+
+
+def _pw(base, e):
+    """base to the power e as text; e = 0 gives 1, e = 1 gives the base."""
+    if e == 0:
+        return "1"
+    return f"{base}{_sup(e)}"
+
+
+def _mono(coef, powers):
+    """A monomial c·x^a·y^b with integer exponents as text: negative exponents go to a denominator."""
+    coef = _fr(coef)
+    top = "".join(_pw(v, e) for v, e in powers if e > 0)
+    bot = "".join(_pw(v, -e) for v, e in powers if e < 0)
+    sign = "−" if coef < 0 else ""
+    cn, cd = abs(coef.numerator), coef.denominator
+    num_t = (str(cn) if cn != 1 or not top else "") + top
+    den_t = (str(cd) if cd != 1 or not bot else "") + bot
+    if not den_t or den_t == "1":
+        return sign + num_t
+    return sign + f"[[{num_t}|{den_t}]]"
+
+
+def _sv(x):
+    """A wrong value as a JSON number, or None when its decimal does not terminate (it cannot be typed exactly)."""
+    try:
+        return _fnum(x)
+    except ValueError:
+        return None
+
+
+def _salf(*pairs, avoid=()):
+    """_salah for exact values: pairs whose value is None or does not terminate are left out."""
+    clean = []
+    for v, m in pairs:
+        v = v if v is None or isinstance(v, (int, float)) else _sv(v)
+        if v is not None:
+            clean.append((v, m))
+    return _salah(*clean, avoid=[a for a in avoid if a is not None])
+
+
+def g_pk_nilai(p):
+    """Value of a^n (n ≥ 0). Wrong: a × n (M03)."""
+    a, n = _fr(p["a"]), int(p["n"])
+    return {"kunci": _fnum(a ** n), "salah": _salf((a * n, "M03"), avoid=[a ** n])}
+
+
+def g_pk_urutan(p):
+    """k × a^n: the power first. Wrong: (k·a)^n (M25), k·a·n (M03)."""
+    k, a, n = _fr(p["k"]), _fr(p["a"]), int(p["n"])
+    key = k * a ** n
+    return {"kunci": _fnum(key), "salah": _salf(((k * a) ** n, "M25"), (k * a * n, "M03"), avoid=[key])}
+
+
+def g_kuadrat_terbesar(p):
+    """Largest perfect square dividing n (n > 1). Wrong: a smaller square that also divides n (M09)."""
+    n = int(p["n"])
+    squares = [k * k for k in range(2, int(n ** 0.5) + 1) if n % (k * k) == 0]
+    if len(squares) < 2:
+        raise ValueError(f"{n} needs at least two square factors")
+    return {"kunci": squares[-1], "salah": _salf(*[(s, "M09") for s in squares[:-1]])}
+
+
+def g_pld(p):
+    """a·x + b = c. Wrong: b moved without changing its sign (M26)."""
+    a, b, c = _fr(p["a"]), _fr(p["b"]), _fr(p["c"])
+    key = (c - b) / a
+    return {"kunci": _fnum(key), "salah": _salf((_sv((c + b) / a), "M26"), avoid=[_sv(key)])}
+
+
+def g_nilai_bentuk(p):
+    """p·x + q·y at (x, y). Wrong: x and y swapped (M27)."""
+    a, b, x, y = (_fr(p[k]) for k in ("p", "q", "x", "y"))
+    key = a * x + b * y
+    return {"kunci": _fnum(key), "salah": _salf((_sv(a * y + b * x), "M27"), avoid=[_sv(key)])}
+
+
+def _pt(x, y):
+    return f"({_ft(x)}, {_ft(y)})"
+
+
+def g_pl_titik(p):
+    """Coordinates of a point read from a grid: correct, swapped (M27), one sign flipped."""
+    x, y = _fr(p["x"]), _fr(p["y"])
+    if x == y or not x or not y:
+        raise ValueError("choose x ≠ y, both non-zero")
+    return _choice([(_pt(x, y), None), (_pt(y, x), "M27"), (_pt(-x, y), None), (_pt(x, -y), None)], int(p.get("pos", 0)))
+
+
+def g_pl_letak(p):
+    """Where a point on an axis lies. Options fixed: sumbu X, sumbu Y, kuadran I, titik asal. Wrong axis: M16."""
+    x, y = _fr(p["x"]), _fr(p["y"])
+    if (x == 0) == (y == 0):
+        raise ValueError("the point must lie on exactly one axis")
+    opsi = ["sumbu X", "sumbu Y", "kuadran I", "titik asal (0, 0)"]
+    kunci = 0 if y == 0 else 1
+    return {"opsi": opsi, "kunci": kunci, "salah": {str(1 - kunci): "M16"}}
+
+
+def g_pk_campur_tahap(p):
+    """Steps of a² + (b^m)^n − c⁰: a², (b^m)^n, c⁰, the total."""
+    a, b, m, n, c = (int(p[k]) for k in ("a", "b", "m", "n", "c"))
+    s1, s2 = a * a, b ** (m * n)
+    return {"langkah": [
+        {"kunci": s1, "salah": _salf((2 * a, "M03"), avoid=[s1])},
+        {"kunci": s2, "salah": _salf((b ** (m + n), "M02"), avoid=[s2])},
+        {"kunci": 1, "salah": _salf((0, "M04"), (c, "M04"), avoid=[1])},
+        {"kunci": s1 + s2 - 1, "salah": _salf((s1 + s2, "M04"), avoid=[s1 + s2 - 1])},
+    ]}
+
+
+def g_pk_sifat(p):
+    """One exponent law on a letter v, as a choice. op "×": v^m × v^n; ":": v^m : v^n; "^": (v^m)^n."""
+    v, m, n, op = p["v"], int(p["m"]), int(p["n"]), p["op"]
+    w = lambda e: _pw(v, e)
+    if op == "×":
+        entries = [(w(m + n), None), (w(m * n), "M01"), (w(m - n), None), (f"2{w(m + n)}", None)]
+    elif op == ":":
+        entries = [(w(m - n), None), (w(m + n), "M08"), (w(m * n), "M01")]
+        entries.append((w(m // n), "M07") if m % n == 0 and m // n not in (m - n, m + n, m * n) else (f"{m - n}{v}", "M03"))
+    elif op == "^":
+        entries = [(w(m * n), None), (w(m + n), "M02"), (f"{n}{w(m)}", "M03"), (w(m ** n) if m ** n not in (m * n, m + n) else w(m - n), None)]
+    else:
+        raise ValueError(f"unknown op {op}")
+    return _choice(entries, int(p.get("pos", 0)))
+
+
+def g_pk_negatif(p):
+    """a^−n as a choice: 1/a^n; wrong −a^n (M05), −a·n (M05), 1/(a·n) (M03)."""
+    a, n = int(p["a"]), int(p["n"])
+    return _choice([(f"[[1|{a ** n}]]", None), (f"−{a ** n}", "M05"), (f"−{a * n}", "M05"), (f"[[1|{a * n}]]", "M03")], int(p.get("pos", 0)))
+
+
+def g_pk_bertingkat(p):
+    """Value of (a^m)^n. Wrong: a^(m+n) (M02), a^m · n (M03)."""
+    a, m, n = int(p["a"]), int(p["m"]), int(p["n"])
+    key = a ** (m * n)
+    return {"kunci": key, "salah": _salf((a ** (m + n), "M02"), (a ** m * n, "M03"), avoid=[key])}
+
+
+def g_pk_kuasa_tahap(p):
+    """(k·v^e)^n = K·v^N: steps K = k^n, N = e·n."""
+    k, e, n = int(p["k"]), int(p["e"]), int(p["n"])
+    return {"langkah": [
+        {"kunci": k ** n, "salah": _salf((k, "M06"), (k * n, "M03"), avoid=[k ** n])},
+        {"kunci": e * n, "salah": _salf((e + n, "M02"), avoid=[e * n])},
+    ]}
+
+
+def g_pk_kuasa(p):
+    """(k·v^e)^n as a choice: k^n v^(en); wrong k·v^(en) (M06), k·n·v^(en) (M03), k^n v^(e+n) (M02)."""
+    k, e, n, v = int(p["k"]), int(p["e"]), int(p["n"]), p["v"]
+    w = lambda c, x: f"{c}{v}{str(x).translate(SUP)}"
+    return _choice([(w(k ** n, e * n), None), (w(k, e * n), "M06"), (w(k * n, e * n), "M03"), (w(k ** n, e + n), "M02")], int(p.get("pos", 0)))
+
+
+def g_pk_pecahan(p):
+    """(a·∏v^t)/(b·∏v^u) simplified, as a choice. p.var = [[v, t, u], ...]. Wrong: exponents added (M08), negative
+    exponents left in the numerator (M05); untagged: the coefficient or the exponents upside down."""
+    a, b, var = int(p["a"]), int(p["b"]), p["var"]
+    coef = Fraction(a, b)
+    right = _mono(coef, [(v, t - u) for v, t, u in var])
+    cands = [(_mono(coef, [(v, t + u) for v, t, u in var]), "M08"),
+             (_mono(coef, [(v, abs(t - u)) for v, t, u in var]), "M05"),
+             (_mono(1 / coef, [(v, t - u) for v, t, u in var]), None),
+             (_mono(coef, [(v, u - t) for v, t, u in var]), None)]
+    entries, seen = [(right, None)], {right}
+    for t, m in cands:
+        if t not in seen and len(entries) < 4:
+            entries.append((t, m))
+            seen.add(t)
+    return _choice(entries, int(p.get("pos", 0)))
+
+
+def g_pk_gabung(p):
+    """Value of a^m × a^n : a^k. Wrong: exponents multiplied (M01), all added (M08)."""
+    a, m, n, k = (int(p[x]) for x in ("a", "m", "n", "k"))
+    key = Fraction(a) ** (m + n - k)
+    return {"kunci": _fnum(key), "salah": _salf((_sv(Fraction(a) ** (m * n - k)), "M01"), (_sv(Fraction(a) ** (m + n + k)), "M08"), avoid=[_sv(key)])}
+
+
+def _rt(c, r):
+    """c√r as text (c = 1 → √r, r = 1 → c)."""
+    if r == 1:
+        return fmt(c)
+    if c == 0:
+        return "0"
+    return ("−" if c < 0 else "") + ("" if abs(c) == 1 else str(abs(c))) + f"√{r}"
+
+
+def _rsum(terms):
+    out = ""
+    for c, r in terms:
+        if c == 0:
+            continue
+        t = _rt(c, r)
+        out += t if not out else (" − " + t[1:] if t.startswith("−") else " + " + t)
+    return out or "0"
+
+
+def g_ak_jumlah(p):
+    """a√r1 + b√r2 + c√r1 − d√r2. Wrong: unlike roots combined (M10), the minus sign dropped."""
+    a, b, c, d, r1, r2 = (int(p[k]) for k in ("a", "b", "c", "d", "r1", "r2"))
+    right = _rsum([(a + c, r1), (b - d, r2)])
+    return _choice([(right, None), (_rt(a + b + c - d, r1 + r2), "M10"), (_rt(a + b + c - d, r1 * r2), "M10"),
+                    (_rsum([(a + c, r1), (b + d, r2)]), None)], int(p.get("pos", 0)))
+
+
+def _akar(n):
+    """(k, r) with √n = k√r, k as large as possible."""
+    k = 1
+    for f in range(2, int(n ** 0.5) + 1):
+        if n % (f * f) == 0:
+            k = f
+    return k, n // (k * k)
+
+
+def g_ak_sederhana(p):
+    """√n simplified, as a choice. Wrong: a smaller square factor taken (M09), the square not rooted (M09)."""
+    n = int(p["n"])
+    k, r = _akar(n)
+    small = next(f for f in range(2, k) if n % (f * f) == 0)
+    return _choice([(_rt(k, r), None), (_rt(small, n // (small * small)), "M09"), (_rt(k * k, r), "M09"), (_rt(r, k), None)], int(p.get("pos", 0)))
+
+
+def _rasional(k, a, c):
+    """k/(a + √c) = m(a − √c) with m = k/(a² − c); refuses a non-integer m."""
+    d = a * a - c
+    if d == 0 or k % d:
+        raise ValueError(f"{k}/({a}² − {c}) is not an integer")
+    return k // d, d
+
+
+def g_ak_rasional_tahap(p):
+    """Steps of k/(a + √c): the denominator a² − c after the conjugate, then the result p + q√c (p, then q)."""
+    k, a, c = int(p["k"]), int(p["a"]), int(p["c"])
+    m, d = _rasional(k, a, c)
+    return {"langkah": [
+        {"kunci": d, "salah": _salf((a * a + c, "M11"), (a - c, "M11"), avoid=[d])},
+        {"kunci": m * a},
+        {"kunci": -m, "salah": _salf((m, "M11"), avoid=[-m])},
+    ]}
+
+
+def g_ak_rasional(p):
+    """k/(a + √c) rationalized, as a choice. Wrong: denominator a² + c (M11), the conjugate's sign kept (M11),
+    the numerator k forgotten."""
+    k, a, c = int(p["k"]), int(p["a"]), int(p["c"])
+    m, d = _rasional(k, a, c)
+    right = _rsum([(m * a, 1), (-m, c)])
+    wrong_den = Fraction(k, a * a + c)
+    plus = _rsum([(m * a, 1), (m, c)])
+    w1 = f"[[{k}({a} − √{c})|{a * a + c}]]" if wrong_den.denominator != 1 else _rsum([(wrong_den * a, 1), (-wrong_den, c)])
+    w3 = f"[[{a} − √{c}|{d}]]" if d != 1 else f"{a} − √{c} (tanpa {k})"
+    return _choice([(right, None), (w1, "M11"), (plus, "M11"), (w3, None)], int(p.get("pos", 0)))
+
+
+def g_ak_tunggal(p):
+    """k/√b = (k/b)√b, as a choice. Wrong: k√b (M11), k/b without the root (M11), the fraction upside down (M11)."""
+    k, b = int(p["k"]), int(p["b"])
+    if k % b:
+        raise ValueError("choose k divisible by b")
+    m = k // b
+    return _choice([(_rt(m, b), None), (_rt(k, b), "M11"), (str(m), "M11"), (f"[[√{b}|{m}]]", "M11")], int(p.get("pos", 0)))
+
+
+def g_ak_kali(p):
+    """(a√r1 × b√r2) / √q = a·b·√(r1·r2/q), which must be a whole number. Wrong: the root of r1·r2/q not taken (M09)."""
+    a, r1, b, r2, q = (int(p[k]) for k in ("a", "r1", "b", "r2", "q"))
+    inner = Fraction(r1 * r2, q)
+    root = int(round(float(inner) ** 0.5))
+    if inner.denominator != 1 or root * root != inner:
+        raise ValueError("r1·r2/q must be a perfect square")
+    key = a * b * root
+    return {"kunci": key, "salah": _salf((a * b * inner.numerator, "M09"), avoid=[key])}
+
+
+def _log(a, b):
+    """Exact log_a b for a rational b that is an integer power of a."""
+    a, b = _fr(a), _fr(b)
+    for n in range(-12, 13):
+        if a ** n == b:
+            return n
+    raise ValueError(f"log base {a} of {b} is not an integer")
+
+
+def _lg(a, b):
+    """'ᵃlog b' as text (b may be a Fraction)."""
+    return f"{str(a).translate(SUP)}log {_ft(b)}"
+
+
+def g_lg_arti_tahap(p):
+    """Steps: n with a^n = a^n written out, so log_a(a^n) = n; then x with log_a x = m."""
+    a, n, m = int(p["a"]), int(p["n"]), int(p["m"])
+    return {"langkah": [
+        {"kunci": n, "salah": _salf((Fraction(a ** n, a), "M12"), avoid=[n])},
+        {"kunci": n},
+        {"kunci": a ** m, "salah": _salf((a * m, "M12"), (m ** a, "M12"), avoid=[a ** m])},
+    ]}
+
+
+def g_lg_nilai(p):
+    """log_a b. Wrong: b : a (M12)."""
+    a, b = _fr(p["a"]), _fr(p["b"])
+    key = _log(a, b)
+    return {"kunci": key, "salah": _salf((_sv(b / a), "M12"), avoid=[key])}
+
+
+def g_lg_numerus(p):
+    """x with log_a x = c. Wrong: a·c and c^a (M12)."""
+    a, c = int(p["a"]), int(p["c"])
+    return {"kunci": a ** c, "salah": _salf((a * c, "M12"), (c ** a, "M12"), avoid=[a ** c])}
+
+
+def g_lg_pecahan(p):
+    """log_a (1/a^n) = −n. Wrong: n (M14)."""
+    n = int(p["n"])
+    return {"kunci": -n, "salah": _salf((n, "M14"))}
+
+
+def _op(b, c, op):
+    return b * c if op == "+" else b / c
+
+
+def g_lg_sifat_tahap(p):
+    """Steps of log_a b ± log_a c: the single numerus N (b·c or b/c), then log_a N."""
+    a, b, c, op = int(p["a"]), _fr(p["b"]), _fr(p["c"]), p["op"]
+    big = _op(b, c, op)
+    naive = b + c if op == "+" else b - c
+    return {"langkah": [
+        {"kunci": _fnum(big), "salah": _salf((_sv(naive), "M13"), avoid=[_sv(big)])},
+        {"kunci": _log(a, big), "salah": _salf((_sv(big), "M12"), avoid=[_log(a, big)])},
+    ]}
+
+
+def g_lg_tiga(p):
+    """Sum of logs p.suku = [[a, b], ...], each an integer. Wrong: each read as b : a (M12)."""
+    key = sum(_log(a, b) for a, b in p["suku"])
+    wrong = sum(_fr(b) / _fr(a) for a, b in p["suku"])
+    return {"kunci": key, "salah": _salf((_sv(wrong), "M12"), avoid=[key])}
+
+
+def g_lg_sifat(p):
+    """log_a b ± log_a c as a choice: the value; wrong log_a(b ± c) (M13), the numerus N itself (M12), the other law (M13)."""
+    a, b, c, op = int(p["a"]), _fr(p["b"]), _fr(p["c"]), p["op"]
+    big = _op(b, c, op)
+    naive = b + c if op == "+" else b - c
+    other = b / c if op == "+" else b * c
+    return _choice([(fmt(_log(a, big)), None), (_lg(a, naive), "M13"), (_ft(big), "M12"), (_lg(a, other), "M13")], int(p.get("pos", 0)))
+
+
+def g_lg_rantai(p):
+    """log_a b · log_b c = log_a c, as a choice. Wrong: the sign flipped (M14); 1, log_b c or 0 (M15), the first three distinct."""
+    a, b, c = int(p["a"]), int(p["b"]), _fr(p["c"])
+    key = _log(a, c)
+    entries, seen = [(fmt(key), None)], {fmt(key)}
+    for t, m in ((fmt(-key), "M14"), ("1", "M15"), (_lg(b, c), "M15"), ("0", "M15")):
+        if t not in seen and len(entries) < 4:
+            entries.append((t, m))
+            seen.add(t)
+    return _choice(entries, int(p.get("pos", 0)))
+
+
+def _potong(a, b, c):
+    a, b, c = _fr(a), _fr(b), _fr(c)
+    if not (a and b and c):
+        raise ValueError("a, b and c must be non-zero")
+    return c / a, c / b
+
+
+def g_pl_potong_tahap(p):
+    """Steps: the x-intercept (y = 0) and the y-intercept (x = 0) of a·x + b·y = c."""
+    a, b, c = (_fr(p[k]) for k in ("a", "b", "c"))
+    px, py = _potong(a, b, c)
+    return {"langkah": [
+        {"kunci": _fnum(px), "salah": _salf((_sv(py), "M16"), (_sv(a), "M17"), avoid=[_sv(px)])},
+        {"kunci": _fnum(py), "salah": _salf((_sv(px), "M16"), (_sv(b), "M17"), (_sv(-py), "M18"), avoid=[_sv(py)])},
+    ]}
+
+
+def g_pl_potong(p):
+    """Intercepts with the X and Y axes as a choice: correct, swapped (M16), both signs flipped (M18), the coefficients (M17)."""
+    a, b, c = (_fr(p[k]) for k in ("a", "b", "c"))
+    px, py = _potong(a, b, c)
+    t = lambda x, y: f"{_pt(x, 0)} dan {_pt(0, y)}"
+    return _choice([(t(px, py), None), (t(py, px), "M16"), (t(-px, -py), "M18"), (t(a, b), "M17")], int(p.get("pos", 0)))
+
+
+def _lin(a, b, c, op="="):
+    """'2x − 3y ≤ 12'."""
+    out = ""
+    for k, v in ((a, "x"), (b, "y")):
+        k = _fr(k)
+        if not k:
+            continue
+        mag = "" if abs(k) == 1 else _ft(abs(k))
+        out += (("−" if k < 0 else "") if not out else (" − " if k < 0 else " + ")) + mag + v
+    return f"{out or '0'} {op} {_ft(c)}"
+
+
+def _reduce(a, b, c):
+    from math import gcd
+    a, b, c = int(a), int(b), int(c)
+    g = gcd(gcd(abs(a), abs(b)), abs(c)) or 1
+    return a // g, b // g, c // g
+
+
+def g_pl_garis(p):
+    """The line through (p, 0) and (0, q): q·x + p·y = p·q, reduced. Wrong: p and q swapped (M16), sign (M18), right side p + q."""
+    a, b = int(p["p"]), int(p["q"])
+    right = _lin(*_reduce(b, a, a * b))
+    return _choice([(right, None), (_lin(*_reduce(a, b, a * b)), "M16"), (_lin(*_reduce(b, -a, a * b)), "M18"),
+                    (_lin(b, a, a + b), None)], int(p.get("pos", 0)))
+
+
+def g_pl_potong_satu(p):
+    """One intercept of a·x + b·y = c: p.sumbu "x" → the x-value of (x, 0); "y" → the y-value of (0, y)."""
+    a, b, c = (_fr(p[k]) for k in ("a", "b", "c"))
+    px, py = _potong(a, b, c)
+    key, other = (px, py) if p["sumbu"] == "x" else (py, px)
+    return {"kunci": _fnum(key), "salah": _salf((_sv(other), "M16"), avoid=[_sv(key)])}
+
+
+def _meet(l1, l2):
+    """Where two lines meet; a line is [a, b, c] (a·x + b·y = c) or an inequality [a, b, op, c]. None if parallel."""
+    (a1, b1, c1), (a2, b2, c2) = [[_fr(v) for v in (l[0], l[1], l[-1])] for l in (l1, l2)]
+    det = a1 * b2 - a2 * b1
+    if det == 0:
+        return None
+    return (c1 * b2 - c2 * b1) / det, (a1 * c2 - a2 * c1) / det
+
+
+def g_pl_sistem_tahap(p):
+    """Steps for a·x + b·y = c lines l1, l2: x-intercept of l1, y-intercept of l2, then x and y where they meet."""
+    l1, l2 = p["l1"], p["l2"]
+    x1, _ = _potong(*l1)
+    _, y2 = _potong(*l2)
+    mx, my = _meet(l1, l2)
+    return {"langkah": [
+        {"kunci": _fnum(x1), "salah": _salf((_sv(_potong(*l1)[1]), "M16"), avoid=[_sv(x1)])},
+        {"kunci": _fnum(y2), "salah": _salf((_sv(_potong(*l2)[0]), "M16"), avoid=[_sv(y2)])},
+        {"kunci": _fnum(mx)},
+        {"kunci": _fnum(my), "salah": _salf((_sv(mx), "M27"), avoid=[_sv(my)])},
+    ]}
+
+
+def _holds(q, x, y):
+    a, b, op, c = _fr(q[0]), _fr(q[1]), q[2], _fr(q[3])
+    v = a * x + b * y
+    return {"≤": v <= c, "<": v < c, "≥": v >= c, ">": v > c, "=": v == c}[op]
+
+
+def g_pl_uji_titik(p):
+    """Which candidate point satisfies every inequality of p.pt: exactly one must. A point that fails only one of them
+    is keyed to M20 (not every inequality checked); one that fails more, to M19."""
+    pts = [tuple(_fr(v) for v in c) for c in p["calon"]]
+    fails = [sum(not _holds(q, x, y) for q in p["pt"]) for x, y in pts]
+    if fails.count(0) != 1:
+        raise ValueError("exactly one candidate must satisfy the system")
+    return {"opsi": [_pt(x, y) for x, y in pts], "kunci": fails.index(0),
+            "salah": {str(i): ("M20" if f == 1 else "M19") for i, f in enumerate(fails) if f}}
+
+
+_FLIP = {"≤": "≥", "≥": "≤", "<": ">", ">": "<"}
+
+
+def _axis(q):
+    return not _fr(q[3]) and (not _fr(q[0]) or not _fr(q[1]))
+
+
+def _sistem(pt):
+    return "{" + "; ".join(_lin(q[0], q[1], q[3], q[2]) for q in pt) + "}"
+
+
+def g_pl_sistem_pilih(p):
+    """The system whose region is shaded (p.pt), as a choice. Wrong: the first line's sign flipped (M19), x ≥ 0 and
+    y ≥ 0 left out (M21), the x and y coefficients of the first line with unequal ones swapped (M16)."""
+    pt = [list(q) for q in p["pt"]]
+    lines = [i for i, q in enumerate(pt) if not _axis(q)]
+    i = lines[int(p.get("balik", 0))]
+    flip = [q[:] for q in pt]
+    flip[i][2] = _FLIP[flip[i][2]]
+    noax = [q for q in pt if not _axis(q)]
+    swap = [q[:] for q in pt]
+    j = next(k for k in lines if _fr(pt[k][0]) != _fr(pt[k][1]))
+    swap[j][0], swap[j][1] = swap[j][1], swap[j][0]
+    return _choice([(_sistem(pt), None), (_sistem(flip), "M19"), (_sistem(noax), "M21"), (_sistem(swap), "M16")], int(p.get("pos", 0)))
+
+
+def g_pl_nomor(p):
+    """Which labelled region (p.label [{di, teks}]) is the solution set of p.pt: exactly one label inside. A label in a
+    region that fails one inequality is keyed to M19."""
+    labels = p["label"]
+    fails = [sum(not _holds(q, _fr(l["di"][0]), _fr(l["di"][1])) for q in p["pt"]) for l in labels]
+    if fails.count(0) != 1:
+        raise ValueError("exactly one label must lie in the region")
+    return {"opsi": [l["teks"] for l in labels], "kunci": fails.index(0),
+            "salah": {str(i): ("M19" if f == 1 else "M20") for i, f in enumerate(fails) if f}}
+
+
+def _pojok(pt):
+    """Corner points of the region {p.pt}: feasible meets of every pair of boundary lines, ordered by angle from the X axis."""
+    import math
+    out = []
+    for i in range(len(pt)):
+        for j in range(i + 1, len(pt)):
+            m = _meet(pt[i], pt[j])
+            if m and all(_holds(q, *m) for q in pt) and m not in out:
+                out.append(m)
+    return sorted(out, key=lambda m: (math.atan2(m[1], m[0]) if m != (0, 0) else -1, m[0]))
+
+
+def _optimum(p):
+    pt, (fx, fy) = p["pt"], [_fr(v) for v in p["f"]]
+    corners = [c for c in _pojok(pt) if p.get("nol", False) or c != (0, 0)]
+    vals = [fx * x + fy * y for x, y in corners]
+    best = max(vals) if p["cari"] == "maks" else min(vals)
+    worst = min(vals) if p["cari"] == "maks" else max(vals)
+    return corners, vals, best, worst
+
+
+def g_pl_optimum_tahap(p):
+    """Steps: f = fx·x + fy·y at each corner of the region (except (0, 0) unless p.nol), then the maximum or minimum."""
+    corners, vals, best, worst = _optimum(p)
+    meet = _meet(*[q for q in p["pt"] if not _axis(q)][:2])
+    steps = [{"kunci": _fnum(v)} for v in vals]
+    steps.append({"kunci": _fnum(best), "salah": _salf((_sv(worst), "M23"), avoid=[_sv(best)])})
+    return {"langkah": steps}
+
+
+def g_pl_optimum(p):
+    """Maximum or minimum of f over the region. Wrong: the other extreme, and the value at the meeting point of the two
+    lines when that is not the optimum (M23)."""
+    corners, vals, best, worst = _optimum(p)
+    lines = [q for q in p["pt"] if not _axis(q)]
+    pairs = [(_fnum(worst), "M23")]
+    if len(lines) >= 2:
+        m = _meet(lines[0], lines[1])
+        if m:
+            fx, fy = [_fr(v) for v in p["f"]]
+            pairs.append((_fnum(fx * m[0] + fy * m[1]), "M23"))
+    return {"kunci": _fnum(best), "salah": _salf(*pairs, avoid=[_sv(best)])}
+
+
+def g_pl_model(p):
+    """The model of a story, as a choice. p.kendala = [[a, b, op, c], ...] in the story's own numbers (reduced here);
+    x ≥ 0 and y ≥ 0 are added. Wrong: the x and y numbers of one constraint swapped (M24), the signs flipped (M22),
+    x, y ≥ 0 left out (M21)."""
+    rows = [list(_reduce(a, b, c)) + [op] for a, b, op, c in [(q[0], q[1], q[2], q[3]) for q in p["kendala"]]]
+    sys_ = lambda rs, ax=True: "{" + "; ".join([_lin(a, b, c, op) for a, b, c, op in rs] + (["x ≥ 0", "y ≥ 0"] if ax else [])) + "}"
+    if len(rows) != 2:
+        raise ValueError("two constraints expected")
+    k = next(i for i, r in enumerate(rows) if r[0] != r[1])
+    swapped = [r[:] for r in rows]
+    swapped[k][0], swapped[k][1] = rows[k][1], rows[k][0]
+    flipped = [[a, b, c, _FLIP[o]] for a, b, c, o in rows]
+    return _choice([(sys_(rows), None), (sys_(swapped), "M24"), (sys_(flipped), "M22"), (sys_(rows, False), "M21")], int(p.get("pos", 0)))
+
+
+def _tidy(fn):
+    """Drop empty 'salah' lists, so a variant without keyed mistakes needs no empty field."""
+    def run(p):
+        out = fn(p)
+        if out.get("salah") in ([], {}):
+            del out["salah"]
+        for st in out.get("langkah", []):
+            if st.get("salah") == []:
+                del st["salah"]
+        return out
+    run.__doc__ = fn.__doc__
+    return run
+
+
+GEN.update({k: _tidy(fn) for k, fn in {
+    "pk-nilai": g_pk_nilai, "pk-urutan": g_pk_urutan, "kuadrat-terbesar": g_kuadrat_terbesar, "pld": g_pld,
+    "nilai-bentuk": g_nilai_bentuk, "pl-titik": g_pl_titik, "pl-letak": g_pl_letak,
+    "pk-campur-tahap": g_pk_campur_tahap, "pk-sifat": g_pk_sifat, "pk-negatif": g_pk_negatif, "pk-bertingkat": g_pk_bertingkat,
+    "pk-kuasa-tahap": g_pk_kuasa_tahap, "pk-kuasa": g_pk_kuasa, "pk-pecahan": g_pk_pecahan, "pk-gabung": g_pk_gabung,
+    "ak-jumlah": g_ak_jumlah, "ak-sederhana": g_ak_sederhana, "ak-rasional-tahap": g_ak_rasional_tahap,
+    "ak-rasional": g_ak_rasional, "ak-tunggal": g_ak_tunggal, "ak-kali": g_ak_kali,
+    "lg-arti-tahap": g_lg_arti_tahap, "lg-nilai": g_lg_nilai, "lg-numerus": g_lg_numerus, "lg-pecahan": g_lg_pecahan,
+    "lg-sifat-tahap": g_lg_sifat_tahap, "lg-tiga": g_lg_tiga, "lg-sifat": g_lg_sifat, "lg-rantai": g_lg_rantai,
+    "pl-potong-tahap": g_pl_potong_tahap, "pl-potong": g_pl_potong, "pl-garis": g_pl_garis, "pl-potong-satu": g_pl_potong_satu,
+    "pl-sistem-tahap": g_pl_sistem_tahap, "pl-uji-titik": g_pl_uji_titik, "pl-sistem-pilih": g_pl_sistem_pilih,
+    "pl-nomor": g_pl_nomor, "pl-optimum-tahap": g_pl_optimum_tahap, "pl-optimum": g_pl_optimum, "pl-model": g_pl_model,
+}.items()})
 
 
 # ---------- validation ----------

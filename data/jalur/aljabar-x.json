@@ -1,0 +1,8181 @@
+{
+ "id": "aljabar-x",
+ "kode": "ALX",
+ "status": "draf",
+ "subject": "Matematika",
+ "map": "matematika",
+ "src": "Kelas X",
+ "title": "Jalur Eksponen, Logaritma, dan Program Linear",
+ "lead": "Belajar mandiri Matematika kelas X dalam kartu pendek: sifat pangkat, bentuk akar, arti dan sifat logaritma, titik potong garis, daerah penyelesaian pertidaksamaan, dan program linear.",
+ "blurb": "Draf jalur belajar mandiri Matematika kelas X: pangkat dan akar, logaritma, titik potong garis, daerah penyelesaian, dan program linear.",
+ "sesi_menit": 15,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Pangkat sebagai perkalian berulang",
+   "kenapa": "Semua sifat pangkat dan logaritma berasal dari arti pangkat: aⁿ adalah n faktor a yang dikalikan.",
+   "untuk": [
+    "U1",
+    "U2",
+    "U4"
+   ],
+   "cek": [
+    "ALX-001",
+    "ALX-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "aⁿ = a × a × … × a, sebanyak n faktor: 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+       "2⁵ bukan 2 × 5. Pangkat menghitung banyaknya faktor.",
+       "Dalam soal campuran, pangkat dikerjakan sebelum perkalian: 3 × 2⁴ = 3 × 16 = 48."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 5 × 3².",
+       "langkah": [
+        "3² = 3 × 3 = 9.",
+        "5 × 9 = 45."
+       ]
+      }
+     }
+    ],
+    "soal": "ALX-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Bilangan kuadrat",
+   "kenapa": "Menyederhanakan akar berarti mencari faktor yang berupa bilangan kuadrat: 4, 9, 16, 25, 36, ...",
+   "untuk": [
+    "U3"
+   ],
+   "cek": [
+    "ALX-004",
+    "ALX-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Bilangan kuadrat: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, ...",
+       "√b adalah bilangan positif yang kuadratnya b: √144 = 12 karena 12² = 144.",
+       "Untuk mencari faktor kuadrat terbesar dari suatu bilangan, coba bagi dengan bilangan kuadrat dari yang besar ke yang kecil."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Bilangan kuadrat terbesar yang membagi 50?",
+       "langkah": [
+        "50 : 25 = 2, habis.",
+        "Bilangan kuadrat yang lebih besar (36, 49) tidak membagi 50, jadi jawabannya 25."
+       ]
+      }
+     }
+    ],
+    "soal": "ALX-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Persamaan linear satu variabel dan substitusi",
+   "kenapa": "Titik potong garis didapat dengan menyelesaikan persamaan satu variabel, dan nilai fungsi objektif dihitung dengan substitusi.",
+   "untuk": [
+    "U6",
+    "U8"
+   ],
+   "cek": [
+    "ALX-007",
+    "ALX-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Bilangan yang pindah ruas berubah tanda: x + 5 = 25 menjadi x = 25 − 5.",
+       "Lalu bagi kedua ruas dengan koefisien x: 4x = 20 menjadi x = 5.",
+       "Substitusi: ganti setiap huruf dengan bilangannya, kalikan dulu, baru jumlahkan."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Tentukan x jika 3x + 4 = 19.",
+       "langkah": [
+        "3x = 19 − 4 = 15.",
+        "x = 15 : 3 = 5."
+       ]
+      }
+     }
+    ],
+    "soal": "ALX-009"
+   }
+  },
+  {
+   "id": "P4",
+   "judul": "Koordinat titik",
+   "kenapa": "Garis dan daerah penyelesaian dibaca dari koordinat (x, y) pada bidang Cartesius.",
+   "untuk": [
+    "U6",
+    "U7"
+   ],
+   "cek": [
+    "ALX-010",
+    "ALX-011"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Titik (x, y): x = geser mendatar (kanan positif), y = geser tegak (atas positif). Mendatar dulu, baru tegak.",
+       "Titik pada sumbu X punya y = 0, misalnya (6, 0). Titik pada sumbu Y punya x = 0, misalnya (0, 4).",
+       "Kuadran I adalah daerah x > 0 dan y > 0 (kanan atas)."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Titik 2 satuan ke kiri dan 5 satuan ke atas dari titik asal.",
+       "langkah": [
+        "Ke kiri berarti x negatif: x = −2.",
+        "Ke atas berarti y positif: y = 5. Titiknya (−2, 5)."
+       ]
+      }
+     }
+    ],
+    "soal": "ALX-012"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "Pangkat dan akar",
+   "unit": [
+    "U1",
+    "U2",
+    "U3"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Logaritma",
+   "unit": [
+    "U4",
+    "U5"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Garis dan program linear",
+   "unit": [
+    "U6",
+    "U7",
+    "U8"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "Sifat-sifat pangkat",
+   "simpul": [
+    "ALJ-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Sebuah folder berisi 2³ = 8 berkas. Kamu menyalinnya ke 2² = 4 flashdisk. Berapa berkas semuanya, dan bagaimana menuliskannya sebagai pangkat 2?",
+    "soal": "ALX-013"
+   },
+   "media": {
+    "judul": "Pangkat sebagai perkalian berulang",
+    "alat": [
+     "pangkat"
+    ],
+    "data": {
+     "basis": [
+      "a",
+      "2"
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "aⁿ = a × a × … × a (n faktor).",
+       "aᵐ × aⁿ = aᵐ⁺ⁿ: banyak faktornya dijumlahkan.",
+       "aᵐ : aⁿ = aᵐ⁻ⁿ: faktor yang sama dicoret.",
+       "(aᵐ)ⁿ = aᵐⁿ: kelompok m faktor diulang n kali, jadi pangkatnya dikalikan.",
+       "a⁰ = 1 untuk a ≠ 0, karena aⁿ : aⁿ = 1.",
+       "a⁻ⁿ = [[1|aⁿ]]: pangkat negatif berarti kebalikan, bukan bilangan negatif."
+      ]
+     },
+     {
+      "jebakan": [
+       "2³ × 2² = 2⁵, bukan 2⁶: pangkatnya dijumlahkan, bukan dikalikan.",
+       "5⁻² = [[1|25]], bukan −25.",
+       "3⁰ = 1, bukan 0."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sederhanakan a⁵ × a³ : a⁴, lalu hitung nilainya untuk a = 2.",
+    "langkah": [
+     "a⁵ × a³ = a⁵⁺³ = a⁸.",
+     "a⁸ : a⁴ = a⁸⁻⁴ = a⁴.",
+     "Untuk a = 2: 2⁴ = 16."
+    ]
+   },
+   "bersama": "ALX-014",
+   "sendiri": [
+    "ALX-015",
+    "ALX-016",
+    "ALX-017"
+   ],
+   "ringkas": [
+    "Perkalian basis sama: pangkat dijumlah. Pembagian: dikurang. Pangkat dari pangkat: dikali.",
+    "a⁰ = 1 dan a⁻ⁿ = [[1|aⁿ]].",
+    "Kalau ragu, tulis sebagai perkalian berulang."
+   ],
+   "lanjut": "Bagaimana jika ada koefisien dan beberapa variabel, seperti (4p²)³ atau [[4m³n⁴|5m²n³]]?"
+  },
+  {
+   "id": "U2",
+   "judul": "Menyederhanakan bentuk pangkat",
+   "simpul": [
+    "ALJ-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Sebuah persegi bersisi 2a. Luasnya (2a)². Apakah sama dengan 2a²?",
+    "soal": "ALX-018"
+   },
+   "media": {
+    "judul": "Koefisien dan variabel",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "(ab)ⁿ = aⁿbⁿ: setiap faktor di dalam kurung dipangkatkan, termasuk koefisiennya.",
+       "Pada pecahan, koefisien disederhanakan seperti pecahan biasa.",
+       "Untuk variabel yang sama, pangkat pembilang dikurangi pangkat penyebut.",
+       "Pangkat yang hasilnya negatif dipindah ke penyebut dengan pangkat positif: m⁻² = [[1|m²]]."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Sederhanakan (2x³)².",
+       "langkah": [
+        "Koefisien: 2² = 4.",
+        "Variabel: (x³)² = x⁶.",
+        "Hasil: 4x⁶."
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "(4p²)³ = 64p⁶, bukan 4p⁶ (koefisien lupa dipangkatkan) dan bukan 12p⁶ (4 dikali 3).",
+       "Saat membagi, pangkat dikurangkan, bukan dijumlahkan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sederhanakan [[12x⁵y²|4x²y⁵]].",
+    "langkah": [
+     "Koefisien: [[12|4]] = 3.",
+     "x: x⁵ : x² = x³.",
+     "y: y² : y⁵ = y⁻³ = [[1|y³]].",
+     "Hasil: [[3x³|y³]]."
+    ]
+   },
+   "bersama": "ALX-019",
+   "sendiri": [
+    "ALX-020",
+    "ALX-021",
+    "ALX-022"
+   ],
+   "ringkas": [
+    "Koefisien ikut dipangkatkan: (ka)ⁿ = kⁿaⁿ.",
+    "Koefisien disederhanakan seperti pecahan; pangkat variabel dikurangkan.",
+    "Pangkat negatif pindah ke penyebut."
+   ],
+   "lanjut": "Bagaimana dengan bentuk akar, seperti √72 atau [[4|3 + √5]]?"
+  },
+  {
+   "id": "U3",
+   "judul": "Bentuk akar",
+   "simpul": [
+    "ALJ-01"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Seorang teman menulis √9 + √16 = √25. Rasanya rapi. Benarkah?",
+    "soal": "ALX-023"
+   },
+   "media": {
+    "judul": "Menyederhanakan dan merasionalkan akar",
+    "alat": [
+     "akar"
+    ],
+    "data": {
+     "bilangan": [
+      8,
+      12,
+      18,
+      20,
+      27,
+      32,
+      45,
+      48,
+      50,
+      72,
+      75,
+      98
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "√a × √b = √(ab) dan √a : √b = √(a : b).",
+       "Menyederhanakan: √72 = √(36 × 2) = 6√2. Pakai faktor kuadrat terbesar.",
+       "Akar sejenis dijumlahkan seperti suku sejenis: 3√5 + 6√5 = 9√5. √5 dan √7 tidak sejenis, jadi tidak bisa digabung.",
+       "Merasionalkan [[a|√b]]: kalikan dengan [[√b|√b]], hasilnya [[a√b|b]].",
+       "Merasionalkan [[k|a + √c]]: kalikan dengan sekawan [[a − √c|a − √c]]; penyebutnya menjadi a² − c."
+      ]
+     },
+     {
+      "jebakan": [
+       "√9 + √16 = 3 + 4 = 7, bukan √25 = 5.",
+       "(3 + √5)(3 − √5) = 9 − 5 = 4, bukan 9 + 5."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Sederhanakan √72 + √8.",
+    "langkah": [
+     "√72 = √(36 × 2) = 6√2.",
+     "√8 = √(4 × 2) = 2√2.",
+     "6√2 + 2√2 = 8√2, karena keduanya akar sejenis."
+    ]
+   },
+   "bersama": "ALX-024",
+   "sendiri": [
+    "ALX-025",
+    "ALX-026",
+    "ALX-027",
+    "ALX-028"
+   ],
+   "ringkas": [
+    "Sederhanakan akar dengan faktor kuadrat terbesar.",
+    "Hanya akar sejenis yang bisa dijumlah atau dikurang.",
+    "Penyebut akar dirasionalkan: kalikan dengan √b atau dengan sekawannya."
+   ],
+   "lanjut": "Pangkat menjawab \"2⁵ = berapa?\". Bagaimana menjawab kebalikannya: \"2 pangkat berapa hasilnya 32?\""
+  },
+  {
+   "id": "U4",
+   "judul": "Arti logaritma",
+   "simpul": [
+    "ALJ-02"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Bakteri membelah menjadi dua setiap jam. Satu bakteri menjadi 32 bakteri setelah berapa jam?",
+    "soal": "ALX-030"
+   },
+   "media": {
+    "judul": "Logaritma adalah pangkat",
+    "alat": [
+     "logaritma"
+    ],
+    "data": {
+     "basis": [
+      2,
+      3,
+      5,
+      10
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "ᵃlog b = c artinya aᶜ = b. Contoh: ²log 32 = 5 karena 2⁵ = 32.",
+       "Syarat: basis a > 0 dan a ≠ 1; numerus b > 0.",
+       "log tanpa basis berarti basis 10: log 1.000 = 3.",
+       "ᵃlog a = 1, ᵃlog 1 = 0, dan ᵃlog aⁿ = n.",
+       "ᵃlog [[1|aⁿ]] = −n, karena [[1|aⁿ]] = a⁻ⁿ."
+      ]
+     },
+     {
+      "jebakan": [
+       "²log 8 = 3, bukan 8 : 2 = 4.",
+       "Logaritma dari pecahan yang kurang dari 1 bernilai negatif."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan ⁵log 125 dan ²log [[1|8]].",
+    "langkah": [
+     "125 = 5 × 5 × 5 = 5³, jadi ⁵log 125 = 3.",
+     "[[1|8]] = [[1|2³]] = 2⁻³, jadi ²log [[1|8]] = −3."
+    ]
+   },
+   "bersama": "ALX-031",
+   "sendiri": [
+    "ALX-032",
+    "ALX-033",
+    "ALX-034"
+   ],
+   "ringkas": [
+    "ᵃlog b = c ⇔ aᶜ = b.",
+    "Tulis numerus sebagai pangkat dari basis.",
+    "Numerus pecahan [[1|aⁿ]] memberi −n."
+   ],
+   "lanjut": "Bagaimana menghitung ²log 12 + ²log 6 − ²log 9 tanpa tahu nilai masing-masing logaritma?"
+  },
+  {
+   "id": "U5",
+   "judul": "Sifat-sifat logaritma",
+   "simpul": [
+    "ALJ-02"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "²log 8 = 3 dan ²log 4 = 2. Bagaimana dengan ²log 8 + ²log 4?",
+    "soal": "ALX-035"
+   },
+   "media": {
+    "judul": "Sifat logaritma",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Sifat",
+        "Contoh"
+       ],
+       "rows": [
+        [
+         "ᵃlog b + ᵃlog c = ᵃlog (b × c)",
+         "²log 8 + ²log 4 = ²log 32 = 5"
+        ],
+        [
+         "ᵃlog b − ᵃlog c = ᵃlog (b : c)",
+         "³log 54 − ³log 2 = ³log 27 = 3"
+        ],
+        [
+         "ᵃlog bⁿ = n · ᵃlog b",
+         "⁵log 25 = ⁵log 5² = 2 · ⁵log 5 = 2"
+        ],
+        [
+         "ᵃlog b · ᵇlog c = ᵃlog c",
+         "⁵log 2 · ²log 25 = ⁵log 25 = 2"
+        ],
+        [
+         "ᵃlog b = [[log b|log a]]",
+         "⁴log 8 = [[log 8|log 4]] = [[3 log 2|2 log 2]] = [[3|2]]"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "ᵃlog (b + c) tidak sama dengan ᵃlog b + ᵃlog c.",
+       "Sifat penjumlahan dan pengurangan hanya berlaku jika basisnya sama."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Hitung ²log 12 + ²log 6 − ²log 9.",
+    "langkah": [
+     "Basis sama, jadi gabungkan: ²log ([[12 × 6|9]]) = ²log [[72|9]] = ²log 8.",
+     "2³ = 8, jadi hasilnya 3."
+    ]
+   },
+   "bersama": "ALX-036",
+   "sendiri": [
+    "ALX-037",
+    "ALX-038",
+    "ALX-039",
+    "ALX-040"
+   ],
+   "ringkas": [
+    "Jumlah logaritma berbasis sama → numerus dikali; selisih → numerus dibagi.",
+    "ᵃlog bⁿ = n · ᵃlog b; berantai: ᵃlog b · ᵇlog c = ᵃlog c.",
+    "Basis berbeda? Hitung setiap logaritma sendiri-sendiri."
+   ],
+   "lanjut": "Pangkat dan logaritma selesai. Sekarang: bagaimana menggambar garis 2x + 3y = 12 dengan cepat?"
+  },
+  {
+   "id": "U6",
+   "judul": "Titik potong garis dengan sumbu",
+   "simpul": [
+    "ALJ-04"
+   ],
+   "butuh": [
+    "P3",
+    "P4"
+   ],
+   "kait": {
+    "teks": "Untuk menggambar garis lurus cukup dua titik. Dua titik yang paling mudah dicari adalah tempat garis memotong sumbu X dan sumbu Y.",
+    "soal": "ALX-042"
+   },
+   "media": {
+    "judul": "Titik potong dengan sumbu",
+    "alat": [
+     "daerah"
+    ],
+    "data": {
+     "ganti": false,
+     "kasus": [
+      {
+       "nama": "2x + 3y = 12",
+       "pt": [
+        [
+         2,
+         3,
+         "=",
+         12
+        ]
+       ],
+       "batas": [
+        -1,
+        8,
+        -1,
+        6
+       ]
+      },
+      {
+       "nama": "6x − 2y = 12",
+       "pt": [
+        [
+         6,
+         -2,
+         "=",
+         12
+        ]
+       ],
+       "batas": [
+        -2,
+        5,
+        -7,
+        3
+       ]
+      },
+      {
+       "nama": "x + 4y = 8",
+       "pt": [
+        [
+         1,
+         4,
+         "=",
+         8
+        ]
+       ],
+       "batas": [
+        -1,
+        9,
+        -1,
+        4
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Titik potong dengan sumbu X: substitusi y = 0. Titik potong dengan sumbu Y: substitusi x = 0.",
+       "Garis ax + by = c memotong sumbu X di ([[c|a]], 0) dan sumbu Y di (0, [[c|b]]).",
+       "Grafiknya cukup digambar melalui dua titik potong itu.",
+       "Koefisien negatif membuat titik potongnya negatif: 6x − 2y = 12 memotong sumbu Y di (0, −6)."
+      ]
+     },
+     {
+      "jebakan": [
+       "Titik potong sumbu X ditulis (x, 0), bukan (0, x).",
+       "2x + 3y = 12 memotong sumbu X di (6, 0), bukan di (2, 0): koefisien bukan titik potong."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Gambar garis 6x − 2y = 12.",
+    "fig": "daerah",
+    "p": {
+     "pt": [
+      [
+       6,
+       -2,
+       "=",
+       12
+      ]
+     ],
+     "batas": [
+      -2,
+      5,
+      -7,
+      3
+     ]
+    },
+    "langkah": [
+     "Sumbu X (y = 0): 6x = 12, x = 2 → (2, 0). Sumbu Y (x = 0): −2y = 12, y = −6 → (0, −6).",
+     "Tarik garis lurus melalui (2, 0) dan (0, −6)."
+    ]
+   },
+   "bersama": "ALX-043",
+   "sendiri": [
+    "ALX-044",
+    "ALX-045",
+    "ALX-046"
+   ],
+   "ringkas": [
+    "Sumbu X: y = 0. Sumbu Y: x = 0.",
+    "ax + by = c memotong sumbu di ([[c|a]], 0) dan (0, [[c|b]]).",
+    "Garis melalui (p, 0) dan (0, q): qx + py = pq."
+   ],
+   "lanjut": "Garis membagi bidang menjadi dua bagian. Bagian mana yang memenuhi x + y > 6?"
+  },
+  {
+   "id": "U7",
+   "judul": "Daerah penyelesaian pertidaksamaan",
+   "simpul": [
+    "ALJ-04"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Garis x + y = 6 membelah bidang. Di satu sisi x + y lebih dari 6, di sisi lain kurang dari 6. Cara tercepat untuk tahu sisi mana: uji satu titik.",
+    "soal": "ALX-047"
+   },
+   "media": {
+    "judul": "Daerah penyelesaian",
+    "alat": [
+     "daerah"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Satu pertidaksamaan",
+       "pt": [
+        [
+         1,
+         1,
+         ">",
+         6
+        ]
+       ],
+       "batas": [
+        -1,
+        9,
+        -1,
+        9
+       ]
+      },
+      {
+       "nama": "Sistem",
+       "pt": [
+        [
+         1,
+         1,
+         "≥",
+         3
+        ],
+        [
+         2,
+         3,
+         "≤",
+         24
+        ],
+        [
+         1,
+         0,
+         "≥",
+         0
+        ],
+        [
+         0,
+         1,
+         "≥",
+         0
+        ]
+       ],
+       "batas": [
+        -1,
+        13,
+        -1,
+        9
+       ]
+      },
+      {
+       "nama": "Koefisien negatif",
+       "pt": [
+        [
+         2,
+         -1,
+         "≤",
+         4
+        ],
+        [
+         1,
+         0,
+         "≥",
+         0
+        ],
+        [
+         0,
+         1,
+         "≥",
+         0
+        ]
+       ],
+       "batas": [
+        -1,
+        6,
+        -5,
+        5
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Gambar garis batasnya dari dua titik potong: garis penuh untuk ≤ atau ≥, putus-putus untuk < atau >.",
+       "Uji satu titik yang tidak terletak pada garis, biasanya (0, 0). Jika pertidaksamaannya benar, daerahnya di sisi titik itu; jika salah, di seberangnya.",
+       "Jika garis melalui (0, 0), uji titik lain, misalnya (1, 0).",
+       "x ≥ 0 dan y ≥ 0 membatasi daerah di kuadran I.",
+       "Daerah penyelesaian sistem adalah irisan: bagian yang memenuhi semua pertidaksamaan."
+      ]
+     },
+     {
+      "jebakan": [
+       "\"≤ berarti di bawah garis\" tidak selalu benar, misalnya jika koefisien y negatif. Selalu uji titik.",
+       "Titik tepat pada garis putus-putus tidak termasuk daerah penyelesaian."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan daerah penyelesaian sistem {x + y ≥ 3; 2x + 3y ≤ 24; x ≥ 0; y ≥ 0}.",
+    "fig": "daerah",
+    "p": {
+     "pt": [
+      [
+       1,
+       1,
+       "≥",
+       3
+      ],
+      [
+       2,
+       3,
+       "≤",
+       24
+      ],
+      [
+       1,
+       0,
+       "≥",
+       0
+      ],
+      [
+       0,
+       1,
+       "≥",
+       0
+      ]
+     ],
+     "batas": [
+      -1,
+      13,
+      -1,
+      9
+     ]
+    },
+    "langkah": [
+     "x + y = 3 memotong (3, 0) dan (0, 3); 2x + 3y = 24 memotong (12, 0) dan (0, 8). Keduanya garis penuh.",
+     "Uji (0, 0): 0 ≥ 3 salah, jadi daerah x + y ≥ 3 di seberang titik asal; 0 ≤ 24 benar, jadi daerah 2x + 3y ≤ 24 di sisi titik asal. Dengan x ≥ 0 dan y ≥ 0, daerahnya adalah bagian kuadran I di antara kedua garis (diarsir)."
+    ]
+   },
+   "bersama": "ALX-048",
+   "sendiri": [
+    "ALX-049",
+    "ALX-050",
+    "ALX-051",
+    "ALX-052"
+   ],
+   "ringkas": [
+    "Garis batas dari titik potong; penuh untuk ≤, ≥ dan putus-putus untuk <, >.",
+    "Uji titik (0, 0) untuk memilih sisi.",
+    "Sistem: irisan semua daerah, dengan x ≥ 0, y ≥ 0 di kuadran I."
+   ],
+   "lanjut": "Bagaimana daerah seperti ini dipakai untuk mencari keuntungan terbesar?"
+  },
+  {
+   "id": "U8",
+   "judul": "Program linear",
+   "simpul": [
+    "ALJ-04"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Pedagang, penjahit, dan pengelola parkir sama-sama punya batasan (modal, bahan, tempat) dan ingin hasil terbesar. Langkah pertama: menerjemahkan kalimat menjadi pertidaksamaan.",
+    "soal": "ALX-053"
+   },
+   "media": {
+    "judul": "Dari cerita ke nilai optimum",
+    "alat": [
+     "daerah"
+    ],
+    "data": {
+     "ganti": false,
+     "kasus": [
+      {
+       "nama": "Penjahit",
+       "pt": [
+        [
+         2,
+         1,
+         "≤",
+         16
+        ],
+        [
+         1,
+         2,
+         "≤",
+         14
+        ],
+        [
+         1,
+         0,
+         "≥",
+         0
+        ],
+        [
+         0,
+         1,
+         "≥",
+         0
+        ]
+       ],
+       "batas": [
+        -1,
+        15,
+        -1,
+        17
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "1. Tentukan variabel: x dan y, misalnya banyak barang jenis I dan jenis II.",
+       "2. Susun tabel: setiap baris satu batasan (bahan, modal, tempat), kolomnya x, y, dan persediaan.",
+       "3. Tulis kendala: \"paling banyak\", \"tersedia\", \"tidak lebih dari\" → ≤; \"paling sedikit\", \"minimal\" → ≥. Tambahkan x ≥ 0 dan y ≥ 0.",
+       "4. Tulis fungsi objektif, misalnya laba f(x, y) = 40.000x + 30.000y.",
+       "5. Gambar daerahnya, cari semua titik pojok (titik potong dengan sumbu dan titik potong dua garis), lalu hitung f di setiap titik pojok."
+      ]
+     },
+     {
+      "tabel": {
+       "cols": [
+        "Bahan",
+        "Model A (x)",
+        "Model B (y)",
+        "Persediaan"
+       ],
+       "rows": [
+        [
+         "Sutra (m)",
+         "2",
+         "1",
+         "16"
+        ],
+        [
+         "Katun (m)",
+         "1",
+         "2",
+         "14"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Nilai maksimum tidak selalu di titik potong dua garis. Hitung semua titik pojok.",
+       "\"Paling banyak\" berarti ≤, bukan ≥."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Penjahit punya 16 m kain sutra dan 14 m kain katun. Model A perlu 2 m sutra dan 1 m katun; model B perlu 1 m sutra dan 2 m katun. Laba model A Rp40.000,00 dan model B Rp30.000,00. Berapa laba maksimum?",
+    "fig": "daerah",
+    "p": {
+     "pt": [
+      [
+       2,
+       1,
+       "≤",
+       16
+      ],
+      [
+       1,
+       2,
+       "≤",
+       14
+      ],
+      [
+       1,
+       0,
+       "≥",
+       0
+      ],
+      [
+       0,
+       1,
+       "≥",
+       0
+      ]
+     ],
+     "batas": [
+      -1,
+      15,
+      -1,
+      17
+     ],
+     "pojok": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       0,
+       7
+      ]
+     ]
+    },
+    "langkah": [
+     "Model: 2x + y ≤ 16 (sutra), x + 2y ≤ 14 (katun), x ≥ 0, y ≥ 0. Titik potong: 2x + y = 16 di (8, 0) dan (0, 16); x + 2y = 14 di (14, 0) dan (0, 7).",
+     "Uji (0, 0): 0 ≤ 16 dan 0 ≤ 14 benar, jadi daerahnya di sisi titik asal (diarsir).",
+     "Titik pojok: (0, 0), (8, 0), (0, 7), dan titik potong kedua garis. Jumlahkan kedua persamaan: 3x + 3y = 30, jadi x + y = 10. Kurangkan dari x + 2y = 14: y = 4, lalu x = 6.",
+     "f = 40x + 30y (ribu rupiah): f(8, 0) = 320, f(6, 4) = 360, f(0, 7) = 210. Laba maksimum Rp360.000,00 dengan 6 model A dan 4 model B."
+    ]
+   },
+   "bersama": "ALX-054",
+   "sendiri": [
+    "ALX-055",
+    "ALX-056",
+    "ALX-057"
+   ],
+   "ringkas": [
+    "Variabel → tabel → kendala (≤ atau ≥, plus x ≥ 0, y ≥ 0) → fungsi objektif.",
+    "Optimum ada di salah satu titik pojok daerah penyelesaian.",
+    "Hitung f di semua titik pojok, jangan hanya di titik potong dua garis."
+   ],
+   "lanjut": "Semua unit selesai. Ujian akhir mencampur semua jenis soal, termasuk tiga soal setara TKA."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari ketiga paket diacak, termasuk tiga soal setara TKA. Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "ALX-017",
+   "ALX-020",
+   "ALX-021",
+   "ALX-022",
+   "ALX-025",
+   "ALX-028",
+   "ALX-029",
+   "ALX-032",
+   "ALX-038",
+   "ALX-039",
+   "ALX-041",
+   "ALX-044",
+   "ALX-050",
+   "ALX-051",
+   "ALX-056",
+   "ALX-058"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Pangkat dikalikan saat basis yang sama dikalikan",
+   "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ. Tulis sebagai perkalian berulang: a³ × a² = (a·a·a)(a·a) = a⁵, bukan a⁶."
+  },
+  "M02": {
+   "judul": "Pangkat dijumlahkan pada pangkat dari pangkat",
+   "teks": "(aᵐ)ⁿ = aᵐⁿ: kelompok m faktor diulang n kali. (2²)³ = 2² · 2² · 2² = 2⁶, bukan 2⁵."
+  },
+  "M03": {
+   "judul": "Pangkat dikira perkalian dengan bilangan pangkatnya",
+   "teks": "Pangkat menghitung banyaknya faktor: 2⁵ = 2 × 2 × 2 × 2 × 2 = 32, bukan 2 × 5 = 10. Begitu juga (p⁴)² = p⁸, bukan 2p⁴."
+  },
+  "M04": {
+   "judul": "Pangkat nol dikira nol",
+   "teks": "a⁰ = 1 untuk a ≠ 0, karena aⁿ : aⁿ = 1 dan juga aⁿ⁻ⁿ = a⁰."
+  },
+  "M05": {
+   "judul": "Pangkat negatif dikira bilangan negatif",
+   "teks": "a⁻ⁿ = [[1|aⁿ]]: hasilnya pecahan positif. 5⁻² = [[1|25]], bukan −25. Pada pecahan, variabel berpangkat negatif pindah ke penyebut."
+  },
+  "M06": {
+   "judul": "Koefisien tidak ikut dipangkatkan",
+   "teks": "(ka)ⁿ = kⁿaⁿ: semua faktor di dalam kurung dipangkatkan. (4p²)³ = 4³p⁶ = 64p⁶."
+  },
+  "M07": {
+   "judul": "Pangkat dibagi saat membagi",
+   "teks": "aᵐ : aⁿ = aᵐ⁻ⁿ: faktor yang sama dicoret, jadi pangkatnya dikurangkan, bukan dibagi."
+  },
+  "M08": {
+   "judul": "Pangkat dijumlahkan saat membagi",
+   "teks": "Pada pembagian (pecahan), pangkat pembilang dikurangi pangkat penyebut: [[m³|m²]] = m, bukan m⁵."
+  },
+  "M09": {
+   "judul": "Penyederhanaan akar belum tuntas",
+   "teks": "Pakai faktor kuadrat terbesar dan ambil akarnya: √72 = √(36 × 2) = 6√2. 3√8 masih bisa disederhanakan, dan 36√2 lupa mengakarkan 36."
+  },
+  "M10": {
+   "judul": "Akar tak sejenis digabung",
+   "teks": "√a + √b ≠ √(a + b). Hanya akar sejenis (bilangan di bawah akar sama) yang koefisiennya dijumlahkan: 3√5 + 6√5 = 9√5."
+  },
+  "M11": {
+   "judul": "Salah merasionalkan penyebut",
+   "teks": "[[a|√b]] dikalikan [[√b|√b]] menjadi [[a√b|b]]. [[k|a + √c]] dikalikan sekawan [[a − √c|a − √c]]: penyebutnya a² − c (bukan a² + c) dan tanda di pembilang ikut berubah."
+  },
+  "M12": {
+   "judul": "Logaritma tidak dibaca sebagai pangkat",
+   "teks": "ᵃlog b = c artinya aᶜ = b. ²log 8 = 3 karena 2³ = 8, bukan 8 : 2. Jika ᵃlog x = c, maka x = aᶜ, bukan a × c."
+  },
+  "M13": {
+   "judul": "Sifat logaritma dipakai pada penjumlahan numerus",
+   "teks": "ᵃlog b + ᵃlog c = ᵃlog (b × c) dan ᵃlog b − ᵃlog c = ᵃlog (b : c). Tidak ada sifat untuk ᵃlog (b + c) atau ᵃlog (b − c)."
+  },
+  "M14": {
+   "judul": "Tanda negatif hilang",
+   "teks": "[[1|aⁿ]] = a⁻ⁿ, jadi ᵃlog [[1|aⁿ]] = −n. Numerus yang kurang dari 1 selalu memberi logaritma negatif."
+  },
+  "M15": {
+   "judul": "Logaritma berantai salah",
+   "teks": "ᵃlog b · ᵇlog c = ᵃlog c: bilangan di tengah saling menghapus, hasilnya logaritma dari a ke c, bukan 1 atau 0."
+  },
+  "M16": {
+   "judul": "Titik potong sumbu X dan sumbu Y tertukar",
+   "teks": "Sumbu X: y = 0, titiknya (x, 0). Sumbu Y: x = 0, titiknya (0, y). Pada 2x + 3y = 12, sumbu X di (6, 0) dan sumbu Y di (0, 4)."
+  },
+  "M17": {
+   "judul": "Koefisien dikira titik potong",
+   "teks": "Titik potong didapat dengan membagi ruas kanan dengan koefisien: 2x + 3y = 12 memotong sumbu X di x = 12 : 2 = 6, bukan di x = 2."
+  },
+  "M18": {
+   "judul": "Tanda titik potong salah",
+   "teks": "Pakai tanda koefisiennya: 6x − 2y = 12 dengan x = 0 memberi −2y = 12, y = −6. Jangan membalik tanda tanpa alasan."
+  },
+  "M19": {
+   "judul": "Sisi daerah tidak diuji",
+   "teks": "Uji satu titik, misalnya (0, 0). Jika benar, daerahnya di sisi titik itu; jika salah, di seberangnya. \"≤ berarti di bawah\" tidak selalu benar."
+  },
+  "M20": {
+   "judul": "Hanya sebagian pertidaksamaan diperiksa",
+   "teks": "Titik di daerah penyelesaian sistem harus memenuhi semua pertidaksamaan, termasuk x ≥ 0 dan y ≥ 0. Satu saja yang salah berarti titik itu di luar."
+  },
+  "M21": {
+   "judul": "Syarat x ≥ 0 dan y ≥ 0 dilupakan",
+   "teks": "Banyak barang tidak mungkin negatif, dan daerah yang diarsir hanya di kuadran I. Sistemnya harus memuat x ≥ 0 dan y ≥ 0."
+  },
+  "M22": {
+   "judul": "\"Paling banyak\" dan \"paling sedikit\" tertukar",
+   "teks": "Paling banyak, maksimal, tersedia, tidak lebih dari → ≤. Paling sedikit, minimal, tidak kurang dari → ≥."
+  },
+  "M23": {
+   "judul": "Nilai optimum hanya dicari di satu titik",
+   "teks": "Hitung fungsi objektif di semua titik pojok, lalu bandingkan. Maksimum bisa di titik potong dengan sumbu, tidak selalu di titik potong dua garis; jangan tertukar dengan nilai terkecil."
+  },
+  "M24": {
+   "judul": "Koefisien x dan y tertukar",
+   "teks": "Bilangan di kolom x (misalnya harga barang jenis I) menjadi koefisien x; bilangan di kolom y menjadi koefisien y. Susun tabel dulu agar tidak tertukar."
+  },
+  "M25": {
+   "judul": "Perkalian dikerjakan sebelum pangkat",
+   "teks": "Pangkat dikerjakan lebih dulu: 3 × 2⁴ = 3 × 16 = 48, bukan (3 × 2)⁴ = 6⁴."
+  },
+  "M26": {
+   "judul": "Tanda tidak berubah saat pindah ruas",
+   "teks": "Bilangan yang pindah ruas berubah tanda: 4x + 5 = 25 menjadi 4x = 25 − 5 = 20."
+  },
+  "M27": {
+   "judul": "Urutan koordinat (x, y) tertukar",
+   "teks": "Koordinat ditulis (x, y): geser mendatar dulu, baru tegak. Saat substitusi, x diganti nilai x dan y diganti nilai y."
+  }
+ },
+ "soal": [
+  {
+   "id": "ALX-001",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "pk-nilai",
+   "bantuan": [
+    "Pangkat n berarti bilangan itu dikalikan dengan dirinya sendiri sebanyak n faktor.",
+    "Tulis semua faktornya, lalu kalikan satu per satu."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 2⁵.",
+     "p": {
+      "a": 2,
+      "n": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 32,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+      "Bukan 2 × 5 = 10: pangkat menyatakan banyaknya faktor."
+     ]
+    },
+    {
+     "soal": "Hitung 3⁴.",
+     "p": {
+      "a": 3,
+      "n": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 81,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "3⁴ = 3 × 3 × 3 × 3 = 81.",
+      "Bukan 3 × 4 = 12: pangkat menyatakan banyaknya faktor."
+     ]
+    },
+    {
+     "soal": "Hitung 5³.",
+     "p": {
+      "a": 5,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 125,
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "5³ = 5 × 5 × 5 = 125.",
+      "Bukan 5 × 3 = 15: pangkat menyatakan banyaknya faktor."
+     ]
+    },
+    {
+     "soal": "Hitung 4³.",
+     "p": {
+      "a": 4,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 64,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "4³ = 4 × 4 × 4 = 64.",
+      "Bukan 4 × 3 = 12: pangkat menyatakan banyaknya faktor."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-002",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "pk-urutan",
+   "bantuan": [
+    "Urutan operasi: pangkat dulu, baru perkalian.",
+    "Hitung pangkatnya saja dulu, lalu kalikan hasilnya."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 3 × 2⁴.",
+     "p": {
+      "k": 3,
+      "a": 2,
+      "n": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 48,
+     "salah": [
+      {
+       "nilai": 1296,
+       "m": "M25"
+      },
+      {
+       "nilai": 24,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "Pangkat dikerjakan lebih dulu: 2⁴ = 16.",
+      "3 × 16 = 48."
+     ]
+    },
+    {
+     "soal": "Hitung 5 × 3².",
+     "p": {
+      "k": 5,
+      "a": 3,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 45,
+     "salah": [
+      {
+       "nilai": 225,
+       "m": "M25"
+      },
+      {
+       "nilai": 30,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "Pangkat dikerjakan lebih dulu: 3² = 9.",
+      "5 × 9 = 45."
+     ]
+    },
+    {
+     "soal": "Hitung 2 × 5³.",
+     "p": {
+      "k": 2,
+      "a": 5,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 250,
+     "salah": [
+      {
+       "nilai": 1000,
+       "m": "M25"
+      },
+      {
+       "nilai": 30,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "Pangkat dikerjakan lebih dulu: 5³ = 125.",
+      "2 × 125 = 250."
+     ]
+    },
+    {
+     "soal": "Hitung 4 × 3³.",
+     "p": {
+      "k": 4,
+      "a": 3,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 108,
+     "salah": [
+      {
+       "nilai": 1728,
+       "m": "M25"
+      },
+      {
+       "nilai": 36,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "Pangkat dikerjakan lebih dulu: 3³ = 27.",
+      "4 × 27 = 108."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-003",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "Hitung berapa kali 2 muncul sebagai faktor.",
+    "2 × 2 = 4, 4 × 2 = 8, dan seterusnya."
+   ],
+   "varian": [
+    {
+     "soal": "Tulis 2 × 2 × 2 × 2 × 2 × 2 sebagai bentuk pangkat 2ⁿ. Berapa n?",
+     "satuan": "(pangkat)",
+     "kunci": 6,
+     "pembahasan": [
+      "Ada enam faktor 2, jadi 2 × 2 × 2 × 2 × 2 × 2 = 2⁶.",
+      "n = 6 (nilainya 64)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-004",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "√b adalah bilangan positif yang kuadratnya b.",
+    "Coba kuadratkan 10, 11, 12, ... sampai hasilnya cocok."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung √144.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 12,
+     "pembahasan": [
+      "Cari bilangan yang kuadratnya 144: 12² = 144.",
+      "Jadi √144 = 12."
+     ]
+    },
+    {
+     "soal": "Hitung √196.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 14,
+     "pembahasan": [
+      "Cari bilangan yang kuadratnya 196: 14² = 196.",
+      "Jadi √196 = 14."
+     ]
+    },
+    {
+     "soal": "Hitung √225.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 15,
+     "pembahasan": [
+      "Cari bilangan yang kuadratnya 225: 15² = 225.",
+      "Jadi √225 = 15."
+     ]
+    },
+    {
+     "soal": "Hitung √169.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 13,
+     "pembahasan": [
+      "Cari bilangan yang kuadratnya 169: 13² = 169.",
+      "Jadi √169 = 13."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-005",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "kuadrat-terbesar",
+   "bantuan": [
+    "Daftar bilangan kuadrat: 4, 9, 16, 25, 36, 49, 64, ...",
+    "Coba bagi dari yang besar ke yang kecil; berhenti pada yang pertama membagi habis."
+   ],
+   "varian": [
+    {
+     "soal": "Bilangan kuadrat terbesar (4, 9, 16, 25, 36, ...) yang membagi habis 72 adalah ....",
+     "p": {
+      "n": 72
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M09"
+      },
+      {
+       "nilai": 9,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Bilangan kuadrat yang membagi 72: 4, 9, 36.",
+      "Yang terbesar 36, karena 72 = 36 × 2."
+     ]
+    },
+    {
+     "soal": "Bilangan kuadrat terbesar (4, 9, 16, 25, 36, ...) yang membagi habis 48 adalah ....",
+     "p": {
+      "n": 48
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Bilangan kuadrat yang membagi 48: 4, 16.",
+      "Yang terbesar 16, karena 48 = 16 × 3."
+     ]
+    },
+    {
+     "soal": "Bilangan kuadrat terbesar (4, 9, 16, 25, 36, ...) yang membagi habis 80 adalah ....",
+     "p": {
+      "n": 80
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Bilangan kuadrat yang membagi 80: 4, 16.",
+      "Yang terbesar 16, karena 80 = 16 × 5."
+     ]
+    },
+    {
+     "soal": "Bilangan kuadrat terbesar (4, 9, 16, 25, 36, ...) yang membagi habis 108 adalah ....",
+     "p": {
+      "n": 108
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M09"
+      },
+      {
+       "nilai": 9,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Bilangan kuadrat yang membagi 108: 4, 9, 36.",
+      "Yang terbesar 36, karena 108 = 36 × 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-006",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "√(a × b) = √a × √b.",
+    "√4 = 2 dan √9 = 3."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung √(4 × 9) dengan dua cara: √36, atau √4 × √9.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "pembahasan": [
+      "√36 = 6.",
+      "√4 × √9 = 2 × 3 = 6. Hasilnya sama."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-007",
+   "format": "isian",
+   "simpul": "ALJ-04",
+   "gen": "pld",
+   "bantuan": [
+    "Kumpulkan suku x di kiri dan bilangan di kanan; bilangan yang pindah ruas berubah tanda.",
+    "Lalu bagi kedua ruas dengan bilangan di depan x."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan x jika 4x + 5 = 25.",
+     "p": {
+      "a": 4,
+      "b": 5,
+      "c": 25
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 7.5,
+       "m": "M26"
+      }
+     ],
+     "pembahasan": [
+      "Pindahkan 5 ke ruas kanan dengan tanda berubah: 4x = 25 − 5 = 20.",
+      "x = 20 : 4 = 5."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 3x + 7 = 34.",
+     "p": {
+      "a": 3,
+      "b": 7,
+      "c": 34
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "pembahasan": [
+      "Pindahkan 7 ke ruas kanan dengan tanda berubah: 3x = 34 − 7 = 27.",
+      "x = 27 : 3 = 9."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 5x + 6 = 41.",
+     "p": {
+      "a": 5,
+      "b": 6,
+      "c": 41
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 9.4,
+       "m": "M26"
+      }
+     ],
+     "pembahasan": [
+      "Pindahkan 6 ke ruas kanan dengan tanda berubah: 5x = 41 − 6 = 35.",
+      "x = 35 : 5 = 7."
+     ]
+    },
+    {
+     "soal": "Tentukan x jika 2x + 9 = 23.",
+     "p": {
+      "a": 2,
+      "b": 9,
+      "c": 23
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 16,
+       "m": "M26"
+      }
+     ],
+     "pembahasan": [
+      "Pindahkan 9 ke ruas kanan dengan tanda berubah: 2x = 23 − 9 = 14.",
+      "x = 14 : 2 = 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-008",
+   "format": "isian",
+   "simpul": "ALJ-04",
+   "gen": "nilai-bentuk",
+   "bantuan": [
+    "Substitusi: ganti setiap huruf dengan bilangannya.",
+    "Kalikan dulu, baru jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung nilai 3x + 2y untuk x = 4 dan y = 5.",
+     "p": {
+      "p": 3,
+      "q": 2,
+      "x": 4,
+      "y": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 22,
+     "salah": [
+      {
+       "nilai": 23,
+       "m": "M27"
+      }
+     ],
+     "pembahasan": [
+      "Ganti x dengan 4 dan y dengan 5: 3 × 4 + 2 × 5.",
+      "= 12 + 10 = 22."
+     ]
+    },
+    {
+     "soal": "Hitung nilai 5x + 4y untuk x = 2 dan y = 6.",
+     "p": {
+      "p": 5,
+      "q": 4,
+      "x": 2,
+      "y": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 34,
+     "salah": [
+      {
+       "nilai": 38,
+       "m": "M27"
+      }
+     ],
+     "pembahasan": [
+      "Ganti x dengan 2 dan y dengan 6: 5 × 2 + 4 × 6.",
+      "= 10 + 24 = 34."
+     ]
+    },
+    {
+     "soal": "Hitung nilai 2x + 7y untuk x = 3 dan y = 1.",
+     "p": {
+      "p": 2,
+      "q": 7,
+      "x": 3,
+      "y": 1
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 13,
+     "salah": [
+      {
+       "nilai": 23,
+       "m": "M27"
+      }
+     ],
+     "pembahasan": [
+      "Ganti x dengan 3 dan y dengan 1: 2 × 3 + 7 × 1.",
+      "= 6 + 7 = 13."
+     ]
+    },
+    {
+     "soal": "Hitung nilai 6x + 5y untuk x = 1 dan y = 3.",
+     "p": {
+      "p": 6,
+      "q": 5,
+      "x": 1,
+      "y": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 21,
+     "salah": [
+      {
+       "nilai": 23,
+       "m": "M27"
+      }
+     ],
+     "pembahasan": [
+      "Ganti x dengan 1 dan y dengan 3: 6 × 1 + 5 × 3.",
+      "= 6 + 15 = 21."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-009",
+   "format": "isian",
+   "simpul": "ALJ-04",
+   "bantuan": [
+    "Tambahkan 7 ke kedua ruas.",
+    "2x = 16."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan x jika 2x − 7 = 9.",
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M26"
+      }
+     ],
+     "pembahasan": [
+      "2x = 9 + 7 = 16.",
+      "x = 16 : 2 = 8."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-010",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-titik",
+   "fig": "daerah",
+   "bantuan": [
+    "Baca dulu arah mendatar (x), baru arah tegak (y).",
+    "Koordinat ditulis (x, y): mendatar dulu."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan gambar. Koordinat titik A adalah ....",
+     "p": {
+      "x": 3,
+      "y": 2,
+      "pos": 0,
+      "batas": [
+       -6,
+       6,
+       -6,
+       6
+      ],
+      "titik": [
+       {
+        "di": [
+         3,
+         2
+        ],
+        "label": "A"
+       }
+      ]
+     },
+     "opsi": [
+      "(3, 2)",
+      "(2, 3)",
+      "(−3, 2)",
+      "(3, −2)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M27"
+     },
+     "pembahasan": [
+      "Dari titik asal, A bergeser 3 satuan ke kanan (x = 3) dan 2 satuan ke atas (y = 2).",
+      "Koordinat ditulis (x, y), jadi A(3, 2)."
+     ]
+    },
+    {
+     "soal": "Perhatikan gambar. Koordinat titik A adalah ....",
+     "p": {
+      "x": -4,
+      "y": 1,
+      "pos": 2,
+      "batas": [
+       -6,
+       6,
+       -6,
+       6
+      ],
+      "titik": [
+       {
+        "di": [
+         -4,
+         1
+        ],
+        "label": "A"
+       }
+      ]
+     },
+     "opsi": [
+      "(1, −4)",
+      "(4, 1)",
+      "(−4, 1)",
+      "(−4, −1)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M27"
+     },
+     "pembahasan": [
+      "Dari titik asal, A bergeser 4 satuan ke kiri (x = −4) dan 1 satuan ke atas (y = 1).",
+      "Koordinat ditulis (x, y), jadi A(−4, 1)."
+     ]
+    },
+    {
+     "soal": "Perhatikan gambar. Koordinat titik A adalah ....",
+     "p": {
+      "x": 2,
+      "y": -5,
+      "pos": 1,
+      "batas": [
+       -6,
+       6,
+       -6,
+       6
+      ],
+      "titik": [
+       {
+        "di": [
+         2,
+         -5
+        ],
+        "label": "A"
+       }
+      ]
+     },
+     "opsi": [
+      "(−5, 2)",
+      "(2, −5)",
+      "(−2, −5)",
+      "(2, 5)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M27"
+     },
+     "pembahasan": [
+      "Dari titik asal, A bergeser 2 satuan ke kanan (x = 2) dan 5 satuan ke bawah (y = −5).",
+      "Koordinat ditulis (x, y), jadi A(2, −5)."
+     ]
+    },
+    {
+     "soal": "Perhatikan gambar. Koordinat titik A adalah ....",
+     "p": {
+      "x": 5,
+      "y": 3,
+      "pos": 3,
+      "batas": [
+       -6,
+       6,
+       -6,
+       6
+      ],
+      "titik": [
+       {
+        "di": [
+         5,
+         3
+        ],
+        "label": "A"
+       }
+      ]
+     },
+     "opsi": [
+      "(3, 5)",
+      "(−5, 3)",
+      "(5, −3)",
+      "(5, 3)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M27"
+     },
+     "pembahasan": [
+      "Dari titik asal, A bergeser 5 satuan ke kanan (x = 5) dan 3 satuan ke atas (y = 3).",
+      "Koordinat ditulis (x, y), jadi A(5, 3)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-011",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-letak",
+   "bantuan": [
+    "Titik pada sumbu X punya y = 0; titik pada sumbu Y punya x = 0.",
+    "Lihat koordinat mana yang nol."
+   ],
+   "varian": [
+    {
+     "soal": "Titik (0, 5) terletak pada ....",
+     "p": {
+      "x": 0,
+      "y": 5
+     },
+     "opsi": [
+      "sumbu X",
+      "sumbu Y",
+      "kuadran I",
+      "titik asal (0, 0)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16"
+     },
+     "pembahasan": [
+      "x = 0, jadi titik tidak bergeser ke kiri atau ke kanan.",
+      "Titik itu terletak pada sumbu Y."
+     ]
+    },
+    {
+     "soal": "Titik (6, 0) terletak pada ....",
+     "p": {
+      "x": 6,
+      "y": 0
+     },
+     "opsi": [
+      "sumbu X",
+      "sumbu Y",
+      "kuadran I",
+      "titik asal (0, 0)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16"
+     },
+     "pembahasan": [
+      "y = 0, jadi titik tidak bergeser ke atas atau ke bawah.",
+      "Titik itu terletak pada sumbu X."
+     ]
+    },
+    {
+     "soal": "Titik (0, −3) terletak pada ....",
+     "p": {
+      "x": 0,
+      "y": -3
+     },
+     "opsi": [
+      "sumbu X",
+      "sumbu Y",
+      "kuadran I",
+      "titik asal (0, 0)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16"
+     },
+     "pembahasan": [
+      "x = 0, jadi titik tidak bergeser ke kiri atau ke kanan.",
+      "Titik itu terletak pada sumbu Y."
+     ]
+    },
+    {
+     "soal": "Titik (−4, 0) terletak pada ....",
+     "p": {
+      "x": -4,
+      "y": 0
+     },
+     "opsi": [
+      "sumbu X",
+      "sumbu Y",
+      "kuadran I",
+      "titik asal (0, 0)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16"
+     },
+     "pembahasan": [
+      "y = 0, jadi titik tidak bergeser ke atas atau ke bawah.",
+      "Titik itu terletak pada sumbu X."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-012",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-titik",
+   "fig": "daerah",
+   "bantuan": [
+    "Mendatar dulu (x), lalu tegak (y)."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan gambar. Koordinat titik B adalah ....",
+     "p": {
+      "x": 4,
+      "y": 3,
+      "pos": 1,
+      "batas": [
+       -6,
+       6,
+       -6,
+       6
+      ],
+      "titik": [
+       {
+        "di": [
+         4,
+         3
+        ],
+        "label": "B"
+       }
+      ]
+     },
+     "opsi": [
+      "(3, 4)",
+      "(4, 3)",
+      "(−4, 3)",
+      "(4, −3)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M27"
+     },
+     "pembahasan": [
+      "B bergeser 4 satuan ke kanan (x = 4) dan 3 satuan ke atas (y = 3).",
+      "Jadi B(4, 3)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-013",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "Tulis 2³ dan 2² sebagai perkalian berulang, lalu hitung faktornya."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: 2³ × 2² sama dengan ....",
+     "opsi": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "4⁶"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01"
+     },
+     "pembahasan": [
+      "2³ × 2² = (2 · 2 · 2) × (2 · 2): ada lima faktor 2.",
+      "Jadi 2³ × 2² = 2⁵ = 32."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-014",
+   "format": "bertahap",
+   "simpul": "ALJ-01",
+   "gen": "pk-campur-tahap",
+   "bantuan": [
+    "Kerjakan setiap suku sendiri-sendiri, baru dijumlahkan.",
+    "(aᵐ)ⁿ = aᵐ·ⁿ dan a⁰ = 1."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 3² + (2²)² − 3⁰ langkah demi langkah.",
+     "p": {
+      "a": 3,
+      "b": 2,
+      "m": 2,
+      "n": 2,
+      "c": 3
+     },
+     "langkah": [
+      {
+       "teks": "3² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "(2²)² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16
+      },
+      {
+       "teks": "3⁰ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": 0,
+         "m": "M04"
+        },
+        {
+         "nilai": 3,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 24,
+       "salah": [
+        {
+         "nilai": 25,
+         "m": "M04"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "3² = 3 × 3 = 9.",
+      "(2²)²: pangkatnya 2 × 2 = 4, jadi 2⁴ = 16.",
+      "3⁰ = 1 (setiap bilangan bukan nol berpangkat 0 bernilai 1).",
+      "Hasil: 9 + 16 − 1 = 24."
+     ]
+    },
+    {
+     "soal": "Hitung 4² + (2³)² − 5⁰ langkah demi langkah.",
+     "p": {
+      "a": 4,
+      "b": 2,
+      "m": 3,
+      "n": 2,
+      "c": 5
+     },
+     "langkah": [
+      {
+       "teks": "4² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "(2³)² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 64,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "5⁰ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": 0,
+         "m": "M04"
+        },
+        {
+         "nilai": 5,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 79,
+       "salah": [
+        {
+         "nilai": 80,
+         "m": "M04"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "4² = 4 × 4 = 16.",
+      "(2³)²: pangkatnya 3 × 2 = 6, jadi 2⁶ = 64.",
+      "5⁰ = 1 (setiap bilangan bukan nol berpangkat 0 bernilai 1).",
+      "Hasil: 16 + 64 − 1 = 79."
+     ]
+    },
+    {
+     "soal": "Hitung 5² + (3²)² − 7⁰ langkah demi langkah.",
+     "p": {
+      "a": 5,
+      "b": 3,
+      "m": 2,
+      "n": 2,
+      "c": 7
+     },
+     "langkah": [
+      {
+       "teks": "5² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 25,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "(3²)² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 81
+      },
+      {
+       "teks": "7⁰ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": 0,
+         "m": "M04"
+        },
+        {
+         "nilai": 7,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 105,
+       "salah": [
+        {
+         "nilai": 106,
+         "m": "M04"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "5² = 5 × 5 = 25.",
+      "(3²)²: pangkatnya 2 × 2 = 4, jadi 3⁴ = 81.",
+      "7⁰ = 1 (setiap bilangan bukan nol berpangkat 0 bernilai 1).",
+      "Hasil: 25 + 81 − 1 = 105."
+     ]
+    },
+    {
+     "soal": "Hitung 2² + (2²)³ − 9⁰ langkah demi langkah.",
+     "p": {
+      "a": 2,
+      "b": 2,
+      "m": 2,
+      "n": 3,
+      "c": 9
+     },
+     "langkah": [
+      {
+       "teks": "2² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4
+      },
+      {
+       "teks": "(2²)³ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 64,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "9⁰ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": 0,
+         "m": "M04"
+        },
+        {
+         "nilai": 9,
+         "m": "M04"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 67,
+       "salah": [
+        {
+         "nilai": 68,
+         "m": "M04"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "2² = 2 × 2 = 4.",
+      "(2²)³: pangkatnya 2 × 3 = 6, jadi 2⁶ = 64.",
+      "9⁰ = 1 (setiap bilangan bukan nol berpangkat 0 bernilai 1).",
+      "Hasil: 4 + 64 − 1 = 67."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-015",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "pk-sifat",
+   "bantuan": [
+    "Perkalian basis sama → pangkat dijumlah; pembagian → dikurang; pangkat dari pangkat → dikali.",
+    "Kalau ragu, tulis sebagai perkalian berulang dan hitung faktornya."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari a⁶ × a³ adalah ....",
+     "p": {
+      "v": "a",
+      "m": 6,
+      "n": 3,
+      "op": "×",
+      "pos": 1
+     },
+     "opsi": [
+      "a¹⁸",
+      "a⁹",
+      "a³",
+      "2a⁹"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M01"
+     },
+     "pembahasan": [
+      "Basis sama dan dikalikan: pangkatnya dijumlahkan.",
+      "a⁶ × a³ = a⁶⁺³ = a⁹."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari (p⁴)² adalah ....",
+     "p": {
+      "v": "p",
+      "m": 4,
+      "n": 2,
+      "op": "^",
+      "pos": 2
+     },
+     "opsi": [
+      "p⁶",
+      "2p⁴",
+      "p⁸",
+      "p¹⁶"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M02",
+      "1": "M03"
+     },
+     "pembahasan": [
+      "Pangkat dari pangkat: pangkatnya dikalikan.",
+      "(p⁴)² = p pangkat (4 × 2) = p⁸."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari x⁸ : x² adalah ....",
+     "p": {
+      "v": "x",
+      "m": 8,
+      "n": 2,
+      "op": ":",
+      "pos": 3
+     },
+     "opsi": [
+      "x¹⁰",
+      "x¹⁶",
+      "x⁴",
+      "x⁶"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M08",
+      "1": "M01",
+      "2": "M07"
+     },
+     "pembahasan": [
+      "Basis sama dan dibagi: pangkatnya dikurangkan.",
+      "x⁸ : x² = x⁸⁻² = x⁶."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari b⁵ × b⁴ adalah ....",
+     "p": {
+      "v": "b",
+      "m": 5,
+      "n": 4,
+      "op": "×",
+      "pos": 0
+     },
+     "opsi": [
+      "b⁹",
+      "b²⁰",
+      "b",
+      "2b⁹"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01"
+     },
+     "pembahasan": [
+      "Basis sama dan dikalikan: pangkatnya dijumlahkan.",
+      "b⁵ × b⁴ = b⁵⁺⁴ = b⁹."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari (m³)³ adalah ....",
+     "p": {
+      "v": "m",
+      "m": 3,
+      "n": 3,
+      "op": "^",
+      "pos": 1
+     },
+     "opsi": [
+      "m⁶",
+      "m⁹",
+      "3m³",
+      "m²⁷"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M02",
+      "2": "M03"
+     },
+     "pembahasan": [
+      "Pangkat dari pangkat: pangkatnya dikalikan.",
+      "(m³)³ = m pangkat (3 × 3) = m⁹."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-016",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "pk-negatif",
+   "bantuan": [
+    "Pangkat negatif tidak membuat bilangan menjadi negatif.",
+    "a⁻ⁿ = [[1|aⁿ]]: pindahkan ke penyebut dan pangkatnya jadi positif."
+   ],
+   "varian": [
+    {
+     "soal": "Hasil dari 5⁻² adalah ....",
+     "p": {
+      "a": 5,
+      "n": 2,
+      "pos": 0
+     },
+     "opsi": [
+      "[[1|25]]",
+      "−25",
+      "−10",
+      "[[1|10]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05",
+      "2": "M05",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Pangkat negatif berarti kebalikan: a⁻ⁿ = [[1|aⁿ]].",
+      "5⁻² = [[1|5²]] = [[1|25]]. Hasilnya positif, hanya berupa pecahan."
+     ]
+    },
+    {
+     "soal": "Hasil dari 2⁻³ adalah ....",
+     "p": {
+      "a": 2,
+      "n": 3,
+      "pos": 2
+     },
+     "opsi": [
+      "−8",
+      "−6",
+      "[[1|8]]",
+      "[[1|6]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M05",
+      "1": "M05",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Pangkat negatif berarti kebalikan: a⁻ⁿ = [[1|aⁿ]].",
+      "2⁻³ = [[1|2³]] = [[1|8]]. Hasilnya positif, hanya berupa pecahan."
+     ]
+    },
+    {
+     "soal": "Hasil dari 3⁻² adalah ....",
+     "p": {
+      "a": 3,
+      "n": 2,
+      "pos": 1
+     },
+     "opsi": [
+      "−9",
+      "[[1|9]]",
+      "−6",
+      "[[1|6]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M05",
+      "2": "M05",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Pangkat negatif berarti kebalikan: a⁻ⁿ = [[1|aⁿ]].",
+      "3⁻² = [[1|3²]] = [[1|9]]. Hasilnya positif, hanya berupa pecahan."
+     ]
+    },
+    {
+     "soal": "Hasil dari 4⁻² adalah ....",
+     "p": {
+      "a": 4,
+      "n": 2,
+      "pos": 3
+     },
+     "opsi": [
+      "−16",
+      "−8",
+      "[[1|8]]",
+      "[[1|16]]"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M05",
+      "1": "M05",
+      "2": "M03"
+     },
+     "pembahasan": [
+      "Pangkat negatif berarti kebalikan: a⁻ⁿ = [[1|aⁿ]].",
+      "4⁻² = [[1|4²]] = [[1|16]]. Hasilnya positif, hanya berupa pecahan."
+     ]
+    },
+    {
+     "soal": "Hasil dari 10⁻³ adalah ....",
+     "p": {
+      "a": 10,
+      "n": 3,
+      "pos": 2
+     },
+     "opsi": [
+      "−1000",
+      "−30",
+      "[[1|1000]]",
+      "[[1|30]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M05",
+      "1": "M05",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Pangkat negatif berarti kebalikan: a⁻ⁿ = [[1|aⁿ]].",
+      "10⁻³ = [[1|10³]] = [[1|1000]]. Hasilnya positif, hanya berupa pecahan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-017",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "pk-bertingkat",
+   "bantuan": [
+    "(aᵐ)ⁿ = aᵐ·ⁿ: pangkatnya dikalikan, bukan dijumlahkan.",
+    "Setelah pangkatnya ketemu, hitung nilainya."
+   ],
+   "varian": [
+    {
+     "soal": "Nilai dari (2²)³ adalah ....",
+     "p": {
+      "a": 2,
+      "m": 2,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 64,
+     "salah": [
+      {
+       "nilai": 32,
+       "m": "M02"
+      },
+      {
+       "nilai": 12,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "(2²)³ = 2 pangkat (2 × 3) = 2⁶.",
+      "2⁶ = 64."
+     ]
+    },
+    {
+     "soal": "Nilai dari (3²)² adalah ....",
+     "p": {
+      "a": 3,
+      "m": 2,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 81,
+     "salah": [
+      {
+       "nilai": 18,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "(3²)² = 3 pangkat (2 × 2) = 3⁴.",
+      "3⁴ = 81."
+     ]
+    },
+    {
+     "soal": "Nilai dari (2³)³ adalah ....",
+     "p": {
+      "a": 2,
+      "m": 3,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 512,
+     "salah": [
+      {
+       "nilai": 64,
+       "m": "M02"
+      },
+      {
+       "nilai": 24,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "(2³)³ = 2 pangkat (3 × 3) = 2⁹.",
+      "2⁹ = 512."
+     ]
+    },
+    {
+     "soal": "Nilai dari (10²)² adalah ....",
+     "p": {
+      "a": 10,
+      "m": 2,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 10000,
+     "salah": [
+      {
+       "nilai": 200,
+       "m": "M03"
+      }
+     ],
+     "pembahasan": [
+      "(10²)² = 10 pangkat (2 × 2) = 10⁴.",
+      "10⁴ = 10000."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-018",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "(2a)² = (2a) × (2a)."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: (2a)² sama dengan ....",
+     "opsi": [
+      "2a²",
+      "4a²",
+      "4a",
+      "2a⁴"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M06",
+      "2": "M03"
+     },
+     "pembahasan": [
+      "(2a)² = 2a × 2a = 2 × 2 × a × a.",
+      "= 4a². Koefisien 2 ikut dipangkatkan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-019",
+   "format": "bertahap",
+   "simpul": "ALJ-01",
+   "gen": "pk-kuasa-tahap",
+   "bantuan": [
+    "(ka)ⁿ = kⁿaⁿ: koefisien dan variabel sama-sama dipangkatkan.",
+    "Untuk variabelnya, (aᵉ)ⁿ = aᵉ·ⁿ."
+   ],
+   "varian": [
+    {
+     "soal": "Tulis (4p²)³ dalam bentuk Kpⁿ. Tentukan K dan n.",
+     "p": {
+      "k": 4,
+      "e": 2,
+      "n": 3
+     },
+     "langkah": [
+      {
+       "teks": "K = 4³ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 64,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M06"
+        },
+        {
+         "nilai": 12,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "n =",
+       "satuan": "(pangkat)",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M02"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Koefisien ikut dipangkatkan: K = 4³ = 64.",
+      "Pangkat dari pangkat: n = 2 × 3 = 6.",
+      "Jadi (4p²)³ = 64p⁶."
+     ]
+    },
+    {
+     "soal": "Tulis (2a³)⁴ dalam bentuk Kaⁿ. Tentukan K dan n.",
+     "p": {
+      "k": 2,
+      "e": 3,
+      "n": 4
+     },
+     "langkah": [
+      {
+       "teks": "K = 2⁴ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M06"
+        },
+        {
+         "nilai": 8,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "n =",
+       "satuan": "(pangkat)",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 7,
+         "m": "M02"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Koefisien ikut dipangkatkan: K = 2⁴ = 16.",
+      "Pangkat dari pangkat: n = 3 × 4 = 12.",
+      "Jadi (2a³)⁴ = 16a¹²."
+     ]
+    },
+    {
+     "soal": "Tulis (3x²)³ dalam bentuk Kxⁿ. Tentukan K dan n.",
+     "p": {
+      "k": 3,
+      "e": 2,
+      "n": 3
+     },
+     "langkah": [
+      {
+       "teks": "K = 3³ =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 27,
+       "salah": [
+        {
+         "nilai": 3,
+         "m": "M06"
+        },
+        {
+         "nilai": 9,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "n =",
+       "satuan": "(pangkat)",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M02"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Koefisien ikut dipangkatkan: K = 3³ = 27.",
+      "Pangkat dari pangkat: n = 2 × 3 = 6.",
+      "Jadi (3x²)³ = 27x⁶."
+     ]
+    },
+    {
+     "soal": "Tulis (5m⁴)² dalam bentuk Kmⁿ. Tentukan K dan n.",
+     "p": {
+      "k": 5,
+      "e": 4,
+      "n": 2
+     },
+     "langkah": [
+      {
+       "teks": "K = 5² =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 25,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M06"
+        },
+        {
+         "nilai": 10,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "n =",
+       "satuan": "(pangkat)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M02"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Koefisien ikut dipangkatkan: K = 5² = 25.",
+      "Pangkat dari pangkat: n = 4 × 2 = 8.",
+      "Jadi (5m⁴)² = 25m⁸."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-020",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "pk-kuasa",
+   "bantuan": [
+    "Pangkatkan koefisiennya dan pangkatkan variabelnya.",
+    "Koefisien: kⁿ (bukan k × n). Variabel: pangkatnya dikalikan."
+   ],
+   "varian": [
+    {
+     "soal": "(4p²)³ = …",
+     "p": {
+      "k": 4,
+      "e": 2,
+      "n": 3,
+      "v": "p",
+      "pos": 2
+     },
+     "opsi": [
+      "4p⁶",
+      "12p⁶",
+      "64p⁶",
+      "64p⁵"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M06",
+      "1": "M03",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Koefisien: 4³ = 64.",
+      "Variabel: (p²)³ = p⁶.",
+      "Jadi (4p²)³ = 64p⁶."
+     ]
+    },
+    {
+     "soal": "(2a³)⁴ = …",
+     "p": {
+      "k": 2,
+      "e": 3,
+      "n": 4,
+      "v": "a",
+      "pos": 0
+     },
+     "opsi": [
+      "16a¹²",
+      "2a¹²",
+      "8a¹²",
+      "16a⁷"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M06",
+      "2": "M03",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Koefisien: 2⁴ = 16.",
+      "Variabel: (a³)⁴ = a¹².",
+      "Jadi (2a³)⁴ = 16a¹²."
+     ]
+    },
+    {
+     "soal": "(3x²)³ = …",
+     "p": {
+      "k": 3,
+      "e": 2,
+      "n": 3,
+      "v": "x",
+      "pos": 3
+     },
+     "opsi": [
+      "3x⁶",
+      "9x⁶",
+      "27x⁵",
+      "27x⁶"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M06",
+      "1": "M03",
+      "2": "M02"
+     },
+     "pembahasan": [
+      "Koefisien: 3³ = 27.",
+      "Variabel: (x²)³ = x⁶.",
+      "Jadi (3x²)³ = 27x⁶."
+     ]
+    },
+    {
+     "soal": "(5m⁴)² = …",
+     "p": {
+      "k": 5,
+      "e": 4,
+      "n": 2,
+      "v": "m",
+      "pos": 1
+     },
+     "opsi": [
+      "5m⁸",
+      "25m⁸",
+      "10m⁸",
+      "25m⁶"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M06",
+      "2": "M03",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Koefisien: 5² = 25.",
+      "Variabel: (m⁴)² = m⁸.",
+      "Jadi (5m⁴)² = 25m⁸."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-021",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "pk-pecahan",
+   "tka": {
+    "tipe": "MAT-HITUNG",
+    "acuan": [
+     "MATW25-002"
+    ]
+   },
+   "bantuan": [
+    "Sederhanakan koefisien seperti pecahan biasa; untuk variabel yang sama, pangkat atas dikurangi pangkat bawah.",
+    "Pangkat yang hasilnya negatif pindah ke penyebut dengan pangkat positif."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari [[4m³n⁴|5m²n³]] adalah ....",
+     "p": {
+      "a": 4,
+      "b": 5,
+      "var": [
+       [
+        "m",
+        3,
+        2
+       ],
+       [
+        "n",
+        4,
+        3
+       ]
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "[[4m⁵n⁷|5]]",
+      "[[4mn|5]]",
+      "[[5mn|4]]",
+      "[[4|5mn]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M08"
+     },
+     "pembahasan": [
+      "Koefisien [[4|5]] tidak bisa disederhanakan.",
+      "m: m³ : m² = m pangkat (3 − 2) = m.",
+      "n: n⁴ : n³ = n pangkat (4 − 3) = n.",
+      "Jadi hasilnya [[4mn|5]]."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[4mn²|6m³]] adalah ....",
+     "p": {
+      "a": 4,
+      "b": 6,
+      "var": [
+       [
+        "m",
+        1,
+        3
+       ],
+       [
+        "n",
+        2,
+        0
+       ]
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "[[2m⁴n²|3]]",
+      "[[2m²n²|3]]",
+      "[[2n²|3m²]]",
+      "[[3n²|2m²]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "1": "M05"
+     },
+     "pembahasan": [
+      "Koefisien: [[4|6]] = [[2|3]].",
+      "m: m : m³ = m pangkat (1 − 3) = m⁻² = [[1|m²]] (pindah ke penyebut).",
+      "n: n² tetap di atas.",
+      "Jadi hasilnya [[2n²|3m²]]."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[12x⁵y²|4x²y⁵]] adalah ....",
+     "p": {
+      "a": 12,
+      "b": 4,
+      "var": [
+       [
+        "x",
+        5,
+        2
+       ],
+       [
+        "y",
+        2,
+        5
+       ]
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "[[3x³|y³]]",
+      "3x⁷y⁷",
+      "3x³y³",
+      "[[x³|3y³]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "Koefisien: [[12|4]] = [[3|1]].",
+      "x: x⁵ : x² = x pangkat (5 − 2) = x³.",
+      "y: y² : y⁵ = y pangkat (2 − 5) = y⁻³ = [[1|y³]] (pindah ke penyebut).",
+      "Jadi hasilnya [[3x³|y³]]."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[6a⁴b²|9ab³]] adalah ....",
+     "p": {
+      "a": 6,
+      "b": 9,
+      "var": [
+       [
+        "a",
+        4,
+        1
+       ],
+       [
+        "b",
+        2,
+        3
+       ]
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "[[2a⁵b⁵|3]]",
+      "[[2a³b|3]]",
+      "[[3a³|2b]]",
+      "[[2a³|3b]]"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M08",
+      "1": "M05"
+     },
+     "pembahasan": [
+      "Koefisien: [[6|9]] = [[2|3]].",
+      "a: a⁴ : a = a pangkat (4 − 1) = a³.",
+      "b: b² : b³ = b pangkat (2 − 3) = b⁻¹ = [[1|b]] (pindah ke penyebut).",
+      "Jadi hasilnya [[2a³|3b]]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-022",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "pk-gabung",
+   "bantuan": [
+    "Satukan dulu menjadi satu pangkat: dijumlah untuk perkalian, dikurang untuk pembagian.",
+    "Baru hitung nilainya di akhir; bilangannya jadi kecil."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung nilai [[2⁵ × 2³|2⁶]].",
+     "p": {
+      "a": 2,
+      "m": 5,
+      "n": 3,
+      "k": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "salah": [
+      {
+       "nilai": 512,
+       "m": "M01"
+      },
+      {
+       "nilai": 16384,
+       "m": "M08"
+      }
+     ],
+     "pembahasan": [
+      "Pembilang: 2⁵ × 2³ = 2⁸.",
+      "Dibagi 2⁶: 2⁸⁻⁶ = 2².",
+      "2² = 4."
+     ]
+    },
+    {
+     "soal": "Hitung nilai [[3⁴ × 3²|3³]].",
+     "p": {
+      "a": 3,
+      "m": 4,
+      "n": 2,
+      "k": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 27,
+     "salah": [
+      {
+       "nilai": 243,
+       "m": "M01"
+      },
+      {
+       "nilai": 19683,
+       "m": "M08"
+      }
+     ],
+     "pembahasan": [
+      "Pembilang: 3⁴ × 3² = 3⁶.",
+      "Dibagi 3³: 3⁶⁻³ = 3³.",
+      "3³ = 27."
+     ]
+    },
+    {
+     "soal": "Hitung nilai [[5⁶ × 5¹|5⁵]].",
+     "p": {
+      "a": 5,
+      "m": 6,
+      "n": 1,
+      "k": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 25,
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M01"
+      },
+      {
+       "nilai": 244140625,
+       "m": "M08"
+      }
+     ],
+     "pembahasan": [
+      "Pembilang: 5⁶ × 5¹ = 5⁷.",
+      "Dibagi 5⁵: 5⁷⁻⁵ = 5².",
+      "5² = 25."
+     ]
+    },
+    {
+     "soal": "Hitung nilai [[2⁷ × 2⁴|2⁸]].",
+     "p": {
+      "a": 2,
+      "m": 7,
+      "n": 4,
+      "k": 8
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 1048576,
+       "m": "M01"
+      },
+      {
+       "nilai": 524288,
+       "m": "M08"
+      }
+     ],
+     "pembahasan": [
+      "Pembilang: 2⁷ × 2⁴ = 2¹¹.",
+      "Dibagi 2⁸: 2¹¹⁻⁸ = 2³.",
+      "2³ = 8."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-023",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "Hitung kedua ruas sendiri-sendiri."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: apakah √9 + √16 = √25?",
+     "opsi": [
+      "Tidak; ruas kiri 7 dan ruas kanan 5",
+      "Ya, karena 9 + 16 = 25",
+      "Ya, karena 3 + 4 = 7 = √49",
+      "Tidak; ruas kiri 25 dan ruas kanan 5"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10"
+     },
+     "pembahasan": [
+      "√9 + √16 = 3 + 4 = 7, sedangkan √25 = 5.",
+      "Jadi tidak sama: akar tidak boleh dijumlahkan di bawah satu tanda akar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-024",
+   "format": "bertahap",
+   "simpul": "ALJ-01",
+   "gen": "ak-rasional-tahap",
+   "bantuan": [
+    "Sekawan dari a + √c adalah a − √c; kalikan atas dan bawah dengannya.",
+    "(a + √c)(a − √c) = a² − c, tanpa akar lagi."
+   ],
+   "varian": [
+    {
+     "soal": "Rasionalkan [[4|3 + √5]]. Hasilnya berbentuk p + q√5.",
+     "p": {
+      "k": 4,
+      "a": 3,
+      "c": 5
+     },
+     "langkah": [
+      {
+       "teks": "Penyebut setelah dikali sekawan: (3 + √5)(3 − √5) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 14,
+         "m": "M11"
+        },
+        {
+         "nilai": -2,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "p =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3
+      },
+      {
+       "teks": "q (pakai tanda) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -1,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M11"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Kalikan pembilang dan penyebut dengan sekawan penyebut, 3 − √5.",
+      "Penyebut: (3 + √5)(3 − √5) = 3² − (√5)² = 9 − 5 = 4.",
+      "Pembilang: 4(3 − √5). Dibagi 4: 1(3 − √5) = 3 − √5.",
+      "Jadi p = 3 dan q = -1."
+     ]
+    },
+    {
+     "soal": "Rasionalkan [[6|3 + √7]]. Hasilnya berbentuk p + q√7.",
+     "p": {
+      "k": 6,
+      "a": 3,
+      "c": 7
+     },
+     "langkah": [
+      {
+       "teks": "Penyebut setelah dikali sekawan: (3 + √7)(3 − √7) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M11"
+        },
+        {
+         "nilai": -4,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "p =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9
+      },
+      {
+       "teks": "q (pakai tanda) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -3,
+       "salah": [
+        {
+         "nilai": 3,
+         "m": "M11"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Kalikan pembilang dan penyebut dengan sekawan penyebut, 3 − √7.",
+      "Penyebut: (3 + √7)(3 − √7) = 3² − (√7)² = 9 − 7 = 2.",
+      "Pembilang: 6(3 − √7). Dibagi 2: 3(3 − √7) = 9 − 3√7.",
+      "Jadi p = 9 dan q = -3."
+     ]
+    },
+    {
+     "soal": "Rasionalkan [[10|4 + √6]]. Hasilnya berbentuk p + q√6.",
+     "p": {
+      "k": 10,
+      "a": 4,
+      "c": 6
+     },
+     "langkah": [
+      {
+       "teks": "Penyebut setelah dikali sekawan: (4 + √6)(4 − √6) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": 22,
+         "m": "M11"
+        },
+        {
+         "nilai": -2,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "p =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4
+      },
+      {
+       "teks": "q (pakai tanda) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -1,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M11"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Kalikan pembilang dan penyebut dengan sekawan penyebut, 4 − √6.",
+      "Penyebut: (4 + √6)(4 − √6) = 4² − (√6)² = 16 − 6 = 10.",
+      "Pembilang: 10(4 − √6). Dibagi 10: 1(4 − √6) = 4 − √6.",
+      "Jadi p = 4 dan q = -1."
+     ]
+    },
+    {
+     "soal": "Rasionalkan [[3|2 + √3]]. Hasilnya berbentuk p + q√3.",
+     "p": {
+      "k": 3,
+      "a": 2,
+      "c": 3
+     },
+     "langkah": [
+      {
+       "teks": "Penyebut setelah dikali sekawan: (2 + √3)(2 − √3) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 1,
+       "salah": [
+        {
+         "nilai": 7,
+         "m": "M11"
+        },
+        {
+         "nilai": -1,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "p =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6
+      },
+      {
+       "teks": "q (pakai tanda) =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -3,
+       "salah": [
+        {
+         "nilai": 3,
+         "m": "M11"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Kalikan pembilang dan penyebut dengan sekawan penyebut, 2 − √3.",
+      "Penyebut: (2 + √3)(2 − √3) = 2² − (√3)² = 4 − 3 = 1.",
+      "Pembilang: 3(2 − √3). Dibagi 1: 3(2 − √3) = 6 − 3√3.",
+      "Jadi p = 6 dan q = -3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-025",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "ak-jumlah",
+   "bantuan": [
+    "Perlakukan √5 dan √7 seperti huruf: 3√5 + 6√5 seperti 3a + 6a.",
+    "Hanya koefisien akar sejenis yang dijumlahkan; bilangan di bawah akar tetap."
+   ],
+   "varian": [
+    {
+     "soal": "3√5 + 7√7 + 6√5 − 2√7 = …",
+     "p": {
+      "a": 3,
+      "b": 7,
+      "c": 6,
+      "d": 2,
+      "r1": 5,
+      "r2": 7,
+      "pos": 2
+     },
+     "opsi": [
+      "14√12",
+      "14√35",
+      "9√5 + 5√7",
+      "9√5 + 9√7"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M10",
+      "1": "M10"
+     },
+     "pembahasan": [
+      "Kelompokkan akar sejenis (bilangan di bawah akar sama): (3 + 6)√5 + (7 − 2)√7.",
+      "= 9√5 + 5√7. √5 dan √7 tidak sejenis, jadi tidak bisa digabung lagi."
+     ]
+    },
+    {
+     "soal": "2√3 + 5√2 + 4√3 − 3√2 = …",
+     "p": {
+      "a": 2,
+      "b": 5,
+      "c": 4,
+      "d": 3,
+      "r1": 3,
+      "r2": 2,
+      "pos": 0
+     },
+     "opsi": [
+      "6√3 + 2√2",
+      "8√5",
+      "8√6",
+      "6√3 + 8√2"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10",
+      "2": "M10"
+     },
+     "pembahasan": [
+      "Kelompokkan akar sejenis (bilangan di bawah akar sama): (2 + 4)√3 + (5 − 3)√2.",
+      "= 6√3 + 2√2. √3 dan √2 tidak sejenis, jadi tidak bisa digabung lagi."
+     ]
+    },
+    {
+     "soal": "5√2 + 4√6 + 1√2 − 6√6 = …",
+     "p": {
+      "a": 5,
+      "b": 4,
+      "c": 1,
+      "d": 6,
+      "r1": 2,
+      "r2": 6,
+      "pos": 3
+     },
+     "opsi": [
+      "4√8",
+      "4√12",
+      "6√2 + 10√6",
+      "6√2 − 2√6"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M10",
+      "1": "M10"
+     },
+     "pembahasan": [
+      "Kelompokkan akar sejenis (bilangan di bawah akar sama): (5 + 1)√2 + (4 − 6)√6.",
+      "= 6√2 − 2√6. √2 dan √6 tidak sejenis, jadi tidak bisa digabung lagi."
+     ]
+    },
+    {
+     "soal": "4√7 + 8√3 + 3√7 − 5√3 = …",
+     "p": {
+      "a": 4,
+      "b": 8,
+      "c": 3,
+      "d": 5,
+      "r1": 7,
+      "r2": 3,
+      "pos": 1
+     },
+     "opsi": [
+      "10√10",
+      "7√7 + 3√3",
+      "10√21",
+      "7√7 + 13√3"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M10",
+      "2": "M10"
+     },
+     "pembahasan": [
+      "Kelompokkan akar sejenis (bilangan di bawah akar sama): (4 + 3)√7 + (8 − 5)√3.",
+      "= 7√7 + 3√3. √7 dan √3 tidak sejenis, jadi tidak bisa digabung lagi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-026",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "ak-sederhana",
+   "bantuan": [
+    "Pecah bilangan di bawah akar menjadi (bilangan kuadrat) × (sisa).",
+    "Pakai bilangan kuadrat terbesar, supaya sisanya tidak bisa disederhanakan lagi."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari √72 adalah ....",
+     "p": {
+      "n": 72,
+      "pos": 3
+     },
+     "opsi": [
+      "2√18",
+      "36√2",
+      "2√6",
+      "6√2"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M09",
+      "1": "M09"
+     },
+     "pembahasan": [
+      "Cari bilangan kuadrat terbesar yang membagi 72: 36.",
+      "√72 = √(36 × 2) = √36 × √2 = 6√2."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari √48 adalah ....",
+     "p": {
+      "n": 48,
+      "pos": 1
+     },
+     "opsi": [
+      "2√12",
+      "4√3",
+      "16√3",
+      "3√4"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M09",
+      "2": "M09"
+     },
+     "pembahasan": [
+      "Cari bilangan kuadrat terbesar yang membagi 48: 16.",
+      "√48 = √(16 × 3) = √16 × √3 = 4√3."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari √80 adalah ....",
+     "p": {
+      "n": 80,
+      "pos": 2
+     },
+     "opsi": [
+      "2√20",
+      "16√5",
+      "4√5",
+      "5√4"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M09",
+      "1": "M09"
+     },
+     "pembahasan": [
+      "Cari bilangan kuadrat terbesar yang membagi 80: 16.",
+      "√80 = √(16 × 5) = √16 × √5 = 4√5."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari √108 adalah ....",
+     "p": {
+      "n": 108,
+      "pos": 0
+     },
+     "opsi": [
+      "6√3",
+      "2√27",
+      "36√3",
+      "3√6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M09",
+      "2": "M09"
+     },
+     "pembahasan": [
+      "Cari bilangan kuadrat terbesar yang membagi 108: 36.",
+      "√108 = √(36 × 3) = √36 × √3 = 6√3."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari √32 adalah ....",
+     "p": {
+      "n": 32,
+      "pos": 3
+     },
+     "opsi": [
+      "2√8",
+      "16√2",
+      "2√4",
+      "4√2"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M09",
+      "1": "M09"
+     },
+     "pembahasan": [
+      "Cari bilangan kuadrat terbesar yang membagi 32: 16.",
+      "√32 = √(16 × 2) = √16 × √2 = 4√2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-027",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "ak-tunggal",
+   "bantuan": [
+    "Penyebut √b dihilangkan dengan mengalikan atas dan bawah dengan √b.",
+    "√b × √b = b; jangan lupa membagi koefisien di atas dengan b."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari [[6|√3]] adalah ....",
+     "p": {
+      "k": 6,
+      "b": 3,
+      "pos": 0
+     },
+     "opsi": [
+      "2√3",
+      "6√3",
+      "2",
+      "[[√3|2]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M11",
+      "3": "M11"
+     },
+     "pembahasan": [
+      "Kalikan atas dan bawah dengan √3: [[6|√3]] × [[√3|√3]] = [[6√3|3]].",
+      "6 : 3 = 2, jadi hasilnya 2√3."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[10|√5]] adalah ....",
+     "p": {
+      "k": 10,
+      "b": 5,
+      "pos": 2
+     },
+     "opsi": [
+      "10√5",
+      "2",
+      "2√5",
+      "[[√5|2]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M11",
+      "1": "M11",
+      "3": "M11"
+     },
+     "pembahasan": [
+      "Kalikan atas dan bawah dengan √5: [[10|√5]] × [[√5|√5]] = [[10√5|5]].",
+      "10 : 5 = 2, jadi hasilnya 2√5."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[12|√6]] adalah ....",
+     "p": {
+      "k": 12,
+      "b": 6,
+      "pos": 1
+     },
+     "opsi": [
+      "12√6",
+      "2√6",
+      "2",
+      "[[√6|2]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M11",
+      "2": "M11",
+      "3": "M11"
+     },
+     "pembahasan": [
+      "Kalikan atas dan bawah dengan √6: [[12|√6]] × [[√6|√6]] = [[12√6|6]].",
+      "12 : 6 = 2, jadi hasilnya 2√6."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari [[15|√3]] adalah ....",
+     "p": {
+      "k": 15,
+      "b": 3,
+      "pos": 3
+     },
+     "opsi": [
+      "15√3",
+      "5",
+      "[[√3|5]]",
+      "5√3"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M11",
+      "1": "M11",
+      "2": "M11"
+     },
+     "pembahasan": [
+      "Kalikan atas dan bawah dengan √3: [[15|√3]] × [[√3|√3]] = [[15√3|3]].",
+      "15 : 3 = 5, jadi hasilnya 5√3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-028",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "gen": "ak-rasional",
+   "bantuan": [
+    "Kalikan pembilang dan penyebut dengan sekawan penyebut.",
+    "Sekawan a + √c adalah a − √c, dan penyebutnya menjadi a² − c."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk rasional dari [[4|3 + √5]] adalah ....",
+     "p": {
+      "k": 4,
+      "a": 3,
+      "c": 5,
+      "pos": 0
+     },
+     "opsi": [
+      "3 − √5",
+      "[[4(3 − √5)|14]]",
+      "3 + √5",
+      "[[3 − √5|4]]"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M11"
+     },
+     "pembahasan": [
+      "Kalikan dengan [[3 − √5|3 − √5]].",
+      "Penyebut: 3² − 5 = 4. Pembilang: 4(3 − √5).",
+      "[[4(3 − √5)|4]] = 3 − √5."
+     ]
+    },
+    {
+     "soal": "Bentuk rasional dari [[6|3 + √7]] adalah ....",
+     "p": {
+      "k": 6,
+      "a": 3,
+      "c": 7,
+      "pos": 1
+     },
+     "opsi": [
+      "[[6(3 − √7)|16]]",
+      "9 − 3√7",
+      "9 + 3√7",
+      "[[3 − √7|2]]"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M11",
+      "2": "M11"
+     },
+     "pembahasan": [
+      "Kalikan dengan [[3 − √7|3 − √7]].",
+      "Penyebut: 3² − 7 = 2. Pembilang: 6(3 − √7).",
+      "[[6(3 − √7)|2]] = 9 − 3√7."
+     ]
+    },
+    {
+     "soal": "Bentuk rasional dari [[10|4 + √6]] adalah ....",
+     "p": {
+      "k": 10,
+      "a": 4,
+      "c": 6,
+      "pos": 3
+     },
+     "opsi": [
+      "[[10(4 − √6)|22]]",
+      "4 + √6",
+      "[[4 − √6|10]]",
+      "4 − √6"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M11",
+      "1": "M11"
+     },
+     "pembahasan": [
+      "Kalikan dengan [[4 − √6|4 − √6]].",
+      "Penyebut: 4² − 6 = 10. Pembilang: 10(4 − √6).",
+      "[[10(4 − √6)|10]] = 4 − √6."
+     ]
+    },
+    {
+     "soal": "Bentuk rasional dari [[3|2 + √3]] adalah ....",
+     "p": {
+      "k": 3,
+      "a": 2,
+      "c": 3,
+      "pos": 2
+     },
+     "opsi": [
+      "[[3(2 − √3)|7]]",
+      "6 + 3√3",
+      "6 − 3√3",
+      "2 − √3 (tanpa 3)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M11",
+      "1": "M11"
+     },
+     "pembahasan": [
+      "Kalikan dengan [[2 − √3|2 − √3]].",
+      "Penyebut: 2² − 3 = 1. Pembilang: 3(2 − √3).",
+      "[[3(2 − √3)|1]] = 6 − 3√3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-029",
+   "format": "isian",
+   "simpul": "ALJ-01",
+   "gen": "ak-kali",
+   "bantuan": [
+    "√a × √b = √(ab) dan √a : √b = √(a : b).",
+    "Koefisien di depan akar dikalikan biasa."
+   ],
+   "varian": [
+    {
+     "soal": "Nilai dari [[5√2 × 6√3|√6]] adalah ....",
+     "p": {
+      "a": 5,
+      "r1": 2,
+      "b": 6,
+      "r2": 3,
+      "q": 6
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 30,
+     "pembahasan": [
+      "Kalikan koefisien dengan koefisien dan akar dengan akar: 5√2 × 6√3 = 30√6.",
+      "Dibagi √6: 30√(6 : 6) = 30√1 = 30 × 1 = 30."
+     ]
+    },
+    {
+     "soal": "Nilai dari [[2√5 × 3√2|√10]] adalah ....",
+     "p": {
+      "a": 2,
+      "r1": 5,
+      "b": 3,
+      "r2": 2,
+      "q": 10
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "pembahasan": [
+      "Kalikan koefisien dengan koefisien dan akar dengan akar: 2√5 × 3√2 = 6√10.",
+      "Dibagi √10: 6√(10 : 10) = 6√1 = 6 × 1 = 6."
+     ]
+    },
+    {
+     "soal": "Nilai dari [[4√3 × 2√6|√2]] adalah ....",
+     "p": {
+      "a": 4,
+      "r1": 3,
+      "b": 2,
+      "r2": 6,
+      "q": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 24,
+     "salah": [
+      {
+       "nilai": 72,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Kalikan koefisien dengan koefisien dan akar dengan akar: 4√3 × 2√6 = 8√18.",
+      "Dibagi √2: 8√(18 : 2) = 8√9 = 8 × 3 = 24."
+     ]
+    },
+    {
+     "soal": "Nilai dari [[3√2 × 2√8|√1]] adalah ....",
+     "p": {
+      "a": 3,
+      "r1": 2,
+      "b": 2,
+      "r2": 8,
+      "q": 1
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 24,
+     "salah": [
+      {
+       "nilai": 96,
+       "m": "M09"
+      }
+     ],
+     "pembahasan": [
+      "Kalikan koefisien dengan koefisien dan akar dengan akar: 3√2 × 2√8 = 6√16.",
+      "Dibagi √1: 6√(16 : 1) = 6√16 = 6 × 4 = 24."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-030",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-02",
+   "bantuan": [
+    "Coba 2¹, 2², 2³, ... sampai hasilnya 32."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: 2 dipangkatkan berapa supaya hasilnya 32?",
+     "opsi": [
+      "5",
+      "16",
+      "30",
+      "6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M12"
+     },
+     "pembahasan": [
+      "2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16, 2⁵ = 32.",
+      "Jadi pangkatnya 5. Pertanyaan ini ditulis singkat sebagai ²log 32 = 5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-031",
+   "format": "bertahap",
+   "simpul": "ALJ-02",
+   "gen": "lg-arti-tahap",
+   "bantuan": [
+    "ᵃlog b = c artinya aᶜ = b: logaritma adalah pangkat.",
+    "Untuk mencari x dari ᵃlog x = c, hitung saja aᶜ."
+   ],
+   "varian": [
+    {
+     "soal": "Jawab bertahap. (1) Tulis 125 sebagai 5ⁿ. (2) Tentukan ⁵log 125. (3) Jika ⁵log x = 2, tentukan x.",
+     "p": {
+      "a": 5,
+      "n": 3,
+      "m": 2
+     },
+     "langkah": [
+      {
+       "teks": "125 = 5ⁿ, n =",
+       "satuan": "(pangkat)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 25,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "⁵log 125 =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3
+      },
+      {
+       "teks": "x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 25,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M12"
+        },
+        {
+         "nilai": 32,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "125 = 5 × 5 × 5 = 5³, jadi n = 3.",
+      "⁵log 125 = 3, karena 5³ = 125.",
+      "⁵log x = 2 berarti 5² = x, jadi x = 25."
+     ]
+    },
+    {
+     "soal": "Jawab bertahap. (1) Tulis 81 sebagai 3ⁿ. (2) Tentukan ³log 81. (3) Jika ³log x = 3, tentukan x.",
+     "p": {
+      "a": 3,
+      "n": 4,
+      "m": 3
+     },
+     "langkah": [
+      {
+       "teks": "81 = 3ⁿ, n =",
+       "satuan": "(pangkat)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 27,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "³log 81 =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4
+      },
+      {
+       "teks": "x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 27,
+       "salah": [
+        {
+         "nilai": 9,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "81 = 3 × 3 × 3 × 3 = 3⁴, jadi n = 4.",
+      "³log 81 = 4, karena 3⁴ = 81.",
+      "³log x = 3 berarti 3³ = x, jadi x = 27."
+     ]
+    },
+    {
+     "soal": "Jawab bertahap. (1) Tulis 64 sebagai 2ⁿ. (2) Tentukan ²log 64. (3) Jika ²log x = 4, tentukan x.",
+     "p": {
+      "a": 2,
+      "n": 6,
+      "m": 4
+     },
+     "langkah": [
+      {
+       "teks": "64 = 2ⁿ, n =",
+       "satuan": "(pangkat)",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "²log 64 =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6
+      },
+      {
+       "teks": "x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "64 = 2 × 2 × 2 × 2 × 2 × 2 = 2⁶, jadi n = 6.",
+      "²log 64 = 6, karena 2⁶ = 64.",
+      "²log x = 4 berarti 2⁴ = x, jadi x = 16."
+     ]
+    },
+    {
+     "soal": "Jawab bertahap. (1) Tulis 49 sebagai 7ⁿ. (2) Tentukan ⁷log 49. (3) Jika ⁷log x = 3, tentukan x.",
+     "p": {
+      "a": 7,
+      "n": 2,
+      "m": 3
+     },
+     "langkah": [
+      {
+       "teks": "49 = 7ⁿ, n =",
+       "satuan": "(pangkat)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 7,
+         "m": "M12"
+        }
+       ]
+      },
+      {
+       "teks": "⁷log 49 =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 343,
+       "salah": [
+        {
+         "nilai": 21,
+         "m": "M12"
+        },
+        {
+         "nilai": 2187,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "49 = 7 × 7 = 7², jadi n = 2.",
+      "⁷log 49 = 2, karena 7² = 49.",
+      "⁷log x = 3 berarti 7³ = x, jadi x = 343."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-032",
+   "format": "isian",
+   "simpul": "ALJ-02",
+   "gen": "lg-nilai",
+   "bantuan": [
+    "ᵃlog b menanyakan: a dipangkatkan berapa supaya hasilnya b?",
+    "Tulis b sebagai pangkat dari a."
+   ],
+   "varian": [
+    {
+     "soal": "Nilai dari ⁵log 125 adalah ....",
+     "p": {
+      "a": 5,
+      "b": 125
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 25,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "Cari pangkat c sehingga 5ᶜ = 125.",
+      "5³ = 125, jadi ⁵log 125 = 3."
+     ]
+    },
+    {
+     "soal": "Nilai dari ²log 64 adalah ....",
+     "p": {
+      "a": 2,
+      "b": 64
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 32,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "Cari pangkat c sehingga 2ᶜ = 64.",
+      "2⁶ = 64, jadi ²log 64 = 6."
+     ]
+    },
+    {
+     "soal": "Nilai dari ³log 81 adalah ....",
+     "p": {
+      "a": 3,
+      "b": 81
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 4,
+     "salah": [
+      {
+       "nilai": 27,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "Cari pangkat c sehingga 3ᶜ = 81.",
+      "3⁴ = 81, jadi ³log 81 = 4."
+     ]
+    },
+    {
+     "soal": "Nilai dari ⁷log 49 adalah ....",
+     "p": {
+      "a": 7,
+      "b": 49
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 2,
+     "salah": [
+      {
+       "nilai": 7,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "Cari pangkat c sehingga 7ᶜ = 49.",
+      "7² = 49, jadi ⁷log 49 = 2."
+     ]
+    },
+    {
+     "soal": "Nilai dari ¹⁰log 1000 adalah ....",
+     "p": {
+      "a": 10,
+      "b": 1000
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 3,
+     "salah": [
+      {
+       "nilai": 100,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "Cari pangkat c sehingga 10ᶜ = 1000.",
+      "10³ = 1000, jadi ¹⁰log 1000 = 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-033",
+   "format": "isian",
+   "simpul": "ALJ-02",
+   "gen": "lg-numerus",
+   "bantuan": [
+    "Ubah ke bentuk pangkat: basis dipangkatkan hasil logaritma sama dengan numerus.",
+    "ᵃlog x = c ⇔ x = aᶜ."
+   ],
+   "varian": [
+    {
+     "soal": "Jika ²log x = 5, nilai x adalah ....",
+     "p": {
+      "a": 2,
+      "c": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 32,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M12"
+      },
+      {
+       "nilai": 25,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "²log x = 5 artinya 2⁵ = x.",
+      "x = 2⁵ = 32."
+     ]
+    },
+    {
+     "soal": "Jika ³log x = 4, nilai x adalah ....",
+     "p": {
+      "a": 3,
+      "c": 4
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 81,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M12"
+      },
+      {
+       "nilai": 64,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "³log x = 4 artinya 3⁴ = x.",
+      "x = 3⁴ = 81."
+     ]
+    },
+    {
+     "soal": "Jika ⁴log x = 3, nilai x adalah ....",
+     "p": {
+      "a": 4,
+      "c": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 64,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M12"
+      },
+      {
+       "nilai": 81,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "⁴log x = 3 artinya 4³ = x.",
+      "x = 4³ = 64."
+     ]
+    },
+    {
+     "soal": "Jika ⁶log x = 2, nilai x adalah ....",
+     "p": {
+      "a": 6,
+      "c": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M12"
+      },
+      {
+       "nilai": 64,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "⁶log x = 2 artinya 6² = x.",
+      "x = 6² = 36."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-034",
+   "format": "isian",
+   "simpul": "ALJ-02",
+   "gen": "lg-pecahan",
+   "bantuan": [
+    "Pecahan [[1|aⁿ]] dapat ditulis a⁻ⁿ.",
+    "Jadi ᵃlog [[1|aⁿ]] = −n. Jangan lupa tandanya."
+   ],
+   "varian": [
+    {
+     "soal": "Nilai dari ²log [[1|8]] adalah ....",
+     "p": {
+      "a": 2,
+      "n": 3
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -3,
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M14"
+      }
+     ],
+     "pembahasan": [
+      "[[1|8]] = [[1|2³]] = 2⁻³.",
+      "Jadi ²log [[1|8]] = −3 (negatif, karena numerusnya kurang dari 1)."
+     ]
+    },
+    {
+     "soal": "Nilai dari ³log [[1|9]] adalah ....",
+     "p": {
+      "a": 3,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -2,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M14"
+      }
+     ],
+     "pembahasan": [
+      "[[1|9]] = [[1|3²]] = 3⁻².",
+      "Jadi ³log [[1|9]] = −2 (negatif, karena numerusnya kurang dari 1)."
+     ]
+    },
+    {
+     "soal": "Nilai dari ⁵log [[1|25]] adalah ....",
+     "p": {
+      "a": 5,
+      "n": 2
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -2,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M14"
+      }
+     ],
+     "pembahasan": [
+      "[[1|25]] = [[1|5²]] = 5⁻².",
+      "Jadi ⁵log [[1|25]] = −2 (negatif, karena numerusnya kurang dari 1)."
+     ]
+    },
+    {
+     "soal": "Nilai dari ²log [[1|32]] adalah ....",
+     "p": {
+      "a": 2,
+      "n": 5
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -5,
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M14"
+      }
+     ],
+     "pembahasan": [
+      "[[1|32]] = [[1|2⁵]] = 2⁻⁵.",
+      "Jadi ²log [[1|32]] = −5 (negatif, karena numerusnya kurang dari 1)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-035",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-02",
+   "bantuan": [
+    "Hitung ²log 8 dan ²log 4 sendiri-sendiri dulu."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: ²log 8 + ²log 4 sama dengan ....",
+     "opsi": [
+      "5",
+      "²log 12",
+      "32",
+      "6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "²log 8 = 3 dan ²log 4 = 2, jadi jumlahnya 5.",
+      "Dengan sifat: ²log 8 + ²log 4 = ²log (8 × 4) = ²log 32 = 5. Bukan ²log 12."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-036",
+   "format": "bertahap",
+   "simpul": "ALJ-02",
+   "gen": "lg-sifat-tahap",
+   "bantuan": [
+    "ᵃlog b + ᵃlog c = ᵃlog (b × c); ᵃlog b − ᵃlog c = ᵃlog (b : c).",
+    "Setelah menjadi satu logaritma, tulis numerusnya sebagai pangkat dari basis."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung ²log 8 + ²log 4 dengan sifat logaritma.",
+     "p": {
+      "a": 2,
+      "b": 8,
+      "c": 4,
+      "op": "+"
+     },
+     "langkah": [
+      {
+       "teks": "²log 8 + ²log 4 = ²log N, N =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 32,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Basis sama, jadi numerus dikalikan: ²log 8 + ²log 4 = ²log (8 × 4) = ²log 32.",
+      "2⁵ = 32, jadi hasilnya 5."
+     ]
+    },
+    {
+     "soal": "Hitung ³log 54 − ³log 2 dengan sifat logaritma.",
+     "p": {
+      "a": 3,
+      "b": 54,
+      "c": 2,
+      "op": "-"
+     },
+     "langkah": [
+      {
+       "teks": "³log 54 − ³log 2 = ³log N, N =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 27,
+       "salah": [
+        {
+         "nilai": 52,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 27,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Basis sama, jadi numerus dibagi: ³log 54 − ³log 2 = ³log (54 : 2) = ³log 27.",
+      "3³ = 27, jadi hasilnya 3."
+     ]
+    },
+    {
+     "soal": "Hitung ⁶log 4 + ⁶log 9 dengan sifat logaritma.",
+     "p": {
+      "a": 6,
+      "b": 4,
+      "c": 9,
+      "op": "+"
+     },
+     "langkah": [
+      {
+       "teks": "⁶log 4 + ⁶log 9 = ⁶log N, N =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 36,
+       "salah": [
+        {
+         "nilai": 13,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 36,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Basis sama, jadi numerus dikalikan: ⁶log 4 + ⁶log 9 = ⁶log (4 × 9) = ⁶log 36.",
+      "6² = 36, jadi hasilnya 2."
+     ]
+    },
+    {
+     "soal": "Hitung ²log 48 − ²log 3 dengan sifat logaritma.",
+     "p": {
+      "a": 2,
+      "b": 48,
+      "c": 3,
+      "op": "-"
+     },
+     "langkah": [
+      {
+       "teks": "²log 48 − ²log 3 = ²log N, N =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 45,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Hasil akhir",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M12"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Basis sama, jadi numerus dibagi: ²log 48 − ²log 3 = ²log (48 : 3) = ²log 16.",
+      "2⁴ = 16, jadi hasilnya 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-037",
+   "format": "isian",
+   "simpul": "ALJ-02",
+   "gen": "lg-tiga",
+   "bantuan": [
+    "Basisnya berbeda-beda, jadi hitung setiap logaritma sendiri-sendiri.",
+    "Tulis setiap numerus sebagai pangkat dari basisnya."
+   ],
+   "varian": [
+    {
+     "soal": "Nilai dari ²log 4 + ³log 9 + ⁵log 125 adalah ....",
+     "p": {
+      "suku": [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        5,
+        125
+       ]
+      ]
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "²log 4 = 2 karena 2² = 4; ³log 9 = 2 karena 3² = 9; ⁵log 125 = 3 karena 5³ = 125.",
+      "Jumlahnya 2 + 2 + 3 = 7."
+     ]
+    },
+    {
+     "soal": "Nilai dari ²log 8 + ³log 27 + ¹⁰log 100 adalah ....",
+     "p": {
+      "suku": [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        27
+       ],
+       [
+        10,
+        100
+       ]
+      ]
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 23,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "²log 8 = 3 karena 2³ = 8; ³log 27 = 3 karena 3³ = 27; ¹⁰log 100 = 2 karena 10² = 100.",
+      "Jumlahnya 3 + 3 + 2 = 8."
+     ]
+    },
+    {
+     "soal": "Nilai dari ⁴log 16 + ²log 32 + ³log 3 adalah ....",
+     "p": {
+      "suku": [
+       [
+        4,
+        16
+       ],
+       [
+        2,
+        32
+       ],
+       [
+        3,
+        3
+       ]
+      ]
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 21,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "⁴log 16 = 2 karena 4² = 16; ²log 32 = 5 karena 2⁵ = 32; ³log 3 = 1 karena 3¹ = 3.",
+      "Jumlahnya 2 + 5 + 1 = 8."
+     ]
+    },
+    {
+     "soal": "Nilai dari ⁵log 25 + ²log 2 + ³log 81 adalah ....",
+     "p": {
+      "suku": [
+       [
+        5,
+        25
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        81
+       ]
+      ]
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 33,
+       "m": "M12"
+      }
+     ],
+     "pembahasan": [
+      "⁵log 25 = 2 karena 5² = 25; ²log 2 = 1 karena 2¹ = 2; ³log 81 = 4 karena 3⁴ = 81.",
+      "Jumlahnya 2 + 1 + 4 = 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-038",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-02",
+   "gen": "lg-sifat",
+   "bantuan": [
+    "Penjumlahan logaritma berbasis sama → numerus dikalikan; pengurangan → numerus dibagi.",
+    "Sifat ini tidak berlaku untuk ᵃlog (b + c) atau ᵃlog (b − c)."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk sederhana dari ³log 27 − ³log 9 adalah ....",
+     "p": {
+      "a": 3,
+      "b": 27,
+      "c": 9,
+      "op": "-",
+      "pos": 1
+     },
+     "opsi": [
+      "³log 18",
+      "1",
+      "3",
+      "³log 243"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M13",
+      "2": "M12",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "³log 27 − ³log 9 = ³log (27 : 9) = ³log 3.",
+      "3¹ = 3, jadi nilainya 1."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari ²log 48 − ²log 3 adalah ....",
+     "p": {
+      "a": 2,
+      "b": 48,
+      "c": 3,
+      "op": "-",
+      "pos": 3
+     },
+     "opsi": [
+      "²log 45",
+      "16",
+      "²log 144",
+      "4"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M13",
+      "1": "M12",
+      "2": "M13"
+     },
+     "pembahasan": [
+      "²log 48 − ²log 3 = ²log (48 : 3) = ²log 16.",
+      "2⁴ = 16, jadi nilainya 4."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari ²log 8 + ²log 4 adalah ....",
+     "p": {
+      "a": 2,
+      "b": 8,
+      "c": 4,
+      "op": "+",
+      "pos": 2
+     },
+     "opsi": [
+      "²log 12",
+      "32",
+      "5",
+      "²log 2"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M13",
+      "1": "M12",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "²log 8 + ²log 4 = ²log (8 × 4) = ²log 32.",
+      "2⁵ = 32, jadi nilainya 5."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari ⁵log 50 − ⁵log 2 adalah ....",
+     "p": {
+      "a": 5,
+      "b": 50,
+      "c": 2,
+      "op": "-",
+      "pos": 0
+     },
+     "opsi": [
+      "2",
+      "⁵log 48",
+      "25",
+      "⁵log 100"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M12",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "⁵log 50 − ⁵log 2 = ⁵log (50 : 2) = ⁵log 25.",
+      "5² = 25, jadi nilainya 2."
+     ]
+    },
+    {
+     "soal": "Bentuk sederhana dari ⁶log 3 + ⁶log 12 adalah ....",
+     "p": {
+      "a": 6,
+      "b": 3,
+      "c": 12,
+      "op": "+",
+      "pos": 3
+     },
+     "opsi": [
+      "⁶log 15",
+      "36",
+      "⁶log [[1|4]]",
+      "2"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M13",
+      "1": "M12",
+      "2": "M13"
+     },
+     "pembahasan": [
+      "⁶log 3 + ⁶log 12 = ⁶log (3 × 12) = ⁶log 36.",
+      "6² = 36, jadi nilainya 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-039",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-02",
+   "gen": "lg-rantai",
+   "bantuan": [
+    "ᵃlog b · ᵇlog c = ᵃlog c: numerus logaritma pertama sama dengan basis logaritma kedua.",
+    "Pecahan [[1|a]] = a⁻¹, jadi logaritmanya negatif."
+   ],
+   "varian": [
+    {
+     "soal": "⁵log 2 · ²log [[1|5]] = ….",
+     "p": {
+      "a": 5,
+      "b": 2,
+      "c": [
+       1,
+       5
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "−1",
+      "1",
+      "²log [[1|5]]",
+      "0"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Sifat berantai: ⁵log 2 · ²log [[1|5]] = ⁵log [[1|5]] (b di tengah saling menghapus).",
+      "[[1|5]] = 5⁻¹, jadi ⁵log [[1|5]] = −1."
+     ]
+    },
+    {
+     "soal": "²log 3 · ³log 16 = ….",
+     "p": {
+      "a": 2,
+      "b": 3,
+      "c": 16,
+      "pos": 2
+     },
+     "opsi": [
+      "−4",
+      "1",
+      "4",
+      "³log 16"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M14",
+      "1": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Sifat berantai: ²log 3 · ³log 16 = ²log 16 (b di tengah saling menghapus).",
+      "16 = 2⁴, jadi ²log 16 = 4."
+     ]
+    },
+    {
+     "soal": "³log 5 · ⁵log 81 = ….",
+     "p": {
+      "a": 3,
+      "b": 5,
+      "c": 81,
+      "pos": 1
+     },
+     "opsi": [
+      "−4",
+      "4",
+      "1",
+      "⁵log 81"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M14",
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Sifat berantai: ³log 5 · ⁵log 81 = ³log 81 (b di tengah saling menghapus).",
+      "81 = 3⁴, jadi ³log 81 = 4."
+     ]
+    },
+    {
+     "soal": "⁴log 7 · ⁷log 64 = ….",
+     "p": {
+      "a": 4,
+      "b": 7,
+      "c": 64,
+      "pos": 3
+     },
+     "opsi": [
+      "−3",
+      "1",
+      "⁷log 64",
+      "3"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M14",
+      "1": "M15",
+      "2": "M15"
+     },
+     "pembahasan": [
+      "Sifat berantai: ⁴log 7 · ⁷log 64 = ⁴log 64 (b di tengah saling menghapus).",
+      "64 = 4³, jadi ⁴log 64 = 3."
+     ]
+    },
+    {
+     "soal": "²log 5 · ⁵log [[1|8]] = ….",
+     "p": {
+      "a": 2,
+      "b": 5,
+      "c": [
+       1,
+       8
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "3",
+      "1",
+      "−3",
+      "⁵log [[1|8]]"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M14",
+      "1": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Sifat berantai: ²log 5 · ⁵log [[1|8]] = ²log [[1|8]] (b di tengah saling menghapus).",
+      "[[1|8]] = [[1|2³]] = 2⁻³, jadi ²log [[1|8]] = −3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-040",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "ALJ-02",
+   "bantuan": [
+    "Uji setiap pernyataan dengan sifat: perkalian ↔ penjumlahan, pembagian ↔ pengurangan, pangkat ↔ dikali.",
+    "ᵃlog 1 = 0 dan ᵃlog a = 1. Ganti basis: ᵃlog b = [[log b|log a]]."
+   ],
+   "varian": [
+    {
+     "soal": "Diketahui beberapa sifat dasar logaritma. Manakah pernyataan berikut yang bernilai benar?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "²log 32 = ²log 8 + ²log 4",
+      "³log 12 = ³log 10 + ³log 2",
+      "⁵log 25 = 2 · ⁵log 5",
+      "⁷log 1 = 0",
+      "³log 9 = [[³log 81|³log 3]]"
+     ],
+     "kunci": [
+      0,
+      2,
+      3
+     ],
+     "pembahasan": [
+      "Benar: 32 = 8 × 4, jadi ²log 32 = ²log 8 + ²log 4 (5 = 3 + 2).",
+      "Salah: 10 × 2 = 20, bukan 12. Yang benar ³log 12 = ³log 6 + ³log 2.",
+      "Benar: 25 = 5², jadi ⁵log 25 = 2 · ⁵log 5 = 2.",
+      "Benar: 7⁰ = 1.",
+      "Salah: [[³log 81|³log 3]] = [[4|1]] = 4, padahal ³log 9 = 2."
+     ]
+    },
+    {
+     "soal": "Diketahui beberapa sifat dasar logaritma. Manakah pernyataan berikut yang bernilai benar?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "²log 6 = ²log 2 + ²log 3",
+      "²log (10 − 2) = ²log 10 − ²log 2",
+      "³log [[1|9]] = −2",
+      "⁵log 5 = 0",
+      "⁴log 64 = [[²log 64|²log 4]]"
+     ],
+     "kunci": [
+      0,
+      2,
+      4
+     ],
+     "pembahasan": [
+      "Benar: 6 = 2 × 3.",
+      "Salah: sifat pengurangan memberi ²log (10 : 2) = ²log 5, bukan ²log (10 − 2).",
+      "Benar: [[1|9]] = 3⁻².",
+      "Salah: ⁵log 5 = 1, karena 5¹ = 5.",
+      "Benar: rumus ganti basis, [[6|2]] = 3, dan ⁴log 64 = 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-041",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-01",
+   "bantuan": [
+    "Periksa setiap pernyataan satu per satu dengan sifatnya.",
+    "Hati-hati dengan pangkat nol, pangkat negatif, dan penjumlahan akar."
+   ],
+   "varian": [
+    {
+     "soal": "Pernyataan berikut benar, kecuali ....",
+     "opsi": [
+      "2³ × 2² = 2⁵",
+      "(3²)² = 81",
+      "√12 = 2√3",
+      "log 1.000 = 3",
+      "4⁰ = 0"
+     ],
+     "kunci": 4,
+     "pembahasan": [
+      "2³ × 2² = 2³⁺² = 2⁵: benar.",
+      "(3²)² = 3⁴ = 81: benar.",
+      "√12 = √(4 × 3) = 2√3: benar.",
+      "log 1.000 = log 10³ = 3: benar.",
+      "4⁰ = 1, bukan 0. Pernyataan ini yang salah."
+     ]
+    },
+    {
+     "soal": "Pernyataan berikut benar, kecuali ....",
+     "opsi": [
+      "√18 + √8 = 5√2",
+      "√9 + √16 = √25",
+      "5⁰ = 1",
+      "²log [[1|4]] = −2",
+      "2⁻¹ = [[1|2]]"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "√18 + √8 = 3√2 + 2√2 = 5√2: benar.",
+      "√9 + √16 = 3 + 4 = 7, sedangkan √25 = 5. Pernyataan ini yang salah.",
+      "5⁰ = 1: benar.",
+      "[[1|4]] = 2⁻², jadi ²log [[1|4]] = −2: benar.",
+      "2⁻¹ = [[1|2]]: benar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-042",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "bantuan": [
+    "Titik pada sumbu X tidak naik dan tidak turun."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: garis 2x + 3y = 12 memotong sumbu X. Pada titik potong itu, nilai y adalah ....",
+     "opsi": [
+      "0",
+      "4",
+      "6",
+      "12"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16"
+     },
+     "pembahasan": [
+      "Setiap titik pada sumbu X mempunyai y = 0.",
+      "Maka 2x = 12, x = 6: titik potongnya (6, 0)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-043",
+   "format": "bertahap",
+   "simpul": "ALJ-04",
+   "gen": "pl-potong-tahap",
+   "bantuan": [
+    "Pada sumbu X, y = 0; pada sumbu Y, x = 0.",
+    "Ganti salah satu variabel dengan 0, lalu selesaikan persamaan satu variabel yang tersisa."
+   ],
+   "varian": [
+    {
+     "soal": "Tentukan titik potong garis 2x + 3y = 12 dengan kedua sumbu.",
+     "p": {
+      "a": 2,
+      "b": 3,
+      "c": 12
+     },
+     "langkah": [
+      {
+       "teks": "Titik potong dengan sumbu X adalah (x, 0). x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M16"
+        },
+        {
+         "nilai": 2,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Titik potong dengan sumbu Y adalah (0, y). y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M16"
+        },
+        {
+         "nilai": 3,
+         "m": "M17"
+        },
+        {
+         "nilai": -4,
+         "m": "M18"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Sumbu X (y = 0): 2x = 12, x = 6. Titik (6, 0).",
+      "Sumbu Y (x = 0): 3y = 12, y = 4. Titik (0, 4)."
+     ]
+    },
+    {
+     "soal": "Tentukan titik potong garis 5x + 2y = 20 dengan kedua sumbu.",
+     "p": {
+      "a": 5,
+      "b": 2,
+      "c": 20
+     },
+     "langkah": [
+      {
+       "teks": "Titik potong dengan sumbu X adalah (x, 0). x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M16"
+        },
+        {
+         "nilai": 5,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Titik potong dengan sumbu Y adalah (0, y). y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M16"
+        },
+        {
+         "nilai": 2,
+         "m": "M17"
+        },
+        {
+         "nilai": -10,
+         "m": "M18"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Sumbu X (y = 0): 5x = 20, x = 4. Titik (4, 0).",
+      "Sumbu Y (x = 0): 2y = 20, y = 10. Titik (0, 10)."
+     ]
+    },
+    {
+     "soal": "Tentukan titik potong garis 3x − 4y = 24 dengan kedua sumbu.",
+     "p": {
+      "a": 3,
+      "b": -4,
+      "c": 24
+     },
+     "langkah": [
+      {
+       "teks": "Titik potong dengan sumbu X adalah (x, 0). x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": -6,
+         "m": "M16"
+        },
+        {
+         "nilai": 3,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Titik potong dengan sumbu Y adalah (0, y). y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": -6,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M16"
+        },
+        {
+         "nilai": -4,
+         "m": "M17"
+        },
+        {
+         "nilai": 6,
+         "m": "M18"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Sumbu X (y = 0): 3x = 24, x = 8. Titik (8, 0).",
+      "Sumbu Y (x = 0): −4y = 24, y = −6. Titik (0, −6)."
+     ]
+    },
+    {
+     "soal": "Tentukan titik potong garis x + 4y = 8 dengan kedua sumbu.",
+     "p": {
+      "a": 1,
+      "b": 4,
+      "c": 8
+     },
+     "langkah": [
+      {
+       "teks": "Titik potong dengan sumbu X adalah (x, 0). x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M16"
+        },
+        {
+         "nilai": 1,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Titik potong dengan sumbu Y adalah (0, y). y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M16"
+        },
+        {
+         "nilai": 4,
+         "m": "M17"
+        },
+        {
+         "nilai": -2,
+         "m": "M18"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Sumbu X (y = 0): 1x = 8, x = 8. Titik (8, 0).",
+      "Sumbu Y (x = 0): 4y = 8, y = 2. Titik (0, 2)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-044",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-potong",
+   "bantuan": [
+    "Sumbu X: substitusi y = 0. Sumbu Y: substitusi x = 0.",
+    "Perhatikan tanda koefisien: jika koefisien y negatif, titik potong sumbu Y juga negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan persamaan linear dua variabel berikut:\n2x + 3y = 12\nTitik potong grafik persamaan tersebut dengan sumbu X dan sumbu Y berturut-turut adalah ....",
+     "p": {
+      "a": 2,
+      "b": 3,
+      "c": 12,
+      "pos": 1
+     },
+     "opsi": [
+      "(4, 0) dan (0, 6)",
+      "(6, 0) dan (0, 4)",
+      "(−6, 0) dan (0, −4)",
+      "(2, 0) dan (0, 3)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M18",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Sumbu X, y = 0: 2x = 12, x = 6 → (6, 0).",
+      "Sumbu Y, x = 0: 3y = 12, y = 4 → (0, 4).",
+      "Urutannya: sumbu X dulu, baru sumbu Y."
+     ]
+    },
+    {
+     "soal": "Perhatikan persamaan linear dua variabel berikut:\n6x − 2y = 12\nTitik potong grafik persamaan tersebut dengan sumbu X dan sumbu Y berturut-turut adalah ....",
+     "p": {
+      "a": 6,
+      "b": -2,
+      "c": 12,
+      "pos": 0
+     },
+     "opsi": [
+      "(2, 0) dan (0, −6)",
+      "(−6, 0) dan (0, 2)",
+      "(−2, 0) dan (0, 6)",
+      "(6, 0) dan (0, −2)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M18",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Sumbu X, y = 0: 6x = 12, x = 2 → (2, 0).",
+      "Sumbu Y, x = 0: −2y = 12, y = −6 → (0, −6).",
+      "Urutannya: sumbu X dulu, baru sumbu Y."
+     ]
+    },
+    {
+     "soal": "Perhatikan persamaan linear dua variabel berikut:\n4x + 5y = 40\nTitik potong grafik persamaan tersebut dengan sumbu X dan sumbu Y berturut-turut adalah ....",
+     "p": {
+      "a": 4,
+      "b": 5,
+      "c": 40,
+      "pos": 3
+     },
+     "opsi": [
+      "(8, 0) dan (0, 10)",
+      "(−10, 0) dan (0, −8)",
+      "(4, 0) dan (0, 5)",
+      "(10, 0) dan (0, 8)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M18",
+      "2": "M17"
+     },
+     "pembahasan": [
+      "Sumbu X, y = 0: 4x = 40, x = 10 → (10, 0).",
+      "Sumbu Y, x = 0: 5y = 40, y = 8 → (0, 8).",
+      "Urutannya: sumbu X dulu, baru sumbu Y."
+     ]
+    },
+    {
+     "soal": "Perhatikan persamaan linear dua variabel berikut:\n3x − y = 9\nTitik potong grafik persamaan tersebut dengan sumbu X dan sumbu Y berturut-turut adalah ....",
+     "p": {
+      "a": 3,
+      "b": -1,
+      "c": 9,
+      "pos": 2
+     },
+     "opsi": [
+      "(−9, 0) dan (0, 3)",
+      "(−3, 0) dan (0, 9)",
+      "(3, 0) dan (0, −9)",
+      "(3, 0) dan (0, −1)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M18",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Sumbu X, y = 0: 3x = 9, x = 3 → (3, 0).",
+      "Sumbu Y, x = 0: −1y = 9, y = −9 → (0, −9).",
+      "Urutannya: sumbu X dulu, baru sumbu Y."
+     ]
+    },
+    {
+     "soal": "Perhatikan persamaan linear dua variabel berikut:\n5x + 2y = 30\nTitik potong grafik persamaan tersebut dengan sumbu X dan sumbu Y berturut-turut adalah ....",
+     "p": {
+      "a": 5,
+      "b": 2,
+      "c": 30,
+      "pos": 1
+     },
+     "opsi": [
+      "(15, 0) dan (0, 6)",
+      "(6, 0) dan (0, 15)",
+      "(−6, 0) dan (0, −15)",
+      "(5, 0) dan (0, 2)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M18",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Sumbu X, y = 0: 5x = 30, x = 6 → (6, 0).",
+      "Sumbu Y, x = 0: 2y = 30, y = 15 → (0, 15).",
+      "Urutannya: sumbu X dulu, baru sumbu Y."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-045",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-garis",
+   "fig": "daerah",
+   "bantuan": [
+    "Coba setiap pilihan: substitusi y = 0 harus memberi x = p, dan x = 0 harus memberi y = q.",
+    "Rumus cepat: garis melalui (p, 0) dan (0, q) adalah qx + py = pq."
+   ],
+   "varian": [
+    {
+     "soal": "Garis pada gambar memotong sumbu X di (4, 0) dan sumbu Y di (0, 6). Persamaan garis itu adalah ....",
+     "p": {
+      "p": 4,
+      "q": 6,
+      "pos": 0,
+      "pt": [
+       [
+        3,
+        2,
+        "=",
+        12
+       ]
+      ],
+      "batas": [
+       -1,
+       7,
+       -1,
+       8
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "3x + 2y = 12",
+      "2x + 3y = 12",
+      "3x − 2y = 12",
+      "6x + 4y = 10"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M16",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "Garis yang memotong sumbu X di (p, 0) dan sumbu Y di (0, q) mempunyai persamaan qx + py = pq.",
+      "6x + 4y = 24, disederhanakan menjadi 3x + 2y = 12.",
+      "Cek: y = 0 memberi x = 4; x = 0 memberi y = 6."
+     ]
+    },
+    {
+     "soal": "Garis pada gambar memotong sumbu X di (5, 0) dan sumbu Y di (0, 2). Persamaan garis itu adalah ....",
+     "p": {
+      "p": 5,
+      "q": 2,
+      "pos": 2,
+      "pt": [
+       [
+        2,
+        5,
+        "=",
+        10
+       ]
+      ],
+      "batas": [
+       -1,
+       7,
+       -1,
+       5
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "5x + 2y = 10",
+      "2x − 5y = 10",
+      "2x + 5y = 10",
+      "2x + 5y = 7"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M18"
+     },
+     "pembahasan": [
+      "Garis yang memotong sumbu X di (p, 0) dan sumbu Y di (0, q) mempunyai persamaan qx + py = pq.",
+      "2x + 5y = 10.",
+      "Cek: y = 0 memberi x = 5; x = 0 memberi y = 2."
+     ]
+    },
+    {
+     "soal": "Garis pada gambar memotong sumbu X di (3, 0) dan sumbu Y di (0, 6). Persamaan garis itu adalah ....",
+     "p": {
+      "p": 3,
+      "q": 6,
+      "pos": 3,
+      "pt": [
+       [
+        2,
+        1,
+        "=",
+        6
+       ]
+      ],
+      "batas": [
+       -1,
+       5,
+       -1,
+       8
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "x + 2y = 6",
+      "2x − y = 6",
+      "6x + 3y = 9",
+      "2x + y = 6"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M18"
+     },
+     "pembahasan": [
+      "Garis yang memotong sumbu X di (p, 0) dan sumbu Y di (0, q) mempunyai persamaan qx + py = pq.",
+      "6x + 3y = 18, disederhanakan menjadi 2x + y = 6.",
+      "Cek: y = 0 memberi x = 3; x = 0 memberi y = 6."
+     ]
+    },
+    {
+     "soal": "Garis pada gambar memotong sumbu X di (8, 0) dan sumbu Y di (0, 4). Persamaan garis itu adalah ....",
+     "p": {
+      "p": 8,
+      "q": 4,
+      "pos": 1,
+      "pt": [
+       [
+        1,
+        2,
+        "=",
+        8
+       ]
+      ],
+      "batas": [
+       -1,
+       10,
+       -1,
+       6
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "2x + y = 8",
+      "x + 2y = 8",
+      "x − 2y = 8",
+      "4x + 8y = 12"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "Garis yang memotong sumbu X di (p, 0) dan sumbu Y di (0, q) mempunyai persamaan qx + py = pq.",
+      "4x + 8y = 32, disederhanakan menjadi x + 2y = 8.",
+      "Cek: y = 0 memberi x = 8; x = 0 memberi y = 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-046",
+   "format": "isian",
+   "simpul": "ALJ-04",
+   "gen": "pl-potong-satu",
+   "bantuan": [
+    "Titik (0, k) ada di sumbu Y, jadi x = 0; titik (k, 0) ada di sumbu X, jadi y = 0.",
+    "Substitusi nol itu, lalu bagi dengan koefisien yang tersisa."
+   ],
+   "varian": [
+    {
+     "soal": "Garis 3x + 4y = 24 memotong sumbu Y di titik (0, k). Nilai k adalah ....",
+     "p": {
+      "a": 3,
+      "b": 4,
+      "c": 24,
+      "sumbu": "y"
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "Pada sumbu Y, x = 0: 4y = 24.",
+      "y = 24 : 4 = 6, jadi k = 6."
+     ]
+    },
+    {
+     "soal": "Garis 5x + 2y = 30 memotong sumbu X di titik (k, 0). Nilai k adalah ....",
+     "p": {
+      "a": 5,
+      "b": 2,
+      "c": 30,
+      "sumbu": "x"
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "Pada sumbu X, y = 0: 5x = 30.",
+      "x = 30 : 5 = 6, jadi k = 6."
+     ]
+    },
+    {
+     "soal": "Garis 2x − 3y = 18 memotong sumbu Y di titik (0, k). Nilai k adalah ....",
+     "p": {
+      "a": 2,
+      "b": -3,
+      "c": 18,
+      "sumbu": "y"
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": -6,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "Pada sumbu Y, x = 0: −3y = 18.",
+      "y = 18 : −3 = −6, jadi k = −6."
+     ]
+    },
+    {
+     "soal": "Garis 4x + 3y = 36 memotong sumbu X di titik (k, 0). Nilai k adalah ....",
+     "p": {
+      "a": 4,
+      "b": 3,
+      "c": 36,
+      "sumbu": "x"
+     },
+     "satuan": "(tanpa satuan)",
+     "kunci": 9,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M16"
+      }
+     ],
+     "pembahasan": [
+      "Pada sumbu X, y = 0: 4x = 36.",
+      "x = 36 : 4 = 9, jadi k = 9."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-047",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "bantuan": [
+    "Substitusi x = 0 dan y = 0 ke pertidaksamaan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: apakah titik (0, 0) memenuhi x + y > 6?",
+     "opsi": [
+      "Tidak, karena 0 + 0 = 0 tidak lebih dari 6",
+      "Ya, titik (0, 0) selalu termasuk daerah penyelesaian",
+      "Ya, karena 0 < 6",
+      "Tidak bisa ditentukan tanpa gambar"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M19",
+      "2": "M19"
+     },
+     "pembahasan": [
+      "0 + 0 = 0, dan 0 > 6 salah.",
+      "Jadi (0, 0) tidak memenuhi; daerah x + y > 6 ada di seberang titik asal (kanan atas garis)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-048",
+   "format": "bertahap",
+   "simpul": "ALJ-04",
+   "gen": "pl-sistem-tahap",
+   "fig": "daerah",
+   "bantuan": [
+    "Titik potong dengan sumbu: substitusi x = 0 atau y = 0.",
+    "Titik potong dua garis: eliminasi satu variabel, misalnya kurangkan kedua persamaan."
+   ],
+   "varian": [
+    {
+     "soal": "Daerah penyelesaian sistem {2x + y ≤ 8; x + y ≤ 6; x ≥ 0; y ≥ 0} dibatasi dua garis pada gambar. Tentukan bagian-bagian yang diperlukan untuk menggambarnya.",
+     "p": {
+      "l1": [
+       2,
+       1,
+       8
+      ],
+      "l2": [
+       1,
+       1,
+       6
+      ],
+      "pt": [
+       [
+        2,
+        1,
+        "≤",
+        8
+       ],
+       [
+        1,
+        1,
+        "≤",
+        6
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "batas": [
+       -1,
+       9,
+       -1,
+       9
+      ],
+      "pojok": [
+       [
+        4,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Garis 2x + y = 8 memotong sumbu X di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Garis x + y = 6 memotong sumbu Y di y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 6
+      },
+      {
+       "teks": "Kedua garis berpotongan di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "dan y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M27"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "2x + y = 8 dengan y = 0: x = 4.",
+      "x + y = 6 dengan x = 0: y = 6.",
+      "Titik potong kedua garis: selesaikan 2x + y = 8 dan x + y = 6 (eliminasi atau substitusi), didapat x = 2 dan y = 4.",
+      "Uji (0, 0) pada kedua pertidaksamaan: 0 ≤ 8 dan 0 ≤ 6 benar, jadi daerahnya di sisi titik asal, di kuadran I."
+     ]
+    },
+    {
+     "soal": "Daerah penyelesaian sistem {x + 2y ≤ 8; x + y ≤ 5; x ≥ 0; y ≥ 0} dibatasi dua garis pada gambar. Tentukan bagian-bagian yang diperlukan untuk menggambarnya.",
+     "p": {
+      "l1": [
+       1,
+       2,
+       8
+      ],
+      "l2": [
+       1,
+       1,
+       5
+      ],
+      "pt": [
+       [
+        1,
+        2,
+        "≤",
+        8
+       ],
+       [
+        1,
+        1,
+        "≤",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "batas": [
+       -1,
+       9,
+       -1,
+       6
+      ],
+      "pojok": [
+       [
+        5,
+        0
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Garis x + 2y = 8 memotong sumbu X di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Garis x + y = 5 memotong sumbu Y di y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5
+      },
+      {
+       "teks": "Kedua garis berpotongan di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "dan y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M27"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "x + 2y = 8 dengan y = 0: x = 8.",
+      "x + y = 5 dengan x = 0: y = 5.",
+      "Titik potong kedua garis: selesaikan x + 2y = 8 dan x + y = 5 (eliminasi atau substitusi), didapat x = 2 dan y = 3.",
+      "Uji (0, 0) pada kedua pertidaksamaan: 0 ≤ 8 dan 0 ≤ 5 benar, jadi daerahnya di sisi titik asal, di kuadran I."
+     ]
+    },
+    {
+     "soal": "Daerah penyelesaian sistem {3x + 2y ≤ 12; x + y ≤ 5; x ≥ 0; y ≥ 0} dibatasi dua garis pada gambar. Tentukan bagian-bagian yang diperlukan untuk menggambarnya.",
+     "p": {
+      "l1": [
+       3,
+       2,
+       12
+      ],
+      "l2": [
+       1,
+       1,
+       5
+      ],
+      "pt": [
+       [
+        3,
+        2,
+        "≤",
+        12
+       ],
+       [
+        1,
+        1,
+        "≤",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "batas": [
+       -1,
+       6,
+       -1,
+       7
+      ],
+      "pojok": [
+       [
+        4,
+        0
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        5
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Garis 3x + 2y = 12 memotong sumbu X di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 4,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Garis x + y = 5 memotong sumbu Y di y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 5
+      },
+      {
+       "teks": "Kedua garis berpotongan di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2
+      },
+      {
+       "teks": "dan y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3,
+       "salah": [
+        {
+         "nilai": 2,
+         "m": "M27"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "3x + 2y = 12 dengan y = 0: x = 4.",
+      "x + y = 5 dengan x = 0: y = 5.",
+      "Titik potong kedua garis: selesaikan 3x + 2y = 12 dan x + y = 5 (eliminasi atau substitusi), didapat x = 2 dan y = 3.",
+      "Uji (0, 0) pada kedua pertidaksamaan: 0 ≤ 12 dan 0 ≤ 5 benar, jadi daerahnya di sisi titik asal, di kuadran I."
+     ]
+    },
+    {
+     "soal": "Daerah penyelesaian sistem {x + 3y ≤ 9; 2x + y ≤ 8; x ≥ 0; y ≥ 0} dibatasi dua garis pada gambar. Tentukan bagian-bagian yang diperlukan untuk menggambarnya.",
+     "p": {
+      "l1": [
+       1,
+       3,
+       9
+      ],
+      "l2": [
+       2,
+       1,
+       8
+      ],
+      "pt": [
+       [
+        1,
+        3,
+        "≤",
+        9
+       ],
+       [
+        2,
+        1,
+        "≤",
+        8
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "batas": [
+       -1,
+       10,
+       -1,
+       9
+      ],
+      "pojok": [
+       [
+        4,
+        0
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "Garis x + 3y = 9 memotong sumbu X di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 9,
+       "salah": [
+        {
+         "nilai": 3,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Garis 2x + y = 8 memotong sumbu Y di y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Kedua garis berpotongan di x =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 3
+      },
+      {
+       "teks": "dan y =",
+       "satuan": "(tanpa satuan)",
+       "kunci": 2,
+       "salah": [
+        {
+         "nilai": 3,
+         "m": "M27"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "x + 3y = 9 dengan y = 0: x = 9.",
+      "2x + y = 8 dengan x = 0: y = 8.",
+      "Titik potong kedua garis: selesaikan x + 3y = 9 dan 2x + y = 8 (eliminasi atau substitusi), didapat x = 3 dan y = 2.",
+      "Uji (0, 0) pada kedua pertidaksamaan: 0 ≤ 9 dan 0 ≤ 8 benar, jadi daerahnya di sisi titik asal, di kuadran I."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-049",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-uji-titik",
+   "bantuan": [
+    "Substitusi koordinat titik ke setiap pertidaksamaan, termasuk x ≥ 0 dan y ≥ 0.",
+    "Titik harus memenuhi semuanya. Perhatikan tanda < : titik tepat di garis tidak ikut."
+   ],
+   "varian": [
+    {
+     "soal": "Titik manakah yang termasuk daerah penyelesaian sistem {x + y ≤ 6; 2x + y ≤ 8; x ≥ 0; y ≥ 0}?",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≤",
+        6
+       ],
+       [
+        2,
+        1,
+        "≤",
+        8
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "calon": [
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        7
+       ],
+       [
+        5,
+        2
+       ]
+      ]
+     },
+     "opsi": [
+      "(3, 3)",
+      "(1, 4)",
+      "(0, 7)",
+      "(5, 2)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M20",
+      "2": "M20",
+      "3": "M19"
+     },
+     "pembahasan": [
+      "(3, 3): x + y = 6 ≤ 6 ✓; 2x + y = 9 ≤ 8 ✗; x = 3 ≥ 0 ✓; y = 3 ≥ 0 ✓.",
+      "(1, 4): x + y = 5 ≤ 6 ✓; 2x + y = 6 ≤ 8 ✓; x = 1 ≥ 0 ✓; y = 4 ≥ 0 ✓.",
+      "(0, 7): x + y = 7 ≤ 6 ✗; 2x + y = 7 ≤ 8 ✓; x = 0 ≥ 0 ✓; y = 7 ≥ 0 ✓.",
+      "(5, 2): x + y = 7 ≤ 6 ✗; 2x + y = 12 ≤ 8 ✗; x = 5 ≥ 0 ✓; y = 2 ≥ 0 ✓.",
+      "Hanya (1, 4) memenuhi semua pertidaksamaan."
+     ]
+    },
+    {
+     "soal": "Titik manakah yang termasuk daerah penyelesaian sistem {x + y ≥ 3; 2x + 3y ≤ 24; x ≥ 0; y ≥ 0}?",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≥",
+        3
+       ],
+       [
+        2,
+        3,
+        "≤",
+        24
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "calon": [
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        0,
+        9
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     },
+     "opsi": [
+      "(1, 1)",
+      "(6, 5)",
+      "(0, 9)",
+      "(4, 4)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "(1, 1): x + y = 2 ≥ 3 ✗; 2x + 3y = 5 ≤ 24 ✓; x = 1 ≥ 0 ✓; y = 1 ≥ 0 ✓.",
+      "(6, 5): x + y = 11 ≥ 3 ✓; 2x + 3y = 27 ≤ 24 ✗; x = 6 ≥ 0 ✓; y = 5 ≥ 0 ✓.",
+      "(0, 9): x + y = 9 ≥ 3 ✓; 2x + 3y = 27 ≤ 24 ✗; x = 0 ≥ 0 ✓; y = 9 ≥ 0 ✓.",
+      "(4, 4): x + y = 8 ≥ 3 ✓; 2x + 3y = 20 ≤ 24 ✓; x = 4 ≥ 0 ✓; y = 4 ≥ 0 ✓.",
+      "Hanya (4, 4) memenuhi semua pertidaksamaan."
+     ]
+    },
+    {
+     "soal": "Titik manakah yang termasuk daerah penyelesaian sistem {3x + 2y ≥ 6; x + y < 5; x ≥ 0; y ≥ 0}?",
+     "p": {
+      "pt": [
+       [
+        3,
+        2,
+        "≥",
+        6
+       ],
+       [
+        1,
+        1,
+        "<",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "calon": [
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        1
+       ]
+      ]
+     },
+     "opsi": [
+      "(2, 3)",
+      "(0, 0)",
+      "(1, 2)",
+      "(6, 1)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "(2, 3): 3x + 2y = 12 ≥ 6 ✓; x + y = 5 < 5 ✗; x = 2 ≥ 0 ✓; y = 3 ≥ 0 ✓.",
+      "(0, 0): 3x + 2y = 0 ≥ 6 ✗; x + y = 0 < 5 ✓; x = 0 ≥ 0 ✓; y = 0 ≥ 0 ✓.",
+      "(1, 2): 3x + 2y = 7 ≥ 6 ✓; x + y = 3 < 5 ✓; x = 1 ≥ 0 ✓; y = 2 ≥ 0 ✓.",
+      "(6, 1): 3x + 2y = 20 ≥ 6 ✓; x + y = 7 < 5 ✗; x = 6 ≥ 0 ✓; y = 1 ≥ 0 ✓.",
+      "Hanya (1, 2) memenuhi semua pertidaksamaan."
+     ]
+    },
+    {
+     "soal": "Titik manakah yang termasuk daerah penyelesaian sistem {x + 2y ≤ 10; x + y ≥ 4; x ≥ 0; y ≥ 0}?",
+     "p": {
+      "pt": [
+       [
+        1,
+        2,
+        "≤",
+        10
+       ],
+       [
+        1,
+        1,
+        "≥",
+        4
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "calon": [
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        -1,
+        6
+       ]
+      ]
+     },
+     "opsi": [
+      "(2, 2)",
+      "(1, 1)",
+      "(6, 3)",
+      "(−1, 6)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20",
+      "3": "M19"
+     },
+     "pembahasan": [
+      "(2, 2): x + 2y = 6 ≤ 10 ✓; x + y = 4 ≥ 4 ✓; x = 2 ≥ 0 ✓; y = 2 ≥ 0 ✓.",
+      "(1, 1): x + 2y = 3 ≤ 10 ✓; x + y = 2 ≥ 4 ✗; x = 1 ≥ 0 ✓; y = 1 ≥ 0 ✓.",
+      "(6, 3): x + 2y = 12 ≤ 10 ✗; x + y = 9 ≥ 4 ✓; x = 6 ≥ 0 ✓; y = 3 ≥ 0 ✓.",
+      "(−1, 6): x + 2y = 11 ≤ 10 ✗; x + y = 5 ≥ 4 ✓; x = −1 ≥ 0 ✗; y = 6 ≥ 0 ✓.",
+      "Hanya (2, 2) memenuhi semua pertidaksamaan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-050",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-sistem-pilih",
+   "fig": "daerah",
+   "tka": {
+    "tipe": "MAT-MODEL",
+    "acuan": [
+     "MATW25-008"
+    ]
+   },
+   "bantuan": [
+    "Tentukan dulu persamaan setiap garis dari titik potongnya: garis melalui (p, 0) dan (0, q) adalah qx + py = pq.",
+    "Lalu lihat apakah arsiran memuat (0, 0) untuk memilih ≤ atau ≥."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan grafik berikut. Daerah yang diarsir merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+     "p": {
+      "pt": [
+       [
+        2,
+        1,
+        "≤",
+        8
+       ],
+       [
+        1,
+        3,
+        "≤",
+        9
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "pos": 2,
+      "batas": [
+       -1,
+       10,
+       -1,
+       9
+      ],
+      "arsir": true,
+      "potong": true
+     },
+     "opsi": [
+      "{2x + y ≥ 8; x + 3y ≤ 9; x ≥ 0; y ≥ 0}",
+      "{2x + y ≤ 8; x + 3y ≤ 9}",
+      "{2x + y ≤ 8; x + 3y ≤ 9; x ≥ 0; y ≥ 0}",
+      "{x + 2y ≤ 8; x + 3y ≤ 9; x ≥ 0; y ≥ 0}"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M19",
+      "1": "M21",
+      "3": "M16"
+     },
+     "pembahasan": [
+      "Garis melalui (4, 0) dan (0, 8): 2x + y = 8. Daerah arsiran memuat (0, 0), dan 0 ≤ 8 benar, jadi 2x + y ≤ 8.",
+      "Garis melalui (9, 0) dan (0, 3): x + 3y = 9. Daerah arsiran memuat (0, 0), dan 0 ≤ 9 benar, jadi x + 3y ≤ 9.",
+      "Arsiran hanya di kuadran I, jadi x ≥ 0 dan y ≥ 0. Sistemnya: {2x + y ≤ 8; x + 3y ≤ 9; x ≥ 0; y ≥ 0}."
+     ]
+    },
+    {
+     "soal": "Perhatikan grafik berikut. Daerah yang diarsir merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≥",
+        3
+       ],
+       [
+        2,
+        3,
+        "≤",
+        24
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "pos": 0,
+      "batas": [
+       -1,
+       13,
+       -1,
+       9
+      ],
+      "arsir": true,
+      "potong": true
+     },
+     "opsi": [
+      "{x + y ≥ 3; 2x + 3y ≤ 24; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 3; 2x + 3y ≤ 24; x ≥ 0; y ≥ 0}",
+      "{x + y ≥ 3; 2x + 3y ≤ 24}",
+      "{x + y ≥ 3; 3x + 2y ≤ 24; x ≥ 0; y ≥ 0}"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M19",
+      "2": "M21",
+      "3": "M16"
+     },
+     "pembahasan": [
+      "Garis melalui (3, 0) dan (0, 3): x + y = 3. Daerah arsiran tidak memuat (0, 0), dan 0 ≥ 3 salah, jadi x + y ≥ 3.",
+      "Garis melalui (12, 0) dan (0, 8): 2x + 3y = 24. Daerah arsiran memuat (0, 0), dan 0 ≤ 24 benar, jadi 2x + 3y ≤ 24.",
+      "Arsiran hanya di kuadran I, jadi x ≥ 0 dan y ≥ 0. Sistemnya: {x + y ≥ 3; 2x + 3y ≤ 24; x ≥ 0; y ≥ 0}."
+     ]
+    },
+    {
+     "soal": "Perhatikan grafik berikut. Daerah yang diarsir merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≤",
+        5
+       ],
+       [
+        3,
+        5,
+        "≥",
+        15
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "pos": 3,
+      "batas": [
+       -1,
+       7,
+       -1,
+       6
+      ],
+      "arsir": true,
+      "potong": true
+     },
+     "opsi": [
+      "{x + y ≥ 5; 3x + 5y ≥ 15; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 5; 3x + 5y ≥ 15}",
+      "{x + y ≤ 5; 5x + 3y ≥ 15; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 5; 3x + 5y ≥ 15; x ≥ 0; y ≥ 0}"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M19",
+      "1": "M21",
+      "2": "M16"
+     },
+     "pembahasan": [
+      "Garis melalui (5, 0) dan (0, 5): x + y = 5. Daerah arsiran memuat (0, 0), dan 0 ≤ 5 benar, jadi x + y ≤ 5.",
+      "Garis melalui (5, 0) dan (0, 3): 3x + 5y = 15. Daerah arsiran tidak memuat (0, 0), dan 0 ≥ 15 salah, jadi 3x + 5y ≥ 15.",
+      "Arsiran hanya di kuadran I, jadi x ≥ 0 dan y ≥ 0. Sistemnya: {x + y ≤ 5; 3x + 5y ≥ 15; x ≥ 0; y ≥ 0}."
+     ]
+    },
+    {
+     "soal": "Perhatikan grafik berikut. Daerah yang diarsir merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+     "p": {
+      "pt": [
+       [
+        3,
+        2,
+        "≥",
+        12
+       ],
+       [
+        1,
+        2,
+        "≤",
+        10
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "pos": 1,
+      "batas": [
+       -1,
+       11,
+       -1,
+       7
+      ],
+      "arsir": true,
+      "potong": true
+     },
+     "opsi": [
+      "{3x + 2y ≤ 12; x + 2y ≤ 10; x ≥ 0; y ≥ 0}",
+      "{3x + 2y ≥ 12; x + 2y ≤ 10; x ≥ 0; y ≥ 0}",
+      "{3x + 2y ≥ 12; x + 2y ≤ 10}",
+      "{2x + 3y ≥ 12; x + 2y ≤ 10; x ≥ 0; y ≥ 0}"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M21",
+      "3": "M16"
+     },
+     "pembahasan": [
+      "Garis melalui (4, 0) dan (0, 6): 3x + 2y = 12. Daerah arsiran tidak memuat (0, 0), dan 0 ≥ 12 salah, jadi 3x + 2y ≥ 12.",
+      "Garis melalui (10, 0) dan (0, 5): x + 2y = 10. Daerah arsiran memuat (0, 0), dan 0 ≤ 10 benar, jadi x + 2y ≤ 10.",
+      "Arsiran hanya di kuadran I, jadi x ≥ 0 dan y ≥ 0. Sistemnya: {3x + 2y ≥ 12; x + 2y ≤ 10; x ≥ 0; y ≥ 0}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-051",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-nomor",
+   "fig": "daerah",
+   "bantuan": [
+    "Untuk setiap pertidaksamaan, uji (0, 0) untuk menentukan sisi garis yang dipakai.",
+    "Atau uji satu titik di dalam setiap daerah bernomor: daerah yang benar memenuhi semua pertidaksamaan."
+   ],
+   "varian": [
+    {
+     "soal": "Daerah himpunan penyelesaian untuk sistem {3x + 2y ≥ 6; x + y < 5; x ≥ 0; y ≥ 0} ditunjukkan oleh nomor ....",
+     "p": {
+      "pt": [
+       [
+        3,
+        2,
+        "≥",
+        6
+       ],
+       [
+        1,
+        1,
+        "<",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "label": [
+       {
+        "di": [
+         0.6,
+         0.6
+        ],
+        "teks": "I"
+       },
+       {
+        "di": [
+         2.2,
+         1.4
+        ],
+        "teks": "II"
+       },
+       {
+        "di": [
+         4,
+         3.5
+        ],
+        "teks": "III"
+       },
+       {
+        "di": [
+         -1,
+         3
+        ],
+        "teks": "IV"
+       }
+      ],
+      "batas": [
+       -2,
+       7,
+       -1,
+       7
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M19",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "3x + 2y ≥ 6: uji (0, 0) → 0 ≥ 6 salah, jadi daerahnya di seberang titik asal.",
+      "x + y < 5: uji (0, 0) → 0 < 5 benar, jadi daerahnya di sisi titik asal (garis putus-putus, titik pada garis tidak ikut).",
+      "x ≥ 0 dan y ≥ 0: kuadran I. Daerah yang memenuhi semuanya bernomor II."
+     ]
+    },
+    {
+     "soal": "Daerah himpunan penyelesaian untuk sistem {2x + y ≤ 8; x + y ≥ 5; x ≥ 0; y ≥ 0} ditunjukkan oleh nomor ....",
+     "p": {
+      "pt": [
+       [
+        2,
+        1,
+        "≤",
+        8
+       ],
+       [
+        1,
+        1,
+        "≥",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "label": [
+       {
+        "di": [
+         1,
+         1
+        ],
+        "teks": "I"
+       },
+       {
+        "di": [
+         3.7,
+         1.1
+        ],
+        "teks": "II"
+       },
+       {
+        "di": [
+         1,
+         5
+        ],
+        "teks": "III"
+       },
+       {
+        "di": [
+         4.5,
+         3.5
+        ],
+        "teks": "IV"
+       }
+      ],
+      "batas": [
+       -1,
+       7,
+       -1,
+       9
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M19",
+      "1": "M20",
+      "3": "M19"
+     },
+     "pembahasan": [
+      "2x + y ≤ 8: uji (0, 0) → 0 ≤ 8 benar, jadi daerahnya di sisi titik asal.",
+      "x + y ≥ 5: uji (0, 0) → 0 ≥ 5 salah, jadi daerahnya di seberang titik asal.",
+      "x ≥ 0 dan y ≥ 0: kuadran I. Daerah yang memenuhi semuanya bernomor III."
+     ]
+    },
+    {
+     "soal": "Daerah himpunan penyelesaian untuk sistem {x + 2y ≥ 6; x + y ≤ 5; x ≥ 0; y ≥ 0} ditunjukkan oleh nomor ....",
+     "p": {
+      "pt": [
+       [
+        1,
+        2,
+        "≥",
+        6
+       ],
+       [
+        1,
+        1,
+        "≤",
+        5
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "label": [
+       {
+        "di": [
+         1,
+         1
+        ],
+        "teks": "I"
+       },
+       {
+        "di": [
+         1.3,
+         3
+        ],
+        "teks": "II"
+       },
+       {
+        "di": [
+         5,
+         0.35
+        ],
+        "teks": "III"
+       },
+       {
+        "di": [
+         4,
+         3.5
+        ],
+        "teks": "IV"
+       }
+      ],
+      "batas": [
+       -1,
+       8,
+       -1,
+       6
+      ],
+      "potong": true
+     },
+     "opsi": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M20",
+      "3": "M19"
+     },
+     "pembahasan": [
+      "x + 2y ≥ 6: uji (0, 0) → 0 ≥ 6 salah, jadi daerahnya di seberang titik asal.",
+      "x + y ≤ 5: uji (0, 0) → 0 ≤ 5 benar, jadi daerahnya di sisi titik asal.",
+      "x ≥ 0 dan y ≥ 0: kuadran I. Daerah yang memenuhi semuanya bernomor II."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-052",
+   "format": "benar-salah",
+   "simpul": "ALJ-04",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "bantuan": [
+    "Garis penuh untuk ≤ atau ≥; putus-putus untuk < atau >.",
+    "Untuk setiap titik, substitusi lalu periksa tandanya; titik tepat di garis ikut hanya jika tandanya ≤ atau ≥."
+   ],
+   "varian": [
+    {
+     "soal": "Untuk pertidaksamaan x + y > 6, tentukan apakah setiap pernyataan Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Garis batasnya x + y = 6, digambar putus-putus.",
+      "Titik (0, 0) termasuk daerah penyelesaian.",
+      "Titik (6, 0) termasuk daerah penyelesaian.",
+      "Titik (4, 5) termasuk daerah penyelesaian."
+     ],
+     "kunci": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "pembahasan": [
+      "Tanda > tidak memuat titik pada garis, jadi garisnya putus-putus: Tepat.",
+      "(0, 0): 0 > 6 salah: Tidak Tepat.",
+      "(6, 0): 6 > 6 salah: Tidak Tepat.",
+      "(4, 5): 9 > 6 benar: Tepat."
+     ]
+    },
+    {
+     "soal": "Untuk pertidaksamaan 2x + 3y ≤ 12, tentukan apakah setiap pernyataan Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Garis batasnya memotong sumbu X di (6, 0) dan sumbu Y di (0, 4).",
+      "Garis batasnya 2x + 3y = 12, digambar putus-putus.",
+      "Titik (3, 2) termasuk daerah penyelesaian.",
+      "Titik (4, 3) termasuk daerah penyelesaian."
+     ],
+     "kunci": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "pembahasan": [
+      "y = 0 → x = 6; x = 0 → y = 4: Tepat.",
+      "Tanda ≤ memuat titik pada garis, jadi garisnya penuh: Tidak Tepat.",
+      "(3, 2): 12 ≤ 12 benar: Tepat.",
+      "(4, 3): 17 ≤ 12 salah: Tidak Tepat."
+     ]
+    },
+    {
+     "soal": "Untuk pertidaksamaan 3x + y ≥ 9, tentukan apakah setiap pernyataan Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Garis batasnya memotong sumbu X di (9, 0) dan sumbu Y di (0, 3).",
+      "Garis batasnya 3x + y = 9, digambar penuh.",
+      "Titik (2, 3) termasuk daerah penyelesaian.",
+      "Titik (0, 0) termasuk daerah penyelesaian."
+     ],
+     "kunci": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "pembahasan": [
+      "y = 0 → x = 3; x = 0 → y = 9: Tidak Tepat.",
+      "Tanda ≥ memuat titik pada garis, jadi garisnya penuh: Tepat.",
+      "(2, 3): 9 ≥ 9 benar: Tepat.",
+      "(0, 0): 0 ≥ 9 salah: Tidak Tepat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-053",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "bantuan": [
+    "\"Paling banyak 100\" artinya boleh 100, boleh kurang, tidak boleh lebih."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: seorang pengusaha membeli paling banyak 100 lampu hias jenis I (x buah) dan jenis II (y buah). Tanda yang tepat untuk x + y … 100 adalah ....",
+     "opsi": [
+      "≤",
+      "≥",
+      "<",
+      "="
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22"
+     },
+     "pembahasan": [
+      "Paling banyak 100: jumlahnya 100 atau kurang.",
+      "Jadi x + y ≤ 100."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-054",
+   "format": "bertahap",
+   "simpul": "ALJ-04",
+   "gen": "pl-optimum-tahap",
+   "fig": "daerah",
+   "bantuan": [
+    "Nilai optimum selalu ada di salah satu titik pojok daerah penyelesaian.",
+    "Hitung f di setiap titik pojok; yang terbesar adalah maksimum. Jangan hanya menghitung titik potong kedua garis."
+   ],
+   "varian": [
+    {
+     "soal": "Penjahit membuat pakaian model A (x) dan model B (y). Daerah penyelesaiannya {2x + y ≤ 16; x + 2y ≤ 14; x ≥ 0; y ≥ 0} ditunjukkan gambar. Laba f = 30x + 40y (dalam ribu rupiah). Hitung f di setiap titik pojok, lalu tentukan laba maksimum.",
+     "p": {
+      "pt": [
+       [
+        2,
+        1,
+        "≤",
+        16
+       ],
+       [
+        1,
+        2,
+        "≤",
+        14
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       30,
+       40
+      ],
+      "cari": "maks",
+      "batas": [
+       -1,
+       15,
+       -1,
+       17
+      ],
+      "arsir": true,
+      "pojok": [
+       [
+        8,
+        0
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        0,
+        7
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "f di (8, 0) =",
+       "satuan": "ribu rupiah",
+       "kunci": 240
+      },
+      {
+       "teks": "f di (6, 4) =",
+       "satuan": "ribu rupiah",
+       "kunci": 340
+      },
+      {
+       "teks": "f di (0, 7) =",
+       "satuan": "ribu rupiah",
+       "kunci": 280
+      },
+      {
+       "teks": "Laba maksimum",
+       "satuan": "ribu rupiah",
+       "kunci": 340,
+       "salah": [
+        {
+         "nilai": 240,
+         "m": "M23"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Titik pojok (selain (0, 0)): (8, 0), (6, 4), (0, 7).",
+      "f(8, 0) = 30 × 8 + 40 × 0 = 240.",
+      "f(6, 4) = 30 × 6 + 40 × 4 = 340.",
+      "f(0, 7) = 30 × 0 + 40 × 7 = 280.",
+      "Nilai terbesar 340 ribu rupiah, di titik (6, 4)."
+     ]
+    },
+    {
+     "soal": "Toko membuat x paket hemat dan y paket keluarga. Daerah penyelesaiannya {x + y ≤ 8; 3x + y ≤ 12; x ≥ 0; y ≥ 0} ditunjukkan gambar. Laba f = 20x + 15y (dalam ribu rupiah). Hitung f di setiap titik pojok, lalu tentukan laba maksimum.",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≤",
+        8
+       ],
+       [
+        3,
+        1,
+        "≤",
+        12
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       20,
+       15
+      ],
+      "cari": "maks",
+      "batas": [
+       -1,
+       9,
+       -1,
+       13
+      ],
+      "arsir": true,
+      "pojok": [
+       [
+        4,
+        0
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        0,
+        8
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "f di (4, 0) =",
+       "satuan": "ribu rupiah",
+       "kunci": 80
+      },
+      {
+       "teks": "f di (2, 6) =",
+       "satuan": "ribu rupiah",
+       "kunci": 130
+      },
+      {
+       "teks": "f di (0, 8) =",
+       "satuan": "ribu rupiah",
+       "kunci": 120
+      },
+      {
+       "teks": "Laba maksimum",
+       "satuan": "ribu rupiah",
+       "kunci": 130,
+       "salah": [
+        {
+         "nilai": 80,
+         "m": "M23"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Titik pojok (selain (0, 0)): (4, 0), (2, 6), (0, 8).",
+      "f(4, 0) = 20 × 4 + 15 × 0 = 80.",
+      "f(2, 6) = 20 × 2 + 15 × 6 = 130.",
+      "f(0, 8) = 20 × 0 + 15 × 8 = 120.",
+      "Nilai terbesar 130 ribu rupiah, di titik (2, 6)."
+     ]
+    },
+    {
+     "soal": "Perajin membuat x gantungan kunci dan y bros. Daerah penyelesaiannya {x + 2y ≤ 10; 3x + 2y ≤ 18; x ≥ 0; y ≥ 0} ditunjukkan gambar. Laba f = 5x + 4y (dalam ribu rupiah). Hitung f di setiap titik pojok, lalu tentukan laba maksimum.",
+     "p": {
+      "pt": [
+       [
+        1,
+        2,
+        "≤",
+        10
+       ],
+       [
+        3,
+        2,
+        "≤",
+        18
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       5,
+       4
+      ],
+      "cari": "maks",
+      "batas": [
+       -1,
+       11,
+       -1,
+       10
+      ],
+      "arsir": true,
+      "pojok": [
+       [
+        6,
+        0
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        0,
+        5
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "f di (6, 0) =",
+       "satuan": "ribu rupiah",
+       "kunci": 30
+      },
+      {
+       "teks": "f di (4, 3) =",
+       "satuan": "ribu rupiah",
+       "kunci": 32
+      },
+      {
+       "teks": "f di (0, 5) =",
+       "satuan": "ribu rupiah",
+       "kunci": 20
+      },
+      {
+       "teks": "Laba maksimum",
+       "satuan": "ribu rupiah",
+       "kunci": 32,
+       "salah": [
+        {
+         "nilai": 20,
+         "m": "M23"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Titik pojok (selain (0, 0)): (6, 0), (4, 3), (0, 5).",
+      "f(6, 0) = 5 × 6 + 4 × 0 = 30.",
+      "f(4, 3) = 5 × 4 + 4 × 3 = 32.",
+      "f(0, 5) = 5 × 0 + 4 × 5 = 20.",
+      "Nilai terbesar 32 ribu rupiah, di titik (4, 3)."
+     ]
+    },
+    {
+     "soal": "Kantin menjual x porsi nasi goreng dan y porsi mi goreng. Daerah penyelesaiannya {2x + 3y ≤ 18; 2x + y ≤ 10; x ≥ 0; y ≥ 0} ditunjukkan gambar. Laba f = 3x + 5y (dalam ribu rupiah). Hitung f di setiap titik pojok, lalu tentukan laba maksimum.",
+     "p": {
+      "pt": [
+       [
+        2,
+        3,
+        "≤",
+        18
+       ],
+       [
+        2,
+        1,
+        "≤",
+        10
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       3,
+       5
+      ],
+      "cari": "maks",
+      "batas": [
+       -1,
+       10,
+       -1,
+       11
+      ],
+      "arsir": true,
+      "pojok": [
+       [
+        5,
+        0
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     },
+     "langkah": [
+      {
+       "teks": "f di (5, 0) =",
+       "satuan": "ribu rupiah",
+       "kunci": 15
+      },
+      {
+       "teks": "f di (3, 4) =",
+       "satuan": "ribu rupiah",
+       "kunci": 29
+      },
+      {
+       "teks": "f di (0, 6) =",
+       "satuan": "ribu rupiah",
+       "kunci": 30
+      },
+      {
+       "teks": "Laba maksimum",
+       "satuan": "ribu rupiah",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 15,
+         "m": "M23"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Titik pojok (selain (0, 0)): (5, 0), (3, 4), (0, 6).",
+      "f(5, 0) = 3 × 5 + 5 × 0 = 15.",
+      "f(3, 4) = 3 × 3 + 5 × 4 = 29.",
+      "f(0, 6) = 3 × 0 + 5 × 6 = 30.",
+      "Nilai terbesar 30 ribu rupiah, di titik (0, 6). Perhatikan: maksimumnya bukan di titik potong kedua garis."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-055",
+   "format": "pilihan-ganda",
+   "simpul": "ALJ-04",
+   "gen": "pl-model",
+   "bantuan": [
+    "Buat tabel: baris untuk setiap batasan (jumlah, modal, bahan), kolom untuk x dan y.",
+    "\"Paling banyak\" atau \"tersedia\" → ≤. Jangan lupa x ≥ 0, y ≥ 0, lalu sederhanakan setiap pertidaksamaan."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang pengusaha dekorasi ruangan ingin membeli paling banyak 100 buah lampu hias jenis I dan jenis II. Harga sebuah lampu jenis I Rp40.000,00 dan jenis II Rp60.000,00. Modalnya paling banyak Rp4.800.000,00. Misalkan banyak lampu jenis I adalah x dan jenis II adalah y.\nModel matematika dari masalah tersebut adalah ....",
+     "p": {
+      "kendala": [
+       [
+        1,
+        1,
+        "≤",
+        100
+       ],
+       [
+        40000,
+        60000,
+        "≤",
+        4800000
+       ]
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "{x + y ≤ 100; 3x + 2y ≤ 240; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 100; 2x + 3y ≤ 240; x ≥ 0; y ≥ 0}",
+      "{x + y ≥ 100; 2x + 3y ≥ 240; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 100; 2x + 3y ≤ 240}"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M24",
+      "2": "M22",
+      "3": "M21"
+     },
+     "pembahasan": [
+      "Banyak lampu paling banyak 100: x + y ≤ 100.",
+      "Modal: 40.000x + 60.000y ≤ 4.800.000; dibagi 20.000 menjadi 2x + 3y ≤ 240.",
+      "Banyak lampu tidak negatif: x ≥ 0, y ≥ 0."
+     ]
+    },
+    {
+     "soal": "Sebuah tempat rekreasi memiliki lahan parkir seluas 360 m² untuk sepeda motor dan mobil. Luas rata-rata untuk sebuah sepeda motor 2 m² dan untuk sebuah mobil 8 m². Lahan parkir itu dapat menampung paling banyak 75 kendaraan. Misalkan banyak sepeda motor x dan banyak mobil y.\nModel matematika dari masalah tersebut adalah ....",
+     "p": {
+      "kendala": [
+       [
+        2,
+        8,
+        "≤",
+        360
+       ],
+       [
+        1,
+        1,
+        "≤",
+        75
+       ]
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "{4x + y ≤ 180; x + y ≤ 75; x ≥ 0; y ≥ 0}",
+      "{x + 4y ≥ 180; x + y ≥ 75; x ≥ 0; y ≥ 0}",
+      "{x + 4y ≤ 180; x + y ≤ 75}",
+      "{x + 4y ≤ 180; x + y ≤ 75; x ≥ 0; y ≥ 0}"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M24",
+      "1": "M22",
+      "2": "M21"
+     },
+     "pembahasan": [
+      "Luas: 2x + 8y ≤ 360; dibagi 2 menjadi x + 4y ≤ 180.",
+      "Banyak kendaraan paling banyak 75: x + y ≤ 75.",
+      "x ≥ 0, y ≥ 0."
+     ]
+    },
+    {
+     "soal": "Seorang perajin krupuk membuat krupuk ikan dan krupuk udang. Setiap hari ia mampu membuat paling banyak 100 bungkus. Modal satu bungkus krupuk ikan Rp5.000,00 dan krupuk udang Rp10.000,00, dengan modal paling banyak Rp800.000,00 sehari. Misalkan banyak krupuk ikan x bungkus dan krupuk udang y bungkus.\nModel matematika dari masalah tersebut adalah ....",
+     "p": {
+      "kendala": [
+       [
+        1,
+        1,
+        "≤",
+        100
+       ],
+       [
+        5000,
+        10000,
+        "≤",
+        800000
+       ]
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "{x + y ≤ 100; x + 2y ≤ 160; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 100; 2x + y ≤ 160; x ≥ 0; y ≥ 0}",
+      "{x + y ≥ 100; x + 2y ≥ 160; x ≥ 0; y ≥ 0}",
+      "{x + y ≤ 100; x + 2y ≤ 160}"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M24",
+      "2": "M22",
+      "3": "M21"
+     },
+     "pembahasan": [
+      "Paling banyak 100 bungkus: x + y ≤ 100.",
+      "Modal: 5.000x + 10.000y ≤ 800.000; dibagi 5.000 menjadi x + 2y ≤ 160.",
+      "x ≥ 0, y ≥ 0."
+     ]
+    },
+    {
+     "soal": "Seorang pedagang membuat kue jenis I dan kue jenis II. Satu kue jenis I memerlukan 50 gram tepung dan 20 gram gula; satu kue jenis II memerlukan 40 gram tepung dan 30 gram gula. Tersedia 2,5 kg tepung dan 1,35 kg gula. Misalkan banyak kue jenis I x buah dan kue jenis II y buah.\nModel matematika dari masalah tersebut adalah ....",
+     "p": {
+      "kendala": [
+       [
+        50,
+        40,
+        "≤",
+        2500
+       ],
+       [
+        20,
+        30,
+        "≤",
+        1350
+       ]
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "{4x + 5y ≤ 250; 2x + 3y ≤ 135; x ≥ 0; y ≥ 0}",
+      "{5x + 4y ≥ 250; 2x + 3y ≥ 135; x ≥ 0; y ≥ 0}",
+      "{5x + 4y ≤ 250; 2x + 3y ≤ 135; x ≥ 0; y ≥ 0}",
+      "{5x + 4y ≤ 250; 2x + 3y ≤ 135}"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M24",
+      "1": "M22",
+      "3": "M21"
+     },
+     "pembahasan": [
+      "Tepung (2,5 kg = 2.500 g): 50x + 40y ≤ 2.500; dibagi 10 menjadi 5x + 4y ≤ 250.",
+      "Gula (1,35 kg = 1.350 g): 20x + 30y ≤ 1.350; dibagi 10 menjadi 2x + 3y ≤ 135.",
+      "x ≥ 0, y ≥ 0."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-056",
+   "format": "isian",
+   "simpul": "ALJ-04",
+   "gen": "pl-optimum",
+   "bantuan": [
+    "Susun model, gambar daerahnya, lalu cari semua titik pojok (termasuk titik potong kedua garis).",
+    "Hitung fungsi objektif di setiap titik pojok dan pilih yang terbesar."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang pengusaha dekorasi ruangan ingin membeli paling banyak 100 buah lampu hias jenis I dan jenis II. Harga sebuah lampu jenis I Rp40.000,00 dan jenis II Rp60.000,00. Modalnya paling banyak Rp4.800.000,00. Misalkan banyak lampu jenis I adalah x dan jenis II adalah y. Laba sebuah lampu jenis I Rp5.000,00 dan jenis II Rp8.000,00. Berapa keuntungan maksimumnya, dalam ribu rupiah?",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≤",
+        100
+       ],
+       [
+        2,
+        3,
+        "≤",
+        240
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       5,
+       8
+      ],
+      "cari": "maks"
+     },
+     "satuan": "ribu rupiah",
+     "kunci": 640,
+     "salah": [
+      {
+       "nilai": 500,
+       "m": "M23"
+      },
+      {
+       "nilai": 620,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "Model: {x + y ≤ 100; 2x + 3y ≤ 240; x ≥ 0; y ≥ 0}.",
+      "Titik pojok selain (0, 0): (100, 0), (60, 40), (0, 80).",
+      "f(100, 0) = 500; f(60, 40) = 620; f(0, 80) = 640 (ribu rupiah).",
+      "Maksimum 640 ribu rupiah = Rp640.000,00, dicapai di (0, 80)."
+     ]
+    },
+    {
+     "soal": "Sebuah tempat rekreasi memiliki lahan parkir seluas 360 m² untuk sepeda motor dan mobil. Luas rata-rata untuk sebuah sepeda motor 2 m² dan untuk sebuah mobil 8 m². Lahan parkir itu dapat menampung paling banyak 75 kendaraan. Misalkan banyak sepeda motor x dan banyak mobil y. Tarif parkir sepeda motor Rp2.000,00 dan mobil Rp5.000,00. Berapa pendapatan maksimumnya, dalam ribu rupiah?",
+     "p": {
+      "pt": [
+       [
+        1,
+        4,
+        "≤",
+        180
+       ],
+       [
+        1,
+        1,
+        "≤",
+        75
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       2,
+       5
+      ],
+      "cari": "maks"
+     },
+     "satuan": "ribu rupiah",
+     "kunci": 255,
+     "salah": [
+      {
+       "nilai": 150,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "Model: {x + 4y ≤ 180; x + y ≤ 75; x ≥ 0; y ≥ 0}.",
+      "Titik pojok selain (0, 0): (75, 0), (40, 35), (0, 45).",
+      "f(75, 0) = 150; f(40, 35) = 255; f(0, 45) = 225 (ribu rupiah).",
+      "Maksimum 255 ribu rupiah = Rp255.000,00, dicapai di (40, 35)."
+     ]
+    },
+    {
+     "soal": "Seorang perajin krupuk membuat krupuk ikan dan krupuk udang. Setiap hari ia mampu membuat paling banyak 100 bungkus. Modal satu bungkus krupuk ikan Rp5.000,00 dan krupuk udang Rp10.000,00, dengan modal paling banyak Rp800.000,00 sehari. Misalkan banyak krupuk ikan x bungkus dan krupuk udang y bungkus. Laba sebungkus krupuk ikan Rp2.000,00 dan krupuk udang Rp3.000,00. Berapa keuntungan maksimumnya, dalam ribu rupiah?",
+     "p": {
+      "pt": [
+       [
+        1,
+        1,
+        "≤",
+        100
+       ],
+       [
+        1,
+        2,
+        "≤",
+        160
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       2,
+       3
+      ],
+      "cari": "maks"
+     },
+     "satuan": "ribu rupiah",
+     "kunci": 260,
+     "salah": [
+      {
+       "nilai": 200,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "Model: {x + y ≤ 100; x + 2y ≤ 160; x ≥ 0; y ≥ 0}.",
+      "Titik pojok selain (0, 0): (100, 0), (40, 60), (0, 80).",
+      "f(100, 0) = 200; f(40, 60) = 260; f(0, 80) = 240 (ribu rupiah).",
+      "Maksimum 260 ribu rupiah = Rp260.000,00, dicapai di (40, 60)."
+     ]
+    },
+    {
+     "soal": "Seorang pedagang membuat kue jenis I dan kue jenis II. Satu kue jenis I memerlukan 50 gram tepung dan 20 gram gula; satu kue jenis II memerlukan 40 gram tepung dan 30 gram gula. Tersedia 2,5 kg tepung dan 1,35 kg gula. Misalkan banyak kue jenis I x buah dan kue jenis II y buah. Laba sebuah kue jenis I Rp2.000,00 dan kue jenis II Rp1.000,00. Berapa keuntungan maksimumnya, dalam ribu rupiah?",
+     "p": {
+      "pt": [
+       [
+        5,
+        4,
+        "≤",
+        250
+       ],
+       [
+        2,
+        3,
+        "≤",
+        135
+       ],
+       [
+        1,
+        0,
+        "≥",
+        0
+       ],
+       [
+        0,
+        1,
+        "≥",
+        0
+       ]
+      ],
+      "f": [
+       2,
+       1
+      ],
+      "cari": "maks"
+     },
+     "satuan": "ribu rupiah",
+     "kunci": 100,
+     "salah": [
+      {
+       "nilai": 45,
+       "m": "M23"
+      },
+      {
+       "nilai": 85,
+       "m": "M23"
+      }
+     ],
+     "pembahasan": [
+      "Model: {5x + 4y ≤ 250; 2x + 3y ≤ 135; x ≥ 0; y ≥ 0}.",
+      "Titik pojok selain (0, 0): (50, 0), (30, 25), (0, 45).",
+      "f(50, 0) = 100; f(30, 25) = 85; f(0, 45) = 45 (ribu rupiah).",
+      "Maksimum 100 ribu rupiah = Rp100.000,00, dicapai di (50, 0)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-057",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "ALJ-04",
+   "bantuan": [
+    "Susun model dari kalimat soal, sederhanakan, lalu cari titik pojok.",
+    "Uji titik dengan substitusi; nilai maksimum dicari dengan menghitung f di semua titik pojok."
+   ],
+   "varian": [
+    {
+     "soal": "Suatu tempat parkir seluas 300 m² dapat menampung paling banyak 20 kendaraan. Kendaraan jenis A (mobil sedan) memerlukan 10 m² dan kendaraan jenis B (bus) memerlukan 20 m². Tarif parkir sedan Rp5.000,00 dan bus Rp15.000,00. Misalkan banyak sedan x dan banyak bus y.\nManakah pernyataan berikut yang benar?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "Kendalanya x + y ≤ 20, x + 2y ≤ 30, x ≥ 0, y ≥ 0.",
+      "Titik (10, 10) termasuk daerah penyelesaian.",
+      "Pendapatan maksimum diperoleh saat terparkir 10 sedan dan 10 bus.",
+      "Pendapatan maksimum Rp225.000,00.",
+      "Titik (15, 8) termasuk daerah penyelesaian."
+     ],
+     "kunci": [
+      0,
+      1,
+      3
+     ],
+     "pembahasan": [
+      "Benar: 10x + 20y ≤ 300 disederhanakan menjadi x + 2y ≤ 30, dan paling banyak 20 kendaraan: x + y ≤ 20.",
+      "Benar: (10, 10): 20 ≤ 20; 30 ≤ 30 — semua benar.",
+      "Salah: Maksimum dicapai di (0, 15).",
+      "Benar: Di titik pojok: f(20, 0) = 100; f(10, 10) = 200; f(0, 15) = 225 (ribu rupiah). Maksimumnya 225 ribu.",
+      "Salah: (15, 8): 23 ≤ 20; 31 ≤ 30 — ada yang salah."
+     ]
+    },
+    {
+     "soal": "Tukang roti membuat roti A dan roti B, paling banyak 50 roti sehari. Satu roti A memerlukan 100 gram tepung dan satu roti B 200 gram tepung; tepung yang tersedia 8 kg. Keuntungan roti A Rp3.000,00 dan roti B Rp5.000,00 per buah. Misalkan banyak roti A x dan roti B y.\nManakah pernyataan berikut yang benar?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "Kendala tepungnya 100x + 200y ≤ 8.000, atau x + 2y ≤ 80.",
+      "Titik (30, 30) termasuk daerah penyelesaian.",
+      "Keuntungan maksimum Rp210.000,00.",
+      "Keuntungan maksimum diperoleh dengan membuat 40 roti B saja.",
+      "Titik (20, 30) adalah salah satu titik pojok daerah penyelesaian."
+     ],
+     "kunci": [
+      0,
+      2,
+      4
+     ],
+     "pembahasan": [
+      "Benar: 8 kg = 8.000 g, jadi 100x + 200y ≤ 8.000; dibagi 100: x + 2y ≤ 80.",
+      "Salah: (30, 30): 60 ≤ 50; 90 ≤ 80 — ada yang salah.",
+      "Benar: Di titik pojok: f(50, 0) = 150; f(20, 30) = 210; f(0, 40) = 200 (ribu rupiah). Maksimumnya 210 ribu.",
+      "Salah: Maksimum dicapai di (20, 30).",
+      "Benar: Titik pojok: (0, 0), (50, 0), (20, 30), (0, 40)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ALX-058",
+   "format": "benar-salah",
+   "simpul": "ALJ-04",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "MAT-KEPUTUSAN",
+    "acuan": [
+     "MATW25-018",
+     "MATW25-019"
+    ]
+   },
+   "bantuan": [
+    "Model: x + y ≤ 60 dan 10.000x + 6.000y ≤ 480.000 (5x + 3y ≤ 240).",
+    "Rencana dapat dijalankan hanya jika memenuhi semua kendala; laba terbesar dicari di titik pojok."
+   ],
+   "varian": [
+    {
+     "soal": "Kantin sekolah menyiapkan paket nasi (x) dan paket mi (y) setiap hari, paling banyak 60 paket. Modal satu paket nasi Rp10.000,00 dan satu paket mi Rp6.000,00; modal yang tersedia Rp480.000,00. Laba satu paket nasi Rp4.000,00 dan satu paket mi Rp3.000,00. Tentukan apakah setiap pernyataan Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Rencana menyiapkan 40 paket nasi dan 20 paket mi dapat dijalankan.",
+      "Menyiapkan 30 paket nasi dan 30 paket mi memberi laba Rp210.000,00.",
+      "Laba terbesar diperoleh jika kantin hanya menyiapkan 60 paket mi.",
+      "Menyiapkan 48 paket nasi saja memakai seluruh modal."
+     ],
+     "kunci": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "pembahasan": [
+      "40 + 20 = 60 ≤ 60, tetapi modalnya 40 × 10.000 + 20 × 6.000 = 520.000 > 480.000: Tidak Tepat.",
+      "4 × 30 + 3 × 30 = 210 ribu: Tepat.",
+      "Titik pojok: f(48, 0) = 192, f(30, 30) = 210, f(0, 60) = 180 (ribu rupiah). Laba terbesar di (30, 30), bukan (0, 60): Tidak Tepat.",
+      "48 × Rp10.000,00 = Rp480.000,00, tepat sebesar modal: Tepat."
+     ]
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Matematika kelas X: tiga paket (pangkat dan akar; logaritma; garis dan program linear), lalu ujian akhir.",
+    "Simpul peta: ALJ-01 (eksponen dan bentuk akar), ALJ-02 (logaritma), ALJ-04 (sistem persamaan dan pertidaksamaan linear)."
+   ]
+  },
+  {
+   "judul": "Asal soal",
+   "items": [
+    "Disusun dari 30 soal latihan Matematika kelas X yang diberikan guru (pangkat, akar, logaritma, titik potong garis, pertidaksamaan, dan program linear). Setiap soal itu punya keluarga soal yang setara di sini, dengan bilangan baru; kunci dan pengecoh dihitung ulang oleh generator di scripts/jalur.py.",
+    "Soal yang memilih grafik di antara beberapa gambar diganti dengan soal yang memberi satu gambar dan meminta sistemnya, atau meminta nomor daerahnya, karena pilihan jawaban di halaman ini berupa teks."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "Pecahan ditulis bertumpuk; jawaban isian boleh ditulis sebagai pecahan (1/2) atau desimal dengan koma.",
+    "Nilai uang pada soal isian ditulis dalam ribu rupiah agar tidak tertukar dengan titik ribuan.",
+    "Daerah penyelesaian program linear dianggap kontinu: titik pojok dicari tanpa syarat bilangan bulat, dan semua titik pojok di soal sudah bilangan bulat."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Angka dalam cerita (harga, laba, luas) adalah angka contoh, bukan data sungguhan.",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Matematika 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}

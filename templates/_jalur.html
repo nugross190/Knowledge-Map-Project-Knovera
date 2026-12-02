@@ -107,6 +107,15 @@ figcaption{font-size:.84rem;color:var(--muted);text-align:center}
 .widget input[type="range"]{flex:1;min-width:140px;accent-color:var(--accent)}
 .readout{font-family:var(--f-label);font-weight:600;background:var(--sunk);border-radius:8px;padding:8px 10px}
 .pick button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;margin:0 2px;font-size:.94em}
+.frac>span{padding:0 3px}
+.frac>span+span{border-top:1.4px solid currentColor}
+.w-table{display:flex;flex-wrap:wrap;gap:6px}
+.w-table>span{border:1.5px solid var(--line);border-radius:8px;padding:4px 8px;font-family:var(--f-label);font-size:.9rem;background:#fff}
+.w-table>span.on{border-color:var(--accent);background:var(--accent);color:#fff}
+.w-table>span.part{border-color:#15803D;color:#15803D;font-weight:700}
+.factors{font-family:var(--f-label);font-size:1.02rem;line-height:2}
+.factors s{color:var(--warn)}
 
 /* items */
 .q{display:flex;flex-direction:column;gap:10px;min-width:0}
@@ -220,8 +229,9 @@ const app = $("#app");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const SUPS = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ", SUPP = "0123456789+−nmabcxy", SUBS = "₀₁₂₃₄₅₆₇₈₉ₖ", SUBP = "0123456789k";
 // The text faces lack Unicode superscript and subscript characters, so runs of them become <sup>/<sub>.
+// [[a|b]] is a stacked fraction (a over b); math paths write fractions this way.
 function tx(s){
-  return String(s).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ]+/g, m => "<sup>" + [...m].map(c => SUPP[SUPS.indexOf(c)]).join("") + "</sup>")
+  return String(s).replace(/\[\[(.+?)\|(.+?)\]\]/g, '<span class="frac"><span>$1</span><span>$2</span></span>').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ]+/g, m => "<sup>" + [...m].map(c => SUPP[SUPS.indexOf(c)]).join("") + "</sup>")
     .replace(/[₀₁₂₃₄₅₆₇₈₉ₖ]+/g, m => "<sub>" + [...m].map(c => SUBP[SUBS.indexOf(c)]).join("") + "</sub>");
 }
 const paras = s => String(s).split("\n").map(p => "<p>" + tx(p) + "</p>").join("");
@@ -645,7 +655,73 @@ function figGrafik(p, opt = {}){
 }
 const RUAS_L = "ABCDEFGH";
 
-const FIG = {"mistar": figMistar, "jangka-sorong": figJangka, "mikrometer": figMikro, "vektor": figVektor, "garis": figGaris, "grafik": figGrafik};
+// Region of linear inequalities: p {batas [x0, x1, y0, y1], pt [[a, b, op, c]] (a·x + b·y op c; op ≤ ≥ < > =), arsir (always shade),
+// potong (always mark intercepts), label [{di: [x, y], teks}], titik [{di: [x, y], label}], pojok [[x, y]], tulis (write each equation)}.
+// Marks in order: 1 the intercepts of each line (blue), 2 the shaded region (green), 3 the corner points (orange).
+function linText(a, b, c, op){
+  const term = (k, v, first) => { if(!k) return ""; const sg = k < 0 ? (first ? "−" : " − ") : (first ? "" : " + "), m = Math.abs(k); return sg + (m === 1 ? "" : nf(m)) + v; };
+  let left = term(a, "x", true); left += term(b, "y", !left);
+  return (left || "0") + " " + (op || "=") + " " + nf(c);
+}
+const holds = (q, x, y) => { const v = q[0] * x + q[1] * y, c = q[3], e = 1e-9; return {"≤": v <= c + e, "<": v < c - e, "≥": v >= c - e, ">": v > c + e, "=": Math.abs(v - c) < e}[q[2]]; };
+function clipHalf(poly, q){
+  const keep = pt => { const v = q[0] * pt[0] + q[1] * pt[1] - q[3]; return q[2] === "≤" || q[2] === "<" ? v <= 1e-9 : v >= -1e-9; }, out = [];
+  poly.forEach((A, i) => {
+    const B = poly[(i + 1) % poly.length], ka = keep(A), kb = keep(B);
+    if(ka) out.push(A);
+    if(ka !== kb){ const fa = q[0] * A[0] + q[1] * A[1] - q[3], fb = q[0] * B[0] + q[1] * B[1] - q[3], t = fa / (fa - fb); out.push([A[0] + t * (B[0] - A[0]), A[1] + t * (B[1] - A[1])]); }
+  });
+  return out;
+}
+function figDaerah(p, opt = {}){
+  const mk = opt.marks || 0, Q = (p.pt || []).map(q => [+q[0], +q[1], q[2], +q[3]]);
+  const ends = []; Q.forEach(q => { if(q[0]) ends.push(q[3] / q[0]); if(q[1]) ends.push(q[3] / q[1]); });
+  const [x0, x1, y0, y1] = (p.batas || [Math.min(0, ...ends.filter(isFinite)) - 1, Math.max(4, ...ends) + 1, Math.min(0, ...ends.filter(isFinite)) - 1, Math.max(4, ...ends) + 1]).map(Number);
+  const W = 460, L = 44, R = 24, T = 22, gw = W - L - R, gh = Math.min(360, gw * (y1 - y0) / (x1 - x0)), H = T + gh + 34;
+  const X = x => L + (x - x0) / (x1 - x0) * gw, Y = y => T + (y1 - y) / (y1 - y0) * gh;
+  const sx = +(p.langkah_x || niceStep(x1 - x0)), sy = +(p.langkah_y || niceStep(y1 - y0));
+  let g = "";
+  for(let x = Math.ceil(x0 / sx) * sx; x <= x1 + 1e-9; x += sx) g += LINE(X(x), Y(y0), X(x), Y(y1), 1, "#E1E6EE") + (Math.abs(x) > 1e-9 ? TXT(X(x), Y(0) + 15, nf(r2(x)), 11, "middle", ' fill="var(--muted)"') : "");
+  for(let y = Math.ceil(y0 / sy) * sy; y <= y1 + 1e-9; y += sy) g += LINE(X(x0), Y(y), X(x1), Y(y), 1, "#E1E6EE") + (Math.abs(y) > 1e-9 ? TXT(X(0) - 6, Y(y) + 4, nf(r2(y)), 11, "end", ' fill="var(--muted)"') : "");
+  g += LINE(X(x0), Y(0), X(x1) + 6, Y(0), 1.6) + LINE(X(0), Y(y0), X(0), Y(y1) - 6, 1.6) + TXT(X(0) - 6, Y(0) + 15, "0", 11, "end", ' fill="var(--muted)"');
+  g += TXT(X(x1) + 4, Y(0) - 6, "X", 13, "end", ' font-style="italic" font-weight="700"') + TXT(X(0) + 8, Y(y1) + 4, "Y", 13, "start", ' font-style="italic" font-weight="700"');
+  if(p.arsir || mk >= 2){
+    let poly = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+    const ineq = Q.filter(q => q[2] !== "=");
+    ineq.forEach(q => { poly = clipHalf(poly, q); });
+    if(ineq.length && poly.length > 2) g = '<path d="M' + poly.map(pt => X(pt[0]).toFixed(1) + " " + Y(pt[1]).toFixed(1)).join(" L") + ' Z" fill="' + C3 + '" opacity="0.22"/>' + g;
+  }
+  Q.forEach(q => {
+    const [a, b, op, c] = q;
+    if(!c && (!a || !b)) return;  // x ≥ 0 or y ≥ 0: the axis itself
+    let pts = [];
+    if(b){ pts = [[x0, (c - a * x0) / b], [x1, (c - a * x1) / b]]; }
+    else pts = [[c / a, y0], [c / a, y1]];
+    let seg = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+    // clip the line to the box
+    const inBox = pt => pt[0] >= x0 - 1e-9 && pt[0] <= x1 + 1e-9 && pt[1] >= y0 - 1e-9 && pt[1] <= y1 + 1e-9;
+    const cand = [];
+    if(b){ [y0, y1].forEach(yy => { if(a){ const xx = (c - b * yy) / a; cand.push([xx, yy]); } }); cand.push(...pts); }
+    else cand.push(...pts);
+    seg = cand.filter(inBox).sort((u, v) => u[0] - v[0] || u[1] - v[1]);
+    if(seg.length < 2) return;
+    const A = seg[0], B = seg[seg.length - 1], dash = op === "<" || op === ">";
+    g += LINE(X(A[0]), Y(A[1]), X(B[0]), Y(B[1]), 2.4, "currentColor", dash ? ' stroke-dasharray="8 6"' : "");
+    if(p.tulis){ const E = b && Y(B[1]) < Y(A[1]) ? B : A, F = E === A ? B : A; const lx = X(F[0]) + (F[0] < x1 - 1e-9 ? 0 : -4), ly = Y(F[1]) + (F[1] > y1 - 1e-9 ? 14 : -6);
+      g += TXT(Math.min(W - R, Math.max(L, lx)), Math.max(T + 10, ly), linText(a, b, c), 12, F[0] >= x1 - 1e-9 ? "end" : "start", ' font-weight="700" fill="var(--accent)" paint-order="stroke" stroke="#fff" stroke-width="4"'); }
+    if(p.potong || mk >= 1){
+      const dot = (x, y, t, anchor, dx, dy) => '<circle cx="' + X(x).toFixed(1) + '" cy="' + Y(y).toFixed(1) + '" r="4.5" fill="' + C1 + '"/>' + TXT(X(x) + dx, Y(y) + dy, t, 12, anchor, ' font-weight="800" fill="' + C1 + '" paint-order="stroke" stroke="#fff" stroke-width="4"');
+      if(a && c / a >= x0 && c / a <= x1) g += dot(c / a, 0, "(" + n2(c / a) + ", 0)", c / a > x1 - (x1 - x0) * 0.15 ? "end" : "start", c / a > x1 - (x1 - x0) * 0.15 ? -6 : 6, -9);
+      if(b && c / b >= y0 && c / b <= y1) g += dot(0, c / b, "(0, " + n2(c / b) + ")", "start", 7, -6);
+    }
+  });
+  (p.label || []).forEach(l => { const cx = X(+l.di[0]), cy = Y(+l.di[1]); g += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="12" fill="#fff" stroke="currentColor" stroke-width="1.4"/>' + TXT(cx, cy + 4.5, esc(l.teks), 12, "middle", ' font-weight="800"'); });
+  (p.titik || []).forEach(t => { const cx = X(+t.di[0]), cy = Y(+t.di[1]); g += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="4.5" fill="currentColor"/>' + (t.label ? TXT(cx + 7, cy - 7, esc(t.label), 13, "start", ' font-weight="800" paint-order="stroke" stroke="#fff" stroke-width="4"') : ""); });
+  if(mk >= 3) (p.pojok || []).forEach(pt => { const cx = X(+pt[0]), cy = Y(+pt[1]); g += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="5.5" fill="' + C2 + '"/>' + TXT(cx + 8, cy - 8, "(" + n2(+pt[0]) + ", " + n2(+pt[1]) + ")", 12, "start", ' font-weight="800" fill="' + C2 + '" paint-order="stroke" stroke="#fff" stroke-width="4"'); });
+  return '<svg viewBox="0 0 ' + W + " " + H.toFixed(0) + '" role="img" aria-label="Bidang koordinat dengan garis dan daerah penyelesaian" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+}
+
+const FIG = {"mistar": figMistar, "jangka-sorong": figJangka, "mikrometer": figMikro, "vektor": figVektor, "garis": figGaris, "grafik": figGrafik, "daerah": figDaerah};
 function figsHTML(it, v, opt){
   if(!it.fig) return "";
   const list = typeof it.fig === "string" ? [{jenis: it.fig}] : it.fig;
@@ -1099,6 +1175,118 @@ WIDGET["dua-benda"] = (el, d) => {
     const s = e.target.closest("[data-t]"); if(s){ const dt = +s.dataset.t; t = dt ? Math.max(0, Math.min(K[cur].tmax, t + dt)) : 0; draw(); }
   });
   draw();
+};
+
+// Exponent laws written out as repeated factors: d {basis[] ("a", "2", ...)}.
+WIDGET["pangkat"] = (el, d) => {
+  const B = d.basis || ["a"];
+  let bi = 0, m = 3, n = 2, op = "×";
+  el.innerHTML = '<div class="w-title">Tulis pangkat sebagai perkalian berulang</div>' +
+    (B.length > 1 ? '<div class="row pick">' + B.map((b, i) => '<button class="btn small" type="button" data-b="' + i + '">basis ' + esc(b) + "</button>").join("") + "</div>" : "") +
+    '<div class="row pick">' + ["×", ":", "^"].map(o => '<button class="btn small" type="button" data-o="' + o + '">' + ({"×": "perkalian", ":": "pembagian", "^": "pangkat dari pangkat"})[o] + "</button>").join("") + "</div>" +
+    '<div class="row"><span>m = <b data-m></b></span><button class="btn small" type="button" data-s="m-">−</button><button class="btn small" type="button" data-s="m+">+</button>' +
+    '<span>n = <b data-n></b></span><button class="btn small" type="button" data-s="n-">−</button><button class="btn small" type="button" data-s="n+">+</button></div>' +
+    '<div class="factors"></div><p class="readout"></p>';
+  const P = (b, k) => esc(b) + "<sup>" + nf(k) + "</sup>";
+  function draw(){
+    const b = B[bi], f = k => Array(k).fill(esc(b)).join(" · "), num = /^\d+$/.test(b) ? +b : null;
+    let ex, res, rule;
+    if(op === "×"){ ex = "(" + f(m) + ") × (" + f(n) + ")"; res = m + n; rule = P(b, m) + " × " + P(b, n) + " = " + P(b, m + "+" + n) + " = <b>" + P(b, m + n) + "</b>: pangkat dijumlahkan."; }
+    else if(op === ":"){
+      const top = Array(m).fill(0).map((_, i) => i < Math.min(m, n) ? "<s>" + esc(b) + "</s>" : esc(b)).join(" · "), bot = Array(n).fill(0).map((_, i) => i < Math.min(m, n) ? "<s>" + esc(b) + "</s>" : esc(b)).join(" · ");
+      ex = '<span class="frac"><span>' + top + "</span><span>" + bot + "</span></span>"; res = m - n;
+      rule = P(b, m) + " : " + P(b, n) + " = " + P(b, m + "−" + n) + " = <b>" + P(b, m - n) + "</b>" + (m === n ? " = 1: semua faktor habis dicoret, jadi a<sup>0</sup> = 1." : m < n ? ' = <span class="frac"><span>1</span><span>' + P(b, n - m) + "</span></span>: sisa faktor ada di penyebut, jadi pangkatnya negatif." : ": pangkat dikurangkan.");
+    } else { ex = Array(n).fill("(" + f(m) + ")").join(" × "); res = m * n; rule = "(" + P(b, m) + ")" + "<sup>" + n + "</sup> = " + P(b, m + "×" + n) + " = <b>" + P(b, m * n) + "</b>: pangkat dikalikan."; }
+    $(".factors", el).innerHTML = ex;
+    let val = "";
+    if(num !== null){ const v = Math.pow(num, res); val = "<br>Nilainya: " + (res >= 0 ? nf(v) : "1/" + nf(Math.pow(num, -res))) + "."; }
+    $(".readout", el).innerHTML = rule + val;
+    $("[data-m]", el).textContent = m; $("[data-n]", el).textContent = n;
+    $$("[data-b]", el).forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.b === bi)));
+    $$("[data-o]", el).forEach(x => x.setAttribute("aria-pressed", String(x.dataset.o === op)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-b]"); if(b){ bi = +b.dataset.b; draw(); return; }
+    const o = e.target.closest("[data-o]"); if(o){ op = o.dataset.o; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ const k = s.dataset.s, lim = v => Math.max(1, Math.min(op === "^" ? 4 : 6, v));
+      if(k === "m-") m = lim(m - 1); if(k === "m+") m = lim(m + 1); if(k === "n-") n = lim(n - 1); if(k === "n+") n = lim(n + 1); draw(); }
+  });
+  draw();
+};
+
+// Simplifying a square root by its largest square factor: d {bilangan[]}.
+WIDGET["akar"] = (el, d) => {
+  const N = d.bilangan;
+  let cur = 0;
+  el.innerHTML = '<div class="w-title">Cari faktor kuadrat terbesar di bawah akar</div><div class="row pick">' +
+    N.map((x, i) => '<button class="btn small" type="button" data-r="' + i + '">√' + x + "</button>").join("") + '</div><div class="w-table"></div><p class="readout"></p>';
+  function draw(){
+    const n = N[cur], sq = [];
+    for(let k = 2; k * k <= n; k++) if(n % (k * k) === 0) sq.push(k);
+    $(".w-table", el).innerHTML = Array.from({length: 9}, (_, i) => i + 2).map(k => '<span class="' + (n % (k * k) === 0 ? (k === sq[sq.length - 1] ? "on" : "part") : "") + '">' + (k * k) + (n % (k * k) === 0 ? " ✓" : "") + "</span>").join("");
+    let msg;
+    if(!sq.length) msg = "√" + n + " tidak bisa disederhanakan: tidak ada bilangan kuadrat (4, 9, 16, ...) yang membagi " + n + ".";
+    else { const k = sq[sq.length - 1], r = n / (k * k);
+      msg = "√" + n + " = √(" + k * k + " × " + r + ") = √" + k * k + " × √" + r + " = <b>" + (r === 1 ? k : k + "√" + r) + "</b>" +
+        (sq.length > 1 ? "<br>Pakai kuadrat terbesar (" + k * k + "). Dengan " + sq[0] * sq[0] + " saja hasilnya " + sq[0] + "√" + n / (sq[0] * sq[0]) + ", masih bisa disederhanakan." : ""); }
+    $(".readout", el).innerHTML = msg;
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => { const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); } });
+  draw();
+};
+
+// Logarithm as the inverse of a power: d {basis[]}; the student steps the exponent c.
+WIDGET["logaritma"] = (el, d) => {
+  const B = d.basis || [2, 3, 5, 10];
+  let bi = 0, c = 3;
+  el.innerHTML = '<div class="w-title">Pangkat dan logaritma adalah dua cara menulis hal yang sama</div><div class="row pick">' +
+    B.map((b, i) => '<button class="btn small" type="button" data-b="' + i + '">basis ' + b + "</button>").join("") + "</div>" +
+    '<div class="row"><span>pangkat c = <b data-c></b></span><button class="btn small" type="button" data-s="-1">−</button><button class="btn small" type="button" data-s="1">+</button></div>' +
+    '<div class="w-table"></div><p class="readout"></p>';
+  const val = (a, k) => k >= 0 ? nf(Math.pow(a, k)) : '<span class="frac"><span>1</span><span>' + nf(Math.pow(a, -k)) + "</span></span>";
+  function draw(){
+    const a = B[bi], lim = a >= 10 ? 4 : a >= 5 ? 4 : 6;
+    if(c > lim) c = lim;
+    $(".w-table", el).innerHTML = Array.from({length: lim + 3}, (_, i) => i - 2).map(k => '<span class="' + (k === c ? "on" : "") + '">' + a + "<sup>" + nf(k) + "</sup> = " + val(a, k) + "</span>").join("");
+    $(".readout", el).innerHTML = a + "<sup>" + nf(c) + "</sup> = " + val(a, c) + " &nbsp;⇔&nbsp; <sup>" + a + "</sup>log " + (c >= 0 ? nf(Math.pow(a, c)) : "(" + val(a, c) + ")") + " = <b>" + nf(c) + "</b>" +
+      "<br>Logaritma menjawab: " + a + " dipangkatkan berapa supaya hasilnya " + val(a, c) + "?" + (c === 0 ? " Jawabannya 0, karena a<sup>0</sup> = 1." : "");
+    $("[data-c]", el).textContent = nf(c);
+    $$("[data-b]", el).forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.b === bi)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-b]"); if(b){ bi = +b.dataset.b; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ c = Math.max(-2, Math.min(6, c + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
+// Lines, intercepts and the region of a system of inequalities: d {kasus[] ({nama, pt, batas})}; the sign of each line can be flipped.
+WIDGET["daerah"] = (el, d) => {
+  const K = d.kasus, OPS = ["≤", "≥", "<", ">"];
+  let cur = 0, pt = null;
+  el.innerHTML = '<div class="w-title">Tentukan titik potong, lalu uji titik (0, 0) untuk memilih daerah</div>' +
+    (K.length > 1 ? '<div class="row pick">' + K.map((k, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(k.nama) + "</button>").join("") + "</div>" : "") +
+    (d.ganti === false ? "" : '<p class="small muted">Ketuk sebuah pertidaksamaan untuk mengganti tandanya.</p>') + '<div class="row" data-ops></div><div class="w-fig"></div><p class="readout"></p>';
+  function reset(){ pt = K[cur].pt.map(q => q.slice()); }
+  function draw(){
+    const lines = pt.map((q, i) => [q, i]).filter(([q]) => q[3] || (q[0] && q[1]));
+    $("[data-ops]", el).innerHTML = lines.map(([q, i]) => '<button class="btn small" type="button" data-q="' + i + '">' + linText(q[0], q[1], q[3], q[2]) + (q[2] === "=" || d.ganti === false ? "" : " ↻") + "</button>").join("");
+    $(".w-fig", el).innerHTML = figDaerah({pt, batas: K[cur].batas}, {marks: 2});
+    $(".readout", el).innerHTML = lines.map(([q]) => {
+      const [a, b, op, c] = q, test = c ? [0, 0] : a ? [1, 0] : [0, 1], v = a * test[0] + b * test[1], ok = holds(q, test[0], test[1]);
+      const cuts = [a ? "sumbu X di (" + n2(c / a) + ", 0)" : "", b ? "sumbu Y di (0, " + n2(c / b) + ")" : ""].filter(Boolean).join(" dan ");
+      if(op === "=") return linText(a, b, c) + (c ? " memotong " + cuts + "." : " melalui (0, 0).") + " Tarik garis lurus melalui kedua titik itu.";
+      return linText(a, b, c) + (c ? " memotong " + cuts : " melalui (0, 0)") + (op === "<" || op === ">" ? " (garis putus-putus: titik pada garis tidak ikut)" : "") +
+        ". Uji (" + test.join(", ") + "): " + nf(v) + " " + op + " " + nf(c) + " " + (ok ? "benar → daerah yang memuat titik itu." : "salah → daerah di seberang titik itu.");
+    }).join("<br>") + (pt.some(q => !q[3] && !(q[0] && q[1])) ? "<br>x ≥ 0 dan y ≥ 0: daerah di kuadran I." : "");
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; reset(); draw(); return; }
+    const q = e.target.closest("[data-q]"); if(q){ const r = pt[+q.dataset.q]; if(r[2] === "=" || d.ganti === false) return; r[2] = OPS[(OPS.indexOf(r[2]) + 1) % OPS.length]; draw(); }
+  });
+  reset(); draw();
 };
 
 // ---------- items ----------
