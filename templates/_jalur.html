@@ -135,6 +135,13 @@ figcaption{font-size:.84rem;color:var(--muted);text-align:center}
 .step-in input{width:7em}
 .right input,input.right{border-color:var(--ok);background:var(--ok-soft)}
 .wrong input,input.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.step-pg{border:0;border-bottom:1px dashed var(--line);margin:0;padding:6px 0 10px}
+.step-pg legend{padding:0;margin-bottom:6px;font-size:.96rem}
+.opts-row{display:flex;flex-wrap:wrap;gap:6px}
+.opts-row label{display:flex;gap:6px;align-items:center;padding:6px 10px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;font-size:.95rem}
+.opts-row input{accent-color:var(--accent)}
+.opts-row label.right{border-color:var(--ok);background:var(--ok-soft)}
+.opts-row label.wrong{border-color:var(--warn);background:var(--warn-soft)}
 .conf{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.88rem;color:var(--muted)}
 .conf button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
@@ -1403,6 +1410,9 @@ function controls(it, v, uid){
     return '<div class="fill"><input type="text" inputmode="decimal" autocomplete="off" aria-label="Jawaban" placeholder="Jawaban"><span>' + tx(v.satuan) + "</span></div>";
   if(it.format === "bertahap")
     return '<div class="steps-in">' + v.langkah.map((s, i) => '<label class="step-in"><span>' + (i + 1) + ". " + tx(s.teks) + '</span><span class="ans"><input type="text" inputmode="decimal" autocomplete="off" data-i="' + i + '" aria-label="' + esc(s.teks) + '"><span>' + tx(s.satuan || "") + "</span></span></label>").join("") + "</div>";
+  if(it.format === "bertahap-pg")
+    return '<div class="steps-pg">' + v.langkah.map((s, i) => '<fieldset class="step-pg" data-i="' + i + '"><legend>' + (i + 1) + ". " + tx(s.teks) + '</legend><div class="opts-row">' +
+      s.opsi.map((o, k) => '<label><input type="radio" name="' + name + "s" + i + '" value="' + k + '"><span>' + tx(o) + "</span></label>").join("") + "</div></fieldset>").join("") + "</div>";
   if(it.format === "benar-salah")
     return '<div class="tbl"><table><thead><tr><th>Pernyataan</th><th>' + it.kolom[0] + "</th><th>" + it.kolom[1] + "</th></tr></thead><tbody>" +
       v.opsi.map((o, i) => "<tr><td>" + tx(o) + "</td>" + [true, false].map(b => '<td><input type="radio" name="' + name + i + '" value="' + b + '"></td>').join("") + "</tr>").join("") + "</tbody></table></div>";
@@ -1435,6 +1445,7 @@ function mountItem(el, id, vi, mode, hooks = {}){
   function answer(){
     if(it.format === "isian"){ const s = $("input", el).value.trim(); return s === "" ? null : s; }
     if(it.format === "bertahap"){ const a = $$("input", el).map(i => i.value.trim()); return a.some(x => x === "") ? null : a; }
+    if(it.format === "bertahap-pg"){ const a = v.langkah.map((_, i) => { const c = $('input[name="a' + uid + "s" + i + '"]:checked', el); return c ? +c.value : null; }); return a.some(x => x === null) ? null : a; }
     if(it.format === "pilihan-ganda"){ const c = $("input:checked", el); return c ? +c.value : null; }
     if(it.format === "pilihan-ganda-kompleks"){ const c = $$("input:checked", el).map(x => +x.value); return c.length ? c : null; }
     const rows = v.opsi.map((_, i) => { const c = $('input[name="a' + uid + i + '"]:checked', el); return c ? c.value === "true" : null; });
@@ -1445,6 +1456,10 @@ function mountItem(el, id, vi, mode, hooks = {}){
     if(it.format === "bertahap"){
       const steps = v.langkah.map((s, i) => gradeNum(ans[i], s.kunci, tol(s.kunci, s.toleransi), s.salah));
       if(steps.some(g => g.invalid)) return {invalid: true};
+      return {ok: steps.every(g => g.ok), steps, mis: (steps.find(g => !g.ok && g.mis) || {}).mis || null};
+    }
+    if(it.format === "bertahap-pg"){
+      const steps = v.langkah.map((s, i) => ({ok: ans[i] === s.kunci, mis: ans[i] === s.kunci ? null : (s.salah || {})[String(ans[i])] || null}));
       return {ok: steps.every(g => g.ok), steps, mis: (steps.find(g => !g.ok && g.mis) || {}).mis || null};
     }
     if(it.format === "pilihan-ganda") return {ok: ans === v.kunci, mis: ans === v.kunci ? null : (v.salah || {})[String(ans)] || null};
@@ -1460,6 +1475,7 @@ function mountItem(el, id, vi, mode, hooks = {}){
     $$(".right,.wrong", el).forEach(x => x.classList.remove("right", "wrong"));
     if(it.format === "isian") $("input", el).classList.add(g.ok ? "right" : "wrong");
     else if(it.format === "bertahap") $$(".step-in", el).forEach((row, i) => row.classList.add(g.steps[i].ok ? "right" : "wrong"));
+    else if(it.format === "bertahap-pg") ans.forEach((k, i) => { const lab = $('input[name="a' + uid + "s" + i + '"][value="' + k + '"]', el).closest("label"); lab.classList.add(g.steps[i].ok ? "right" : "wrong"); });
     else if(it.format === "benar-salah") g.rows.forEach((r, i) => { const td = $('input[name="a' + uid + i + '"]:checked', el); if(td) td.closest("td").classList.add(r ? "right" : "wrong"); });
     else {
       [].concat(ans).forEach(i => $('input[value="' + i + '"]', el).closest("label").classList.add([].concat(v.kunci).includes(i) ? "right" : "wrong"));

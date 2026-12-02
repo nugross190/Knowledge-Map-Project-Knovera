@@ -605,7 +605,7 @@ class PathsTest(unittest.TestCase):
         doc["status"] = "selesai"                                       # status is pilot or draf
         errors = " | ".join(build.jalur.validate_jalur("pengukuran", doc, self.maps, self.types))
         for needle in ("differs from generator", "needs at least two variants", "known misconception",
-                       "unknown widget", "must be a 'bertahap' item", "unknown unit U99", "every unit exactly once",
+                       "unknown widget", "must be a stepped item", "unknown unit U99", "every unit exactly once",
                        "duplicate id", "status 'selesai'"):
             self.assertIn(needle, errors)
 
@@ -785,6 +785,28 @@ class PathsTest(unittest.TestCase):
         self.assertEqual(g["fn-cari-luar"]({"g": [-1, 2], "h": [-3, 2, 4], "x": 2})["kunci"], 9)
         self.assertEqual(g["inv-nilai"]({"a": 2, "b": 3, "c": 5, "y": 3})["kunci"], 6)
         self.assertEqual(g["fn-bagi"]({"f": [-9, 0, 1], "g": [3, 1], "pos": 0})["opsi"][0], "x − 3")
+
+    def test_english_generators_and_stepped_choice(self):
+        """Inggris-xi path: verb forms follow subject and time; bertahap-pg steps are validated like choices."""
+        g, j = build.jalur.GEN, build.jalur
+        eat = ["eat", "eats", "ate", "eating"]
+        now = g["en-kata-kerja"]({"v": eat, "waktu": "kini", "tunggal": True, "pos": 0})
+        self.assertEqual((now["opsi"][0], now["salah"]["1"]), ("eats", "M01"))
+        self.assertEqual(g["en-kata-kerja"]({"v": eat, "waktu": "kini", "tunggal": False, "pos": 0})["opsi"][0], "eat")
+        past = g["en-kata-kerja"]({"v": ["sweep", "sweeps", "swept", "sweeping"], "waktu": "lampau", "tunggal": False, "salah_v2": "sweeped", "pos": 0})
+        self.assertEqual(past["opsi"][0], "swept")
+        self.assertIn("sweeped", past["opsi"])
+        read = g["en-kata-kerja"]({"v": ["read", "reads", "read", "reading"], "waktu": "lampau", "tunggal": True, "pos": 0})
+        self.assertEqual(len(set(read["opsi"])), len(read["opsi"]))  # V1 = V2 does not give a duplicate option
+        self.assertEqual(g["en-bantu"]({"waktu": "lampau", "tunggal": True})["kunci"], 2)  # Did
+        self.assertEqual(g["en-be"]({"subjek": "jamak", "waktu": "lampau"})["opsi"][g["en-be"]({"subjek": "jamak", "waktu": "lampau"})["kunci"]], "were")
+        doc = json.loads((ROOT / "data/jalur/inggris-xi.json").read_text(encoding="utf-8"))
+        item = next(it for it in doc["soal"] if it["format"] == "bertahap-pg")
+        item["varian"][0]["langkah"][0]["kunci"] = 9
+        item["varian"][0]["langkah"][1]["salah"] = {"0": "M99"}
+        errors = " | ".join(j.validate_jalur("inggris-xi", doc, self.maps, self.types))
+        self.assertIn("langkah 1 kunci must be the index of one option", errors)
+        self.assertIn("langkah 2 salah must map wrong option indexes", errors)
 
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})

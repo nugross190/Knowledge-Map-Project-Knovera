@@ -1,6 +1,6 @@
 # Learning path spec (pilot)
 
-Status: pilot, 2026-11. Paths: `data/jalur/pengukuran.json` (Fisika kelas X, Besaran dan Pengukuran; pilot) `data/jalur/vektor.json` (Fisika kelas X, Vektor; draft) `data/jalur/gerak.json` (Fisika kelas X, Gerak Lurus; draft) `data/jalur/glbb.json` (Fisika kelas X, GLB dan GLBB; draft) `data/jalur/aljabar-x.json` (Matematika kelas X, Eksponen, Logaritma, dan Program Linear; draft) and `data/jalur/barisan-fungsi.json` (Matematika kelas XI, Barisan, Deret, dan Fungsi; draft). Expect the format to change after classroom use.
+Status: pilot, 2026-11. Paths: `data/jalur/pengukuran.json` (Fisika kelas X, Besaran dan Pengukuran; pilot) `data/jalur/vektor.json` (Fisika kelas X, Vektor; draft) `data/jalur/gerak.json` (Fisika kelas X, Gerak Lurus; draft) `data/jalur/glbb.json` (Fisika kelas X, GLB dan GLBB; draft) `data/jalur/aljabar-x.json` (Matematika kelas X, Eksponen, Logaritma, dan Program Linear; draft) `data/jalur/barisan-fungsi.json` (Matematika kelas XI, Barisan, Deret, dan Fungsi; draft) and `data/jalur/inggris-xi.json` (Bahasa Inggris kelas XI, Simple Present, Simple Past, dan Narrative Text; draft). Expect the format to change after classroom use.
 
 A learning path (*jalur belajar*) is one JSON file, `data/jalur/<id>.json`, rendered by `templates/_jalur.html` into `docs/jalur-<id>.html`. A module (`specs/module-spec.md`) is a lesson list plus staged exercises the student browses freely. A path is a self-paced sequence of short cards with support built in: a prerequisite check that routes to bridges, worked examples that fade into practice, a help ladder, feedback keyed to named mistakes, mastery on fresh numbers, and spaced review. The design follows the research summary that led to it: short units only work when they end in retrieval, return later, and keep a teacher in the loop.
 
@@ -22,7 +22,7 @@ path
 │   ├── kait                 {teks, soal: item id}: a scene and a prediction question
 │   ├── media                {judul, alat[] widget names, data, isi[] blocks}
 │   ├── lihat                {soal, langkah[], fig?, p?}: a worked example, revealed one step at a time
-│   ├── bersama              item id of a "bertahap" item: the same task with blanks for each step
+│   ├── bersama              item id of a stepped item ("bertahap" or "bertahap-pg"): the same task split into steps
 │   ├── sendiri[]            item ids of practice families, each mastered on fresh variants
 │   ├── ringkas[]            the unit's main points
 │   └── lanjut               the open question the next unit answers
@@ -88,7 +88,7 @@ An item is a family of one or more variants that test the same thing with differ
 | Field | Required | Rule |
 |---|---|---|
 | `id` | MUST | `<kode>-NNN`, unique. |
-| `format` | MUST | `isian`, `bertahap`, `pilihan-ganda`, `pilihan-ganda-kompleks`, or `benar-salah`. |
+| `format` | MUST | `isian`, `bertahap`, `bertahap-pg`, `pilihan-ganda`, `pilihan-ganda-kompleks`, or `benar-salah`. |
 | `simpul` | SHOULD | Map topic the item practises. |
 | `bantuan` | MUST | One or two hints, from a nudge to the first step done. The third rung of the ladder is the worked solution of a sibling variant ("contoh kembar"), so a practice family needs at least two variants. |
 | `gen` | MAY | Name of the generator in `scripts/jalur.py` that produced the variants. The build recomputes each variant from its `p` and stops on any difference in `kunci`, `opsi`, `langkah` keys or `salah` values. |
@@ -102,6 +102,7 @@ Variant fields: `soal` (stem), `p` (generator parameters, with `gen` or `fig`), 
 |---|---|
 | `isian` | `kunci` (number), `satuan`, optional `toleransi`, optional `cek_ap` (the answer must also have that many significant figures), optional `salah`: [{nilai, m}] |
 | `bertahap` | `langkah`: [{teks, kunci, satuan?, toleransi?, salah?}], one numeric blank per step |
+| `bertahap-pg` | `langkah`: [{teks, opsi, kunci (index), salah?: {"<option index>": "<misconception id>"}}], one small choice per step; for subjects whose steps are not numbers (languages) |
 | `pilihan-ganda` | `opsi`, `kunci` (index), optional `salah`: {"<option index>": "<misconception id>"} |
 | `pilihan-ganda-kompleks` | `opsi`, `kunci` (sorted index list), optional `salah` as above |
 | `benar-salah` | `opsi` (statements), `kunci` (true/false per statement), `kolom` |
