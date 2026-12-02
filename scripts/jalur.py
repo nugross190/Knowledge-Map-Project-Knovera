@@ -15,7 +15,8 @@ from fractions import Fraction
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FORMATS = ("isian", "bertahap", "pilihan-ganda", "pilihan-ganda-kompleks", "benar-salah")
+FORMATS = ("isian", "bertahap", "bertahap-pg", "pilihan-ganda", "pilihan-ganda-kompleks", "benar-salah")
+STEPPED = ("bertahap", "bertahap-pg")  # formats a unit's "bersama" card may use
 STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilot: in a classroom trial
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
@@ -2361,6 +2362,80 @@ GEN.update({k: _tidy(fn) for k, fn in {
 }.items()})
 
 
+# ---------- Bahasa Inggris XI: simple present, simple past (data/jalur/inggris-xi.json) ----------
+# Misconception ids are those of inggris-xi.json. A verb is given as p.v = [V1, V1-s, V2, V-ing]; p.salah_v2 is a
+# wrongly regularised past form (sweeped) when the verb is irregular. The key follows from p.waktu ("kini" for habits,
+# facts and schedules, "lampau" for a finished past time) and p.tunggal (a third-person singular subject).
+
+def _en_form(p):
+    v1, vs, v2, ving = p["v"]
+    if p["waktu"] == "kini":
+        return vs if p.get("tunggal") else v1
+    if p["waktu"] == "lampau":
+        return v2
+    raise ValueError(f"unknown waktu {p['waktu']}")
+
+
+def g_en_kata_kerja(p):
+    """The verb form for the blank, as a choice: the right form; wrong agreement (M01/M02), the other tense (M03/M04),
+    V-ing without be (M05), a regularised past (M06) or be + V1 (M10); the first four distinct."""
+    v1, vs, v2, ving = p["v"]
+    right = _en_form(p)
+    if p["waktu"] == "kini":
+        cands = [(v1 if p.get("tunggal") else vs, "M01" if p.get("tunggal") else "M02"), (v2, "M03"), (ving, "M05"),
+                 (("is " if p.get("tunggal") else "are ") + v1, "M10")]
+    else:
+        cands = [(vs if p.get("tunggal") else v1, "M04"), (ving, "M05")]
+        if p.get("salah_v2"):
+            cands.append((p["salah_v2"], "M06"))
+        cands += [(("was " if p.get("tunggal") else "were ") + v1, "M10"), (v1 if p.get("tunggal") else vs, "M04")]
+    entries = [(right, None)] + [(t, m) for t, m in cands if t != right]
+    return _choice(_uniq(entries), int(p.get("pos", 0)))
+
+
+_AUX = ["Do", "Does", "Did", "Is"]
+
+
+def g_en_bantu(p):
+    """The auxiliary that opens a question: Do (I, you, we, they), Does (third-person singular), Did (past). Options are
+    fixed; a wrong do-form is M08, Is is M10."""
+    k = 2 if p["waktu"] == "lampau" else (1 if p.get("tunggal") else 0)
+    return {"opsi": _AUX, "kunci": k, "salah": {str(i): ("M10" if i == 3 else "M08") for i in range(4) if i != k}}
+
+
+_BE = ["am", "is", "are", "was", "were"]
+
+
+def g_en_be(p):
+    """The form of be for p.subjek ("I", "tunggal" for he/she/it/one person or thing, "jamak" for you/we/they/plural) and
+    p.waktu. A wrong past form is M09; a present form in a past sentence M04; a past form in a present one M03."""
+    sub, w = p["subjek"], p["waktu"]
+    if w == "kini":
+        k = {"I": 0, "tunggal": 1, "jamak": 2}[sub]
+    else:
+        k = 4 if sub == "jamak" else 3
+    sal = {}
+    for i in range(5):
+        if i == k:
+            continue
+        if w == "lampau":
+            sal[str(i)] = "M09" if i >= 3 else "M04"
+        else:
+            sal[str(i)] = "M03" if i >= 3 else "M09"
+    return {"opsi": list(_BE), "kunci": k, "salah": sal}
+
+
+def g_en_setelah_bantu(p):
+    """The verb after do / does / did (in a question or with not) stays V1. Wrong: V1-s (M07), V2 (M07), V-ing (M05)."""
+    v1, vs, v2, ving = p["v"]
+    return _choice(_uniq([(v1, None), (vs, "M07"), (v2, "M07"), (ving, "M05")]), int(p.get("pos", 0)))
+
+
+GEN.update({k: _tidy(fn) for k, fn in {
+    "en-kata-kerja": g_en_kata_kerja, "en-bantu": g_en_bantu, "en-be": g_en_be, "en-setelah-bantu": g_en_setelah_bantu,
+}.items()})
+
+
 # ---------- validation ----------
 
 def load_jalur():
@@ -2406,6 +2481,23 @@ def _check_variant(it, v, owner, mis, err):
             err(f"{owner} toleransi must be a positive number")
         if "salah" in v:
             _check_salah_list(v["salah"], owner, mis, err)
+    elif fmt_ == "bertahap-pg":
+        steps = v.get("langkah")
+        if not (isinstance(steps, list) and steps):
+            err(f"{owner} bertahap-pg needs 'langkah'")
+            return
+        for i, st in enumerate(steps, 1):
+            opsi = st.get("opsi")
+            if not st.get("teks") or not (isinstance(opsi, list) and len(opsi) >= 2 and all(isinstance(o, str) and o.strip() for o in opsi)):
+                err(f"{owner} langkah {i} needs 'teks' and at least two options")
+                continue
+            if len(set(opsi)) != len(opsi):
+                err(f"{owner} langkah {i} has duplicate options")
+            if not (type(st.get("kunci")) is int and 0 <= st["kunci"] < len(opsi)):
+                err(f"{owner} langkah {i} kunci must be the index of one option")
+            sal = st.get("salah", {})
+            if not isinstance(sal, dict) or not all(k.isdigit() and int(k) < len(opsi) and int(k) != st.get("kunci") and m in mis for k, m in sal.items()):
+                err(f"{owner} langkah {i} salah must map wrong option indexes to known misconception ids")
     elif fmt_ == "bertahap":
         steps = v.get("langkah")
         if not (isinstance(steps, list) and steps):
@@ -2593,8 +2685,8 @@ def validate_jalur(name, doc, maps, tka_types):
             err(f"unit {uid} lihat figure needs a known 'fig' and 'p'")
         if u.get("bersama"):
             ref(u["bersama"], f"unit {uid} bersama")
-            if u["bersama"] in items and items[u["bersama"]].get("format") != "bertahap":
-                err(f"unit {uid} bersama {u['bersama']} must be a 'bertahap' item")
+            if u["bersama"] in items and items[u["bersama"]].get("format") not in STEPPED:
+                err(f"unit {uid} bersama {u['bersama']} must be a stepped item ({', '.join(STEPPED)})")
         for sid in u.get("sendiri", []):
             ref(sid, f"unit {uid} sendiri", practice=True)
     paket = doc.get("paket")
@@ -2623,7 +2715,9 @@ def lint_jalur(name, doc):
     used |= {m for it in doc.get("soal", []) for v in it.get("varian", [])
              for m in (v.get("salah").values() if isinstance(v.get("salah"), dict) else [])}
     used |= {s["m"] for it in doc.get("soal", []) for v in it.get("varian", []) for st in v.get("langkah", [])
-             for s in st.get("salah", [])}
+             for s in (st.get("salah") if isinstance(st.get("salah"), list) else [])}
+    used |= {m for it in doc.get("soal", []) for v in it.get("varian", []) for st in v.get("langkah", [])
+             for m in (st.get("salah").values() if isinstance(st.get("salah"), dict) else [])}
     unused = sorted(set(doc.get("miskonsepsi", {})) - used)
     if unused:
         out.append(f"{where}: misconceptions never shown: {', '.join(unused)}")

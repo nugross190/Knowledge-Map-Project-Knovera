@@ -1,0 +1,5675 @@
+{
+ "id": "inggris-xi",
+ "kode": "ENG",
+ "status": "draf",
+ "subject": "Bahasa Inggris",
+ "map": "bahasa-inggris",
+ "src": "Kelas XI",
+ "title": "Jalur Simple Present, Simple Past, dan Narrative Text",
+ "lead": "Belajar mandiri Bahasa Inggris kelas XI dalam kartu pendek: simple present dan simple past, kalimat tanya dan negatif, lalu narrative text: tujuan, ciri, struktur, dan cara menjawab soal bacaan.",
+ "blurb": "Draf jalur belajar mandiri Bahasa Inggris kelas XI: simple present, simple past, dan narrative text.",
+ "sesi_menit": 15,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Subjek tunggal dan jamak",
+   "kenapa": "Bentuk kata kerja simple present bergantung pada subjeknya: he/she/it memakai -s, subjek lain tidak.",
+   "untuk": [
+    "U1",
+    "U2"
+   ],
+   "cek": [
+    "ENG-001",
+    "ENG-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Orang ketiga tunggal: satu orang atau benda selain I dan you, bisa diganti he, she, atau it (Alwi, my father, the cat, the bus).",
+       "Jamak: lebih dari satu (my parents, the children, Dina and Rizky) → they; jika ada \"I\" di dalamnya → we.",
+       "I dan you tidak termasuk orang ketiga tunggal."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "\"My brother and I\" diganti kata ganti apa?",
+       "langkah": [
+        "Dua orang dan ada \"I\".",
+        "Jadi we."
+       ]
+      }
+     }
+    ],
+    "soal": "ENG-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Keterangan waktu",
+   "kenapa": "Keterangan waktu adalah petunjuk tercepat untuk memilih simple present atau simple past.",
+   "untuk": [
+    "U3",
+    "U4",
+    "U5"
+   ],
+   "cek": [
+    "ENG-004",
+    "ENG-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Simple present (kebiasaan, fakta)",
+        "Simple past (sudah selesai)"
+       ],
+       "rows": [
+        [
+         "every day / every Sunday",
+         "yesterday"
+        ],
+        [
+         "always, usually, often, sometimes",
+         "... ago (two days ago)"
+        ],
+        [
+         "on Mondays",
+         "last night / last week / last year"
+        ],
+        [
+         "(fakta umum, jadwal)",
+         "in 2019, when I was a child"
+        ]
+       ]
+      }
+     },
+     {
+      "contoh": {
+       "soal": "\"I visited my aunt last Sunday.\" Present atau past?",
+       "langkah": [
+        "\"Last Sunday\" = Minggu lalu.",
+        "Simple past (visited)."
+       ]
+      }
+     }
+    ],
+    "soal": "ENG-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Kata ganti dan rujukan",
+   "kenapa": "Soal bacaan sering menanyakan kata \"she\", \"it\", atau \"they\" merujuk ke siapa atau apa.",
+   "untuk": [
+    "U8"
+   ],
+   "cek": [
+    "ENG-007",
+    "ENG-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "he/him/his → satu laki-laki; she/her → satu perempuan; it/its → satu benda atau hewan; they/them/their → jamak.",
+       "Kata ganti biasanya merujuk ke kata benda yang disebut sebelumnya dan cocok jenis serta jumlahnya."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "\"The boys lost their ball, so they looked for it.\" They = ? It = ?",
+       "langkah": [
+        "They (jamak, orang) = the boys.",
+        "It (satu benda) = their ball."
+       ]
+      }
+     }
+    ],
+    "soal": "ENG-009"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "Simple present",
+   "unit": [
+    "U1",
+    "U2"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Simple past",
+   "unit": [
+    "U3",
+    "U4",
+    "U5"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Narrative text",
+   "unit": [
+    "U6",
+    "U7",
+    "U8"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "Simple present: kebiasaan dan fakta",
+   "simpul": [
+    "GRM-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Kalimat tentang kebiasaan sehari-hari ditulis dengan simple present. Kuncinya ada pada subjek: he, she, dan it membuat kata kerjanya berakhiran -s.",
+    "soal": "ENG-010"
+   },
+   "media": {
+    "judul": "Rumus simple present",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Subjek",
+        "Kata kerja",
+        "Contoh"
+       ],
+       "rows": [
+        [
+         "I, you, we, they, jamak",
+         "V1",
+         "They play badminton every weekend."
+        ],
+        [
+         "he, she, it, satu nama atau benda",
+         "V1 + s/es",
+         "Alwi eats bread every morning."
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Dipakai untuk kebiasaan (every day, always, usually), fakta umum (The sun rises in the east), dan jadwal tetap (The train leaves at seven).",
+       "Ejaan: -o, -s, -sh, -ch, -x → -es (goes, washes, watches, fixes); konsonan + y → -ies (studies, flies); have → has."
+      ]
+     },
+     {
+      "jebakan": [
+       "My father always practise → practises: he memerlukan -s.",
+       "They plays → play: they tidak memakai -s."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Lengkapi: My brother ___ (watch) TV every evening.",
+    "langkah": [
+     "Subjek \"my brother\" = he, orang ketiga tunggal.",
+     "\"Every evening\" = kebiasaan, jadi simple present.",
+     "Watch berakhiran -ch, jadi tambah -es: My brother watches TV every evening."
+    ]
+   },
+   "bersama": "ENG-011",
+   "sendiri": [
+    "ENG-012",
+    "ENG-013",
+    "ENG-014"
+   ],
+   "ringkas": [
+    "Simple present: kebiasaan, fakta, jadwal.",
+    "He/she/it → V1 + s/es; subjek lain → V1.",
+    "Ejaan -es dan -ies."
+   ],
+   "lanjut": "Bagaimana membuat kalimat tanya dan kalimat negatif dalam simple present?"
+  },
+  {
+   "id": "U2",
+   "judul": "Do dan does: kalimat tanya dan negatif",
+   "simpul": [
+    "GRM-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Untuk bertanya \"Apakah kakakmu suka durian?\", bahasa Inggris memakai kata bantu di depan subjek.",
+    "soal": "ENG-015"
+   },
+   "media": {
+    "judul": "Do, does, dan V1",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Bentuk",
+        "I/you/we/they",
+        "he/she/it"
+       ],
+       "rows": [
+        [
+         "Tanya",
+         "Do they play chess?",
+         "Does she play chess?"
+        ],
+        [
+         "Negatif",
+         "They do not (don't) play chess.",
+         "She does not (doesn't) play chess."
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Do/does sudah membawa penanda waktu dan -s, jadi kata kerja sesudahnya selalu V1: Does she like ... (bukan likes).",
+       "Is/are tidak dipakai bersama kata kerja utama: Is he live ... salah; Does he live ... benar."
+      ]
+     },
+     {
+      "jebakan": [
+       "Does he lives → Does he live.",
+       "Do she → Does she."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Ubah \"Dina speaks Japanese.\" menjadi kalimat tanya dan negatif.",
+    "langkah": [
+     "Dina = she → Does.",
+     "Tanya: Does Dina speak Japanese? (speaks kembali menjadi speak)",
+     "Negatif: Dina does not speak Japanese."
+    ]
+   },
+   "bersama": "ENG-016",
+   "sendiri": [
+    "ENG-017",
+    "ENG-018",
+    "ENG-019"
+   ],
+   "ringkas": [
+    "Do untuk I/you/we/they; does untuk he/she/it.",
+    "Setelah do/does: V1.",
+    "Jangan memakai is/are bersama kata kerja utama."
+   ],
+   "lanjut": "Bagaimana jika kejadiannya sudah lewat, misalnya kemarin?"
+  },
+  {
+   "id": "U3",
+   "judul": "Simple past: regular dan irregular verbs",
+   "simpul": [
+    "GRM-01"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Cerita tentang kemarin atau tahun lalu memakai bentuk lampau kata kerja (V2).",
+    "soal": "ENG-020"
+   },
+   "media": {
+    "judul": "Bentuk V2",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Simple past: subjek + V2, sama untuk semua subjek (I walked, she walked, they walked).",
+       "Regular verbs: V1 + -ed (walk → walked, cook → cooked); berakhiran -e cukup -d (live → lived); konsonan + y → -ied (study → studied); stop → stopped.",
+       "Irregular verbs: bentuknya berubah dan harus dihafal."
+      ]
+     },
+     {
+      "tabel": {
+       "cols": [
+        "V1",
+        "V2",
+        "V1",
+        "V2"
+       ],
+       "rows": [
+        [
+         "eat",
+         "ate",
+         "sweep",
+         "swept"
+        ],
+        [
+         "send",
+         "sent",
+         "make",
+         "made"
+        ],
+        [
+         "go",
+         "went",
+         "buy",
+         "bought"
+        ],
+        [
+         "cut",
+         "cut",
+         "read",
+         "read (dibaca \"red\")"
+        ],
+        [
+         "know",
+         "knew",
+         "sleep",
+         "slept"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "sweeped, eated, cutted, goed: kata kerja irregular tidak memakai -ed.",
+       "Cut, put, dan read sama tulisannya pada V1 dan V2; lihat keterangan waktunya."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Lengkapi: Suci ___ (cook) this food for us an hour ago.",
+    "langkah": [
+     "\"An hour ago\" = sejam yang lalu: simple past.",
+     "Cook beraturan: tambah -ed.",
+     "Suci cooked this food for us an hour ago."
+    ]
+   },
+   "bersama": "ENG-021",
+   "sendiri": [
+    "ENG-022",
+    "ENG-023",
+    "ENG-024"
+   ],
+   "ringkas": [
+    "Simple past: V2 untuk semua subjek.",
+    "Regular: -ed; irregular: hafalkan.",
+    "Keterangan lampau: yesterday, ago, last ..."
+   ],
+   "lanjut": "Bagaimana dengan kalimat tanpa kata kerja, seperti \"Saya sedih kemarin\", dan kalimat tanya lampau?"
+  },
+  {
+   "id": "U4",
+   "judul": "Was, were, dan did",
+   "simpul": [
+    "GRM-01"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "\"Sad\" bukan kata kerja, melainkan kata sifat. Kalimat seperti ini memerlukan to be.",
+    "soal": "ENG-025"
+   },
+   "media": {
+    "judul": "To be lampau dan did",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Kalimat",
+        "Contoh"
+       ],
+       "rows": [
+        [
+         "Tanpa kata kerja utama: was (I/he/she/it), were (you/we/they)",
+         "I was sad. They were at home."
+        ],
+        [
+         "Tanya dengan kata kerja: Did + subjek + V1?",
+         "Did he read the novel last night?"
+        ],
+        [
+         "Negatif: subjek + did not (didn't) + V1",
+         "She didn't go to school yesterday."
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Tanya tanpa kata kerja: Was/Were + subjek + ...? (Were they at home?)",
+       "Was dan did tidak dipakai bersamaan dengan V1 pada kalimat yang sama: \"I was eat\" salah."
+      ]
+     },
+     {
+      "jebakan": [
+       "Did he read ✓, Did he reads ✗, Did he readed ✗.",
+       "I were ✗ → I was."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Ubah menjadi kalimat tanya: \"He read a novel last night.\"",
+    "langkah": [
+     "Ada kata kerja utama (read), waktunya lampau: pakai Did.",
+     "Setelah Did, kata kerja V1 (read).",
+     "Did he read a novel last night?"
+    ]
+   },
+   "bersama": "ENG-026",
+   "sendiri": [
+    "ENG-027",
+    "ENG-028",
+    "ENG-029"
+   ],
+   "ringkas": [
+    "Tanpa kata kerja utama: was/were.",
+    "Dengan kata kerja: did / didn't + V1.",
+    "Was: I/he/she/it; were: you/we/they."
+   ],
+   "lanjut": "Bagaimana memilih antara present dan past dalam satu set soal campuran?"
+  },
+  {
+   "id": "U5",
+   "judul": "Present atau past?",
+   "simpul": [
+    "GRM-01"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Soal tanpa keterangan waktu sulit dijawab dengan pasti. Karena itu, cari selalu petunjuk waktu di dalam kalimat.",
+    "soal": "ENG-030"
+   },
+   "media": {
+    "judul": "Memilih tenses",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Langkah 1: cari keterangan waktu atau petunjuk lain (when I was young, last year, every day).",
+       "Langkah 2: kebiasaan/fakta → simple present; sudah selesai → simple past.",
+       "Langkah 3: khusus simple present, periksa subjeknya untuk -s.",
+       "Tanpa petunjuk waktu sama sekali, kalimat seperti \"We ___ a letter for her\" bisa benar dengan send maupun sent. Soal yang baik selalu memberi petunjuk waktu."
+      ]
+     },
+     {
+      "jebakan": [
+       "He always laughed ... yesterday? Periksa lagi: always + kebiasaan → laughs; a moment ago → laughed.",
+       "Read/cut/put: \"He read\" (tanpa -s) berarti lampau; \"He reads\" berarti kebiasaan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Lengkapi: He ___ (laugh) at my joke a moment ago.",
+    "langkah": [
+     "\"A moment ago\" = barusan: lampau.",
+     "Laugh beraturan: laughed.",
+     "He laughed at my joke a moment ago."
+    ]
+   },
+   "bersama": "ENG-031",
+   "sendiri": [
+    "ENG-032",
+    "ENG-033",
+    "ENG-034"
+   ],
+   "ringkas": [
+    "Keterangan waktu dulu, subjek kemudian.",
+    "Simple past tidak bergantung pada subjek.",
+    "Read, cut, put: perhatikan -s dan keterangan waktu."
+   ],
+   "lanjut": "Cerita rakyat dan dongeng ditulis dengan simple past. Teks apakah itu, dan bagaimana susunannya?"
+  },
+  {
+   "id": "U6",
+   "judul": "Mengenal narrative text",
+   "simpul": [
+    "TXT-02"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Dongeng, fabel, legenda, dan mitos punya satu kesamaan: ada tokoh yang menghadapi masalah, lalu masalah itu selesai.",
+    "soal": "ENG-035"
+   },
+   "media": {
+    "judul": "Narrative text",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Tujuan: menghibur pembaca (to entertain / to amuse) dengan cerita yang memuat masalah dan penyelesaiannya.",
+       "Jenis: fairy tale, folktale, legend, myth, fable, science fiction, cerita pendek.",
+       "Ciri kebahasaan: simple past, kata kerja aksi (ran, climbed), penghubung waktu (once upon a time, one day, then, finally), tokoh tertentu, kadang kalimat langsung."
+      ]
+     },
+     {
+      "tabel": {
+       "cols": [
+        "Jenis teks",
+        "Tujuan",
+        "Ciri"
+       ],
+       "rows": [
+        [
+         "Narrative",
+         "Menghibur",
+         "Ada complication dan resolution"
+        ],
+        [
+         "Recount",
+         "Menceritakan pengalaman",
+         "Urutan kejadian, tanpa konflik utama"
+        ],
+        [
+         "News item",
+         "Memberi berita",
+         "Peristiwa nyata yang baru terjadi"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Pengalaman liburan tanpa masalah adalah recount, bukan narrative.",
+       "Berita bukan narrative walaupun memakai past tense."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Baca \"Rani and the Lantern\". Apa jenis dan tujuan teksnya?\nRANI AND THE LANTERN\nLong ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\nOne evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\nRani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\nSince that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.",
+    "langkah": [
+     "Ada masalah: badai dan perahu ayahnya tidak kembali.",
+     "Masalah selesai: Rani memegang lentera di bukit, dan perahu-perahu pulang dengan selamat.",
+     "Teks ini narrative dan bertujuan menghibur."
+    ]
+   },
+   "bersama": "ENG-036",
+   "sendiri": [
+    "ENG-037",
+    "ENG-038",
+    "ENG-039",
+    "ENG-040"
+   ],
+   "ringkas": [
+    "Narrative: menghibur, ada masalah dan penyelesaian.",
+    "Simple past dan penghubung waktu.",
+    "Bedakan dari recount dan news item."
+   ],
+   "lanjut": "Bagaimana sebuah narrative disusun dari awal sampai akhir?"
+  },
+  {
+   "id": "U7",
+   "judul": "Struktur narrative text",
+   "simpul": [
+    "TXT-02"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Hampir setiap dongeng punya pola yang sama: perkenalan, masalah, penyelesaian, dan kadang pesan di akhir.",
+    "soal": "ENG-041"
+   },
+   "media": {
+    "judul": "Orientation sampai coda",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Bagian",
+        "Isi",
+        "Penanda yang sering muncul"
+       ],
+       "rows": [
+        [
+         "Orientation",
+         "Tokoh, tempat, dan waktu",
+         "Once upon a time, long ago, there lived"
+        ],
+        [
+         "Complication",
+         "Masalah muncul dan memuncak (bisa lebih dari satu)",
+         "One day, suddenly"
+        ],
+        [
+         "Resolution",
+         "Masalah selesai, baik atau buruk",
+         "Finally, at last"
+        ],
+        [
+         "Coda / re-orientation (tidak wajib)",
+         "Pesan moral atau keadaan sesudahnya",
+         "Since then, from that day on"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Coda tidak selalu ada; jika tidak ada, cerita berakhir pada resolution.",
+       "Resolution berisi penyelesaian masalah; coda berisi pesan atau keadaan setelahnya."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan bagian setiap paragraf dalam \"The Proud Banyan and the Bamboo\".\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.",
+    "langkah": [
+     "(1) Orientation: memperkenalkan beringin dan bambu di tepi sungai.",
+     "(2) Complication: beringin mengejek bambu, lalu badai datang.",
+     "(3) Resolution: beringin tumbang, bambu selamat.",
+     "(4) Coda: pesan bahwa kuat juga berarti tahu kapan harus mengalah."
+    ]
+   },
+   "bersama": "ENG-042",
+   "sendiri": [
+    "ENG-043",
+    "ENG-044",
+    "ENG-045"
+   ],
+   "ringkas": [
+    "Orientation → complication → resolution → (coda).",
+    "Complication = masalah; resolution = penyelesaian.",
+    "Coda bersifat pilihan: pesan atau keadaan sesudahnya."
+   ],
+   "lanjut": "Bagaimana menjawab soal bacaan tentang isi cerita dengan tepat?"
+  },
+  {
+   "id": "U8",
+   "judul": "Membaca narrative text",
+   "simpul": [
+    "RDG-02",
+    "RDG-03",
+    "RDG-04"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Soal bacaan sering memakai cerita yang terkenal, padahal ceritanya punya banyak versi.",
+    "soal": "ENG-046"
+   },
+   "media": {
+    "judul": "Jenis pertanyaan bacaan",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Pertanyaan",
+        "Cara menjawab"
+       ],
+       "rows": [
+        [
+         "When / where / who / what",
+         "Cari kata kuncinya di teks (scanning)"
+        ],
+        [
+         "Why",
+         "Cari sebabnya: because, so, atau kalimat sebelum kejadian"
+        ],
+        [
+         "Kata ganti merujuk ke ...",
+         "Lihat kata benda sebelumnya yang cocok jenis dan jumlahnya"
+        ],
+        [
+         "Makna kata (closest in meaning)",
+         "Ganti kata itu dengan pilihan jawaban dan cek kalimatnya"
+        ],
+        [
+         "The story mainly tells about ...",
+         "Tokoh utama + masalah utama"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Jawab dari teks, bukan dari versi cerita yang kamu ingat.",
+       "Bedakan sebab (why) dan akibat (what happened next)."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Baca \"The Proud Banyan and the Bamboo\". Mengapa beringin tumbang? Kata \"it\" pada \"it stood up again\" merujuk ke apa?",
+    "langkah": [
+     "Paragraf 2: beringin melawan angin, tetapi angin terlalu kuat. Itulah sebabnya ia tumbang.",
+     "Paragraf 3: beringin sudah jatuh ke sungai, jadi yang berdiri lagi adalah bambu: it = the bamboo."
+    ]
+   },
+   "bersama": "ENG-047",
+   "sendiri": [
+    "ENG-048",
+    "ENG-049",
+    "ENG-050",
+    "ENG-051"
+   ],
+   "ringkas": [
+    "Jawaban selalu dari teks.",
+    "Why → sebab; kata ganti → kata benda sebelumnya.",
+    "Makna kata: uji dengan menggantinya di kalimat."
+   ],
+   "lanjut": "Semua unit selesai. Ujian akhir mencampur semua jenis soal, termasuk tiga soal setara TKA tentang satu cerita."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari ketiga paket diacak, termasuk tiga soal setara TKA tentang cerita \"The Two Brothers and the Mango Tree\". Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "ENG-012",
+   "ENG-013",
+   "ENG-017",
+   "ENG-022",
+   "ENG-023",
+   "ENG-027",
+   "ENG-029",
+   "ENG-032",
+   "ENG-037",
+   "ENG-039",
+   "ENG-043",
+   "ENG-044",
+   "ENG-045",
+   "ENG-048",
+   "ENG-049",
+   "ENG-050",
+   "ENG-051",
+   "ENG-052",
+   "ENG-053",
+   "ENG-054",
+   "ENG-055"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Akhiran -s lupa pada subjek he/she/it",
+   "teks": "Pada simple present, subjek orang ketiga tunggal (he, she, it, satu nama atau benda) memakai V1 + s/es: Alwi eats, my father practises."
+  },
+  "M02": {
+   "judul": "Akhiran -s dipakai pada I/you/we/they",
+   "teks": "I, you, we, they, dan subjek jamak memakai V1 tanpa -s: They play, we have."
+  },
+  "M03": {
+   "judul": "Bentuk lampau untuk kebiasaan atau fakta",
+   "teks": "Kebiasaan (every, always, usually), fakta umum, dan jadwal memakai simple present, bukan V2."
+  },
+  "M04": {
+   "judul": "Bentuk present untuk kejadian lampau",
+   "teks": "Keterangan seperti yesterday, ago, dan last ... menuntut simple past (V2, was/were)."
+  },
+  "M05": {
+   "judul": "V-ing tanpa to be",
+   "teks": "V-ing tidak bisa berdiri sendiri sebagai kata kerja kalimat. \"Alwi eating bread\" salah; pakai eats (kebiasaan) atau ate (lampau)."
+  },
+  "M06": {
+   "judul": "Kata kerja tidak beraturan diberi -ed",
+   "teks": "Irregular verbs punya V2 khusus: sweep → swept, eat → ate, cut → cut, go → went, buy → bought."
+  },
+  "M07": {
+   "judul": "Kata kerja setelah do/does/did tidak kembali ke V1",
+   "teks": "Do, does, dan did sudah membawa penanda waktu dan -s, jadi kata kerja sesudahnya V1: Does he live, Did you see."
+  },
+  "M08": {
+   "judul": "Do, does, dan did tertukar",
+   "teks": "Do: I/you/we/they (present). Does: he/she/it (present). Did: semua subjek (past)."
+  },
+  "M09": {
+   "judul": "Bentuk to be tidak sesuai subjek",
+   "teks": "Present: I am, he/she/it is, you/we/they are. Past: I/he/she/it was, you/we/they were."
+  },
+  "M10": {
+   "judul": "To be dicampur dengan kata kerja utama",
+   "teks": "Kalimat dengan kata kerja utama tidak memakai is/are/was/were di depan V1: \"was eat\" dan \"Is he live\" salah. Pakai V1/V2, atau do/does/did untuk bertanya."
+  },
+  "M11": {
+   "judul": "Narrative tertukar dengan recount",
+   "teks": "Narrative punya complication dan resolution, dan tujuannya menghibur. Recount menceritakan pengalaman secara berurutan tanpa konflik utama."
+  },
+  "M12": {
+   "judul": "Jenis teks lain dikira narrative",
+   "teks": "News item (berita), report, procedure, dan exposition punya tujuan dan susunan yang berbeda dari narrative."
+  },
+  "M13": {
+   "judul": "Bagian struktur narrative tertukar",
+   "teks": "Orientation: tokoh, tempat, waktu. Complication: masalah muncul. Resolution: masalah selesai."
+  },
+  "M14": {
+   "judul": "Resolution dan coda tertukar",
+   "teks": "Resolution berisi penyelesaian masalah. Coda (re-orientation) bersifat pilihan, berisi pesan moral atau keadaan sesudah cerita."
+  },
+  "M15": {
+   "judul": "Jawaban tidak diambil dari teks",
+   "teks": "Jawaban soal bacaan harus didukung kalimat di teks, bukan dari versi cerita lain, tebakan, atau pengetahuan umum."
+  },
+  "M16": {
+   "judul": "Sebab, akibat, atau urutan kejadian tertukar",
+   "teks": "Why menanyakan sebab. Kejadian yang terjadi sesudahnya adalah akibat. Periksa urutannya di teks."
+  },
+  "M17": {
+   "judul": "Makna kata ditebak tanpa konteks",
+   "teks": "Ganti kata itu dengan pilihan jawaban, lalu baca kalimatnya. Makna yang tepat harus cocok dengan isi kalimat di sekitarnya."
+  },
+  "M18": {
+   "judul": "Rujukan kata ganti salah",
+   "teks": "Kata ganti merujuk ke kata benda sebelumnya yang cocok jenis dan jumlahnya: she → perempuan, it → benda atau hewan, they → jamak."
+  },
+  "M19": {
+   "judul": "Ciri kebahasaan narrative salah",
+   "teks": "Narrative memakai simple past, kata kerja aksi, dan penghubung waktu. Present tense dan istilah teknis adalah ciri report atau explanation."
+  },
+  "M20": {
+   "judul": "Subjek tunggal dan jamak salah dikenali",
+   "teks": "\"My sister and I\" = we; \"the children\" = they; \"you\" bukan orang ketiga tunggal."
+  },
+  "M21": {
+   "judul": "Ejaan akhiran -s salah",
+   "teks": "-o, -s, -sh, -ch, -x → -es (goes, watches); konsonan + y → -ies (studies, flies); have → has."
+  },
+  "M22": {
+   "judul": "Keterangan waktu salah dibaca",
+   "teks": "Every, always, usually → kebiasaan (simple present). Yesterday, ago, last → masa lalu (simple past)."
+  }
+ },
+ "soal": [
+  {
+   "id": "ENG-001",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Subjek satu orang laki-laki → he, perempuan → she, satu benda atau hewan → it.",
+    "Lebih dari satu orang atau benda → they; kalau ada \"I\" di dalamnya → we."
+   ],
+   "varian": [
+    {
+     "soal": "My sister and I go to school by bus.\nSubjek \"My sister and I\" diganti dengan kata ganti apa?",
+     "opsi": [
+      "we",
+      "she",
+      "they",
+      "I"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "\"My sister and I\" adalah dua orang dan termasuk aku (I).",
+      "Jadi kata gantinya we, dan kata kerjanya tanpa -s: we go."
+     ]
+    },
+    {
+     "soal": "The children play in the yard every afternoon.\nSubjek \"The children\" diganti dengan kata ganti apa?",
+     "opsi": [
+      "it",
+      "he",
+      "they",
+      "we"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "\"Children\" adalah bentuk jamak dari child.",
+      "Jadi kata gantinya they, dan kata kerjanya tanpa -s: they play."
+     ]
+    },
+    {
+     "soal": "Mr. Hasan teaches biology at our school.\nSubjek \"Mr. Hasan\" diganti dengan kata ganti apa?",
+     "opsi": [
+      "they",
+      "he",
+      "she",
+      "it"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M20",
+      "2": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "Mr. Hasan adalah satu orang laki-laki.",
+      "Kata gantinya he, sehingga kata kerjanya memakai -s: teaches."
+     ]
+    },
+    {
+     "soal": "My cat sleeps on the sofa all day.\nSubjek \"My cat\" diganti dengan kata ganti apa?",
+     "opsi": [
+      "they",
+      "she",
+      "we",
+      "it"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "\"My cat\" adalah satu hewan.",
+      "Kata gantinya it, sehingga kata kerjanya memakai -s: sleeps."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-002",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Orang ketiga tunggal: satu orang atau benda selain I dan you.",
+    "\"You\" selalu dianggap bukan orang ketiga tunggal, walaupun hanya satu orang."
+   ],
+   "varian": [
+    {
+     "soal": "Subjek mana yang termasuk orang ketiga tunggal (bisa diganti he, she, atau it)?",
+     "opsi": [
+      "my parents",
+      "my best friend",
+      "you",
+      "Dina and Rizky"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M20",
+      "2": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "\"my best friend\" hanya satu orang atau benda, dan bukan I atau you.",
+      "Subjek orang ketiga tunggal memakai kata kerja dengan -s pada simple present."
+     ]
+    },
+    {
+     "soal": "Subjek mana yang termasuk orang ketiga tunggal (bisa diganti he, she, atau it)?",
+     "opsi": [
+      "the old bus",
+      "the students",
+      "we",
+      "you and your brother"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "\"the old bus\" hanya satu orang atau benda, dan bukan I atau you.",
+      "Subjek orang ketiga tunggal memakai kata kerja dengan -s pada simple present."
+     ]
+    },
+    {
+     "soal": "Subjek mana yang termasuk orang ketiga tunggal (bisa diganti he, she, atau it)?",
+     "opsi": [
+      "the mountains",
+      "I",
+      "Indonesia",
+      "my cousins"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "\"Indonesia\" hanya satu orang atau benda, dan bukan I atau you.",
+      "Subjek orang ketiga tunggal memakai kata kerja dengan -s pada simple present."
+     ]
+    },
+    {
+     "soal": "Subjek mana yang termasuk orang ketiga tunggal (bisa diganti he, she, atau it)?",
+     "opsi": [
+      "the teachers",
+      "they",
+      "you",
+      "the teacher"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "2": "M20"
+     },
+     "pembahasan": [
+      "\"the teacher\" hanya satu orang atau benda, dan bukan I atau you.",
+      "Subjek orang ketiga tunggal memakai kata kerja dengan -s pada simple present."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-003",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Hitung berapa orang dalam subjek, dan apakah ada \"I\"."
+   ],
+   "varian": [
+    {
+     "soal": "Rina and her mother cook dinner every day.\nSubjek \"Rina and her mother\" diganti dengan kata ganti apa?",
+     "opsi": [
+      "they",
+      "she",
+      "we",
+      "he"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20",
+      "3": "M20"
+     },
+     "pembahasan": [
+      "Dua orang, tanpa \"I\": they.",
+      "They cook (tanpa -s)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-004",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Keterangan waktu lampau: yesterday, ... ago, last ..., in + tahun yang sudah lewat.",
+    "Every, always, usually, often menunjukkan kebiasaan."
+   ],
+   "varian": [
+    {
+     "soal": "Keterangan waktu mana yang menunjukkan waktu lampau?",
+     "opsi": [
+      "every morning",
+      "two days ago",
+      "usually",
+      "now"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M22",
+      "2": "M22",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "\"Two days ago\" berarti dua hari yang lalu: sudah lewat.",
+      "Kalimatnya memakai simple past."
+     ]
+    },
+    {
+     "soal": "Keterangan waktu mana yang menunjukkan waktu lampau?",
+     "opsi": [
+      "last night",
+      "every night",
+      "always",
+      "tonight"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22",
+      "2": "M22",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "\"Last night\" berarti tadi malam / semalam: sudah lewat.",
+      "\"Tonight\" berarti nanti malam, belum lewat."
+     ]
+    },
+    {
+     "soal": "Keterangan waktu mana yang menunjukkan kebiasaan?",
+     "opsi": [
+      "yesterday",
+      "last year",
+      "every weekend",
+      "an hour ago"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M22",
+      "1": "M22",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "\"Every weekend\" berarti setiap akhir pekan: kebiasaan.",
+      "Kebiasaan ditulis dengan simple present."
+     ]
+    },
+    {
+     "soal": "Keterangan waktu mana yang menunjukkan kebiasaan?",
+     "opsi": [
+      "in 2019",
+      "last Monday",
+      "yesterday morning",
+      "usually"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M22",
+      "1": "M22",
+      "2": "M22"
+     },
+     "pembahasan": [
+      "\"Usually\" berarti biasanya: kebiasaan.",
+      "Kebiasaan ditulis dengan simple present."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-005",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Tanyakan: apakah kejadiannya berulang, atau sudah selesai pada waktu tertentu?"
+   ],
+   "varian": [
+    {
+     "soal": "Kalimat dengan keterangan \"every Sunday\" menceritakan ....",
+     "opsi": [
+      "kebiasaan, jadi memakai simple present",
+      "kejadian yang sudah selesai, jadi memakai simple past",
+      "kejadian yang sedang berlangsung sekarang"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22",
+      "2": "M22"
+     },
+     "pembahasan": [
+      "\"Every Sunday\" = setiap hari Minggu, berulang.",
+      "Contoh: We visit our grandmother every Sunday."
+     ]
+    },
+    {
+     "soal": "Kalimat dengan keterangan \"yesterday\" menceritakan ....",
+     "opsi": [
+      "kebiasaan, jadi memakai simple present",
+      "kejadian yang sudah selesai, jadi memakai simple past",
+      "jadwal yang akan datang"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M22",
+      "2": "M22"
+     },
+     "pembahasan": [
+      "\"Yesterday\" = kemarin, sudah lewat.",
+      "Contoh: We visited our grandmother yesterday."
+     ]
+    },
+    {
+     "soal": "Kalimat dengan keterangan \"five years ago\" menceritakan ....",
+     "opsi": [
+      "kebiasaan, jadi memakai simple present",
+      "fakta umum yang selalu benar",
+      "kejadian yang sudah selesai, jadi memakai simple past"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M22",
+      "1": "M22"
+     },
+     "pembahasan": [
+      "\"Five years ago\" = lima tahun yang lalu.",
+      "Contoh: My family moved to Bandung five years ago."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-006",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "\"Ago\" selalu menunjuk ke masa lalu."
+   ],
+   "varian": [
+    {
+     "soal": "\"We ate in this restaurant two days ago.\" Kalimat ini menceritakan ....",
+     "opsi": [
+      "kejadian yang sudah selesai",
+      "kebiasaan setiap dua hari",
+      "rencana dua hari lagi"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22",
+      "2": "M22"
+     },
+     "pembahasan": [
+      "\"Two days ago\" menunjuk ke masa lalu.",
+      "Karena itu kata kerjanya bentuk lampau: ate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-007",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Kata ganti biasanya merujuk ke kata benda yang disebut sebelumnya.",
+    "Cocokkan jenisnya: she untuk perempuan, he untuk laki-laki, it untuk benda atau hewan, they untuk jamak."
+   ],
+   "varian": [
+    {
+     "soal": "\"Rina called her brother because she needed help with her homework.\"\nKata \"she\" merujuk ke ....",
+     "opsi": [
+      "Rina",
+      "her brother",
+      "her homework",
+      "Rina's mother"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"She\" untuk satu perempuan.",
+      "Perempuan yang disebut sebelumnya adalah Rina."
+     ]
+    },
+    {
+     "soal": "\"The farmers were happy because the rain finally came. They planted rice the next day.\"\nKata \"They\" merujuk ke ....",
+     "opsi": [
+      "the rain",
+      "the rice",
+      "the farmers",
+      "the day"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M18",
+      "1": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"They\" untuk jamak.",
+      "Yang menanam padi adalah para petani (the farmers)."
+     ]
+    },
+    {
+     "soal": "\"Andi found a small bird under the tree. It could not fly because its wing was hurt.\"\nKata \"It\" merujuk ke ....",
+     "opsi": [
+      "Andi",
+      "the small bird",
+      "the tree",
+      "the wing"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M18",
+      "2": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"It\" untuk benda atau hewan.",
+      "Yang tidak bisa terbang adalah burung kecil itu."
+     ]
+    },
+    {
+     "soal": "\"Mr. Budi gave his students a test, and he checked the answers at home.\"\nKata \"he\" merujuk ke ....",
+     "opsi": [
+      "the students",
+      "the test",
+      "the answers",
+      "Mr. Budi"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M18",
+      "1": "M18",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "\"He\" untuk satu laki-laki.",
+      "Yang memeriksa jawaban di rumah adalah Mr. Budi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-008",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Possessive (its, his, her, their) menunjukkan milik siapa.",
+    "Cari pemilik yang cocok jenis dan jumlahnya."
+   ],
+   "varian": [
+    {
+     "soal": "\"The dog wagged its tail when Sinta came home.\"\nKata \"its\" merujuk ke ....",
+     "opsi": [
+      "Sinta",
+      "the dog",
+      "the home",
+      "the tail"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M18",
+      "2": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"Its\" = milik satu benda atau hewan.",
+      "Ekor itu milik anjing (the dog)."
+     ]
+    },
+    {
+     "soal": "\"The students cleaned their classroom before the holiday.\"\nKata \"their\" merujuk ke ....",
+     "opsi": [
+      "the students",
+      "the classroom",
+      "the holiday",
+      "the teacher"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"Their\" = milik banyak orang.",
+      "Kelas itu milik para siswa (the students)."
+     ]
+    },
+    {
+     "soal": "\"Maya lent Joko her bicycle because his was broken.\"\nKata \"his\" merujuk ke ....",
+     "opsi": [
+      "Maya",
+      "the bicycle",
+      "Joko",
+      "Maya's father"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M18",
+      "1": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "\"His\" = milik laki-laki.",
+      "Laki-laki dalam kalimat ini adalah Joko: sepeda Joko yang rusak."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-009",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "\"It\" untuk benda atau hewan."
+   ],
+   "varian": [
+    {
+     "soal": "\"Dani bought a new kite and flew it in the field.\"\nKata \"it\" merujuk ke ....",
+     "opsi": [
+      "a new kite",
+      "Dani",
+      "the field"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "\"It\" untuk satu benda.",
+      "Yang diterbangkan Dani adalah layang-layang baru (a new kite)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-010",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Subjeknya satu orang laki-laki (he) dan kejadiannya kebiasaan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: My father ___ coffee every morning.",
+     "opsi": [
+      "drinks",
+      "drink",
+      "drank",
+      "drinking"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"My father\" = he; \"every morning\" = kebiasaan.",
+      "Simple present dengan subjek he memakai V1 + s: drinks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-011",
+   "format": "bertahap-pg",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Tentukan dulu subjeknya, lalu keterangan waktunya.",
+    "Orang ketiga tunggal + simple present → V1 + s/es."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: Afriza ___ (take) a bath every morning.",
+     "langkah": [
+      {
+       "teks": "Subjek kalimat ini termasuk ...",
+       "opsi": [
+        "orang ketiga tunggal (he/she/it)",
+        "bukan orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta (simple present)",
+        "kejadian lampau (simple past)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "take",
+        "takes",
+        "took",
+        "taking"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M01",
+        "2": "M03",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya orang ketiga tunggal (he/she/it).",
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta, jadi simple present.",
+      "Bentuk yang tepat: takes."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: They ___ (play) badminton every weekend.",
+     "langkah": [
+      {
+       "teks": "Subjek kalimat ini termasuk ...",
+       "opsi": [
+        "bukan orang ketiga tunggal",
+        "orang ketiga tunggal (he/she/it)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta (simple present)",
+        "kejadian lampau (simple past)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "plays",
+        "played",
+        "play",
+        "playing"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M02",
+        "1": "M03",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya bukan orang ketiga tunggal (I/you/we/they atau jamak).",
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta, jadi simple present.",
+      "Bentuk yang tepat: play."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: My mother ___ (wash) the dishes after dinner every day.",
+     "langkah": [
+      {
+       "teks": "Subjek kalimat ini termasuk ...",
+       "opsi": [
+        "orang ketiga tunggal (he/she/it)",
+        "bukan orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta (simple present)",
+        "kejadian lampau (simple past)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "wash",
+        "washed",
+        "washing",
+        "washes"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M01",
+        "1": "M03",
+        "2": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya orang ketiga tunggal (he/she/it).",
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta, jadi simple present.",
+      "Bentuk yang tepat: washes."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: The children ___ (study) English on Mondays.",
+     "langkah": [
+      {
+       "teks": "Subjek kalimat ini termasuk ...",
+       "opsi": [
+        "bukan orang ketiga tunggal",
+        "orang ketiga tunggal (he/she/it)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta (simple present)",
+        "kejadian lampau (simple past)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "study",
+        "studies",
+        "studied",
+        "studying"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02",
+        "2": "M03",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya bukan orang ketiga tunggal (I/you/we/they atau jamak).",
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta, jadi simple present.",
+      "Bentuk yang tepat: study."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-012",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-kata-kerja",
+   "bantuan": [
+    "Kebiasaan (every, always, usually) → simple present.",
+    "Subjek he/she/it atau satu nama → V1 + s/es; I/you/we/they → V1."
+   ],
+   "varian": [
+    {
+     "soal": "Alwi ___ bread every morning.",
+     "p": {
+      "v": [
+       "eat",
+       "eats",
+       "ate",
+       "eating"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 2
+     },
+     "opsi": [
+      "eat",
+      "ate",
+      "eats",
+      "eating"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M01",
+      "1": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"Alwi\" = he, orang ketiga tunggal; \"every morning\" = kebiasaan.",
+      "Jadi: Alwi eats bread every morning."
+     ]
+    },
+    {
+     "soal": "They ___ badminton every weekend.",
+     "p": {
+      "v": [
+       "play",
+       "plays",
+       "played",
+       "playing"
+      ],
+      "waktu": "kini",
+      "tunggal": false,
+      "pos": 0
+     },
+     "opsi": [
+      "play",
+      "plays",
+      "played",
+      "playing"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M02",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"They\" bukan orang ketiga tunggal; \"every weekend\" = kebiasaan.",
+      "Jadi: They play badminton every weekend."
+     ]
+    },
+    {
+     "soal": "My father ___ taekwondo every Sunday.",
+     "p": {
+      "v": [
+       "practise",
+       "practises",
+       "practised",
+       "practising"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 1
+     },
+     "opsi": [
+      "practise",
+      "practises",
+      "practised",
+      "practising"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M01",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"My father\" = he; \"every Sunday\" = kebiasaan.",
+      "Jadi: My father practises taekwondo every Sunday. (Ejaan Amerika: practices.)"
+     ]
+    },
+    {
+     "soal": "We usually ___ lunch at school.",
+     "p": {
+      "v": [
+       "have",
+       "has",
+       "had",
+       "having"
+      ],
+      "waktu": "kini",
+      "tunggal": false,
+      "pos": 3
+     },
+     "opsi": [
+      "has",
+      "had",
+      "having",
+      "have"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M02",
+      "1": "M03",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "\"We\" bukan orang ketiga tunggal; \"usually\" = kebiasaan.",
+      "Jadi: We usually have lunch at school."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-013",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Kata kerja berakhiran -o, -s, -sh, -ch, -x → tambah -es.",
+    "Konsonan + y → ganti y dengan -ies; have → has."
+   ],
+   "varian": [
+    {
+     "soal": "She ___ (study) in the library every afternoon.",
+     "opsi": [
+      "studys",
+      "studies",
+      "study",
+      "studied"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M21",
+      "2": "M01",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Subjek she + simple present → perlu -s.",
+      "\"Study\" berakhiran konsonan + y, jadi y diganti -ies: studies."
+     ]
+    },
+    {
+     "soal": "My brother ___ (watch) football on TV every Saturday.",
+     "opsi": [
+      "watches",
+      "watchs",
+      "watch",
+      "watched"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M21",
+      "2": "M01",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Subjek my brother (he) + kebiasaan.",
+      "\"Watch\" berakhiran -ch, jadi tambah -es: watches."
+     ]
+    },
+    {
+     "soal": "The bird ___ (fly) to the same tree every evening.",
+     "opsi": [
+      "flys",
+      "fly",
+      "flew",
+      "flies"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M21",
+      "1": "M01",
+      "2": "M03"
+     },
+     "pembahasan": [
+      "Subjek the bird (it) + kebiasaan.",
+      "\"Fly\" berakhiran konsonan + y: flies."
+     ]
+    },
+    {
+     "soal": "Our teacher ___ (have) a red car.",
+     "opsi": [
+      "haves",
+      "have",
+      "has",
+      "had"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M21",
+      "1": "M01",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Subjek our teacher (he/she) + fakta sekarang.",
+      "\"Have\" untuk he/she/it menjadi has."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-014",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-kata-kerja",
+   "bantuan": [
+    "Simple present juga dipakai untuk fakta umum dan jadwal tetap.",
+    "Perhatikan subjeknya: tunggal → V1 + s/es."
+   ],
+   "varian": [
+    {
+     "soal": "The train to Jakarta ___ at seven every morning.",
+     "p": {
+      "v": [
+       "leave",
+       "leaves",
+       "left",
+       "leaving"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 1
+     },
+     "opsi": [
+      "leave",
+      "leaves",
+      "left",
+      "leaving"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M01",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Jadwal tetap ditulis dengan simple present.",
+      "\"The train\" = it, jadi leaves."
+     ]
+    },
+    {
+     "soal": "Water ___ at 100 °C at sea level.",
+     "p": {
+      "v": [
+       "boil",
+       "boils",
+       "boiled",
+       "boiling"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 3
+     },
+     "opsi": [
+      "boil",
+      "boiled",
+      "boiling",
+      "boils"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M01",
+      "1": "M03",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "Fakta umum ditulis dengan simple present.",
+      "\"Water\" = it, jadi boils."
+     ]
+    },
+    {
+     "soal": "The sun ___ in the east.",
+     "p": {
+      "v": [
+       "rise",
+       "rises",
+       "rose",
+       "rising"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 0
+     },
+     "opsi": [
+      "rises",
+      "rise",
+      "rose",
+      "rising"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Fakta umum: simple present.",
+      "\"The sun\" = it, jadi rises."
+     ]
+    },
+    {
+     "soal": "The ships ___ at the harbour at eight tonight, as the timetable shows.",
+     "p": {
+      "v": [
+       "arrive",
+       "arrives",
+       "arrived",
+       "arriving"
+      ],
+      "waktu": "kini",
+      "tunggal": false,
+      "pos": 2
+     },
+     "opsi": [
+      "arrives",
+      "arrived",
+      "arrive",
+      "arriving"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M02",
+      "1": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Jadwal resmi (timetable) boleh ditulis dengan simple present walaupun kejadiannya nanti malam.",
+      "\"The ships\" jamak, jadi arrive tanpa -s."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-015",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Subjeknya \"your sister\" (she) dan kalimatnya tentang kesukaan sekarang."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: ___ your sister like durian?",
+     "opsi": [
+      "Does",
+      "Do",
+      "Is",
+      "Did"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M10",
+      "3": "M08"
+     },
+     "pembahasan": [
+      "Kalimat tanya simple present dengan subjek she memakai Does.",
+      "Does your sister like durian? (like tanpa -s, karena -s sudah ada di does)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-016",
+   "format": "bertahap-pg",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "He/she/it → Does; I/you/we/they → Do.",
+    "Setelah do/does, kata kerja selalu V1 (tanpa -s)."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah menjadi kalimat tanya: \"Rudi plays the guitar.\"",
+     "langkah": [
+      {
+       "teks": "Kata bantu di awal kalimat tanya:",
+       "opsi": [
+        "Does",
+        "Do",
+        "Did",
+        "Is"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M08",
+        "2": "M08",
+        "3": "M10"
+       }
+      },
+      {
+       "teks": "Kata kerja setelah kata bantu:",
+       "opsi": [
+        "plays",
+        "play",
+        "played",
+        "playing"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M07",
+        "2": "M07",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya orang ketiga tunggal, jadi kata bantunya Does.",
+      "Setelah Does, kata kerja kembali ke V1: play."
+     ]
+    },
+    {
+     "soal": "Ubah menjadi kalimat tanya: \"Your parents work on Saturdays.\"",
+     "langkah": [
+      {
+       "teks": "Kata bantu di awal kalimat tanya:",
+       "opsi": [
+        "Does",
+        "Did",
+        "Do",
+        "Are"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M08",
+        "1": "M08",
+        "3": "M10"
+       }
+      },
+      {
+       "teks": "Kata kerja setelah kata bantu:",
+       "opsi": [
+        "work",
+        "works",
+        "worked",
+        "working"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M07",
+        "2": "M07",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya bukan orang ketiga tunggal, jadi kata bantunya Do.",
+      "Setelah Do, kata kerja kembali ke V1: work."
+     ]
+    },
+    {
+     "soal": "Ubah menjadi kalimat tanya: \"The library opens at seven.\"",
+     "langkah": [
+      {
+       "teks": "Kata bantu di awal kalimat tanya:",
+       "opsi": [
+        "Do",
+        "Does",
+        "Did",
+        "Is"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M08",
+        "2": "M08",
+        "3": "M10"
+       }
+      },
+      {
+       "teks": "Kata kerja setelah kata bantu:",
+       "opsi": [
+        "opens",
+        "opened",
+        "opening",
+        "open"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M07",
+        "1": "M07",
+        "2": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya orang ketiga tunggal, jadi kata bantunya Does.",
+      "Setelah Does, kata kerja kembali ke V1: open."
+     ]
+    },
+    {
+     "soal": "Ubah menjadi kalimat tanya: \"You speak Japanese.\"",
+     "langkah": [
+      {
+       "teks": "Kata bantu di awal kalimat tanya:",
+       "opsi": [
+        "Does",
+        "Did",
+        "Are",
+        "Do"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M08",
+        "1": "M08",
+        "2": "M10"
+       }
+      },
+      {
+       "teks": "Kata kerja setelah kata bantu:",
+       "opsi": [
+        "speaks",
+        "spoke",
+        "speak",
+        "speaking"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M07",
+        "1": "M07",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Subjeknya bukan orang ketiga tunggal, jadi kata bantunya Do.",
+      "Setelah Do, kata kerja kembali ke V1: speak."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-017",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-bantu",
+   "bantuan": [
+    "Simple present: Do (I/you/we/they) atau Does (he/she/it); simple past: Did untuk semua subjek.",
+    "\"Is\" tidak dipakai jika kalimatnya punya kata kerja utama."
+   ],
+   "varian": [
+    {
+     "soal": "___ the meeting take place in your office every Monday?",
+     "p": {
+      "waktu": "kini",
+      "tunggal": true
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M08",
+      "2": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"The meeting\" = it, dan \"every Monday\" = kebiasaan.",
+      "Jadi: Does the meeting take place in your office every Monday?"
+     ]
+    },
+    {
+     "soal": "___ your parents work on Saturdays?",
+     "p": {
+      "waktu": "kini",
+      "tunggal": false
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Your parents\" = they.",
+      "Jadi: Do your parents work on Saturdays?"
+     ]
+    },
+    {
+     "soal": "___ you usually walk to school?",
+     "p": {
+      "waktu": "kini",
+      "tunggal": false
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"You\" memakai Do.",
+      "Jadi: Do you usually walk to school?"
+     ]
+    },
+    {
+     "soal": "___ the bus stop near your house?",
+     "p": {
+      "waktu": "kini",
+      "tunggal": true
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M08",
+      "2": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"The bus\" = it; \"stop\" di sini kata kerja (berhenti).",
+      "Jadi: Does the bus stop near your house?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-018",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-setelah-bantu",
+   "bantuan": [
+    "Do/does/did sudah membawa tanda waktu dan -s.",
+    "Karena itu kata kerja sesudahnya selalu V1."
+   ],
+   "varian": [
+    {
+     "soal": "She does not ___ spicy food.",
+     "p": {
+      "v": [
+       "like",
+       "likes",
+       "liked",
+       "liking"
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "likes",
+      "like",
+      "liked",
+      "liking"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M07",
+      "2": "M07",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Ada does not, jadi kata kerjanya V1.",
+      "She does not like spicy food."
+     ]
+    },
+    {
+     "soal": "My little brother doesn't ___ to bed before nine.",
+     "p": {
+      "v": [
+       "go",
+       "goes",
+       "went",
+       "going"
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "go",
+      "goes",
+      "went",
+      "going"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M07",
+      "2": "M07",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Ada doesn't, jadi kata kerjanya V1.",
+      "My little brother doesn't go to bed before nine."
+     ]
+    },
+    {
+     "soal": "We don't ___ television on school nights.",
+     "p": {
+      "v": [
+       "watch",
+       "watches",
+       "watched",
+       "watching"
+      ],
+      "pos": 3
+     },
+     "opsi": [
+      "watches",
+      "watched",
+      "watching",
+      "watch"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M07",
+      "1": "M07",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "Ada don't, jadi V1.",
+      "We don't watch television on school nights."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-019",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Periksa kata bantunya (do/does) dan bentuk kata kerja sesudahnya.",
+    "Is/are tidak dipakai bersama kata kerja utama pada simple present."
+   ],
+   "varian": [
+    {
+     "soal": "Kalimat mana yang benar?",
+     "opsi": [
+      "Does he lives near here?",
+      "Do he live near here?",
+      "Does he live near here?",
+      "Is he live near here?"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M07",
+      "1": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "He → Does, lalu V1: live.",
+      "\"Does he lives\" salah karena -s sudah ada di does."
+     ]
+    },
+    {
+     "soal": "Kalimat mana yang benar?",
+     "opsi": [
+      "They don't eat meat.",
+      "They doesn't eat meat.",
+      "They don't eats meat.",
+      "They are not eat meat."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M08",
+      "2": "M07",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "They → don't, lalu V1: eat.",
+      "\"They are not eat\" salah: are tidak dipakai bersama kata kerja utama."
+     ]
+    },
+    {
+     "soal": "Kalimat mana yang benar?",
+     "opsi": [
+      "Does your friends play chess?",
+      "Do your friends plays chess?",
+      "Are your friends play chess?",
+      "Do your friends play chess?"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M08",
+      "1": "M07",
+      "2": "M10"
+     },
+     "pembahasan": [
+      "\"Your friends\" jamak → Do, lalu V1: play.",
+      "Do your friends play chess?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-020",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "\"Yesterday\" menunjuk ke masa lalu."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: Yesterday I ___ my room.",
+     "opsi": [
+      "cleaned",
+      "clean",
+      "cleaning",
+      "was clean"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04",
+      "2": "M05",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Yesterday\" = kemarin: simple past.",
+      "\"Clean\" beraturan, jadi tambah -ed: cleaned."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-021",
+   "format": "bertahap-pg",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Cari keterangan waktunya dulu: yesterday, ago, last, in + tahun lampau.",
+    "Regular → V1 + -ed; irregular → bentuk khusus (eat → ate, sweep → swept)."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: I ___ (sweep) this floor yesterday.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kejadian lampau (simple past)",
+        "kebiasaan (simple present)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja \"sweep\" termasuk ...",
+       "opsi": [
+        "irregular (V2 berubah bentuk)",
+        "regular (V2 = V1 + -ed)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "sweeps",
+        "sweeping",
+        "swept",
+        "sweeped"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M04",
+        "1": "M05",
+        "3": "M06"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjuk ke masa lalu, jadi simple past.",
+      "\"sweep\" adalah kata kerja tidak beraturan (irregular): bentuk V2-nya harus dihafal.",
+      "Bentuk yang tepat: swept."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: I ___ (walk) to school alone yesterday.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kejadian lampau (simple past)",
+        "kebiasaan (simple present)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja \"walk\" termasuk ...",
+       "opsi": [
+        "regular (V2 = V1 + -ed)",
+        "irregular (V2 berubah bentuk)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "walked",
+        "walks",
+        "walking",
+        "was walk"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M04",
+        "2": "M05",
+        "3": "M10"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjuk ke masa lalu, jadi simple past.",
+      "\"walk\" adalah kata kerja beraturan (regular): tambah -ed.",
+      "Bentuk yang tepat: walked."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: We ___ (eat) in this restaurant two days ago.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kejadian lampau (simple past)",
+        "kebiasaan (simple present)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja \"eat\" termasuk ...",
+       "opsi": [
+        "irregular (V2 berubah bentuk)",
+        "regular (V2 = V1 + -ed)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "eats",
+        "eating",
+        "eated",
+        "ate"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M04",
+        "1": "M05",
+        "2": "M06"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjuk ke masa lalu, jadi simple past.",
+      "\"eat\" adalah kata kerja tidak beraturan (irregular): bentuk V2-nya harus dihafal.",
+      "Bentuk yang tepat: ate."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Suci ___ (cook) this delicious food for us an hour ago.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kejadian lampau (simple past)",
+        "kebiasaan (simple present)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Kata kerja \"cook\" termasuk ...",
+       "opsi": [
+        "regular (V2 = V1 + -ed)",
+        "irregular (V2 berubah bentuk)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat adalah ...",
+       "opsi": [
+        "cooks",
+        "cooked",
+        "cooking",
+        "was cook"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M04",
+        "2": "M05",
+        "3": "M10"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjuk ke masa lalu, jadi simple past.",
+      "\"cook\" adalah kata kerja beraturan (regular): tambah -ed.",
+      "Bentuk yang tepat: cooked."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-022",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-kata-kerja",
+   "bantuan": [
+    "Simple past kata kerja beraturan: V1 + -ed, sama untuk semua subjek.",
+    "Ejaan: study → studied, stop → stopped, love → loved."
+   ],
+   "varian": [
+    {
+     "soal": "Suci ___ this delicious food for us an hour ago.",
+     "p": {
+      "v": [
+       "cook",
+       "cooks",
+       "cooked",
+       "cooking"
+      ],
+      "waktu": "lampau",
+      "tunggal": true,
+      "pos": 1
+     },
+     "opsi": [
+      "cooks",
+      "cooked",
+      "cooking",
+      "was cook"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M04",
+      "2": "M05",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"An hour ago\" = sejam yang lalu: simple past.",
+      "Cook beraturan: cooked."
+     ]
+    },
+    {
+     "soal": "My grandparents ___ in this village fifty years ago.",
+     "p": {
+      "v": [
+       "live",
+       "lives",
+       "lived",
+       "living"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 0
+     },
+     "opsi": [
+      "lived",
+      "live",
+      "living",
+      "were live"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04",
+      "2": "M05",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Fifty years ago\" menunjuk ke masa lalu.",
+      "Live beraturan dan berakhiran -e: cukup tambah -d, lived."
+     ]
+    },
+    {
+     "soal": "The students ___ for the test last night.",
+     "p": {
+      "v": [
+       "study",
+       "studies",
+       "studied",
+       "studying"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 3
+     },
+     "opsi": [
+      "study",
+      "studying",
+      "were study",
+      "studied"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "2": "M10"
+     },
+     "pembahasan": [
+      "\"Last night\": simple past.",
+      "Study berakhiran konsonan + y, jadi studied."
+     ]
+    },
+    {
+     "soal": "The bus ___ in front of the school ten minutes ago.",
+     "p": {
+      "v": [
+       "stop",
+       "stops",
+       "stopped",
+       "stopping"
+      ],
+      "waktu": "lampau",
+      "tunggal": true,
+      "pos": 2
+     },
+     "opsi": [
+      "stops",
+      "stopping",
+      "stopped",
+      "was stop"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Ten minutes ago\": simple past.",
+      "Stop: konsonan akhir digandakan, stopped."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-023",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-kata-kerja",
+   "bantuan": [
+    "Kata kerja tidak beraturan tidak memakai -ed; V2-nya harus dihafal.",
+    "Beberapa kata kerja sama bentuknya pada V1 dan V2: cut, put, read (dibaca \"red\")."
+   ],
+   "varian": [
+    {
+     "soal": "I ___ this floor yesterday.",
+     "p": {
+      "v": [
+       "sweep",
+       "sweeps",
+       "swept",
+       "sweeping"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 3,
+      "salah_v2": "sweeped"
+     },
+     "opsi": [
+      "sweep",
+      "sweeping",
+      "sweeped",
+      "swept"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "2": "M06"
+     },
+     "pembahasan": [
+      "\"Yesterday\": simple past.",
+      "Sweep tidak beraturan: swept (bukan sweeped)."
+     ]
+    },
+    {
+     "soal": "We ___ in this restaurant two days ago.",
+     "p": {
+      "v": [
+       "eat",
+       "eats",
+       "ate",
+       "eating"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 1,
+      "salah_v2": "eated"
+     },
+     "opsi": [
+      "eat",
+      "ate",
+      "eating",
+      "eated"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M04",
+      "2": "M05",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "\"Two days ago\": simple past.",
+      "Eat tidak beraturan: ate."
+     ]
+    },
+    {
+     "soal": "I ___ the grass with these scissors yesterday.",
+     "p": {
+      "v": [
+       "cut",
+       "cuts",
+       "cut",
+       "cutting"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 0,
+      "salah_v2": "cutted"
+     },
+     "opsi": [
+      "cut",
+      "cutting",
+      "cutted",
+      "were cut"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05",
+      "2": "M06",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Yesterday\": simple past.",
+      "Cut sama bentuknya pada V1 dan V2: cut (bukan cutted)."
+     ]
+    },
+    {
+     "soal": "My brother ___ this novel last week.",
+     "p": {
+      "v": [
+       "read",
+       "reads",
+       "read",
+       "reading"
+      ],
+      "waktu": "lampau",
+      "tunggal": true,
+      "pos": 2,
+      "salah_v2": "readed"
+     },
+     "opsi": [
+      "reads",
+      "reading",
+      "read",
+      "readed"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "\"Last week\": simple past.",
+      "Read pada V2 tetap ditulis read (dibaca \"red\"). Reads salah karena itu bentuk present."
+     ]
+    },
+    {
+     "soal": "We ___ a letter to her last month.",
+     "p": {
+      "v": [
+       "send",
+       "sends",
+       "sent",
+       "sending"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 3,
+      "salah_v2": "sended"
+     },
+     "opsi": [
+      "send",
+      "sending",
+      "sended",
+      "sent"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "2": "M06"
+     },
+     "pembahasan": [
+      "\"Last month\": simple past.",
+      "Send tidak beraturan: sent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-024",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Kata kerja tidak beraturan perlu dihafal: buy → bought, teach → taught, go → went, write → wrote.",
+    "Menambah -ed pada kata kerja tidak beraturan adalah kesalahan yang sangat sering."
+   ],
+   "varian": [
+    {
+     "soal": "Bentuk lampau (V2) dari \"buy\" adalah ....",
+     "opsi": [
+      "buyed",
+      "bought",
+      "buys",
+      "buying"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M06",
+      "2": "M04",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"buy\" tidak beraturan.",
+      "V2-nya bought, bukan buyed."
+     ]
+    },
+    {
+     "soal": "Bentuk lampau (V2) dari \"teach\" adalah ....",
+     "opsi": [
+      "teached",
+      "teaches",
+      "taught",
+      "teaching"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M06",
+      "1": "M04",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"teach\" tidak beraturan.",
+      "V2-nya taught, bukan teached."
+     ]
+    },
+    {
+     "soal": "Bentuk lampau (V2) dari \"go\" adalah ....",
+     "opsi": [
+      "went",
+      "goed",
+      "goes",
+      "going"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M06",
+      "2": "M04",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"go\" tidak beraturan.",
+      "V2-nya went, bukan goed."
+     ]
+    },
+    {
+     "soal": "Bentuk lampau (V2) dari \"think\" adalah ....",
+     "opsi": [
+      "thinked",
+      "thinks",
+      "thinking",
+      "thought"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M06",
+      "1": "M04",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "\"think\" tidak beraturan.",
+      "V2-nya thought, bukan thinked."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-025",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Kalimat ini tidak punya kata kerja utama; \"sad\" adalah kata sifat.",
+    "Kata sifat butuh to be; waktunya kemarin."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: I ___ sad when my best friend left yesterday.",
+     "opsi": [
+      "was",
+      "were",
+      "am",
+      "did"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M09",
+      "2": "M04",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Sad\" kata sifat, jadi perlu to be.",
+      "Lampau + I → was."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-026",
+   "format": "bertahap-pg",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Ada kata kerja utama → Did. Tidak ada (hanya kata sifat, benda, atau tempat) → was/were.",
+    "Was: I, he, she, it. Were: you, we, they."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: ___ he read the novel last night?",
+     "langkah": [
+      {
+       "teks": "Apakah kalimat ini punya kata kerja utama (selain to be)?",
+       "opsi": [
+        "ya, ada kata kerja utama",
+        "tidak, hanya kata sifat/benda/tempat"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M10"
+       }
+      },
+      {
+       "teks": "Kata yang tepat untuk mengisi titik-titik:",
+       "opsi": [
+        "Did",
+        "Was",
+        "Does",
+        "Were"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M10",
+        "2": "M08",
+        "3": "M10"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Ada kata kerja utama (read) dan waktunya lampau: Did.",
+      "Did he read the novel last night?"
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: ___ they at home yesterday afternoon?",
+     "langkah": [
+      {
+       "teks": "Apakah kalimat ini punya kata kerja utama (selain to be)?",
+       "opsi": [
+        "tidak, hanya kata sifat/benda/tempat",
+        "ya, ada kata kerja utama"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M10"
+       }
+      },
+      {
+       "teks": "Kata yang tepat untuk mengisi titik-titik:",
+       "opsi": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M09",
+        "2": "M10",
+        "3": "M04"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Tidak ada kata kerja utama, hanya keterangan tempat (at home). They + lampau: Were.",
+      "Were they at home yesterday afternoon?"
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: ___ your sister angry about the broken vase last week?",
+     "langkah": [
+      {
+       "teks": "Apakah kalimat ini punya kata kerja utama (selain to be)?",
+       "opsi": [
+        "tidak, hanya kata sifat/benda/tempat",
+        "ya, ada kata kerja utama"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M10"
+       }
+      },
+      {
+       "teks": "Kata yang tepat untuk mengisi titik-titik:",
+       "opsi": [
+        "Were",
+        "Did",
+        "Was",
+        "Is"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M09",
+        "1": "M10",
+        "3": "M04"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Tidak ada kata kerja utama (angry kata sifat). Your sister = she, lampau: Was.",
+      "Was your sister angry about the broken vase last week?"
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: ___ you finish your homework yesterday?",
+     "langkah": [
+      {
+       "teks": "Apakah kalimat ini punya kata kerja utama (selain to be)?",
+       "opsi": [
+        "ya, ada kata kerja utama",
+        "tidak, hanya kata sifat/benda/tempat"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M10"
+       }
+      },
+      {
+       "teks": "Kata yang tepat untuk mengisi titik-titik:",
+       "opsi": [
+        "Were",
+        "Do",
+        "Was",
+        "Did"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M10",
+        "1": "M08",
+        "2": "M10"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Ada kata kerja utama (finish), lampau: Did.",
+      "Did you finish your homework yesterday?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-027",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-be",
+   "bantuan": [
+    "Lampau: was (I/he/she/it/satu benda), were (you/we/they/jamak).",
+    "Sekarang: am (I), is (he/she/it), are (you/we/they)."
+   ],
+   "varian": [
+    {
+     "soal": "I ___ sad when my best friend left me yesterday.",
+     "p": {
+      "subjek": "I",
+      "waktu": "lampau"
+     },
+     "opsi": [
+      "am",
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04",
+      "4": "M09"
+     },
+     "pembahasan": [
+      "\"Yesterday\": lampau. I + lampau → was.",
+      "I was sad ..."
+     ]
+    },
+    {
+     "soal": "The students ___ very tired after the trip last Friday.",
+     "p": {
+      "subjek": "jamak",
+      "waktu": "lampau"
+     },
+     "opsi": [
+      "am",
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "kunci": 4,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "\"Last Friday\": lampau. The students (they) → were.",
+      "The students were very tired ..."
+     ]
+    },
+    {
+     "soal": "We ___ late for school two days ago.",
+     "p": {
+      "subjek": "jamak",
+      "waktu": "lampau"
+     },
+     "opsi": [
+      "am",
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "kunci": 4,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04",
+      "3": "M09"
+     },
+     "pembahasan": [
+      "\"Two days ago\": lampau. We → were.",
+      "We were late for school two days ago."
+     ]
+    },
+    {
+     "soal": "My grandmother ___ a nurse when she was young.",
+     "p": {
+      "subjek": "tunggal",
+      "waktu": "lampau"
+     },
+     "opsi": [
+      "am",
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04",
+      "4": "M09"
+     },
+     "pembahasan": [
+      "\"When she was young\": lampau. My grandmother (she) → was.",
+      "My grandmother was a nurse when she was young."
+     ]
+    },
+    {
+     "soal": "Look! The sky ___ very dark now.",
+     "p": {
+      "subjek": "tunggal",
+      "waktu": "kini"
+     },
+     "opsi": [
+      "am",
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M09",
+      "2": "M09",
+      "3": "M03",
+      "4": "M03"
+     },
+     "pembahasan": [
+      "\"Now\": sekarang. The sky (it) → is.",
+      "The sky is very dark now."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-028",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-bantu",
+   "bantuan": [
+    "Kalimat tanya lampau dengan kata kerja utama memakai Did untuk semua subjek.",
+    "Kata kerja sesudah Did kembali ke V1."
+   ],
+   "varian": [
+    {
+     "soal": "___ he read the novel last night?",
+     "p": {
+      "waktu": "lampau",
+      "tunggal": true
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "1": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "Ada kata kerja utama (read) dan keterangan lampau (last night).",
+      "Did he read the novel last night?"
+     ]
+    },
+    {
+     "soal": "___ your friends come to the party on Saturday night? I didn't see them.",
+     "p": {
+      "waktu": "lampau",
+      "tunggal": false
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "1": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"I didn't see them\" menunjukkan pesta itu sudah lewat.",
+      "Did your friends come to the party ...?"
+     ]
+    },
+    {
+     "soal": "___ she call you two hours ago?",
+     "p": {
+      "waktu": "lampau",
+      "tunggal": true
+     },
+     "opsi": [
+      "Do",
+      "Does",
+      "Did",
+      "Is"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M08",
+      "1": "M08",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"Two hours ago\": lampau, ada kata kerja call.",
+      "Did she call you two hours ago?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-029",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-setelah-bantu",
+   "bantuan": [
+    "Did sudah menunjukkan waktu lampau.",
+    "Karena itu kata kerja sesudah did / didn't tetap V1."
+   ],
+   "varian": [
+    {
+     "soal": "Did you ___ the football match last night?",
+     "p": {
+      "v": [
+       "watch",
+       "watches",
+       "watched",
+       "watching"
+      ],
+      "pos": 2
+     },
+     "opsi": [
+      "watches",
+      "watched",
+      "watch",
+      "watching"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M07",
+      "1": "M07",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Ada Did, jadi V1.",
+      "Did you watch the football match last night?"
+     ]
+    },
+    {
+     "soal": "She didn't ___ to school yesterday because she was sick.",
+     "p": {
+      "v": [
+       "go",
+       "goes",
+       "went",
+       "going"
+      ],
+      "pos": 1
+     },
+     "opsi": [
+      "goes",
+      "go",
+      "went",
+      "going"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M07",
+      "2": "M07",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Ada didn't, jadi V1.",
+      "She didn't go to school yesterday."
+     ]
+    },
+    {
+     "soal": "Did Rani ___ the lantern up the hill?",
+     "p": {
+      "v": [
+       "carry",
+       "carries",
+       "carried",
+       "carrying"
+      ],
+      "pos": 0
+     },
+     "opsi": [
+      "carry",
+      "carries",
+      "carried",
+      "carrying"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M07",
+      "2": "M07",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Ada Did, jadi V1.",
+      "Did Rani carry the lantern up the hill?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-030",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "\"Last week\" menunjuk ke masa lalu."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: We ___ a letter to her last week.",
+     "opsi": [
+      "sent",
+      "send",
+      "sends",
+      "sending"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04",
+      "2": "M04",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"Last week\": simple past.",
+      "Send tidak beraturan: sent."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-031",
+   "format": "bertahap-pg",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Keterangan waktu menentukan tenses-nya; subjek menentukan ada -s atau tidak (hanya pada simple present).",
+    "Pada simple past, semua subjek memakai V2 yang sama."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: He ___ (laugh) at my joke a moment ago.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "masa lalu",
+        "kebiasaan atau fakta"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Subjeknya ...",
+       "opsi": [
+        "orang ketiga tunggal",
+        "bukan orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat:",
+       "opsi": [
+        "laugh",
+        "laughs",
+        "laughed",
+        "laughing"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M04",
+        "1": "M04",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjukkan masa lalu.",
+      "Subjeknya orang ketiga tunggal. Pada simple past hal ini tidak mengubah bentuk kata kerja.",
+      "Jawaban: laughed."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: He always ___ (laugh) at my jokes.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta",
+        "masa lalu"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Subjeknya ...",
+       "opsi": [
+        "orang ketiga tunggal",
+        "bukan orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat:",
+       "opsi": [
+        "laugh",
+        "laughs",
+        "laughed",
+        "laughing"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M01",
+        "2": "M03",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta.",
+      "Subjeknya orang ketiga tunggal.",
+      "Jawaban: laughs."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: We ___ (make) the lyrics of this song last year.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "masa lalu",
+        "kebiasaan atau fakta"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Subjeknya ...",
+       "opsi": [
+        "bukan orang ketiga tunggal",
+        "orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat:",
+       "opsi": [
+        "made",
+        "make",
+        "makes",
+        "making"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M04",
+        "2": "M04",
+        "3": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjukkan masa lalu.",
+      "Subjeknya bukan orang ketiga tunggal. Pada simple past hal ini tidak mengubah bentuk kata kerja.",
+      "Jawaban: made."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: We ___ (make) a new song every month.",
+     "langkah": [
+      {
+       "teks": "Keterangan waktunya menunjukkan ...",
+       "opsi": [
+        "kebiasaan atau fakta",
+        "masa lalu"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22"
+       }
+      },
+      {
+       "teks": "Subjeknya ...",
+       "opsi": [
+        "bukan orang ketiga tunggal",
+        "orang ketiga tunggal"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M20"
+       }
+      },
+      {
+       "teks": "Kata kerja yang tepat:",
+       "opsi": [
+        "makes",
+        "made",
+        "making",
+        "make"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M02",
+        "1": "M03",
+        "2": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keterangan waktunya menunjukkan kebiasaan atau fakta.",
+      "Subjeknya bukan orang ketiga tunggal.",
+      "Jawaban: make."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-032",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "gen": "en-kata-kerja",
+   "bantuan": [
+    "Cari keterangan waktunya dulu, lalu subjeknya.",
+    "Tanpa keterangan waktu, lihat petunjuk lain dalam kalimat (misalnya \"when she was young\")."
+   ],
+   "varian": [
+    {
+     "soal": "They ___ our family very well when they lived next door in 2015.",
+     "p": {
+      "v": [
+       "know",
+       "knows",
+       "knew",
+       "knowing"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 2
+     },
+     "opsi": [
+      "know",
+      "knowing",
+      "knew",
+      "were know"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M04",
+      "1": "M05",
+      "3": "M10"
+     },
+     "pembahasan": [
+      "\"When they lived next door in 2015\": masa lalu yang sudah selesai.",
+      "Know tidak beraturan: knew."
+     ]
+    },
+    {
+     "soal": "I ___ on the sofa last night because my bed was broken.",
+     "p": {
+      "v": [
+       "sleep",
+       "sleeps",
+       "slept",
+       "sleeping"
+      ],
+      "waktu": "lampau",
+      "tunggal": false,
+      "pos": 0,
+      "salah_v2": "sleeped"
+     },
+     "opsi": [
+      "slept",
+      "sleep",
+      "sleeping",
+      "sleeped"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04",
+      "2": "M05",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "\"Last night\": simple past.",
+      "Sleep tidak beraturan: slept."
+     ]
+    },
+    {
+     "soal": "My uncle ___ to me every time I visit him.",
+     "p": {
+      "v": [
+       "laugh",
+       "laughs",
+       "laughed",
+       "laughing"
+      ],
+      "waktu": "kini",
+      "tunggal": true,
+      "pos": 3
+     },
+     "opsi": [
+      "laugh",
+      "laughed",
+      "laughing",
+      "laughs"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M01",
+      "1": "M03",
+      "2": "M05"
+     },
+     "pembahasan": [
+      "\"Every time I visit him\": kebiasaan, dan visit tanpa -s menunjukkan present.",
+      "My uncle = he, jadi laughs."
+     ]
+    },
+    {
+     "soal": "We ___ a letter to our grandparents every Eid.",
+     "p": {
+      "v": [
+       "send",
+       "sends",
+       "sent",
+       "sending"
+      ],
+      "waktu": "kini",
+      "tunggal": false,
+      "pos": 1
+     },
+     "opsi": [
+      "sends",
+      "send",
+      "sent",
+      "sending"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M02",
+      "2": "M03",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "\"Every Eid\": kebiasaan setiap Lebaran.",
+      "We → send (tanpa -s)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-033",
+   "format": "pilihan-ganda",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Periksa setiap kalimat: keterangan waktu, subjek, dan bentuk kata kerja.",
+    "Kalimat lampau memakai V2; setelah did kembali V1; kebiasaan dengan he/she/it memakai -s."
+   ],
+   "varian": [
+    {
+     "soal": "Kalimat mana yang SALAH?",
+     "opsi": [
+      "She went to the market yesterday.",
+      "She goed to the market yesterday.",
+      "She goes to the market every Sunday.",
+      "Did she go to the market yesterday?"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "\"Go\" tidak beraturan: V2-nya went, bukan goed.",
+      "Tiga kalimat lain benar."
+     ]
+    },
+    {
+     "soal": "Kalimat mana yang SALAH?",
+     "opsi": [
+      "My father usually drink tea in the morning.",
+      "My father usually drinks tea in the morning.",
+      "My father drank tea this morning.",
+      "Does my father drink tea in the morning?"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "\"Usually\": kebiasaan, dan my father = he, jadi drinks.",
+      "\"My father usually drink\" salah karena -s hilang."
+     ]
+    },
+    {
+     "soal": "Kalimat mana yang SALAH?",
+     "opsi": [
+      "Did you see the accident last night?",
+      "You saw the accident last night.",
+      "I didn't see the accident last night.",
+      "Did you saw the accident last night?"
+     ],
+     "kunci": 3,
+     "pembahasan": [
+      "Setelah did, kata kerja kembali ke V1: see.",
+      "\"Did you saw\" salah."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-034",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "GRM-01",
+   "bantuan": [
+    "Cari tanda lampau: V2, did, was/were, atau keterangan waktu lampau.",
+    "Read, cut, put sama bentuknya pada V1 dan V2: lihat subjek dan keterangan waktunya."
+   ],
+   "varian": [
+    {
+     "soal": "Kalimat mana saja yang memakai simple past?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "He reads a novel every night.",
+      "He read a novel last night.",
+      "They cut the grass yesterday.",
+      "We walk to school every day.",
+      "The ship arrived late."
+     ],
+     "kunci": [
+      1,
+      2,
+      4
+     ],
+     "salah": {
+      "0": "M22",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "Kebiasaan (every night) dan reads berakhiran -s: simple present.",
+      "Last night: simple past. Read di sini V2 (dibaca \"red\"); kalau present, he memerlukan reads.",
+      "Yesterday: simple past. Cut sama pada V1 dan V2.",
+      "Every day: simple present.",
+      "Arrived = V2 dari arrive: simple past."
+     ]
+    },
+    {
+     "soal": "Kalimat mana saja yang memakai simple past?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "I put the books on the shelf an hour ago.",
+      "She puts her bag on the chair every morning.",
+      "My cousins visited us last holiday.",
+      "Does your mother cook every day?",
+      "Did the train leave on time?"
+     ],
+     "kunci": [
+      0,
+      2,
+      4
+     ],
+     "salah": {
+      "1": "M22",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "An hour ago: simple past; put sama pada V1 dan V2.",
+      "Every morning dan puts: simple present.",
+      "Visited = V2: simple past.",
+      "Does: simple present.",
+      "Did: kalimat tanya simple past."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-035",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Pikirkan tujuannya: menghibur dengan cerita yang punya masalah dan penyelesaian."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: kamu ingin menghibur adikmu dengan cerita Kancil yang menipu buaya untuk menyeberang sungai. Teks apa yang kamu tulis?",
+     "opsi": [
+      "narrative text",
+      "recount text",
+      "report text",
+      "procedure text"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Cerita fabel dengan tokoh, masalah, dan penyelesaian untuk menghibur adalah narrative text.",
+      "Recount menceritakan pengalaman nyata; report memberi informasi umum; procedure menjelaskan cara membuat sesuatu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-036",
+   "format": "bertahap-pg",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Narrative: ada tokoh, masalah (complication), dan penyelesaian (resolution); tujuannya menghibur.",
+    "Recount: menceritakan kembali pengalaman atau peristiwa tanpa konflik utama."
+   ],
+   "varian": [
+    {
+     "soal": "Baca teks berikut, lalu kerjakan bertahap.\nTHE PROUD BANYAN AND THE BAMBOO\nOnce upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n\"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\nWith a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\nBeing strong is not always about being hard. Sometimes it means knowing when to bend.",
+     "langkah": [
+      {
+       "teks": "Apakah ceritanya punya masalah (konflik) yang kemudian diselesaikan?",
+       "opsi": [
+        "ya",
+        "tidak"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M11"
+       }
+      },
+      {
+       "teks": "Tujuan utama teks ini ...",
+       "opsi": [
+        "melaporkan berita yang baru terjadi",
+        "menghibur pembaca dengan cerita",
+        "menjelaskan cara membuat sesuatu"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M12",
+        "2": "M12"
+       }
+      },
+      {
+       "teks": "Jenis teksnya ...",
+       "opsi": [
+        "recount",
+        "narrative",
+        "news item",
+        "report"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M11",
+        "2": "M12",
+        "3": "M12"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Ada masalah yang harus diselesaikan tokohnya (complication), lalu masalah itu selesai (resolution).",
+      "Cerita rekaan seperti ini ditulis untuk menghibur pembaca.",
+      "Jadi teks ini narrative text."
+     ]
+    },
+    {
+     "soal": "Baca teks berikut, lalu kerjakan bertahap.\nTHE PRINCESS AND THE SINGING WELL\nOnce upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\nOne dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\nLaras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.",
+     "langkah": [
+      {
+       "teks": "Apakah ceritanya punya masalah (konflik) yang kemudian diselesaikan?",
+       "opsi": [
+        "ya",
+        "tidak"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M11"
+       }
+      },
+      {
+       "teks": "Tujuan utama teks ini ...",
+       "opsi": [
+        "melaporkan berita yang baru terjadi",
+        "menjelaskan cara membuat sesuatu",
+        "menghibur pembaca dengan cerita"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M12",
+        "1": "M12"
+       }
+      },
+      {
+       "teks": "Jenis teksnya ...",
+       "opsi": [
+        "recount",
+        "news item",
+        "narrative",
+        "report"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M11",
+        "1": "M12",
+        "3": "M12"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Ada masalah yang harus diselesaikan tokohnya (complication), lalu masalah itu selesai (resolution).",
+      "Cerita rekaan seperti ini ditulis untuk menghibur pembaca.",
+      "Jadi teks ini narrative text."
+     ]
+    },
+    {
+     "soal": "Baca teks berikut, lalu kerjakan bertahap.\nRANI AND THE LANTERN\nLong ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\nOne evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\nRani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\nSince that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.",
+     "langkah": [
+      {
+       "teks": "Apakah ceritanya punya masalah (konflik) yang kemudian diselesaikan?",
+       "opsi": [
+        "ya",
+        "tidak"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M11"
+       }
+      },
+      {
+       "teks": "Tujuan utama teks ini ...",
+       "opsi": [
+        "menghibur pembaca dengan cerita",
+        "melaporkan berita yang baru terjadi",
+        "menjelaskan cara membuat sesuatu"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M12",
+        "2": "M12"
+       }
+      },
+      {
+       "teks": "Jenis teksnya ...",
+       "opsi": [
+        "recount",
+        "news item",
+        "report",
+        "narrative"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M11",
+        "1": "M12",
+        "2": "M12"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Ada masalah yang harus diselesaikan tokohnya (complication), lalu masalah itu selesai (resolution).",
+      "Cerita rekaan seperti ini ditulis untuk menghibur pembaca.",
+      "Jadi teks ini narrative text."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-037",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Narrative ditulis untuk menghibur (to entertain / to amuse) pembaca dengan cerita.",
+    "Memberi berita = news item; menceritakan pengalaman = recount; menggambarkan sesuatu secara khusus = descriptive."
+   ],
+   "varian": [
+    {
+     "soal": "What is the purpose of a narrative text?",
+     "opsi": [
+      "to retell the writer's past experience",
+      "to inform readers about newsworthy events",
+      "to entertain readers with a story",
+      "to describe a particular person, place, or thing"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M11",
+      "1": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Narrative text ditulis untuk menghibur pembaca dengan cerita yang punya masalah dan penyelesaian.",
+      "Pilihan lain adalah tujuan jenis teks lain."
+     ]
+    },
+    {
+     "soal": "The communicative purpose of a fairy tale such as \"The Princess and the Singing Well\" is ....",
+     "opsi": [
+      "to entertain readers",
+      "to persuade readers to accept an opinion",
+      "to explain how a well works",
+      "to report an important event"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M12",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Dongeng (fairy tale) termasuk narrative text.",
+      "Tujuannya menghibur pembaca."
+     ]
+    },
+    {
+     "soal": "A narrative text is different from a recount text because a narrative text ....",
+     "opsi": [
+      "always tells a true experience of the writer",
+      "uses the present tense",
+      "gives steps to make something",
+      "has a complication that is solved in the resolution"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M11",
+      "1": "M19",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "Narrative punya complication (masalah) dan resolution, dan tujuannya menghibur.",
+      "Recount hanya menceritakan urutan kejadian yang sudah dialami."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-038",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Jenis narrative: fairy tale, folktale, legend, myth, fable, science fiction.",
+    "News item, report, dan procedure bukan narrative."
+   ],
+   "varian": [
+    {
+     "soal": "All of these are kinds of narrative text, except ....",
+     "opsi": [
+      "news item",
+      "legend",
+      "fable",
+      "fairy tale"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M12",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Legend, fable, dan fairy tale adalah cerita rekaan: narrative.",
+      "News item melaporkan peristiwa nyata yang baru terjadi: bukan narrative."
+     ]
+    },
+    {
+     "soal": "All of these are kinds of narrative text, except ....",
+     "opsi": [
+      "myth",
+      "folktale",
+      "science fiction story",
+      "weather report"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M12",
+      "1": "M12",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "Myth, folktale, dan science fiction adalah narrative.",
+      "Weather report memberi informasi cuaca: bukan narrative."
+     ]
+    },
+    {
+     "soal": "All of these are kinds of narrative text, except ....",
+     "opsi": [
+      "fable",
+      "recipe",
+      "legend",
+      "myth"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M12",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Fable, legend, dan myth adalah narrative.",
+      "Recipe (resep) adalah procedure text."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-039",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Narrative bercerita tentang masa lalu: past tense, kata kerja aksi, kata penghubung waktu (once upon a time, one day, then, finally).",
+    "Present tense dan istilah teknis adalah ciri report atau explanation."
+   ],
+   "varian": [
+    {
+     "soal": "Which language features are typical of a narrative text?",
+     "opsi": [
+      "present tense and technical terms",
+      "past tense and time connectives such as \"one day\" and \"then\"",
+      "imperative sentences such as \"mix\" and \"pour\"",
+      "persuasive words such as \"must\" and \"should\""
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Narrative memakai past tense (lived, saw, ran) dan penghubung waktu (one day, then, finally).",
+      "Pilihan lain adalah ciri report, procedure, dan exposition."
+     ]
+    },
+    {
+     "soal": "To tell the plot of a story, the writer mainly uses ....",
+     "opsi": [
+      "rhetorical questions and exclamations",
+      "contrastive evidence",
+      "technical terms",
+      "time connectives that show the order of events"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M19",
+      "1": "M12",
+      "2": "M19"
+     },
+     "pembahasan": [
+      "Alur (plot) cerita diceritakan dengan urutan waktu, misalnya once upon a time, one day, then, finally.",
+      "Past tense juga ciri narrative, tetapi alat untuk mengurutkan alur adalah penghubung waktu."
+     ]
+    },
+    {
+     "soal": "Which sentence is most likely taken from a narrative text?",
+     "opsi": [
+      "Bats are mammals that can fly.",
+      "First, cut the onions into small pieces.",
+      "Once upon a time, a poor farmer found a golden egg in his barn.",
+      "Students should bring a water bottle to school."
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M12",
+      "1": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Kalimat narrative memakai past tense dan menceritakan tokoh.",
+      "\"Once upon a time ...\" adalah pembuka khas dongeng."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-040",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Narrative: tokoh, masalah, penyelesaian, untuk menghibur.",
+    "Recount: pengalaman yang diceritakan berurutan, tanpa konflik utama. News item: peristiwa nyata yang baru terjadi."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\nBima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\nOne Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\nIn the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\nSince then, Bima has always tied the goat's rope twice.\nWhat type of text is it?",
+     "opsi": [
+      "recount",
+      "narrative",
+      "news item",
+      "report"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M11",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Ada masalah (kambing hilang) dan penyelesaian (petani mengembalikannya).",
+      "Jadi teks ini narrative."
+     ]
+    },
+    {
+     "soal": "Read the text.\nLast Sunday my family went to the beach. We left home at six and arrived at nine. In the morning we swam and built a sandcastle. After lunch we bought some souvenirs. We got home in the evening, tired but happy.\nWhat type of text is it?",
+     "opsi": [
+      "recount",
+      "narrative",
+      "news item",
+      "procedure"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M12",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Teks menceritakan pengalaman keluarga secara berurutan.",
+      "Tidak ada masalah yang harus diselesaikan, jadi teks ini recount, bukan narrative."
+     ]
+    },
+    {
+     "soal": "Read the text.\nA small fire broke out at a market in the city centre yesterday morning. Firefighters arrived ten minutes later and put out the fire in an hour. No one was hurt. Police are still looking for the cause of the fire.\nWhat type of text is it?",
+     "opsi": [
+      "narrative",
+      "recount",
+      "news item",
+      "descriptive"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M12",
+      "1": "M11",
+      "3": "M12"
+     },
+     "pembahasan": [
+      "Teks melaporkan peristiwa nyata yang baru terjadi dan penting bagi pembaca.",
+      "Teks seperti ini disebut news item."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-041",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Bagian mana yang membuat cerita menegangkan?"
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: pada bagian mana masalah dalam cerita mulai muncul?",
+     "opsi": [
+      "complication",
+      "orientation",
+      "resolution",
+      "coda"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M13",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Orientation memperkenalkan tokoh, tempat, dan waktu.",
+      "Masalah muncul pada complication, lalu diselesaikan pada resolution."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-042",
+   "format": "bertahap-pg",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Orientation: siapa, di mana, kapan. Complication: masalah muncul. Resolution: masalah selesai.",
+    "Coda (re-orientation) boleh ada atau tidak: pesan moral atau keadaan sesudah cerita."
+   ],
+   "varian": [
+    {
+     "soal": "Baca teks berikut, lalu tentukan bagian setiap paragraf.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.",
+     "langkah": [
+      {
+       "teks": "Paragraf 1 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 2 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 3 adalah ...",
+       "opsi": [
+        "Orientation",
+        "Complication",
+        "Coda (re-orientation)",
+        "Resolution"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M13",
+        "1": "M13",
+        "2": "M14"
+       }
+      },
+      {
+       "teks": "Paragraf 4 adalah ...",
+       "opsi": [
+        "Orientation",
+        "Complication",
+        "Coda (re-orientation)",
+        "Resolution"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M13",
+        "1": "M13",
+        "3": "M14"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Paragraf 1: orientation (pengenalan tokoh, tempat, dan waktu).",
+      "Paragraf 2: complication (masalah muncul).",
+      "Paragraf 3: resolution (masalah selesai).",
+      "Paragraf 4: coda (pesan atau keadaan setelah cerita)."
+     ]
+    },
+    {
+     "soal": "Baca teks berikut, lalu tentukan bagian setiap paragraf.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.",
+     "langkah": [
+      {
+       "teks": "Paragraf 1 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 2 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 3 adalah ...",
+       "opsi": [
+        "Orientation",
+        "Complication",
+        "Coda (re-orientation)",
+        "Resolution"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M13",
+        "1": "M13",
+        "2": "M14"
+       }
+      },
+      {
+       "teks": "Paragraf 4 adalah ...",
+       "opsi": [
+        "Orientation",
+        "Complication",
+        "Coda (re-orientation)",
+        "Resolution"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M13",
+        "1": "M13",
+        "3": "M14"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Paragraf 1: orientation (pengenalan tokoh, tempat, dan waktu).",
+      "Paragraf 2: complication (masalah muncul).",
+      "Paragraf 3: resolution (masalah selesai).",
+      "Paragraf 4: coda (pesan atau keadaan setelah cerita)."
+     ]
+    },
+    {
+     "soal": "Baca teks berikut, lalu tentukan bagian setiap paragraf.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.",
+     "langkah": [
+      {
+       "teks": "Paragraf 1 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 2 adalah ...",
+       "opsi": [
+        "Complication",
+        "Orientation",
+        "Resolution",
+        "Coda (re-orientation)"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M13",
+        "2": "M13",
+        "3": "M13"
+       }
+      },
+      {
+       "teks": "Paragraf 3 adalah ...",
+       "opsi": [
+        "Orientation",
+        "Complication",
+        "Coda (re-orientation)",
+        "Resolution"
+       ],
+       "kunci": 3,
+       "salah": {
+        "0": "M13",
+        "1": "M13",
+        "2": "M14"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Paragraf 1: orientation (pengenalan tokoh, tempat, dan waktu).",
+      "Paragraf 2: complication (masalah muncul).",
+      "Paragraf 3: resolution (masalah selesai)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-043",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Ingat urutannya: orientation → complication → resolution → (coda).",
+    "Coda adalah bagian tambahan di akhir: pesan moral atau apa yang terjadi sesudahnya."
+   ],
+   "varian": [
+    {
+     "soal": "In a narrative text, the part that introduces the characters, the place, and the time of the story is called ....",
+     "opsi": [
+      "Complication",
+      "Resolution",
+      "Coda (re-orientation)",
+      "Orientation"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M13",
+      "1": "M13",
+      "2": "M13"
+     },
+     "pembahasan": [
+      "Bagian itu adalah orientation (pengenalan tokoh, tempat, dan waktu)."
+     ]
+    },
+    {
+     "soal": "In a narrative text, the part that tells how the problem begins and gets worse is called ....",
+     "opsi": [
+      "Orientation",
+      "Complication",
+      "Resolution",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M13",
+      "2": "M13",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "Bagian itu adalah complication (masalah muncul)."
+     ]
+    },
+    {
+     "soal": "In a narrative text, the part that tells how the problem is solved is called ....",
+     "opsi": [
+      "Orientation",
+      "Complication",
+      "Resolution",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M13",
+      "1": "M13",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Bagian itu adalah resolution (masalah selesai)."
+     ]
+    },
+    {
+     "soal": "In a narrative text, the part that gives the moral of the story or tells what happened to the characters afterwards is called ....",
+     "opsi": [
+      "Coda (re-orientation)",
+      "Orientation",
+      "Complication",
+      "Resolution"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M13",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Bagian itu adalah coda (pesan atau keadaan setelah cerita)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-044",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Baca paragrafnya: apakah memperkenalkan tokoh, memunculkan masalah, menyelesaikannya, atau memberi pesan?",
+    "Paragraf yang dimulai dengan \"One day\" atau \"One evening\" sering menjadi awal complication."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.\nParagraph 1 of the story is the ....",
+     "opsi": [
+      "Complication",
+      "Resolution",
+      "Orientation",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M13",
+      "1": "M13",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "Paragraf 1: \"Long ago, a girl named Rani lived with her father in a small fishing v…\"",
+      "Bagian ini adalah orientation (pengenalan tokoh, tempat, dan waktu)."
+     ]
+    },
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\nParagraph 2 of the story is the ....",
+     "opsi": [
+      "Complication",
+      "Orientation",
+      "Resolution",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M13",
+      "2": "M13",
+      "3": "M13"
+     },
+     "pembahasan": [
+      "Paragraf 2: \"One Saturday, Bima took the goat to the market. While he was buying so…\"",
+      "Bagian ini adalah complication (masalah muncul)."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nParagraph 3 of the story is the ....",
+     "opsi": [
+      "Orientation",
+      "Resolution",
+      "Complication",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M13",
+      "2": "M13",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Paragraf 3: \"Laras remembered an old story about a singing well at the top of the m…\"",
+      "Bagian ini adalah resolution (masalah selesai)."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\nParagraph 4 of the story is the ....",
+     "opsi": [
+      "Orientation",
+      "Complication",
+      "Resolution",
+      "Coda (re-orientation)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M13",
+      "1": "M13",
+      "2": "M14"
+     },
+     "pembahasan": [
+      "Paragraf 4: \"Being strong is not always about being hard. Sometimes it means knowin…\"",
+      "Bagian ini adalah coda (pesan atau keadaan setelah cerita)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-045",
+   "format": "pilihan-ganda",
+   "simpul": "TXT-02",
+   "bantuan": [
+    "Susunan narrative: orientation – complication – resolution, kadang ditambah coda.",
+    "Periksa apakah paragraf terakhir berisi pesan atau keadaan sesudah cerita (coda)."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\nThe organization of the text above is ....",
+     "opsi": [
+      "orientation – events – re-orientation",
+      "orientation – complication – resolution – coda",
+      "thesis – arguments – conclusion",
+      "orientation – complication – resolution"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M11",
+      "2": "M12",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Bagian-bagiannya: orientation, complication, resolution, coda.",
+      "Orientation – events – re-orientation adalah susunan recount; thesis – arguments – conclusion adalah exposition."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nThe organization of the text above is ....",
+     "opsi": [
+      "orientation – events – re-orientation",
+      "thesis – arguments – conclusion",
+      "orientation – complication – resolution – coda",
+      "orientation – complication – resolution"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M11",
+      "1": "M12",
+      "2": "M14"
+     },
+     "pembahasan": [
+      "Bagian-bagiannya: orientation, complication, resolution.",
+      "Orientation – events – re-orientation adalah susunan recount; thesis – arguments – conclusion adalah exposition."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\nThe organization of the text above is ....",
+     "opsi": [
+      "orientation – complication – resolution – coda",
+      "orientation – events – re-orientation",
+      "thesis – arguments – conclusion",
+      "orientation – complication – resolution"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "2": "M12",
+      "3": "M14"
+     },
+     "pembahasan": [
+      "Bagian-bagiannya: orientation, complication, resolution, coda.",
+      "Orientation – events – re-orientation adalah susunan recount; thesis – arguments – conclusion adalah exposition."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-046",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Soal bacaan menguji isi teks yang diberikan."
+   ],
+   "varian": [
+    {
+     "soal": "Tebak dulu: soal bacaan bertanya tentang cerita Cinderella. Versi cerita yang kamu ketahui berbeda dengan teks di soal. Jawabanmu harus berdasarkan ....",
+     "opsi": [
+      "teks yang diberikan di soal",
+      "versi cerita yang paling kamu ingat",
+      "film atau kartun cerita itu"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M15"
+     },
+     "pembahasan": [
+      "Jawaban soal bacaan selalu diambil dari teks yang diberikan.",
+      "Cerita rakyat punya banyak versi; versi lain bisa membuatmu salah menjawab."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-047",
+   "format": "bertahap-pg",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Garis bawahi kata kunci pertanyaan (when, where, why, who), lalu cari kalimat yang memuatnya di teks.",
+    "Kata ganti merujuk ke kata benda yang disebut sebelumnya."
+   ],
+   "varian": [
+    {
+     "soal": "Baca teks berikut, lalu jawab bertahap.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.",
+     "langkah": [
+      {
+       "teks": "When did Bima take the goat to the market?",
+       "opsi": [
+        "on Sunday",
+        "on Saturday",
+        "in the afternoon"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M15",
+        "2": "M16"
+       }
+      },
+      {
+       "teks": "Why was Bima afraid to go home?",
+       "opsi": [
+        "He could not find the goat.",
+        "He forgot to buy rice.",
+        "The farmer was angry with him."
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16",
+        "2": "M15"
+       }
+      },
+      {
+       "teks": "In \"Bima thanked him many times\", the word \"him\" refers to ...",
+       "opsi": [
+        "Bima's grandfather",
+        "the goat",
+        "the old farmer"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M18",
+        "1": "M18"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Paragraf 2: \"One Saturday, Bima took the goat to the market.\"",
+      "Paragraf 2: ia mencari ke mana-mana tetapi tidak menemukan kambingnya, lalu takut pulang.",
+      "Orang yang baru saja membawa kambing itu adalah petani tua (the old farmer)."
+     ]
+    },
+    {
+     "soal": "Baca teks berikut, lalu jawab bertahap.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.",
+     "langkah": [
+      {
+       "teks": "Where did Rani hold the lantern?",
+       "opsi": [
+        "on her father's boat",
+        "on the beach",
+        "on the hill behind the village"
+       ],
+       "kunci": 2,
+       "salah": {
+        "0": "M15",
+        "1": "M15"
+       }
+      },
+      {
+       "teks": "Why did the fishermen reach the beach safely?",
+       "opsi": [
+        "They saw Rani's light and sailed toward it.",
+        "The storm stopped in the evening.",
+        "Rani's father showed them the way."
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16",
+        "2": "M15"
+       }
+      },
+      {
+       "teks": "In \"They call it Rani's Light\", the word \"it\" refers to ...",
+       "opsi": [
+        "the storm",
+        "the light on the hill",
+        "the village"
+       ],
+       "kunci": 1,
+       "salah": {
+        "0": "M18",
+        "2": "M18"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Paragraf 3: \"Rani ... climbed the hill behind the village.\"",
+      "Paragraf 3: para nelayan melihat cahaya kecil itu dan berlayar ke arahnya.",
+      "Paragraf 4: penduduk menyalakan lampu di bukit setiap malam, dan lampu itulah yang disebut Rani's Light."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-048",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Cari kata kunci pertanyaan di teks.",
+    "Jawaban harus tertulis di teks, bukan dari cerita versi lain."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.\nWho was on the last boat?",
+     "opsi": [
+      "Rani",
+      "the village chief",
+      "the youngest fisherman",
+      "Rani's father"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M15",
+      "1": "M15",
+      "2": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 3: \"... and her father was on the last boat.\""
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nHow long did Laras walk to find the well?",
+     "opsi": [
+      "three months",
+      "three days",
+      "one night",
+      "many years"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M15",
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 3: \"She walked for three days to find it.\""
+     ]
+    },
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\nWhere did the farmer find the goat?",
+     "opsi": [
+      "at the market",
+      "near the river",
+      "in his field",
+      "in Bima's house"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M15",
+      "1": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 3: \"The farmer had found it eating grass in his field.\""
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\nWhen did the storm hit the river bank?",
+     "opsi": [
+      "one night",
+      "one morning",
+      "in the dry season",
+      "after the banyan fell"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M15",
+      "3": "M16"
+     },
+     "pembahasan": [
+      "Paragraf 2: \"One night a terrible storm hit the river bank.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-049",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-04",
+   "bantuan": [
+    "Pertanyaan why menanyakan alasan atau sebab; cari kata because, so, atau kalimat sebelumnya.",
+    "Jangan tertukar antara sebab dan akibat."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\nWhy did the banyan fall into the river?",
+     "opsi": [
+      "The bamboo pushed it.",
+      "The wind was too strong for it.",
+      "It bent too low.",
+      "The river was too deep."
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M15",
+      "2": "M16",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 2–3: beringin berdiri tegak melawan angin, tetapi anginnya terlalu kuat, lalu ia tumbang."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nWhy did the people love Laras?",
+     "opsi": [
+      "She found the singing well.",
+      "She was the daughter of the king.",
+      "She often helped them in the rice fields.",
+      "She sang beautiful songs."
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 1: \"The people loved her because she often helped them in the rice fields.\"",
+      "Menemukan sumur terjadi kemudian, bukan alasan rakyat menyayanginya sejak awal."
+     ]
+    },
+    {
+     "soal": "Read the text.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.\nWhy was Rani worried?",
+     "opsi": [
+      "Her father's boat did not return and nobody could see the beach in the dark.",
+      "She was afraid of the lantern.",
+      "The villagers built a light on the hill.",
+      "Her father sailed every morning."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M16",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Paragraf 2: perahu ayahnya tidak kembali dan tidak ada yang bisa melihat pantai dalam gelap."
+     ]
+    },
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\nWhy did the goat run away?",
+     "opsi": [
+      "Bima sold it at the market.",
+      "The farmer took it.",
+      "Bima tied the rope twice.",
+      "It pulled its rope loose."
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M15",
+      "1": "M16",
+      "2": "M16"
+     },
+     "pembahasan": [
+      "Paragraf 2: \"... the goat pulled its rope loose and ran away.\"",
+      "Mengikat tali dua kali adalah akibatnya (paragraf 4), bukan sebabnya."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-050",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "bantuan": [
+    "Baca kalimat sebelum kata ganti itu.",
+    "Cocokkan jenisnya: he/him laki-laki, she/her perempuan, it benda atau hewan, they jamak."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\nIn \"in the morning it stood up again\" (paragraph 3), the word \"it\" refers to ....",
+     "opsi": [
+      "the banyan",
+      "the storm",
+      "the bamboo",
+      "the river"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M18",
+      "1": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "Beringin sudah tumbang ke sungai; yang membungkuk lalu berdiri lagi adalah bambu."
+     ]
+    },
+    {
+     "soal": "Read the text.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.\nIn \"She held the lantern high all night\" (paragraph 3), the word \"She\" refers to ....",
+     "opsi": [
+      "Rani",
+      "the storm",
+      "Rani's mother",
+      "the boat"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M18",
+      "3": "M18"
+     },
+     "pembahasan": [
+      "Kalimat sebelumnya: \"Rani took her father's old lantern ...\"; she = Rani."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nIn \"She walked for three days to find it\" (paragraph 3), the word \"it\" refers to ....",
+     "opsi": [
+      "the kingdom",
+      "the old story",
+      "the rice field",
+      "the singing well"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M18",
+      "1": "M18",
+      "2": "M18"
+     },
+     "pembahasan": [
+      "Kalimat sebelumnya menyebut \"a singing well at the top of the mountain\"; yang dicari Laras adalah sumur itu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-051",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-03",
+   "bantuan": [
+    "Ganti kata itu dengan pilihan jawaban, lalu baca kalimatnya: apakah artinya tetap sama?",
+    "Perhatikan kalimat di sekitarnya untuk petunjuk makna."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE PROUD BANYAN AND THE BAMBOO\n(1) Once upon a time, a big banyan tree and a thin bamboo grew side by side near a river. The banyan was proud of its thick trunk and often laughed at the bamboo.\n(2) \"Look at you,\" said the banyan. \"You bend every time the wind blows. You are weak.\" The bamboo only smiled and said nothing. One night a terrible storm hit the river bank. The banyan stood straight and fought the wind, but the wind was too strong.\n(3) With a loud crack, the banyan fell into the river. The bamboo bent low until the storm passed, and in the morning it stood up again.\n(4) Being strong is not always about being hard. Sometimes it means knowing when to bend.\n\"The banyan was proud of its thick trunk.\" The word \"proud\" is closest in meaning to ....",
+     "opsi": [
+      "afraid",
+      "arrogant",
+      "tired",
+      "polite"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M17",
+      "2": "M17",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Beringin sering menertawakan bambu: ia sombong.",
+      "Proud di sini berarti arrogant (sombong)."
+     ]
+    },
+    {
+     "soal": "Read the text.\nRANI AND THE LANTERN\n(1) Long ago, a girl named Rani lived with her father in a small fishing village by the sea. Every morning her father sailed out to catch fish, and every evening he came home before dark.\n(2) One evening a strong storm came. The wind blew hard and the sky turned black. Her father's boat did not return, and the other fishermen were still at sea too. Rani was very worried because nobody could see the beach in the dark.\n(3) Rani took her father's old lantern and climbed the hill behind the village. She held the lantern high all night, although the rain made her cold and tired. Far away, the fishermen saw the small light and sailed toward it. One by one, the boats reached the beach safely, and her father was on the last boat.\n(4) Since that night, the villagers have kept a light on the hill every evening. They call it Rani's Light.\n\"Rani was very worried because nobody could see the beach.\" The word \"worried\" is closest in meaning to ....",
+     "opsi": [
+      "anxious",
+      "happy",
+      "angry",
+      "sleepy"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M17",
+      "2": "M17",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Ayahnya belum pulang saat badai: Rani cemas.",
+      "Worried = anxious."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\n\"The rivers dried up.\" The phrase \"dried up\" means ....",
+     "opsi": [
+      "became very cold",
+      "flowed faster",
+      "turned green",
+      "became empty of water"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M17",
+      "1": "M17",
+      "2": "M17"
+     },
+     "pembahasan": [
+      "Hujan tidak turun berbulan-bulan, jadi sungai kering.",
+      "Dried up = tidak berair lagi."
+     ]
+    },
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\n\"Bima looked after it every day.\" The phrase \"looked after\" means ....",
+     "opsi": [
+      "searched for",
+      "looked behind",
+      "took care of",
+      "sold"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M17",
+      "1": "M17",
+      "3": "M17"
+     },
+     "pembahasan": [
+      "Bima merawat kambing kakeknya setiap hari.",
+      "Look after = take care of."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-052",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-01",
+   "bantuan": [
+    "Cerita ini terutama tentang siapa dan apa masalahnya?",
+    "Judul sering menjadi petunjuk."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nBIMA AND THE LOST GOAT\n(1) Bima was a twelve-year-old boy who lived with his grandfather in a village near the hills. His grandfather had one goat, and Bima looked after it every day.\n(2) One Saturday, Bima took the goat to the market. While he was buying some rice, the goat pulled its rope loose and ran away. Bima looked everywhere, but he could not find it. He was afraid to go home.\n(3) In the afternoon, an old farmer walked into the market with a goat behind him. It was Bima's goat! The farmer had found it eating grass in his field. Bima thanked him many times and gave him a bag of mangoes from his grandfather's tree.\n(4) Since then, Bima has always tied the goat's rope twice.\nThe story mainly tells about ....",
+     "opsi": [
+      "a farmer who sold mangoes at the market",
+      "a boy who lost his grandfather's goat and got it back",
+      "a grandfather who had many goats",
+      "a boy who bought rice for his family"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M15",
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Tokoh utama Bima; masalahnya kambing hilang dan akhirnya kembali."
+     ]
+    },
+    {
+     "soal": "Read the text.\nTHE PRINCESS AND THE SINGING WELL\n(1) Once upon a time, in a kingdom in the mountains, there lived a kind princess named Laras. The people loved her because she often helped them in the rice fields.\n(2) One dry season, the rain did not come for months. The rivers dried up, and the farmers did not have enough water for their rice. The king was sad, but he did not know what to do.\n(3) Laras remembered an old story about a singing well at the top of the mountain. She walked for three days to find it. When she arrived, she sang a song to the well, and clear water rose up and flowed down the mountain to the villages. The rice fields turned green again.\nThe story mainly tells about ....",
+     "opsi": [
+      "a princess who brought water to her kingdom",
+      "a king who looked for a singing well",
+      "farmers who sang to the rain",
+      "a kingdom that had too much rain"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Laras mencari sumur bernyanyi dan membawa air ke kerajaannya."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-053",
+   "format": "pilihan-ganda",
+   "simpul": "RDG-02",
+   "tka": {
+    "tipe": "ING-KERANGKA",
+    "acuan": [
+     "BINGW25-001"
+    ]
+   },
+   "bantuan": [
+    "Urutkan kejadian sesuai paragraf 2, 3, dan 4.",
+    "Cari kata penanda waktu: one day, after three years, from that day on."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE TWO BROTHERS AND THE MANGO TREE\n(1) A long time ago, two brothers, Arga and Danu, lived at the edge of a forest. Arga, the older brother, was strong but lazy. Danu was small, but he worked hard every day.\n(2) One day their father gave them a young mango tree. \"Take care of it together,\" he said, \"and share the fruit.\" Danu watered the tree every morning and pulled out the weeds. Arga always said that he was too busy.\n(3) After three years, the tree was full of sweet mangoes. Arga climbed it first and picked all the biggest fruit for himself. When he tried to carry them down, the branch broke and he fell into a muddy pond. All the mangoes rolled away.\n(4) Danu helped his brother out of the pond and shared his own basket of mangoes with him. Arga felt ashamed. From that day on, he worked next to Danu in the garden.\n(5) Good things grow from work that is shared.\nWhich is the correct order of events in the story?",
+     "opsi": [
+      "Danu took care of the tree → Father gave them a tree → the branch broke → Arga picked the biggest mangoes → Danu shared his mangoes",
+      "Father gave them a tree → Arga picked the biggest mangoes → Danu took care of it → Danu shared his mangoes → the branch broke",
+      "Father gave them a tree → Danu took care of it → Arga picked the biggest mangoes → the branch broke → Danu shared his mangoes",
+      "Arga picked the biggest mangoes → the branch broke → Father gave them a tree → Danu took care of it → Danu shared his mangoes"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M16",
+      "3": "M16"
+     },
+     "pembahasan": [
+      "Paragraf 2: ayah memberi pohon mangga, lalu Danu merawatnya.",
+      "Paragraf 3: Arga memetik mangga terbesar, lalu dahan patah.",
+      "Paragraf 4: Danu menolong dan berbagi mangga, lalu Arga bekerja bersama Danu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-054",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "RDG-04",
+   "tka": {
+    "tipe": "ING-PESAN",
+    "acuan": [
+     "BINGW25-002"
+    ]
+   },
+   "bantuan": [
+    "Pesan moral didukung oleh apa yang dilakukan tokoh dan akibatnya.",
+    "Periksa setiap pilihan: adakah bagian teks yang mendukungnya?"
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE TWO BROTHERS AND THE MANGO TREE\n(1) A long time ago, two brothers, Arga and Danu, lived at the edge of a forest. Arga, the older brother, was strong but lazy. Danu was small, but he worked hard every day.\n(2) One day their father gave them a young mango tree. \"Take care of it together,\" he said, \"and share the fruit.\" Danu watered the tree every morning and pulled out the weeds. Arga always said that he was too busy.\n(3) After three years, the tree was full of sweet mangoes. Arga climbed it first and picked all the biggest fruit for himself. When he tried to carry them down, the branch broke and he fell into a muddy pond. All the mangoes rolled away.\n(4) Danu helped his brother out of the pond and shared his own basket of mangoes with him. Arga felt ashamed. From that day on, he worked next to Danu in the garden.\n(5) Good things grow from work that is shared.\nWhich moral values can we learn from the story?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "Work together and share the results.",
+      "Being greedy can make you lose what you have.",
+      "Strong people never need help from others.",
+      "It is better to work alone than with your family.",
+      "Be kind to others even when they have been unfair to you."
+     ],
+     "kunci": [
+      0,
+      1,
+      4
+     ],
+     "salah": {
+      "2": "M15",
+      "3": "M15"
+     },
+     "pembahasan": [
+      "Benar: ayah meminta mereka merawat bersama dan berbagi, dan coda menyatakan hal yang sama.",
+      "Benar: Arga serakah mengambil mangga terbesar, lalu semuanya hilang ke kolam.",
+      "Salah: Arga yang kuat justru perlu ditolong Danu.",
+      "Salah: cerita berakhir dengan kedua saudara bekerja bersama.",
+      "Benar: Danu tetap menolong dan berbagi dengan Arga, padahal Arga malas dan serakah."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ENG-055",
+   "format": "benar-salah",
+   "simpul": "RDG-04",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "ING-SEBAB",
+    "acuan": [
+     "BINGW25-003"
+    ]
+   },
+   "bantuan": [
+    "Untuk setiap pernyataan, cari bagian teks tentang sebabnya.",
+    "Hati-hati dengan tokoh yang tertukar (Arga atau Danu)."
+   ],
+   "varian": [
+    {
+     "soal": "Read the text.\nTHE TWO BROTHERS AND THE MANGO TREE\n(1) A long time ago, two brothers, Arga and Danu, lived at the edge of a forest. Arga, the older brother, was strong but lazy. Danu was small, but he worked hard every day.\n(2) One day their father gave them a young mango tree. \"Take care of it together,\" he said, \"and share the fruit.\" Danu watered the tree every morning and pulled out the weeds. Arga always said that he was too busy.\n(3) After three years, the tree was full of sweet mangoes. Arga climbed it first and picked all the biggest fruit for himself. When he tried to carry them down, the branch broke and he fell into a muddy pond. All the mangoes rolled away.\n(4) Danu helped his brother out of the pond and shared his own basket of mangoes with him. Arga felt ashamed. From that day on, he worked next to Danu in the garden.\n(5) Good things grow from work that is shared.\nDecide whether each statement about cause and effect in the story is Tepat or Tidak Tepat.",
+     "opsi": [
+      "Arga fell into the pond because the branch broke.",
+      "The tree was full of mangoes because Arga watered it every morning.",
+      "Arga felt ashamed because his brother helped him and shared his mangoes.",
+      "All the mangoes rolled away because Danu pushed his brother."
+     ],
+     "kunci": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "pembahasan": [
+      "Tepat: paragraf 3, dahan patah lalu Arga jatuh ke kolam.",
+      "Tidak Tepat: yang menyiram setiap pagi adalah Danu; Arga selalu bilang sibuk.",
+      "Tepat: paragraf 4.",
+      "Tidak Tepat: mangga berjatuhan karena Arga jatuh saat dahan patah; Danu tidak mendorongnya."
+     ]
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Bahasa Inggris kelas XI: simple present, simple past, dan narrative text, ditutup ujian akhir.",
+    "Simpul peta: GRM-01 (tenses), TXT-02 (recount dan narrative), RDG-02 (informasi rinci dan rujukan), RDG-03 (makna kata), RDG-04 (inferensi dan tujuan)."
+   ]
+  },
+  {
+   "judul": "Asal soal",
+   "items": [
+    "Disusun dari 40 soal guru (tenses dan narrative text). Soal guru tidak disalin: setiap soal punya keluarga soal setara dengan kalimat baru.",
+    "Teks cerita (Rani and the Lantern, The Proud Banyan and the Bamboo, Bima and the Lost Goat, The Princess and the Singing Well, The Two Brothers and the Mango Tree) ditulis baru untuk jalur ini; teks Snow White dan Cinderella dari soal guru tidak dipakai.",
+    "Soal tenses selalu diberi keterangan waktu, karena tanpa keterangan waktu dua jawaban bisa sama-sama benar."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "Instruksi dan pembahasan dalam bahasa Indonesia; kalimat soal dan teks bacaan dalam bahasa Inggris.",
+    "Ejaan Inggris Britania (practise, neighbour), seperti buku teks Kurikulum Merdeka; ejaan Amerika disebut di pembahasan bila berbeda."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Present continuous, past continuous, dan present perfect belum dilatih.",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Bahasa Inggris 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}
