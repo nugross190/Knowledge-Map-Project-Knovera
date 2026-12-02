@@ -20,7 +20,7 @@ STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilo
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
            "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi",
-           "pangkat", "akar", "logaritma", "daerah")
+           "pangkat", "akar", "logaritma", "daerah", "barisan", "komposisi")
 FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik", "daerah")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -1985,6 +1985,379 @@ GEN.update({k: _tidy(fn) for k, fn in {
     "pl-potong-tahap": g_pl_potong_tahap, "pl-potong": g_pl_potong, "pl-garis": g_pl_garis, "pl-potong-satu": g_pl_potong_satu,
     "pl-sistem-tahap": g_pl_sistem_tahap, "pl-uji-titik": g_pl_uji_titik, "pl-sistem-pilih": g_pl_sistem_pilih,
     "pl-nomor": g_pl_nomor, "pl-optimum-tahap": g_pl_optimum_tahap, "pl-optimum": g_pl_optimum, "pl-model": g_pl_model,
+}.items()})
+
+
+# ---------- Matematika XI: barisan, deret, fungsi (data/jalur/barisan-fungsi.json) ----------
+# Misconception ids are those of barisan-fungsi.json. A polynomial is a list of coefficients from the constant up:
+# [3, 2] is 2x + 3, [2, -3, 1] is x² − 3x + 2.
+
+def _poly(c, v="x"):
+    """Polynomial text: '2x² − 3x + 1'."""
+    c = [_fr(k) for k in c]
+    out = ""
+    for k in range(len(c) - 1, -1, -1):
+        a = c[k]
+        if not a:
+            continue
+        mag = abs(a)
+        body = ("" if mag == 1 and k else _ft(mag)) + (v if k >= 1 else "") + (_sup(k) if k >= 2 else "")
+        out += ("−" if a < 0 else "") + body if not out else (" − " if a < 0 else " + ") + body
+    return out or "0"
+
+
+def _padd(p, q, s=1):
+    n = max(len(p), len(q))
+    p = [_fr(x) for x in p] + [Fraction(0)] * (n - len(p))
+    q = [_fr(x) for x in q] + [Fraction(0)] * (n - len(q))
+    out = [a + s * b for a, b in zip(p, q)]
+    while len(out) > 1 and out[-1] == 0:
+        out.pop()
+    return out
+
+
+def _pmul(p, q):
+    out = [Fraction(0)] * (len(p) + len(q) - 1)
+    for i, a in enumerate(p):
+        for j, b in enumerate(q):
+            out[i + j] += _fr(a) * _fr(b)
+    return out
+
+
+def _pcomp(outer, inner, naive=False):
+    """outer(inner(x)). naive: each power of inner taken term by term ((2x + 1)² as 4x² + 1), the error M14."""
+    res, pw = [Fraction(0)], [Fraction(1)]
+    for k, a in enumerate(outer):
+        if k and not naive:
+            pw = _pmul(pw, inner)
+        if naive and k:
+            pw = [Fraction(0)] * (k * (len(inner) - 1) + 1)
+            for i, c in enumerate(inner):
+                pw[i * k] += _fr(c) ** k
+        res = _padd(res, [_fr(a) * x for x in pw])
+    return res
+
+
+def _pval(p, x):
+    return sum(_fr(c) * _fr(x) ** k for k, c in enumerate(p))
+
+
+def _uniq(entries, n=4):
+    out, seen = [], set()
+    for t, m in entries:
+        if t not in seen and len(out) < n:
+            out.append((t, m))
+            seen.add(t)
+    return out
+
+
+def g_ar_rumus(p):
+    """Un of the arithmetic sequence a, a + b, ... as a choice: bn + (a − b). Wrong: bn + a (M01), the difference
+    taken backwards (M02), a and b swapped."""
+    a, b = int(p["a"]), int(p["b"])
+    u = lambda c1, c0: "Uₙ = " + _poly([c0, c1], "n")
+    return _choice(_uniq([(u(b, a - b), None), (u(b, a), "M01"), (u(-b, a + b), "M02"), (u(a, b - a), None), (u(b, a + b), "M01")]), int(p.get("pos", 0)))
+
+
+def g_ar_suku(p):
+    """Un = a + (n − 1)b. Wrong: a + nb (M01), the difference backwards (M02)."""
+    a, b, n = int(p["a"]), int(p["b"]), int(p["n"])
+    key = a + (n - 1) * b
+    return {"kunci": key, "salah": _salf((a + n * b, "M01"), (a - (n - 1) * b, "M02"), avoid=[key])}
+
+
+def _ar_dua(p):
+    i, ui, j, uj = int(p["p"]), _fr(p["up"]), int(p["q"]), _fr(p["uq"])
+    b = (uj - ui) / (j - i)
+    a = ui - (i - 1) * b
+    return a, b, ui, uj, i, j
+
+
+def g_ar_dua_tahap(p):
+    """Two terms Up, Uq: steps b = (Uq − Up)/(q − p), a = Up − (p − 1)b, then Un."""
+    a, b, ui, uj, i, j = _ar_dua(p)
+    n = int(p["n"])
+    return {"langkah": [
+        {"kunci": _fnum(b), "salah": _salf((uj - ui, "M04"), (ui - uj, "M02"), avoid=[_sv(b)])},
+        {"kunci": _fnum(a), "salah": _salf((ui - i * b, "M01"), avoid=[_sv(a)])},
+        {"kunci": _fnum(a + (n - 1) * b), "salah": _salf((a + n * b, "M01"), avoid=[_sv(a + (n - 1) * b)])},
+    ]}
+
+
+def g_ar_dua(p):
+    """Un from two terms. Wrong: b taken as Uq − Up (M04), Un = a + nb (M01)."""
+    a, b, ui, uj, i, j = _ar_dua(p)
+    n = int(p["n"])
+    key = a + (n - 1) * b
+    b2 = uj - ui
+    return {"kunci": _fnum(key), "salah": _salf((ui - (i - 1) * b2 + (n - 1) * b2, "M04"), (a + n * b, "M01"), avoid=[_sv(key)])}
+
+
+def _sn(a, b, n):
+    return Fraction(n, 2) * (2 * _fr(a) + (n - 1) * _fr(b))
+
+
+def g_ar_jumlah(p):
+    """Sn of an arithmetic series from a and Up (p.p, p.up) or b. Wrong: n/2 left out (M05), Un given (M10)."""
+    a, n = _fr(p["a"]), int(p["n"])
+    b = _fr(p["b"]) if "b" in p else (_fr(p["up"]) - a) / (int(p["p"]) - 1)
+    key = _sn(a, b, n)
+    return {"kunci": _fnum(key), "salah": _salf((2 * key, "M05"), (a + (n - 1) * b, "M10"), avoid=[_sv(key)])}
+
+
+def g_ar_akhir(p):
+    """Last term from Sn = n/2 (a + Un): Un = 2S/n − a. Wrong: S/n − a (M05)."""
+    n, s, a = int(p["n"]), _fr(p["s"]), _fr(p["a"])
+    key = 2 * s / n - a
+    return {"kunci": _fnum(key), "salah": _salf((s / n - a, "M05"), avoid=[_sv(key)])}
+
+
+def _deret(p):
+    a, b, last = _fr(p["a"]), _fr(p["b"]), _fr(p["akhir"])
+    n = (last - a) / b + 1
+    if n.denominator != 1 or n < 2:
+        raise ValueError("the last term is not in the sequence")
+    return a, b, last, int(n)
+
+
+def g_ar_deret_tahap(p):
+    """a + (a + b) + ... + last: steps b, the number of terms n = (last − a)/b + 1, the sum n/2 (a + last)."""
+    a, b, last, n = _deret(p)
+    s = Fraction(n, 2) * (a + last)
+    return {"langkah": [
+        {"kunci": _fnum(b)},
+        {"kunci": n, "salah": _salf((n - 1, "M06"), avoid=[n])},
+        {"kunci": _fnum(s), "salah": _salf((Fraction(n - 1, 2) * (a + last), "M06"), (n * (a + last), "M05"), avoid=[_sv(s)])},
+    ]}
+
+
+def g_ar_deret(p):
+    """The sum a + ... + last. Wrong: one term too few (M06), n/2 left out (M05)."""
+    a, b, last, n = _deret(p)
+    s = Fraction(n, 2) * (a + last)
+    return {"kunci": _fnum(s), "salah": _salf((Fraction(n - 1, 2) * (a + last), "M06"), (n * (a + last), "M05"), avoid=[_sv(s)])}
+
+
+def g_geo_rasio(p):
+    """Ratio of a geometric sequence p.suku (numbers or [num, den]) as a choice. Wrong: U1/U2 (M07), U2 − U1 (M09)."""
+    u = [_fr(x) for x in p["suku"]]
+    r = u[1] / u[0]
+    for k in range(2, len(u)):
+        if u[k] / u[k - 1] != r:
+            raise ValueError("not geometric")
+    return _choice(_uniq([(_ft(r), None), (_ft(1 / r), "M07"), (_ft(u[1] - u[0]), "M09"), (_ft(-r), None), (_ft(r * r), None)]), int(p.get("pos", 0)))
+
+
+def g_geo_suku(p):
+    """Un = a·r^(n−1) as a choice. Wrong: a·r^n (M08), a·r^(n−2), the ratio inverted (M07)."""
+    a, r, n = _fr(p["a"]), _fr(p["r"]), int(p["n"])
+    return _choice(_uniq([(_ft(a * r ** (n - 1)), None), (_ft(a * r ** n), "M08"), (_ft(a * r ** (n - 2)), None), (_ft(a / r ** (n - 1)), "M07")]), int(p.get("pos", 0)))
+
+
+def g_geo_rumus(p):
+    """Un formula as a choice: a·r^(n−1). Wrong: a·r^n (M08), the ratio inverted (M07), an arithmetic formula (M09)."""
+    a, r = _fr(p["a"]), _fr(p["r"])
+    rt = lambda x: f"({_ft(x)})" if x.denominator != 1 or x < 0 else _ft(x)
+    d = a * r - a
+    return _choice([(f"Uₙ = {_ft(a)} · {rt(r)}ⁿ⁻¹", None), (f"Uₙ = {_ft(a)} · {rt(r)}ⁿ", "M08"), (f"Uₙ = {_ft(a)} · {rt(1 / r)}ⁿ⁻¹", "M07"),
+                    ("Uₙ = " + _poly([a - d, d], "n"), "M09")], int(p.get("pos", 0)))
+
+
+def _geo_dua(p):
+    i, ui, j, uj = int(p["p"]), _fr(p["up"]), int(p["q"]), _fr(p["uq"])
+    q = uj / ui
+    k = j - i
+    r = None
+    for cand in range(-20, 21):
+        if cand and Fraction(cand) ** k == q:
+            r = Fraction(cand)
+            if cand > 0:
+                break
+    if r is None:
+        raise ValueError("the ratio is not a whole number")
+    return r, ui, uj, i, j, q
+
+
+def g_geo_dua_tahap(p):
+    """Two terms Up, Uq of a geometric sequence: steps r (from r^(q−p) = Uq/Up), then Un = Up·r^(n−p)."""
+    r, ui, uj, i, j, q = _geo_dua(p)
+    n = int(p["n"])
+    key = ui * r ** (n - i)
+    return {"langkah": [
+        {"kunci": _fnum(r), "salah": _salf((q, "M04"), avoid=[_sv(r)])},
+        {"kunci": _fnum(key), "salah": _salf((ui * r ** (n - i + 1), "M08"), avoid=[_sv(key)])},
+    ]}
+
+
+def g_geo_dua(p):
+    """Un from two terms of a geometric sequence. Wrong: r taken as Uq/Up (M04), one power too many (M08)."""
+    r, ui, uj, i, j, q = _geo_dua(p)
+    n = int(p["n"])
+    key = ui * r ** (n - i)
+    return {"kunci": _fnum(key), "salah": _salf((ui * q ** (n - i), "M04"), (ui * r ** (n - i + 1), "M08"), avoid=[_sv(key)])}
+
+
+def g_geo_jumlah(p):
+    """Sn = a(r^n − 1)/(r − 1). Wrong: Un given (M10), the sum of n − 1 terms (M06)."""
+    a, r, n = _fr(p["a"]), _fr(p["r"]), int(p["n"])
+    s = lambda m: a * (r ** m - 1) / (r - 1)
+    return {"kunci": _fnum(s(n)), "salah": _salf((a * r ** (n - 1), "M10"), (s(n - 1), "M06"), avoid=[_sv(s(n))])}
+
+
+def g_fn_operasi(p):
+    """(f + g)(x) or (f − g)(x) as a choice. Wrong for −: only the first term of g negated (M11), f + g (M11);
+    for +: the product f·g (M12), f − g."""
+    f, g, op = p["f"], p["g"], p["op"]
+    if op == "+":
+        right = _padd(f, g)
+        wrong = [(_poly(_pmul(f, g)), "M12"), (_poly(_padd(f, g, -1)), None), (_poly(_padd(f, [_fr(x) for x in g[:1]] if len(g) > 1 else g, 1)), None)]
+    else:
+        right = _padd(f, g, -1)
+        half = [_fr(x) for x in g[:-1]] + [-_fr(g[-1])]  # only the leading term of g subtracted
+        wrong = [(_poly(_padd(f, half)), "M11"), (_poly(_padd(f, g)), "M11"), (_poly(_padd(g, f, -1)), None)]
+    return _choice(_uniq([(_poly(right), None)] + wrong), int(p.get("pos", 0)))
+
+
+def g_fn_kali_nilai(p):
+    """(f·g)(x0) = f(x0)·g(x0). Wrong: f(g(x0)) (M12)."""
+    f, g, x = p["f"], p["g"], _fr(p["x"])
+    key = _pval(f, x) * _pval(g, x)
+    return {"kunci": _fnum(key), "salah": _salf((_pval(f, _pval(g, x)), "M12"), avoid=[_sv(key)])}
+
+
+def _pdiv(num_, den):
+    """Exact polynomial division; refuses a remainder."""
+    num_ = [_fr(x) for x in num_]
+    den = [_fr(x) for x in den]
+    q = [Fraction(0)] * (len(num_) - len(den) + 1)
+    r = num_[:]
+    for k in range(len(q) - 1, -1, -1):
+        q[k] = r[k + len(den) - 1] / den[-1]
+        for i, d in enumerate(den):
+            r[k + i] -= q[k] * d
+    if any(r):
+        raise ValueError("division leaves a remainder")
+    return q
+
+
+def g_fn_bagi(p):
+    """(f/g)(x) simplified, as a choice. Wrong: the wrong factor kept (M15), term by term (M15)."""
+    f, g = p["f"], p["g"]
+    q = _pdiv(f, g)
+    wrong1 = [-q[0], q[1]] if len(q) == 2 else q
+    termwise = [_fr(f[0]) / _fr(g[0]), Fraction(0), _fr(f[2]) / _fr(g[1])] if len(f) == 3 and g[0] else None
+    entries = [(_poly(q), None), (_poly(wrong1), "M15"), (_poly(g), "M15")]
+    if termwise:
+        entries.append((_poly(termwise), "M15"))
+    entries.append((_poly(_pmul(f, g)), "M12"))
+    return _choice(_uniq(entries), int(p.get("pos", 0)))
+
+
+def g_fn_bagi_nilai(p):
+    """(f/g)(x0). Wrong: f(g(x0)) (M12)."""
+    f, g, x = p["f"], p["g"], _fr(p["x"])
+    key = _pval(f, x) / _pval(g, x)
+    return {"kunci": _fnum(key), "salah": _salf((_pval(f, _pval(g, x)), "M12"), avoid=[_sv(key)])}
+
+
+def _set(xs):
+    return "{" + ", ".join(_ft(x) for x in xs) + "}"
+
+
+def g_fn_hasil(p):
+    """Range of f(x) = ax + b on the domain p.A, as a choice. Wrong: the domain itself or the codomain (M19), a(x + b)."""
+    a, b, A = _fr(p["a"]), _fr(p["b"]), [_fr(x) for x in p["A"]]
+    return _choice([(_set([a * x + b for x in A]), None), (_set(A), "M19"), ("himpunan semua bilangan bulat", "M19"), (_set([a * (x + b) for x in A]), None)], int(p.get("pos", 0)))
+
+
+def _naive_lin(outer, inner):
+    """a·inner + b with a multiplying only the first (leading) term of inner: the error M21."""
+    a, b = _fr(outer[1]), _fr(outer[0])
+    inn = [_fr(x) for x in inner]
+    out = inn[:]
+    out[-1] = a * inn[-1]
+    out[0] += b
+    return out
+
+
+def g_fn_komposisi(p):
+    """(f∘g)(x) (p.urut "fg") or (g∘f)(x) ("gf") as a choice. Wrong: the other order (M13), the product (M12),
+    an incomplete substitution (M21 for a linear outer function, M14 for a square)."""
+    f, g = [[_fr(x) for x in q] for q in (p["f"], p["g"])]
+    outer, inner = (f, g) if p["urut"] == "fg" else (g, f)
+    right = _pcomp(outer, inner)
+    wrong = [(_poly(_pcomp(inner, outer)), "M13")]
+    wrong.append((_poly(_naive_lin(outer, inner)), "M21") if len(outer) == 2 else (_poly(_pcomp(outer, inner, naive=True)), "M14"))
+    wrong.append((_poly(_pmul(f, g)), "M12"))
+    return _choice(_uniq([(_poly(right), None)] + wrong), int(p.get("pos", 0)))
+
+
+def g_fn_komp_tahap(p):
+    """Steps at x0: g(x0), f(g(x0)), f(x0), g(f(x0))."""
+    f, g, x = p["f"], p["g"], _fr(p["x"])
+    gx, fx = _pval(g, x), _pval(f, x)
+    return {"langkah": [
+        {"kunci": _fnum(gx)},
+        {"kunci": _fnum(_pval(f, gx)), "salah": _salf((fx * gx, "M12"), (_pval(g, fx), "M13"), avoid=[_sv(_pval(f, gx))])},
+        {"kunci": _fnum(fx)},
+        {"kunci": _fnum(_pval(g, fx)), "salah": _salf((_pval(f, gx), "M13"), avoid=[_sv(_pval(g, fx))])},
+    ]}
+
+
+def g_fn_cari_dalam(p):
+    """f(x) = ax + b and h = f∘g given: g = (h − b)/a, as a choice. Wrong: the sign of b kept (M16), h − f (M20),
+    h divided by a only."""
+    f, h = [_fr(x) for x in p["f"]], [_fr(x) for x in p["h"]]
+    a, b = f[1], f[0]
+    right = [(c - (b if k == 0 else 0)) / a for k, c in enumerate(h)]
+    sign = [(c + (b if k == 0 else 0)) / a for k, c in enumerate(h)]
+    if any(x.denominator != 1 for x in right):
+        raise ValueError("g must have whole coefficients")
+    return _choice(_uniq([(_poly(right), None), (_poly(sign), "M16"), (_poly(_padd(h, f, -1)), "M20"), (_poly([c / a for c in h]), None)]), int(p.get("pos", 0)))
+
+
+def g_fn_cari_luar(p):
+    """g(x) = ax + b and h = g∘f given: f(x0) = (h(x0) − b)/a. Wrong: h(x0) (M20), the sign of b kept (M16)."""
+    g, h, x = [_fr(c) for c in p["g"]], p["h"], _fr(p["x"])
+    hx = _pval(h, x)
+    key = (hx - g[0]) / g[1]
+    return {"kunci": _fnum(key), "salah": _salf((hx, "M20"), ((hx + g[0]) / g[1], "M16"), avoid=[_sv(key)])}
+
+
+def g_inv_linear(p):
+    """Inverse of f(x) = ax + b as a choice: (x − b)/a. Wrong: the sign of b kept (M16), x/a − b (M16), 1/f(x) (M17)."""
+    a, b = int(p["a"]), int(p["b"])
+    s = lambda c: ("+ " if c >= 0 else "− ") + str(abs(c))
+    return _choice([(f"[[x {s(-b)}|{a}]]", None), (f"[[x {s(b)}|{a}]]", "M16"), (f"[[x|{a}]] {s(-b)}", "M16"), (f"[[1|{_poly([b, a])}]]", "M17")], int(p.get("pos", 0)))
+
+
+def g_inv_nilai(p):
+    """f(x) = (ax + b)/c; f⁻¹(y) = (cy − b)/a. Wrong: f(y) (M18), the sign of b kept (M16)."""
+    a, b, c, y = (_fr(p[k]) for k in ("a", "b", "c", "y"))
+    key = (c * y - b) / a
+    return {"kunci": _fnum(key), "salah": _salf(((a * y + b) / c, "M18"), ((c * y + b) / a, "M16"), avoid=[_sv(key)])}
+
+
+def g_inv_tahap(p):
+    """f(x) = ax + b: steps x from y = ax + b at y = y0 (that is f⁻¹(y0)), then the check f(f⁻¹(y0)) = y0."""
+    a, b, y = _fr(p["a"]), _fr(p["b"]), _fr(p["y"])
+    x = (y - b) / a
+    return {"langkah": [
+        {"kunci": _fnum(y - b), "salah": _salf((y + b, "M16"), avoid=[_sv(y - b)])},
+        {"kunci": _fnum(x), "salah": _salf((a * y + b, "M18"), ((y + b) / a, "M16"), avoid=[_sv(x)])},
+        {"kunci": _fnum(y)},
+    ]}
+
+
+GEN.update({k: _tidy(fn) for k, fn in {
+    "ar-rumus": g_ar_rumus, "ar-suku": g_ar_suku, "ar-dua-tahap": g_ar_dua_tahap, "ar-dua": g_ar_dua,
+    "ar-jumlah": g_ar_jumlah, "ar-akhir": g_ar_akhir, "ar-deret-tahap": g_ar_deret_tahap, "ar-deret": g_ar_deret,
+    "geo-rasio": g_geo_rasio, "geo-suku": g_geo_suku, "geo-rumus": g_geo_rumus, "geo-dua-tahap": g_geo_dua_tahap,
+    "geo-dua": g_geo_dua, "geo-jumlah": g_geo_jumlah,
+    "fn-operasi": g_fn_operasi, "fn-kali-nilai": g_fn_kali_nilai, "fn-bagi": g_fn_bagi, "fn-bagi-nilai": g_fn_bagi_nilai,
+    "fn-hasil": g_fn_hasil, "fn-komposisi": g_fn_komposisi, "fn-komp-tahap": g_fn_komp_tahap,
+    "fn-cari-dalam": g_fn_cari_dalam, "fn-cari-luar": g_fn_cari_luar,
+    "inv-linear": g_inv_linear, "inv-nilai": g_inv_nilai, "inv-tahap": g_inv_tahap,
 }.items()})
 
 

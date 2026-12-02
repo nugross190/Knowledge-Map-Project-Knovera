@@ -306,12 +306,12 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const app = $("#app");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-const SUPS = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ", SUPP = "0123456789+−nmabcxy", SUBS = "₀₁₂₃₄₅₆₇₈₉ₖ", SUBP = "0123456789k";
+const SUPS = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ", SUPP = "0123456789+−nmabcxy", SUBS = "₀₁₂₃₄₅₆₇₈₉ₖₙ", SUBP = "0123456789kn";
 // The text faces lack Unicode superscript and subscript characters, so runs of them become <sup>/<sub>.
 // [[a|b]] is a stacked fraction (a over b); math paths write fractions this way.
 function tx(s){
   return String(s).replace(/\[\[(.+?)\|(.+?)\]\]/g, '<span class="frac"><span>$1</span><span>$2</span></span>').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵐᵃᵇᶜˣʸ]+/g, m => "<sup>" + [...m].map(c => SUPP[SUPS.indexOf(c)]).join("") + "</sup>")
-    .replace(/[₀₁₂₃₄₅₆₇₈₉ₖ]+/g, m => "<sub>" + [...m].map(c => SUBP[SUBS.indexOf(c)]).join("") + "</sub>");
+    .replace(/[₀₁₂₃₄₅₆₇₈₉ₖₙ]+/g, m => "<sub>" + [...m].map(c => SUBP[SUBS.indexOf(c)]).join("") + "</sub>");
 }
 const paras = s => String(s).split("\n").map(p => "<p>" + tx(p) + "</p>").join("");
 const nf = x => String(x).replace("-", "−").replace(".", ",");
@@ -1366,6 +1366,85 @@ WIDGET["daerah"] = (el, d) => {
     const q = e.target.closest("[data-q]"); if(q){ const r = pt[+q.dataset.q]; if(r[2] === "=" || d.ganti === false) return; r[2] = OPS[(OPS.indexOf(r[2]) + 1) % OPS.length]; draw(); }
   });
   reset(); draw();
+};
+
+// Exact fractions for the sequence widget: [p, q].
+const gcdI = (a, b) => b ? gcdI(b, a % b) : Math.abs(a);
+const frN = (p, q = 1) => { if(q < 0){ p = -p; q = -q; } const g = gcdI(p, q) || 1; return [p / g, q / g]; };
+const frMul = (a, b) => frN(a[0] * b[0], a[1] * b[1]), frAdd = (a, b) => frN(a[0] * b[1] + b[0] * a[1], a[1] * b[1]);
+const frTxt = a => a[1] === 1 ? nf(a[0]) : (a[0] < 0 ? "−" : "") + '<span class="frac"><span>' + Math.abs(a[0]) + "</span><span>" + a[1] + "</span></span>";
+// Arithmetic and geometric sequences: d {kasus[] ({nama, jenis "aritmetika" | "geometri", a, d (difference or ratio; [p, q] for a fraction)})}.
+WIDGET["barisan"] = (el, d) => {
+  const K = d.kasus;
+  let cur = 0, n = 5;
+  el.innerHTML = '<div class="w-title">Lihat bagaimana setiap suku didapat dari suku sebelumnya</div><div class="row pick">' +
+    K.map((k, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(k.nama) + "</button>").join("") + "</div>" +
+    '<div class="row"><span>n = <b data-n></b></span><button class="btn small" type="button" data-s="-1">−</button><button class="btn small" type="button" data-s="1">+</button></div>' +
+    '<div class="w-table"></div><p class="readout"></p>';
+  function draw(){
+    const k = K[cur], geo = k.jenis === "geometri", a = frN(...[].concat(k.a)), dd = frN(...[].concat(k.d)), terms = [a];
+    for(let i = 1; i < 8; i++) terms.push(geo ? frMul(terms[i - 1], dd) : frAdd(terms[i - 1], dd));
+    let sum = [0, 1]; terms.slice(0, n).forEach(t => { sum = frAdd(sum, t); });
+    $(".w-table", el).innerHTML = terms.map((t, i) => (i ? '<span class="part">' + (geo ? "× " : (dd[0] < 0 ? "" : "+ ")) + frTxt(dd) + "</span>" : "") + '<span class="' + (i < n ? "on" : "") + '">U<sub>' + (i + 1) + "</sub> = " + frTxt(t) + "</span>").join("");
+    const un = terms[n - 1];
+    const half = n % 2 ? '<span class="frac"><span>' + n + "</span><span>2</span></span>" : nf(n / 2);
+    $(".readout", el).innerHTML = geo
+      ? "Rasio r = " + frTxt(dd) + " (suku dibagi suku sebelumnya). U<sub>n</sub> = a · r<sup>n−1</sup>, jadi U<sub>" + n + "</sub> = " + frTxt(a) + " · (" + frTxt(dd) + ")<sup>" + (n - 1) + "</sup> = <b>" + frTxt(un) + "</b>.<br>Jumlah " + n + " suku pertama S<sub>" + n + "</sub> = <b>" + frTxt(sum) + "</b>."
+      : "Beda b = " + frTxt(dd) + " (suku dikurangi suku sebelumnya). U<sub>n</sub> = a + (n − 1)b, jadi U<sub>" + n + "</sub> = " + frTxt(a) + " + " + (n - 1) + " × (" + frTxt(dd) + ") = <b>" + frTxt(un) + "</b>.<br>S<sub>" + n + "</sub> = " + half + " × (" + frTxt(a) + " + " + frTxt(un) + ") = <b>" + frTxt(sum) + "</b>.";
+    $("[data-n]", el).textContent = n;
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ n = Math.max(1, Math.min(8, n + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
+// Polynomials as coefficient lists from the constant up ([3, 2] is 2x + 3).
+function polyTxt(c){
+  let out = "";
+  for(let k = c.length - 1; k >= 0; k--){
+    const a = c[k]; if(!a) continue;
+    const m = Math.abs(a), body = (m === 1 && k ? "" : nf(m)) + (k ? "x" : "") + (k > 1 ? "<sup>" + k + "</sup>" : "");
+    out += out ? (a < 0 ? " − " : " + ") + body : (a < 0 ? "−" : "") + body;
+  }
+  return out || "0";
+}
+const polyVal = (c, x) => c.reduce((s, a, k) => s + a * Math.pow(x, k), 0);
+// Two function machines in either order: d {kasus[] ({nama, f, g})}; the student steps the input x.
+WIDGET["komposisi"] = (el, d) => {
+  const K = d.kasus;
+  let cur = 0, x = 2;
+  el.innerHTML = '<div class="w-title">Masukkan x ke mesin pertama, lalu hasilnya ke mesin kedua</div>' +
+    (K.length > 1 ? '<div class="row pick">' + K.map((k, i) => '<button class="btn small" type="button" data-r="' + i + '">' + esc(k.nama) + "</button>").join("") + "</div>" : "") +
+    '<div class="row"><span>x = <b data-x></b></span><button class="btn small" type="button" data-s="-1">−</button><button class="btn small" type="button" data-s="1">+</button></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const k = K[cur], fx = polyVal(k.f, x), gx = polyVal(k.g, x), W = 380;
+    const row = (y, n1, v1, n2, v2, label) => {
+      let g = TXT(4, y + 30, nf(x), 20, "start", ' font-weight="800"');
+      g += LINE(34, y + 24, 54, y + 24, 2.5) + '<rect x="56" y="' + y + '" width="84" height="48" rx="10" fill="#E8F1FA" stroke="' + C1 + '" stroke-width="2.5"/>' + TXT(98, y + 32, n1, 22, "middle", ' font-weight="800" fill="' + C1 + '"');
+      g += LINE(142, y + 24, 192, y + 24, 2.5) + TXT(167, y + 16, nf(v1), 18, "middle", ' font-weight="800"');
+      g += '<rect x="194" y="' + y + '" width="84" height="48" rx="10" fill="#FDEDE3" stroke="' + C2 + '" stroke-width="2.5"/>' + TXT(236, y + 32, n2, 22, "middle", ' font-weight="800" fill="' + C2 + '"');
+      g += LINE(280, y + 24, 300, y + 24, 2.5) + TXT(304, y + 31, nf(v2), 22, "start", ' font-weight="800" fill="' + C3 + '"') + TXT(W - 2, y - 4, label, 15, "end", ' fill="var(--muted)"');
+      return g;
+    };
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 150" role="img" aria-label="Dua mesin fungsi" font-family="Lato,system-ui,sans-serif">' +
+      row(18, "g", gx, "f", polyVal(k.f, gx), "(f ∘ g)(x)") + row(96, "f", fx, "g", polyVal(k.g, fx), "(g ∘ f)(x)") + "</svg>";
+    const fg = polyVal(k.f, gx), gf = polyVal(k.g, fx);
+    $(".readout", el).innerHTML = "f(x) = " + polyTxt(k.f) + " &nbsp; g(x) = " + polyTxt(k.g) +
+      "<br>(f ∘ g)(" + nf(x) + ") = f(g(" + nf(x) + ")) = f(" + nf(gx) + ") = <b>" + nf(fg) + "</b>" +
+      "<br>(g ∘ f)(" + nf(x) + ") = g(f(" + nf(x) + ")) = g(" + nf(fx) + ") = <b>" + nf(gf) + "</b>" +
+      (fg !== gf ? "<br>Urutan mesin mengubah hasil: pada f ∘ g, g dikerjakan dulu." : "") +
+      "<br>Bandingkan: (f · g)(" + nf(x) + ") = " + nf(fx) + " × " + nf(gx) + " = " + nf(fx * gx) + ".";
+    $("[data-x]", el).textContent = nf(x);
+    $$("[data-r]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.r === cur)));
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ x = Math.max(-5, Math.min(6, x + +s.dataset.s)); draw(); }
+  });
+  draw();
 };
 
 // ---------- items ----------

@@ -767,6 +767,25 @@ class PathsTest(unittest.TestCase):
         pick = j.GEN["pl-uji-titik"]({"pt": [[3, 2, "≥", 6], [1, 1, "<", 5]], "calon": [[2, 3], [1, 2]]})
         self.assertEqual(pick["kunci"], 1)  # (2, 3) lies on the dashed line x + y = 5
 
+    def test_sequence_and_function_generators(self):
+        """Barisan-fungsi path: sequence, series, composition and inverse keys are recomputed exactly."""
+        g = build.jalur.GEN
+        self.assertEqual(g["ar-rumus"]({"a": -1, "b": 2, "pos": 0})["opsi"][0], "Uₙ = 2n − 3")
+        self.assertEqual([s["kunci"] for s in g["ar-dua-tahap"]({"p": 5, "up": 18, "q": 9, "uq": 6, "n": 3})["langkah"]], [-3, 30, 24])
+        self.assertEqual(g["ar-deret"]({"a": 3, "b": 4, "akhir": 43})["kunci"], 253)
+        with self.assertRaises(ValueError):
+            g["ar-deret"]({"a": 3, "b": 4, "akhir": 44})  # 44 is not a term
+        self.assertEqual(g["geo-dua"]({"p": 3, "up": 3, "q": 6, "uq": 81, "n": 8})["kunci"], 729)
+        self.assertEqual(g["geo-jumlah"]({"a": 32, "r": [1, 2], "n": 5})["kunci"], 62)
+        ratio = g["geo-rasio"]({"suku": [[16, 27], [8, 9], [4, 3], 2], "pos": 0})
+        self.assertEqual(ratio["opsi"][0], "[[3|2]]")
+        comp = g["fn-komposisi"]({"f": [1, 2], "g": [2, -3, 1], "urut": "gf", "pos": 0})
+        self.assertEqual(comp["opsi"][:3], ["4x² − 2x", "2x² − 6x + 5", "4x² − 6x"])  # right, f∘g, (2x + 1)² taken as 4x² + 1
+        self.assertEqual(g["fn-cari-dalam"]({"f": [-3, 2], "h": [5, -6, 4], "pos": 0})["opsi"][0], "2x² − 3x + 4")
+        self.assertEqual(g["fn-cari-luar"]({"g": [-1, 2], "h": [-3, 2, 4], "x": 2})["kunci"], 9)
+        self.assertEqual(g["inv-nilai"]({"a": 2, "b": 3, "c": 5, "y": 3})["kunci"], 6)
+        self.assertEqual(g["fn-bagi"]({"f": [-9, 0, 1], "g": [3, 1], "pos": 0})["opsi"][0], "x − 3")
+
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})
         home = build.render_site(site(), {})["index.html"]
