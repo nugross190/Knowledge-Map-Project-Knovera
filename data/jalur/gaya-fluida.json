@@ -1,0 +1,7496 @@
+{
+ "id": "gaya-fluida",
+ "kode": "GGF",
+ "status": "draf",
+ "subject": "Fisika",
+ "map": "fisika",
+ "src": "Kelas XI",
+ "title": "Jalur Gerak, Gaya, dan Fluida Statis",
+ "lead": "Belajar mandiri Fisika kelas XI dalam kartu pendek: resultan dan komponen vektor, GLB dan GLBB, Hukum Newton (bidang datar, bidang miring, tali, dan dua balok), tekanan hidrostatis, Hukum Pascal, dan Hukum Archimedes.",
+ "blurb": "Draf jalur belajar mandiri Fisika kelas XI: vektor, GLB dan GLBB, Hukum Newton, tekanan hidrostatis, Hukum Pascal, dan Hukum Archimedes.",
+ "sesi_menit": 20,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Pythagoras dan akar",
+   "kenapa": "Resultan dua vektor yang tegak lurus dan besar perpindahan dihitung dengan teorema Pythagoras.",
+   "untuk": [
+    "U1",
+    "U2"
+   ],
+   "cek": [
+    "GGF-001",
+    "GGF-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Pada segitiga siku-siku: c² = a² + b², dengan c sisi miring.",
+       "Kuadratkan, jumlahkan, lalu akarkan: √(3² + 4²) = √(9 + 16) = √25 = 5.",
+       "Tripel yang sering muncul: 3-4-5, 6-8-10, 5-12-13, 8-15-17, 9-12-15.",
+       "Sisi tegak yang hilang: b = √(c² − a²)."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung √(9² + 12²).",
+       "langkah": [
+        "9² + 12² = 81 + 144 = 225.",
+        "√225 = 15. Bukan 9 + 12 = 21."
+       ]
+      }
+     }
+    ],
+    "soal": "GGF-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Sinus dan kosinus sudut istimewa",
+   "kenapa": "Menguraikan gaya miring dan menghitung gaya di bidang miring memakai sin dan cos.",
+   "untuk": [
+    "U2",
+    "U6"
+   ],
+   "cek": [
+    "GGF-004",
+    "GGF-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Sudut",
+        "sin",
+        "cos"
+       ],
+       "rows": [
+        [
+         "0°",
+         "0",
+         "1"
+        ],
+        [
+         "30°",
+         "0,5",
+         "≈ 0,87"
+        ],
+        [
+         "37°",
+         "≈ 0,6",
+         "≈ 0,8"
+        ],
+        [
+         "53°",
+         "≈ 0,8",
+         "≈ 0,6"
+        ],
+        [
+         "60°",
+         "≈ 0,87",
+         "0,5"
+        ],
+        [
+         "90°",
+         "1",
+         "0"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Nilai 37° dan 53° adalah pembulatan; soal selalu menuliskannya.",
+       "sin 30° = cos 60° dan sin 37° ≈ cos 53°: sudut yang jumlahnya 90° bertukar nilai sin dan cos."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 50 × cos 37° (cos 37° = 0,8).",
+       "langkah": [
+        "cos 37° = 0,8.",
+        "50 × 0,8 = 40."
+       ]
+      }
+     }
+    ],
+    "soal": "GGF-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Konversi satuan",
+   "kenapa": "Kecepatan sering diberikan dalam km/jam, luas penampang dalam cm², dan volume dalam cm³ atau liter.",
+   "untuk": [
+    "U3",
+    "U10"
+   ],
+   "cek": [
+    "GGF-007",
+    "GGF-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "km/jam ke m/s: bagi 3,6 (1.000 m : 3.600 s). m/s ke km/jam: kalikan 3,6.",
+       "1 cm² = 0,0001 m² (10⁻⁴); 1 cm³ = 0,000001 m³ (10⁻⁶); 1 liter = 0,001 m³.",
+       "Pada Hukum Pascal yang dipakai perbandingan luas, jadi cm² tidak perlu diubah."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Ubah 72 km/jam ke m/s.",
+       "langkah": [
+        "72 km/jam = 72.000 m : 3.600 s.",
+        "= 20 m/s (atau 72 : 3,6 = 20)."
+       ]
+      }
+     }
+    ],
+    "soal": "GGF-009"
+   }
+  },
+  {
+   "id": "P4",
+   "judul": "Persamaan linear satu langkah",
+   "kenapa": "Hukum II Newton ditulis sebagai m·a = F − f lalu diselesaikan untuk a.",
+   "untuk": [
+    "U5",
+    "U7"
+   ],
+   "cek": [
+    "GGF-010",
+    "GGF-011"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Hitung ruas kanan lebih dulu: 4a = 30 − 10 → 4a = 20.",
+       "Bagi kedua ruas dengan bilangan di depan a: a = 20 : 4 = 5.",
+       "Cek: 4 × 5 = 20 = 30 − 10."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Selesaikan 5a = 42 − 12.",
+       "langkah": [
+        "5a = 30.",
+        "a = 30 : 5 = 6."
+       ]
+      }
+     }
+    ],
+    "soal": "GGF-012"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "Vektor dan gerak lurus",
+   "unit": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Hukum Newton",
+   "unit": [
+    "U5",
+    "U6",
+    "U7"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Fluida statis",
+   "unit": [
+    "U8",
+    "U9",
+    "U10"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "Skalar, vektor, dan resultan",
+   "simpul": [
+    "DAS-02"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Dua anak menarik kotak yang sama: satu ke timur dengan 3 N, satu ke utara dengan 4 N.",
+    "soal": "GGF-013"
+   },
+   "media": {
+    "judul": "Menjumlahkan vektor ujung ke pangkal",
+    "alat": [
+     "jumlah-vektor"
+    ],
+    "data": {
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      0,
+      4
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Skalar: nilai dan satuan (massa, waktu, jarak, kelajuan, energi, tekanan). Vektor: nilai, satuan, dan arah (perpindahan, kecepatan, percepatan, gaya).",
+       "Searah: R = F₁ + F₂. Berlawanan: R = |F₁ − F₂|, searah yang lebih besar.",
+       "Tegak lurus: R = √(F₁² + F₂²).",
+       "Banyak langkah: jumlahkan timur–barat (barat negatif) dan utara–selatan (selatan negatif) lebih dulu, lalu pakai Pythagoras."
+      ]
+     },
+     {
+      "jebakan": [
+       "3 N + 4 N yang tegak lurus menghasilkan 5 N, bukan 7 N.",
+       "Jarak (panjang lintasan) tidak sama dengan perpindahan (garis lurus dari awal ke akhir)."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Seorang siswa berjalan 10 m ke timur, 4 m ke barat, lalu 8 m ke utara (1 kotak = 2 m). Tentukan jarak dan besar perpindahannya.",
+    "fig": "vektor",
+    "p": {
+     "legs": [
+      [
+       5,
+       0
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "kotak": 2,
+     "satuan": "m"
+    },
+    "langkah": [
+     "Timur–barat: 10 m ke timur lalu 4 m ke barat, bersih 6 m ke timur (komponen i).",
+     "Utara: 8 m (komponen j). Jarak = 10 + 4 + 8 = 22 m.",
+     "Perpindahan = √(6² + 8²) = √100 = 10 m."
+    ]
+   },
+   "bersama": "GGF-014",
+   "sendiri": [
+    "GGF-015",
+    "GGF-016",
+    "GGF-017",
+    "GGF-018"
+   ],
+   "ringkas": [
+    "Vektor punya arah; skalar tidak.",
+    "Searah dijumlah, berlawanan dikurangkan, tegak lurus memakai Pythagoras.",
+    "Kurangkan langkah yang berlawanan sebelum memakai Pythagoras."
+   ],
+   "lanjut": "Bagaimana jika gaya membentuk sudut miring, bukan tegak lurus?"
+  },
+  {
+   "id": "U2",
+   "judul": "Menguraikan vektor",
+   "simpul": [
+    "DAS-02"
+   ],
+   "butuh": [
+    "P1",
+    "P2"
+   ],
+   "kait": {
+    "teks": "Sebuah kotak ditarik dengan tali yang miring 60° terhadap lantai.",
+    "soal": "GGF-019"
+   },
+   "media": {
+    "judul": "Komponen x dan y sebuah vektor",
+    "alat": [
+     "panah"
+    ],
+    "data": {
+     "batas": [
+      -6,
+      6,
+      -6,
+      6
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Vektor F yang membentuk sudut θ dengan sumbu x diuraikan menjadi F<sub>x</sub> = F cos θ dan F<sub>y</sub> = F sin θ.",
+       "Banyak vektor: jumlahkan semua komponen x (R<sub>x</sub>) dan semua komponen y (R<sub>y</sub>), lalu R = √(R<sub>x</sub>² + R<sub>y</sub>²).",
+       "Dua gaya bersudut θ: R = √(F₁² + F₂² + 2F₁F₂ cos θ). Untuk θ = 90° rumus ini menjadi Pythagoras."
+      ]
+     },
+     {
+      "jebakan": [
+       "Jika sudut diukur dari sumbu y, F<sub>x</sub> = F sin θ. Selalu lihat dari mana sudutnya diukur."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Gaya 50 N membentuk sudut 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8). Tentukan komponen horizontal dan vertikalnya.",
+    "langkah": [
+     "Sudut diukur dari horizontal (sumbu x), jadi F<sub>x</sub> memakai cos.",
+     "F<sub>x</sub> = 50 × 0,8 = 40 N; F<sub>y</sub> = 50 × 0,6 = 30 N.",
+     "Cek: √(40² + 30²) = √2.500 = 50 N, kembali ke gaya semula."
+    ]
+   },
+   "bersama": "GGF-020",
+   "sendiri": [
+    "GGF-021",
+    "GGF-022",
+    "GGF-023"
+   ],
+   "ringkas": [
+    "F<sub>x</sub> = F cos θ, F<sub>y</sub> = F sin θ (θ dari sumbu x).",
+    "Jumlahkan per sumbu, lalu R = √(R<sub>x</sub>² + R<sub>y</sub>²).",
+    "Dua gaya bersudut: R² = F₁² + F₂² + 2F₁F₂ cos θ."
+   ],
+   "lanjut": "Vektor perpindahan dan kecepatan dipakai untuk menjelaskan gerak lurus. Bagaimana jika kecepatannya tetap?"
+  },
+  {
+   "id": "U3",
+   "judul": "Gerak lurus beraturan",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Spidometer mobil di jalan tol lurus menunjuk 80 km/jam terus-menerus.",
+    "soal": "GGF-024"
+   },
+   "media": {
+    "judul": "Dua benda dengan kecepatan tetap",
+    "alat": [
+     "dua-benda"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Berpapasan",
+       "tmax": 20,
+       "satuan": "m",
+       "langkah": 100,
+       "benda": [
+        {
+         "nama": "A",
+         "x0": 0,
+         "v": 20
+        },
+        {
+         "nama": "B",
+         "x0": 900,
+         "v": -25
+        }
+       ]
+      },
+      {
+       "nama": "Menyusul",
+       "tmax": 40,
+       "satuan": "m",
+       "langkah": 100,
+       "benda": [
+        {
+         "nama": "Bus",
+         "x0": 0,
+         "v": 20
+        },
+        {
+         "nama": "Truk",
+         "x0": 150,
+         "v": 15
+        }
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "GLB: kecepatan tetap, percepatan nol. s = v × t.",
+       "Kelajuan rata-rata = jarak total : waktu total.",
+       "Berpapasan (saling mendekat): t = jarak : (v₁ + v₂).",
+       "Menyusul (searah): t = jarak awal : (v₁ − v₂)."
+      ]
+     },
+     {
+      "jebakan": [
+       "Rata-rata dua kelajuan bukan kelajuan rata-rata, kecuali waktunya sama."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Mobil dan motor berangkat bersamaan dari dua titik yang berjarak 900 m dan saling mendekat dengan kecepatan tetap 20 m/s dan 25 m/s. Kapan dan di mana keduanya berpapasan?",
+    "langkah": [
+     "Jarak berkurang 20 + 25 = 45 m setiap sekon.",
+     "t = 900 : 45 = 20 s.",
+     "Mobil menempuh 20 × 20 = 400 m; motor 25 × 20 = 500 m; jumlahnya 900 m (cek)."
+    ]
+   },
+   "bersama": "GGF-025",
+   "sendiri": [
+    "GGF-026",
+    "GGF-027",
+    "GGF-028",
+    "GGF-029",
+    "GGF-030"
+   ],
+   "ringkas": [
+    "GLB: v tetap, a = 0, s = v × t.",
+    "Berpapasan: jumlah kecepatan. Menyusul: selisih kecepatan.",
+    "Kelajuan rata-rata = jarak total : waktu total."
+   ],
+   "lanjut": "Bagaimana menghitung jarak jika kecepatannya berubah secara teratur?"
+  },
+  {
+   "id": "U4",
+   "judul": "GLBB dan jatuh bebas",
+   "simpul": [
+    "MEK-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Motor mulai dari diam dan dipercepat tetap 2 m/s² selama 10 s; kecepatannya menjadi 20 m/s.",
+    "soal": "GGF-031"
+   },
+   "media": {
+    "judul": "Kemiringan dan luas pada grafik v–t",
+    "alat": [
+     "grafik"
+    ],
+    "data": {
+     "grafik": [
+      {
+       "nama": "Dipercepat",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         4
+        ],
+        [
+         4,
+         16
+        ]
+       ]
+      },
+      {
+       "nama": "Direm",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         20
+        ],
+        [
+         4,
+         0
+        ]
+       ]
+      },
+      {
+       "nama": "Dipercepat lalu tetap",
+       "jenis": "v-t",
+       "titik": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         20
+        ],
+        [
+         10,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "GLBB: percepatan tetap. v = v₀ + at; s = v₀t + ½at²; v² = v₀² + 2as; s = ½(v₀ + v)t.",
+       "Direm: a negatif. Dari v₀ sampai berhenti: perlambatan = v₀ : t, jarak = v₀² : (2a).",
+       "Jatuh bebas: v₀ = 0, a = g = 10 m/s². t = √(2h : g), v = √(2gh). Massa tidak berpengaruh.",
+       "Pada grafik v–t: kemiringan = percepatan, luas = jarak."
+      ]
+     },
+     {
+      "jebakan": [
+       "s = v × t hanya untuk kecepatan tetap. Pada GLBB, ½ dan t² wajib ada."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Mobil yang melaju 4 m/s dipercepat tetap 3 m/s² selama 4 s. Berapa jarak yang ditempuh?",
+    "fig": "grafik",
+    "p": {
+     "jenis": "v-t",
+     "titik": [
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       16
+      ]
+     ],
+     "luas": [
+      0,
+      0
+     ]
+    },
+    "langkah": [
+     "v₀t = 4 × 4 = 16 m (persegi panjang di bawah 4 m/s).",
+     "½at² = ½ × 3 × 4² = 24 m (segitiga di atasnya).",
+     "s = 16 + 24 = 40 m, sama dengan luas trapesium ½ × (4 + 16) × 4."
+    ]
+   },
+   "bersama": "GGF-032",
+   "sendiri": [
+    "GGF-033",
+    "GGF-034",
+    "GGF-035",
+    "GGF-036",
+    "GGF-037"
+   ],
+   "ringkas": [
+    "v = v₀ + at; s = v₀t + ½at²; v² = v₀² + 2as.",
+    "Jatuh bebas: t = √(2h : g), tidak bergantung massa.",
+    "Luas di bawah grafik v–t = jarak."
+   ],
+   "lanjut": "Apa yang menyebabkan benda dipercepat?"
+  },
+  {
+   "id": "U5",
+   "judul": "Hukum I dan II Newton",
+   "simpul": [
+    "MEK-03"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Wahana antariksa jauh dari planet mematikan mesinnya.",
+    "soal": "GGF-038"
+   },
+   "media": {
+    "judul": "Resultan gaya dan percepatan",
+    "alat": [
+     "newton"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "Kotak di lantai",
+       "m": 5,
+       "F": 40,
+       "f": 10
+      },
+      {
+       "nama": "Lantai licin",
+       "m": 8,
+       "F": 24,
+       "f": 0
+      },
+      {
+       "nama": "Kecepatan tetap",
+       "m": 10,
+       "F": 30,
+       "f": 30
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Hukum I: jika ΣF = 0, benda diam tetap diam dan benda bergerak tetap GLB (kelembaman).",
+       "Hukum II: ΣF = m·a. Percepatan searah resultan gaya.",
+       "Gaya gesek melawan gerak: ΣF = F − f.",
+       "Hukum III: aksi dan reaksi sama besar, berlawanan arah, bekerja pada dua benda berbeda."
+      ]
+     },
+     {
+      "jebakan": [
+       "Benda yang bergerak dengan kecepatan tetap mempunyai resultan gaya nol.",
+       "Aksi–reaksi tidak saling meniadakan karena bekerja pada benda berbeda."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Balok 5 kg ditarik gaya horizontal 40 N di lantai. Gaya gesek yang bekerja 10 N. Tentukan percepatannya.",
+    "langkah": [
+     "Gaya gesek berlawanan dengan tarikan: ΣF = 40 − 10 = 30 N.",
+     "a = ΣF : m = 30 : 5 = 6 m/s².",
+     "Jika gaya gesek juga 40 N, ΣF = 0: balok diam atau bergerak dengan kecepatan tetap (Hukum I)."
+    ]
+   },
+   "bersama": "GGF-039",
+   "sendiri": [
+    "GGF-040",
+    "GGF-041",
+    "GGF-042",
+    "GGF-043"
+   ],
+   "ringkas": [
+    "ΣF = 0 ⇔ diam atau GLB.",
+    "ΣF = m·a; gesekan dikurangkan.",
+    "Aksi–reaksi: dua benda, sama besar, berlawanan arah."
+   ],
+   "lanjut": "Bagaimana jika benda berada di bidang miring, atau ada gaya yang menekan dan menarik ke atas?"
+  },
+  {
+   "id": "U6",
+   "judul": "Berat, gaya normal, dan bidang miring",
+   "simpul": [
+    "MEK-03"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Bola 1 kg dan 5 kg dilepas bersamaan di bidang miring licin.",
+    "soal": "GGF-044"
+   },
+   "media": {
+    "judul": "Menguraikan berat di bidang miring",
+    "alat": [
+     "bidang-miring"
+    ],
+    "data": {
+     "sudut": [
+      30,
+      37,
+      53
+     ],
+     "m": [
+      2,
+      4,
+      5
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Berat w = mg selalu ke bawah. Massa tetap; berat bergantung pada g.",
+       "Di bidang datar tanpa gaya vertikal lain, N = mg. Tarikan ke atas mengurangi N; tekanan ke bawah menambah N.",
+       "Di bidang miring, berat diuraikan: sejajar bidang mg sin θ, tegak lurus bidang mg cos θ.",
+       "Bidang miring licin: a = g sin θ dan N = mg cos θ."
+      ]
+     },
+     {
+      "jebakan": [
+       "Percepatan di bidang miring licin tidak bergantung pada massa."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Balok 4 kg meluncur pada bidang miring licin bersudut 37° (sin 37° = 0,6; cos 37° = 0,8). Tentukan percepatan dan gaya normalnya.",
+    "langkah": [
+     "w = 4 × 10 = 40 N.",
+     "Sejajar bidang: 40 × 0,6 = 24 N, jadi a = 24 : 4 = 6 m/s² (= g sin 37°).",
+     "Tegak lurus bidang: N = 40 × 0,8 = 32 N, bukan 40 N."
+    ]
+   },
+   "bersama": "GGF-045",
+   "sendiri": [
+    "GGF-046",
+    "GGF-047",
+    "GGF-048"
+   ],
+   "ringkas": [
+    "w = mg; massa tidak berubah.",
+    "N = mg hanya jika tidak ada gaya vertikal lain.",
+    "Bidang miring licin: a = g sin θ, N = mg cos θ."
+   ],
+   "lanjut": "Bagaimana gaya diteruskan melalui tali?"
+  },
+  {
+   "id": "U7",
+   "judul": "Tegangan tali dan sistem dua benda",
+   "simpul": [
+    "MEK-03"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Dua balok dihubungkan tali; gaya 30 N menarik salah satunya.",
+    "soal": "GGF-049"
+   },
+   "media": {
+    "judul": "Dua balok yang dihubungkan tali",
+    "alat": [
+     "dua-balok"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "nama": "4 kg dan 6 kg",
+       "m1": 6,
+       "m2": 4,
+       "F": 30
+      },
+      {
+       "nama": "2 kg dan 3 kg",
+       "m1": 2,
+       "m2": 3,
+       "F": 20
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Tali vertikal: tulis ΣF = ma dengan arah percepatan positif. Ke atas: T = m(g + a); ke bawah: T = m(g − a); diam atau v tetap: T = mg.",
+       "Dua balok di lantai licin: a = F : (m₁ + m₂).",
+       "Tegangan = massa balok yang hanya ditarik tali × a.",
+       "Balok di meja ditarik beban tergantung: a = m<sub>gantung</sub>g : (m<sub>meja</sub> + m<sub>gantung</sub>)."
+      ]
+     },
+     {
+      "jebakan": [
+       "Tegangan tali selalu lebih kecil dari gaya luar yang menarik sistem."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Balok 4 kg dan 6 kg dihubungkan tali di lantai licin. Balok 6 kg ditarik gaya 30 N menjauhi balok 4 kg. Tentukan percepatan dan tegangan tali.",
+    "langkah": [
+     "Sistem: a = 30 : (4 + 6) = 3 m/s².",
+     "Tali hanya menarik balok 4 kg: T = 4 × 3 = 12 N.",
+     "Cek pada balok 6 kg: 30 − 12 = 18 N = 6 × 3."
+    ]
+   },
+   "bersama": "GGF-050",
+   "sendiri": [
+    "GGF-051",
+    "GGF-052",
+    "GGF-053"
+   ],
+   "ringkas": [
+    "T = m(g ± a) pada tali vertikal.",
+    "a sistem = gaya luar : massa total.",
+    "T = massa yang ditarik tali × a."
+   ],
+   "lanjut": "Gaya dan tekanan juga bekerja di dalam zat cair. Seberapa besar tekanan air di kedalaman tertentu?"
+  },
+  {
+   "id": "U8",
+   "judul": "Tekanan hidrostatis",
+   "simpul": [
+    "FLT-01"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Tiga wadah berbeda bentuk diisi air setinggi 30 cm.",
+    "soal": "GGF-054"
+   },
+   "media": {
+    "judul": "Tekanan bergantung pada kedalaman",
+    "alat": [
+     "hidrostatis"
+    ],
+    "data": {
+     "zat": [
+      {
+       "nama": "Air",
+       "rho": 1000
+      },
+      {
+       "nama": "Minyak",
+       "rho": 800
+      },
+      {
+       "nama": "Air laut",
+       "rho": 1025
+      }
+     ],
+     "hmax": 10
+    },
+    "isi": [
+     {
+      "li": [
+       "Tekanan P = F : A (Pa = N/m²).",
+       "Tekanan hidrostatis P<sub>h</sub> = ρgh, dengan h kedalaman dari permukaan.",
+       "P<sub>h</sub> tidak bergantung pada bentuk atau luas wadah.",
+       "Tekanan mutlak = P₀ + ρgh, dengan P₀ ≈ 1,0 × 10⁵ Pa."
+      ]
+     },
+     {
+      "jebakan": [
+       "h diukur dari permukaan, bukan dari dasar."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Seorang penyelam berada pada kedalaman 5 m di laut (ρ = 1.025 kg/m³, g = 10 m/s², P₀ = 1,0 × 10⁵ Pa). Tentukan tekanan hidrostatis dan tekanan mutlaknya.",
+    "langkah": [
+     "P<sub>h</sub> = 1.025 × 10 × 5 = 51.250 Pa.",
+     "Tekanan mutlak = 100.000 + 51.250 = 151.250 Pa.",
+     "Di kedalaman 10 m tekanan hidrostatisnya dua kali: 102.500 Pa."
+    ]
+   },
+   "bersama": "GGF-055",
+   "sendiri": [
+    "GGF-056",
+    "GGF-057",
+    "GGF-058"
+   ],
+   "ringkas": [
+    "P<sub>h</sub> = ρgh, h dari permukaan.",
+    "Bentuk wadah tidak berpengaruh.",
+    "Tekanan mutlak = P₀ + ρgh."
+   ],
+   "lanjut": "Bagaimana jika zat cair berada di ruang tertutup dan ditekan?"
+  },
+  {
+   "id": "U9",
+   "judul": "Hukum Pascal",
+   "simpul": [
+    "FLT-01"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Montir mengangkat mobil 1 ton dengan dongkrak hidrolik.",
+    "soal": "GGF-059"
+   },
+   "media": {
+    "judul": "Dongkrak hidrolik",
+    "alat": [
+     "hidrolik"
+    ],
+    "data": {
+     "a1": [
+      5,
+      10,
+      20
+     ],
+     "a2": [
+      100,
+      200,
+      500
+     ],
+     "F1": [
+      20,
+      50,
+      100
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Hukum Pascal: tekanan pada zat cair dalam ruang tertutup diteruskan sama besar ke segala arah.",
+       "Alat hidrolik: F₁/A₁ = F₂/A₂.",
+       "Penampang lingkaran: A sebanding dengan d², jadi F₂ : F₁ = (d₂ : d₁)².",
+       "Contoh: dongkrak, pengangkat mobil, rem hidrolik, kursi dokter gigi."
+      ]
+     },
+     {
+      "jebakan": [
+       "Yang sama di kedua penampang adalah tekanannya, bukan gayanya."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Dongkrak hidrolik mempunyai penampang kecil 10 cm² dan penampang besar 500 cm². Berapa gaya minimum pada penampang kecil untuk mengangkat mobil 1.000 kg (g = 10 m/s²)?",
+    "langkah": [
+     "Berat mobil = 1.000 × 10 = 10.000 N.",
+     "A₂ : A₁ = 500 : 10 = 50.",
+     "F₁ = 10.000 : 50 = 200 N. cm² boleh dipakai karena yang dipakai perbandingannya."
+    ]
+   },
+   "bersama": "GGF-060",
+   "sendiri": [
+    "GGF-061",
+    "GGF-062",
+    "GGF-063"
+   ],
+   "ringkas": [
+    "Tekanan diteruskan sama besar.",
+    "F₁/A₁ = F₂/A₂.",
+    "Diameter: kuadratkan perbandingannya."
+   ],
+   "lanjut": "Mengapa benda terasa lebih ringan di dalam air?"
+  },
+  {
+   "id": "U10",
+   "judul": "Hukum Archimedes",
+   "simpul": [
+    "FLT-01"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Batu yang sama terasa lebih ringan saat diangkat di dalam air.",
+    "soal": "GGF-064"
+   },
+   "media": {
+    "judul": "Gaya ke atas dan volume tercelup",
+    "alat": [
+     "archimedes"
+    ],
+    "data": {
+     "benda": [
+      {
+       "nama": "Batu",
+       "rho": 2500,
+       "V": 2
+      },
+      {
+       "nama": "Kayu",
+       "rho": 600,
+       "V": 5
+      },
+      {
+       "nama": "Es",
+       "rho": 920,
+       "V": 4
+      }
+     ],
+     "zat": [
+      {
+       "nama": "Air",
+       "rho": 1000
+      },
+      {
+       "nama": "Minyak",
+       "rho": 800
+      }
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Hukum Archimedes: benda dalam fluida mendapat gaya ke atas sebesar berat fluida yang dipindahkannya: F<sub>A</sub> = ρ<sub>f</sub> g V<sub>celup</sub>.",
+       "Berat semu = berat di udara − F<sub>A</sub>.",
+       "Tenggelam: ρ<sub>benda</sub> > ρ<sub>f</sub>. Melayang: sama. Terapung: lebih kecil, dan V<sub>celup</sub> : V = ρ<sub>benda</sub> : ρ<sub>f</sub>."
+      ]
+     },
+     {
+      "jebakan": [
+       "Pakai massa jenis fluida dan volume yang tercelup, bukan massa jenis benda."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Batu ditimbang 30 N di udara dan 18 N saat tercelup seluruhnya dalam air. Tentukan gaya ke atas, volume, dan massa jenis batu.",
+    "langkah": [
+     "F<sub>A</sub> = 30 − 18 = 12 N.",
+     "V = 12 : (1.000 × 10) = 0,0012 m³ = 1,2 liter.",
+     "ρ = m : V = 3 kg : 0,0012 m³ = 2.500 kg/m³."
+    ]
+   },
+   "bersama": "GGF-065",
+   "sendiri": [
+    "GGF-066",
+    "GGF-067",
+    "GGF-068"
+   ],
+   "ringkas": [
+    "F<sub>A</sub> = ρ<sub>f</sub> g V<sub>celup</sub>.",
+    "Gaya ke atas = berat di udara − berat semu.",
+    "Terapung: bagian tercelup = ρ<sub>benda</sub> : ρ<sub>f</sub>."
+   ],
+   "lanjut": "Ujian akhir menggabungkan ketiga paket."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari ketiga paket diacak, termasuk empat soal setara TKA. Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "GGF-015",
+   "GGF-017",
+   "GGF-021",
+   "GGF-027",
+   "GGF-028",
+   "GGF-029",
+   "GGF-034",
+   "GGF-036",
+   "GGF-041",
+   "GGF-042",
+   "GGF-046",
+   "GGF-048",
+   "GGF-051",
+   "GGF-052",
+   "GGF-056",
+   "GGF-062",
+   "GGF-066",
+   "GGF-067",
+   "GGF-069",
+   "GGF-070",
+   "GGF-071",
+   "GGF-072"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Vektor dijumlah seperti bilangan biasa",
+   "teks": "Besar resultan sama dengan jumlah besar vektor hanya jika semuanya searah. Untuk arah yang berbeda, uraikan per sumbu atau pakai Pythagoras (tegak lurus) dan rumus kosinus (sudut lain)."
+  },
+  "M02": {
+   "judul": "Arah berlawanan diabaikan",
+   "teks": "Vektor yang berlawanan arah saling mengurangi. Beri tanda: timur dan utara positif, barat dan selatan negatif, lalu jumlahkan dengan tandanya."
+  },
+  "M03": {
+   "judul": "sin dan cos tertukar, atau vektor tidak diuraikan",
+   "teks": "Jika sudut θ diukur dari sumbu x, komponen x = F cos θ dan komponen y = F sin θ. Gaya miring tidak boleh dipakai utuh sebagai komponennya."
+  },
+  "M04": {
+   "judul": "Skalar dan vektor tertukar",
+   "teks": "Vektor memerlukan arah: perpindahan, kecepatan, percepatan, gaya, berat. Jarak, kelajuan, massa, waktu, suhu, energi, usaha, daya, tekanan, dan volume adalah skalar."
+  },
+  "M05": {
+   "judul": "Jarak dipakai sebagai perpindahan",
+   "teks": "Jarak = panjang seluruh lintasan. Perpindahan = garis lurus dari posisi awal ke posisi akhir, sehingga tidak pernah lebih besar daripada jarak."
+  },
+  "M06": {
+   "judul": "Hubungan dibagi terbalik",
+   "teks": "Periksa satuannya: s = v × t (m = m/s × s), v = s : t, t = s : v, a = Δv : t, a = F : m. Membalik pembagian menghasilkan satuan yang salah."
+  },
+  "M07": {
+   "judul": "Kelajuan rata-rata = rata-rata kelajuan",
+   "teks": "Kelajuan rata-rata = jarak total : waktu total. Merata-ratakan dua kelajuan hanya benar jika waktu tempuh kedua bagian sama."
+  },
+  "M08": {
+   "judul": "Berpapasan memakai selisih kecepatan",
+   "teks": "Dua benda yang saling mendekat memperpendek jarak di antara keduanya sebesar v₁ + v₂ setiap sekon. Waktu berpapasan = jarak : (v₁ + v₂)."
+  },
+  "M09": {
+   "judul": "Menyusul memakai jumlah kecepatan",
+   "teks": "Jika searah, pengejar hanya mendekat sebesar v₁ − v₂ setiap sekon. Waktu menyusul = jarak awal : (v₁ − v₂)."
+  },
+  "M10": {
+   "judul": "Faktor ½ atau 2 terlupa",
+   "teks": "s = v₀t + ½at², h = ½gt², s = v₀² : (2a), dan luas segitiga = ½ × alas × tinggi. Faktor ½ dan 2 ini berasal dari kecepatan yang berubah secara merata."
+  },
+  "M11": {
+   "judul": "s = v × t dipakai pada GLBB",
+   "teks": "Jika kecepatan berubah, kecepatan akhir × waktu terlalu besar. Pakai s = v₀t + ½at² atau s = ½(v₀ + v) × t."
+  },
+  "M12": {
+   "judul": "Lupa mengakarkan",
+   "teks": "Dari t² = 2h : g atau v² = 2gh, langkah terakhir adalah menarik akarnya. Periksa satuan: √(m : m/s²) = s."
+  },
+  "M13": {
+   "judul": "Kecepatan awal dilupakan",
+   "teks": "v = v₀ + at: kecepatan akhir = kecepatan awal ditambah perubahannya. Hanya jika benda mula-mula diam, v = at."
+  },
+  "M14": {
+   "judul": "Kecepatan tetap dan percepatan tetap tertukar",
+   "teks": "GLB: kecepatan tetap, percepatan nol. GLBB: percepatan tetap, kecepatan berubah sama banyak setiap sekon."
+  },
+  "M15": {
+   "judul": "Benda bergerak dianggap perlu gaya",
+   "teks": "Hukum I: tanpa resultan gaya, benda yang bergerak tetap bergerak lurus beraturan. Gaya diperlukan untuk mengubah kecepatan, bukan untuk mempertahankannya."
+  },
+  "M16": {
+   "judul": "Gaya gesek diabaikan atau ditambahkan",
+   "teks": "Gaya gesek melawan gerak, jadi dikurangkan dari gaya tarik: ΣF = F − f. Percepatan dihitung dari resultan ini."
+  },
+  "M17": {
+   "judul": "Massa dan berat tertukar",
+   "teks": "Massa (kg) tidak berubah; berat w = mg (N). Jika soal menyebut massa, kalikan g untuk mendapat gaya; jika menyebut berat, bagi g untuk mendapat massa. Percepatan tidak dikali massa."
+  },
+  "M18": {
+   "judul": "Bidang miring: sudut diabaikan atau sin–cos tertukar",
+   "teks": "Di bidang miring licin, gaya penggerak = mg sin θ dan a = g sin θ (tidak bergantung massa). Gaya normal = mg cos θ."
+  },
+  "M19": {
+   "judul": "Tegangan tali dianggap sama dengan berat",
+   "teks": "T = mg hanya jika benda diam atau kecepatannya tetap. Dipercepat ke atas: T = m(g + a); dipercepat ke bawah: T = m(g − a)."
+  },
+  "M20": {
+   "judul": "Tegangan tali = gaya tarik",
+   "teks": "Pada dua balok yang dihubungkan tali, tali hanya mempercepat balok yang ditariknya. T = (massa balok itu) × a, selalu lebih kecil dari gaya luar."
+  },
+  "M21": {
+   "judul": "Percepatan sistem dari satu massa saja",
+   "teks": "Semua benda yang terhubung tali bergerak bersama. a = gaya penggerak : massa total semua benda."
+  },
+  "M22": {
+   "judul": "Aksi–reaksi dianggap bekerja pada benda yang sama",
+   "teks": "Pasangan aksi–reaksi selalu bekerja pada dua benda berbeda (A pada B, B pada A), jadi tidak saling meniadakan. Hukum I (kelembaman) dan II (a = F/m) adalah hukum yang lain."
+  },
+  "M23": {
+   "judul": "g atau ρ terlupa",
+   "teks": "Tekanan hidrostatis P = ρgh dan gaya ke atas F<sub>A</sub> = ρgV memuat ketiga faktor. ρh saja satuannya kg/m², bukan Pa atau N."
+  },
+  "M24": {
+   "judul": "Kedalaman diukur dari dasar",
+   "teks": "h pada ρgh adalah jarak dari permukaan zat cair ke titik itu. Jika diketahui tinggi titik dari dasar, h = kedalaman total − tinggi itu."
+  },
+  "M25": {
+   "judul": "Tekanan hidrostatis dikira bergantung pada bentuk wadah",
+   "teks": "P = ρgh hanya bergantung pada jenis zat cair, g, dan kedalaman. Bentuk, luas alas, dan banyaknya zat cair tidak berpengaruh."
+  },
+  "M26": {
+   "judul": "Hukum Pascal dibalik atau gaya dianggap diteruskan",
+   "teks": "Yang diteruskan sama besar adalah tekanan, bukan gaya. F₁/A₁ = F₂/A₂: penampang besar mendapat gaya besar."
+  },
+  "M27": {
+   "judul": "Diameter tidak dikuadratkan",
+   "teks": "Luas lingkaran sebanding dengan kuadrat diameter. Diameter 5 kali berarti luas 25 kali, jadi gaya juga 25 kali."
+  },
+  "M28": {
+   "judul": "Massa jenis benda dan fluida tertukar",
+   "teks": "Gaya ke atas memakai massa jenis zat cair dan volume yang tercelup. Bagian tercelup benda terapung = ρ<sub>benda</sub> : ρ<sub>fluida</sub>. Kapal, hidrometer, dan balon memakai Archimedes."
+  },
+  "M29": {
+   "judul": "Satuan tidak dikonversi atau dikonversi terbalik",
+   "teks": "1 cm² = 10⁻⁴ m², 1 cm³ = 10⁻⁶ m³, 1 liter = 10⁻³ m³; km/jam : 3,6 = m/s. Ubah ke satuan SI sebelum masuk rumus yang tidak berbentuk perbandingan."
+  },
+  "M30": {
+   "judul": "Berat semu dianggap gaya ke atas",
+   "teks": "Angka neraca di dalam air adalah berat semu. Gaya ke atas = berat di udara − berat semu."
+  },
+  "M31": {
+   "judul": "Urutan operasi salah",
+   "teks": "Pada m·a = F − f, hitung ruas kanan lebih dulu, baru bagi dengan m. Membagi F dulu lalu mengurangkan f memberi hasil yang berbeda."
+  },
+  "M32": {
+   "judul": "Tekanan udara luar dilupakan",
+   "teks": "Tekanan mutlak di dalam zat cair = P₀ + ρgh. Tekanan hidrostatis saja belum termasuk tekanan udara di permukaan."
+  },
+  "M33": {
+   "judul": "Gaya normal dianggap selalu mg",
+   "teks": "N = mg hanya di bidang datar tanpa gaya vertikal lain. Tarikan ke atas mengurangi N, tekanan ke bawah menambah N, dan di bidang miring N = mg cos θ."
+  }
+ },
+ "soal": [
+  {
+   "id": "GGF-001",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-pyth",
+   "bantuan": [
+    "Kuadratkan kedua bilangan, jumlahkan, lalu akarkan.",
+    "√(a² + b²), bukan a + b."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung √(6² + 8²).",
+     "p": {
+      "a": 6,
+      "b": 8
+     },
+     "pembahasan": [
+      "6² + 8² = 36 + 64 = 100.",
+      "√100 = 10."
+     ],
+     "kunci": 10,
+     "salah": [
+      {
+       "nilai": 14,
+       "m": "M01"
+      },
+      {
+       "nilai": 100,
+       "m": "M12"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung √(5² + 12²).",
+     "p": {
+      "a": 5,
+      "b": 12
+     },
+     "pembahasan": [
+      "5² + 12² = 25 + 144 = 169.",
+      "√169 = 13."
+     ],
+     "kunci": 13,
+     "salah": [
+      {
+       "nilai": 17,
+       "m": "M01"
+      },
+      {
+       "nilai": 169,
+       "m": "M12"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung √(9² + 12²).",
+     "p": {
+      "a": 9,
+      "b": 12
+     },
+     "pembahasan": [
+      "9² + 12² = 81 + 144 = 225.",
+      "√225 = 15."
+     ],
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 21,
+       "m": "M01"
+      },
+      {
+       "nilai": 225,
+       "m": "M12"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-002",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-pyth",
+   "bantuan": [
+    "Sisi miring c dan satu sisi a diketahui: sisi lain = √(c² − a²).",
+    "Kurangkan kuadratnya, bukan bilangannya."
+   ],
+   "varian": [
+    {
+     "soal": "Sisi miring segitiga siku-siku 10 cm dan salah satu sisi tegaknya 6 cm. Berapa panjang sisi tegak yang lain?",
+     "p": {
+      "c": 10,
+      "a": 6
+     },
+     "pembahasan": [
+      "10² − 6² = 100 − 36 = 64.",
+      "√64 = 8."
+     ],
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M01"
+      },
+      {
+       "nilai": 64,
+       "m": "M12"
+      }
+     ],
+     "satuan": "cm"
+    },
+    {
+     "soal": "Sisi miring segitiga siku-siku 17 cm dan salah satu sisi tegaknya 8 cm. Berapa panjang sisi tegak yang lain?",
+     "p": {
+      "c": 17,
+      "a": 8
+     },
+     "pembahasan": [
+      "17² − 8² = 289 − 64 = 225.",
+      "√225 = 15."
+     ],
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M01"
+      },
+      {
+       "nilai": 225,
+       "m": "M12"
+      }
+     ],
+     "satuan": "cm"
+    },
+    {
+     "soal": "Sisi miring segitiga siku-siku 25 cm dan salah satu sisi tegaknya 7 cm. Berapa panjang sisi tegak yang lain?",
+     "p": {
+      "c": 25,
+      "a": 7
+     },
+     "pembahasan": [
+      "25² − 7² = 625 − 49 = 576.",
+      "√576 = 24."
+     ],
+     "kunci": 24,
+     "salah": [
+      {
+       "nilai": 18,
+       "m": "M01"
+      },
+      {
+       "nilai": 576,
+       "m": "M12"
+      }
+     ],
+     "satuan": "cm"
+    }
+   ]
+  },
+  {
+   "id": "GGF-003",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-pyth",
+   "bantuan": [
+    "Kuadratkan, jumlahkan, akarkan."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung √(3² + 4²).",
+     "p": {
+      "a": 3,
+      "b": 4
+     },
+     "pembahasan": [
+      "3² + 4² = 9 + 16 = 25.",
+      "√25 = 5."
+     ],
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 7,
+       "m": "M01"
+      },
+      {
+       "nilai": 25,
+       "m": "M12"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung √(15² + 20²).",
+     "p": {
+      "a": 15,
+      "b": 20
+     },
+     "pembahasan": [
+      "15² + 20² = 225 + 400 = 625.",
+      "√625 = 25."
+     ],
+     "kunci": 25,
+     "salah": [
+      {
+       "nilai": 35,
+       "m": "M01"
+      },
+      {
+       "nilai": 625,
+       "m": "M12"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-004",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-trig",
+   "bantuan": [
+    "Ingat nilai sudut istimewa: sin 30° = cos 60° = 0,5.",
+    "Ganti sin atau cos dengan nilainya, lalu kalikan."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 20 × sin 30°.",
+     "p": {
+      "k": 20,
+      "fungsi": "sin",
+      "sudut": 30
+     },
+     "pembahasan": [
+      "sin 30° = 0,5.",
+      "20 × 0,5 = 10."
+     ],
+     "kunci": 10,
+     "salah": [
+      {
+       "nilai": 17.4,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung 40 × cos 60°.",
+     "p": {
+      "k": 40,
+      "fungsi": "cos",
+      "sudut": 60
+     },
+     "pembahasan": [
+      "cos 60° = 0,5.",
+      "40 × 0,5 = 20."
+     ],
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 34.8,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung 16 × sin 30°.",
+     "p": {
+      "k": 16,
+      "fungsi": "sin",
+      "sudut": 30
+     },
+     "pembahasan": [
+      "sin 30° = 0,5.",
+      "16 × 0,5 = 8."
+     ],
+     "kunci": 8,
+     "salah": [
+      {
+       "nilai": 13.92,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-005",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-trig",
+   "bantuan": [
+    "sin 37° ≈ 0,6 dan cos 37° ≈ 0,8; untuk 53° nilainya bertukar.",
+    "Kalikan bilangan di depan dengan nilai sin atau cos."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 50 × cos 37°. (cos 37° = 0,8)",
+     "p": {
+      "k": 50,
+      "fungsi": "cos",
+      "sudut": 37
+     },
+     "pembahasan": [
+      "cos 37° = 0,8.",
+      "50 × 0,8 = 40."
+     ],
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung 50 × sin 53°. (sin 53° = 0,8)",
+     "p": {
+      "k": 50,
+      "fungsi": "sin",
+      "sudut": 53
+     },
+     "pembahasan": [
+      "sin 53° = 0,8.",
+      "50 × 0,8 = 40."
+     ],
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung 30 × sin 37°. (sin 37° = 0,6)",
+     "p": {
+      "k": 30,
+      "fungsi": "sin",
+      "sudut": 37
+     },
+     "pembahasan": [
+      "sin 37° = 0,6.",
+      "30 × 0,6 = 18."
+     ],
+     "kunci": 18,
+     "salah": [
+      {
+       "nilai": 24,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-006",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-trig",
+   "bantuan": [
+    "Ganti sin atau cos dengan nilai di tabel, lalu kalikan."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 10 × cos 60°.",
+     "p": {
+      "k": 10,
+      "fungsi": "cos",
+      "sudut": 60
+     },
+     "pembahasan": [
+      "cos 60° = 0,5.",
+      "10 × 0,5 = 5."
+     ],
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 8.7,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Hitung 20 × cos 37°. (cos 37° = 0,8)",
+     "p": {
+      "k": 20,
+      "fungsi": "cos",
+      "sudut": 37
+     },
+     "pembahasan": [
+      "cos 37° = 0,8.",
+      "20 × 0,8 = 16."
+     ],
+     "kunci": 16,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M03"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-007",
+   "format": "isian",
+   "simpul": "DAS-01",
+   "gen": "gf-kmjam",
+   "bantuan": [
+    "1 km = 1.000 m dan 1 jam = 3.600 s.",
+    "km/jam → m/s: bagi 3,6."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah 72 km/jam ke m/s.",
+     "p": {
+      "v": 72,
+      "ke": "ms"
+     },
+     "pembahasan": [
+      "1 km/jam = 1.000 m : 3.600 s, jadi bagi dengan 3,6.",
+      "72 : 3,6 = 20 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 259.2,
+       "m": "M29"
+      }
+     ]
+    },
+    {
+     "soal": "Ubah 54 km/jam ke m/s.",
+     "p": {
+      "v": 54,
+      "ke": "ms"
+     },
+     "pembahasan": [
+      "1 km/jam = 1.000 m : 3.600 s, jadi bagi dengan 3,6.",
+      "54 : 3,6 = 15 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 194.4,
+       "m": "M29"
+      }
+     ]
+    },
+    {
+     "soal": "Ubah 90 km/jam ke m/s.",
+     "p": {
+      "v": 90,
+      "ke": "ms"
+     },
+     "pembahasan": [
+      "1 km/jam = 1.000 m : 3.600 s, jadi bagi dengan 3,6.",
+      "90 : 3,6 = 25 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 25,
+     "salah": [
+      {
+       "nilai": 324,
+       "m": "M29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-008",
+   "format": "isian",
+   "simpul": "DAS-01",
+   "gen": "gf-luas",
+   "bantuan": [
+    "1 cm² = 1 cm × 1 cm = 0,01 m × 0,01 m.",
+    "Kalikan dengan 0,0001 (10⁻⁴), bukan 0,01."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah 25 cm² ke m².",
+     "p": {
+      "nilai": 25
+     },
+     "pembahasan": [
+      "1 cm = 0,01 m, jadi 1 cm² = 0,01 m × 0,01 m = 0,0001 m².",
+      "25 × 0,0001 = 0,0025 m²."
+     ],
+     "kunci": 0.0025,
+     "salah": [
+      {
+       "nilai": 0.25,
+       "m": "M29"
+      }
+     ],
+     "satuan": "m²"
+    },
+    {
+     "soal": "Ubah 400 cm² ke m².",
+     "p": {
+      "nilai": 400
+     },
+     "pembahasan": [
+      "1 cm = 0,01 m, jadi 1 cm² = 0,01 m × 0,01 m = 0,0001 m².",
+      "400 × 0,0001 = 0,04 m²."
+     ],
+     "kunci": 0.04,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M29"
+      }
+     ],
+     "satuan": "m²"
+    },
+    {
+     "soal": "Ubah 50 cm² ke m².",
+     "p": {
+      "nilai": 50
+     },
+     "pembahasan": [
+      "1 cm = 0,01 m, jadi 1 cm² = 0,01 m × 0,01 m = 0,0001 m².",
+      "50 × 0,0001 = 0,005 m²."
+     ],
+     "kunci": 0.005,
+     "salah": [
+      {
+       "nilai": 0.5,
+       "m": "M29"
+      }
+     ],
+     "satuan": "m²"
+    }
+   ]
+  },
+  {
+   "id": "GGF-009",
+   "format": "isian",
+   "simpul": "DAS-01",
+   "gen": "gf-kmjam",
+   "bantuan": [
+    "km/jam → m/s: bagi 3,6."
+   ],
+   "varian": [
+    {
+     "soal": "Ubah 36 km/jam ke m/s.",
+     "p": {
+      "v": 36,
+      "ke": "ms"
+     },
+     "pembahasan": [
+      "1 km/jam = 1.000 m : 3.600 s, jadi bagi dengan 3,6.",
+      "36 : 3,6 = 10 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 10,
+     "salah": [
+      {
+       "nilai": 129.6,
+       "m": "M29"
+      }
+     ]
+    },
+    {
+     "soal": "Ubah 108 km/jam ke m/s.",
+     "p": {
+      "v": 108,
+      "ke": "ms"
+     },
+     "pembahasan": [
+      "1 km/jam = 1.000 m : 3.600 s, jadi bagi dengan 3,6.",
+      "108 : 3,6 = 30 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 30,
+     "salah": [
+      {
+       "nilai": 388.8,
+       "m": "M29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-010",
+   "format": "isian",
+   "simpul": null,
+   "gen": "gf-linear",
+   "bantuan": [
+    "Hitung ruas kanan lebih dulu.",
+    "Lalu bagi kedua ruas dengan bilangan di depan a."
+   ],
+   "varian": [
+    {
+     "soal": "Selesaikan 4a = 30 − 10.",
+     "p": {
+      "m": 4,
+      "F": 30,
+      "f": 10
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 30 − 10 = 20.",
+      "4a = 20 → a = 20 : 4 = 5."
+     ],
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": -2.5,
+       "m": "M31"
+      },
+      {
+       "nilai": 10,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Selesaikan 5a = 42 − 12.",
+     "p": {
+      "m": 5,
+      "F": 42,
+      "f": 12
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 42 − 12 = 30.",
+      "5a = 30 → a = 30 : 5 = 6."
+     ],
+     "kunci": 6,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": -3.6,
+       "m": "M31"
+      },
+      {
+       "nilai": 10.8,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Selesaikan 8a = 50 − 10.",
+     "p": {
+      "m": 8,
+      "F": 50,
+      "f": 10
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 50 − 10 = 40.",
+      "8a = 40 → a = 40 : 8 = 5."
+     ],
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": -3.75,
+       "m": "M31"
+      },
+      {
+       "nilai": 7.5,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-011",
+   "format": "isian",
+   "simpul": null,
+   "gen": "gf-linear",
+   "bantuan": [
+    "Kurangkan dulu, baru bagi.",
+    "a = (bilangan kanan) : (bilangan di depan a)."
+   ],
+   "varian": [
+    {
+     "soal": "Selesaikan 2a = 19 − 3.",
+     "p": {
+      "m": 2,
+      "F": 19,
+      "f": 3
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 19 − 3 = 16.",
+      "2a = 16 → a = 16 : 2 = 8."
+     ],
+     "kunci": 8,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 6.5,
+       "m": "M31"
+      },
+      {
+       "nilai": 11,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Selesaikan 6a = 40 − 4.",
+     "p": {
+      "m": 6,
+      "F": 40,
+      "f": 4
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 40 − 4 = 36.",
+      "6a = 36 → a = 36 : 6 = 6."
+     ],
+     "kunci": 6,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 2.67,
+       "m": "M31"
+      },
+      {
+       "nilai": 7.33,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Selesaikan 10a = 75 − 15.",
+     "p": {
+      "m": 10,
+      "F": 75,
+      "f": 15
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 75 − 15 = 60.",
+      "10a = 60 → a = 60 : 10 = 6."
+     ],
+     "kunci": 6,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": -7.5,
+       "m": "M31"
+      },
+      {
+       "nilai": 9,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-012",
+   "format": "isian",
+   "simpul": null,
+   "gen": "gf-linear",
+   "bantuan": [
+    "Ruas kanan dulu, lalu bagi."
+   ],
+   "varian": [
+    {
+     "soal": "Selesaikan 3a = 20 − 5.",
+     "p": {
+      "m": 3,
+      "F": 20,
+      "f": 5
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 20 − 5 = 15.",
+      "3a = 15 → a = 15 : 3 = 5."
+     ],
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 1.67,
+       "m": "M31"
+      },
+      {
+       "nilai": 8.33,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Selesaikan 5a = 35 − 10.",
+     "p": {
+      "m": 5,
+      "F": 35,
+      "f": 10
+     },
+     "pembahasan": [
+      "Hitung ruas kanan dulu: 35 − 10 = 25.",
+      "5a = 25 → a = 25 : 5 = 5."
+     ],
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": -3,
+       "m": "M31"
+      },
+      {
+       "nilai": 9,
+       "m": "M31"
+      }
+     ],
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "GGF-013",
+   "format": "pilihan-ganda",
+   "simpul": "DAS-02",
+   "bantuan": [
+    "Kedua gaya tidak searah. Gambarlah keduanya ujung ke pangkal."
+   ],
+   "varian": [
+    {
+     "soal": "Dua anak menarik sebuah kotak dengan tali: satu menarik 3 N ke timur, yang lain 4 N ke utara. Berapa besar gaya total (resultan) pada kotak?",
+     "pembahasan": [
+      "Gaya tegak lurus membentuk sisi segitiga siku-siku.",
+      "R = √(3² + 4²) = √25 = 5 N. Hasilnya kurang dari 3 + 4 karena arahnya tidak sama."
+     ],
+     "opsi": [
+      "7 N",
+      "5 N",
+      "1 N",
+      "12 N"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M01",
+      "2": "M02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-014",
+   "format": "bertahap",
+   "simpul": "DAS-02",
+   "gen": "gf-rute-tahap",
+   "bantuan": [
+    "Jumlahkan langkah timur–barat dengan tanda (barat negatif); begitu juga utara–selatan.",
+    "Baru setelah itu pakai Pythagoras."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang petugas pos berjalan 15 m ke timur, 3 m ke barat, lalu 5 m ke utara.",
+     "p": {
+      "legs": [
+       [
+        15,
+        0
+       ],
+       [
+        -3,
+        0
+       ],
+       [
+        0,
+        5
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Timur positif, barat negatif: 15 + (−3) = 12 m.",
+      "Utara positif, selatan negatif: 5 = 5 m.",
+      "Perpindahan = √(12² + 5²) = 13 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Perpindahan arah timur (barat negatif)",
+       "satuan": "m",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 18,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan arah utara (selatan negatif)",
+       "satuan": "m",
+       "kunci": 5
+      },
+      {
+       "teks": "Besar perpindahan",
+       "satuan": "m",
+       "kunci": 13,
+       "salah": [
+        {
+         "nilai": 23,
+         "m": "M05"
+        },
+        {
+         "nilai": 17,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah robot bergerak 20 m ke utara, 4 m ke selatan, lalu 12 m ke barat.",
+     "p": {
+      "legs": [
+       [
+        0,
+        20
+       ],
+       [
+        0,
+        -4
+       ],
+       [
+        -12,
+        0
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Timur positif, barat negatif: (−12) = −12 m.",
+      "Utara positif, selatan negatif: 20 + (−4) = 16 m.",
+      "Perpindahan = √(−12² + 16²) = 20 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Perpindahan arah timur (barat negatif)",
+       "satuan": "m",
+       "kunci": -12,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan arah utara (selatan negatif)",
+       "satuan": "m",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 24,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Besar perpindahan",
+       "satuan": "m",
+       "kunci": 20,
+       "salah": [
+        {
+         "nilai": 36,
+         "m": "M05"
+        },
+        {
+         "nilai": 28,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Seekor semut berjalan 9 m ke timur, 16 m ke utara, 3 m ke barat, lalu 8 m ke selatan.",
+     "p": {
+      "legs": [
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        16
+       ],
+       [
+        -3,
+        0
+       ],
+       [
+        0,
+        -8
+       ]
+      ]
+     },
+     "pembahasan": [
+      "Timur positif, barat negatif: 9 + (−3) = 6 m.",
+      "Utara positif, selatan negatif: 16 + (−8) = 8 m.",
+      "Perpindahan = √(6² + 8²) = 10 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Perpindahan arah timur (barat negatif)",
+       "satuan": "m",
+       "kunci": 6,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Perpindahan arah utara (selatan negatif)",
+       "satuan": "m",
+       "kunci": 8,
+       "salah": [
+        {
+         "nilai": 24,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Besar perpindahan",
+       "satuan": "m",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": 36,
+         "m": "M05"
+        },
+        {
+         "nilai": 14,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-015",
+   "format": "pilihan-ganda",
+   "simpul": "DAS-02",
+   "bantuan": [
+    "Besaran vektor memerlukan arah: tanyakan \"ke mana?\" pada setiap besaran.",
+    "Kelajuan, jarak, energi, usaha, daya, tekanan, dan suhu tidak punya arah."
+   ],
+   "varian": [
+    {
+     "soal": "Kelompok besaran berikut yang <b>semuanya</b> besaran vektor adalah ....",
+     "pembahasan": [
+      "Perpindahan, kecepatan, dan gaya selalu disertai arah.",
+      "Massa, waktu, suhu, kelajuan, jarak, energi, usaha, daya, dan tekanan adalah skalar."
+     ],
+     "opsi": [
+      "Perpindahan, kecepatan, dan gaya",
+      "Massa, waktu, dan suhu",
+      "Kelajuan, jarak, dan energi",
+      "Usaha, daya, dan tekanan"
+     ],
+     "kunci": 0,
+     "salah": {
+      "2": "M04",
+      "3": "M04"
+     }
+    },
+    {
+     "soal": "Kelompok besaran berikut yang <b>semuanya</b> besaran skalar adalah ....",
+     "pembahasan": [
+      "Massa, waktu, dan energi cukup dengan nilai dan satuan.",
+      "Gaya, percepatan, perpindahan, berat, dan kecepatan memerlukan arah."
+     ],
+     "opsi": [
+      "Gaya, massa, dan waktu",
+      "Massa, waktu, dan energi",
+      "Percepatan, jarak, dan suhu",
+      "Berat, volume, dan tekanan"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M04",
+      "2": "M04",
+      "3": "M04"
+     }
+    },
+    {
+     "soal": "Pasangan besaran skalar dan vektor yang sesuai adalah ....",
+     "pembahasan": [
+      "Jarak (skalar) berpasangan dengan perpindahan (vektor); kelajuan (skalar) dengan kecepatan (vektor).",
+      "Massa dan berat juga berbeda: massa skalar, berat adalah gaya (vektor)."
+     ],
+     "opsi": [
+      "Kecepatan (skalar) dan kelajuan (vektor)",
+      "Perpindahan (skalar) dan jarak (vektor)",
+      "Jarak (skalar) dan perpindahan (vektor)",
+      "Berat (skalar) dan massa (vektor)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "3": "M04"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-016",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-resultan",
+   "bantuan": [
+    "Searah: jumlahkan. Berlawanan: kurangkan yang besar dengan yang kecil.",
+    "Arah resultan mengikuti gaya yang lebih besar."
+   ],
+   "varian": [
+    {
+     "soal": "Dua gaya 12 N dan 7 N bekerja pada satu titik dengan arah berlawanan. Berapa besar resultannya?",
+     "p": {
+      "f1": 12,
+      "f2": 7,
+      "sudut": 180
+     },
+     "pembahasan": [
+      "Berlawanan arah: besar resultan = selisih kedua gaya.",
+      "R = 12 − 7 = 5 N, searah gaya yang lebih besar."
+     ],
+     "satuan": "N",
+     "kunci": 5,
+     "salah": [
+      {
+       "nilai": 19,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Dua gaya 15 N dan 9 N bekerja pada satu titik dengan arah yang sama. Berapa besar resultannya?",
+     "p": {
+      "f1": 15,
+      "f2": 9,
+      "sudut": 0
+     },
+     "pembahasan": [
+      "Searah: besar resultan = jumlah kedua gaya.",
+      "R = 15 + 9 = 24 N, searah kedua gaya."
+     ],
+     "satuan": "N",
+     "kunci": 24,
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Dua anak bermain tarik tambang dengan tali mainan: anak A menarik 8 N ke kiri dan anak B 20 N ke kanan. Berapa besar resultan gaya pada tali?",
+     "p": {
+      "f1": 8,
+      "f2": 20,
+      "sudut": 180
+     },
+     "pembahasan": [
+      "Berlawanan arah: besar resultan = selisih kedua gaya.",
+      "R = 20 − 8 = 12 N, searah gaya yang lebih besar."
+     ],
+     "satuan": "N",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": 28,
+       "m": "M02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-017",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-resultan",
+   "bantuan": [
+    "Gaya yang saling tegak lurus menjadi sisi segitiga siku-siku.",
+    "R = √(F₁² + F₂²)."
+   ],
+   "varian": [
+    {
+     "soal": "Dua gaya 9 N dan 12 N saling tegak lurus. Berapa besar resultannya?",
+     "p": {
+      "f1": 9,
+      "f2": 12,
+      "sudut": 90
+     },
+     "pembahasan": [
+      "Saling tegak lurus: pakai Pythagoras.",
+      "R = √(9² + 12²) = √225 = 15 N."
+     ],
+     "satuan": "N",
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 21,
+       "m": "M01"
+      },
+      {
+       "nilai": 3,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah perahu didorong mesin 12 N ke utara dan angin 5 N ke timur. Berapa besar resultan kedua gaya itu?",
+     "p": {
+      "f1": 5,
+      "f2": 12,
+      "sudut": 90
+     },
+     "pembahasan": [
+      "Saling tegak lurus: pakai Pythagoras.",
+      "R = √(5² + 12²) = √169 = 13 N."
+     ],
+     "satuan": "N",
+     "kunci": 13,
+     "salah": [
+      {
+       "nilai": 17,
+       "m": "M01"
+      },
+      {
+       "nilai": 7,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Dua gaya 16 N dan 12 N saling tegak lurus. Berapa besar resultannya?",
+     "p": {
+      "f1": 16,
+      "f2": 12,
+      "sudut": 90
+     },
+     "pembahasan": [
+      "Saling tegak lurus: pakai Pythagoras.",
+      "R = √(16² + 12²) = √400 = 20 N."
+     ],
+     "satuan": "N",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 28,
+       "m": "M01"
+      },
+      {
+       "nilai": 4,
+       "m": "M02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-018",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-rute",
+   "bantuan": [
+    "Kurangkan dulu langkah yang berlawanan arah.",
+    "Sisa timur–barat dan sisa utara–selatan digabung dengan Pythagoras."
+   ],
+   "varian": [
+    {
+     "soal": "Seekor kucing berlari 8 m ke timur, lalu 6 m ke utara. Berapa besar perpindahannya?",
+     "p": {
+      "legs": [
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      "tanya": "perpindahan"
+     },
+     "pembahasan": [
+      "Timur–barat bersih: 8 m (barat negatif); utara–selatan bersih: 6 m (selatan negatif).",
+      "Perpindahan = √(8² + 6²) = 10 m."
+     ],
+     "kunci": 10,
+     "salah": [
+      {
+       "nilai": 14,
+       "m": "M05"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Siswa berjalan 14 m ke timur, 5 m ke barat, lalu 12 m ke utara. Berapa besar perpindahannya?",
+     "p": {
+      "legs": [
+       [
+        14,
+        0
+       ],
+       [
+        -5,
+        0
+       ],
+       [
+        0,
+        12
+       ]
+      ],
+      "tanya": "perpindahan"
+     },
+     "pembahasan": [
+      "Timur–barat bersih: 9 m (barat negatif); utara–selatan bersih: 12 m (selatan negatif).",
+      "Perpindahan = √(9² + 12²) = 15 m."
+     ],
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 31,
+       "m": "M05"
+      },
+      {
+       "nilai": 21,
+       "m": "M01"
+      },
+      {
+       "nilai": 22.47,
+       "m": "M02"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Pesepeda bergerak 30 m ke utara, 16 m ke barat, lalu 18 m ke selatan. Berapa besar perpindahannya?",
+     "p": {
+      "legs": [
+       [
+        0,
+        30
+       ],
+       [
+        -16,
+        0
+       ],
+       [
+        0,
+        -18
+       ]
+      ],
+      "tanya": "perpindahan"
+     },
+     "pembahasan": [
+      "Timur–barat bersih: −16 m (barat negatif); utara–selatan bersih: 12 m (selatan negatif).",
+      "Perpindahan = √(−16² + 12²) = 20 m."
+     ],
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 64,
+       "m": "M05"
+      },
+      {
+       "nilai": 28,
+       "m": "M01"
+      },
+      {
+       "nilai": 50.6,
+       "m": "M02"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Siswa berjalan 14 m ke timur, 5 m ke barat, lalu 12 m ke utara. Berapa jarak yang ditempuhnya?",
+     "p": {
+      "legs": [
+       [
+        14,
+        0
+       ],
+       [
+        -5,
+        0
+       ],
+       [
+        0,
+        12
+       ]
+      ],
+      "tanya": "jarak"
+     },
+     "pembahasan": [
+      "Jarak = panjang seluruh lintasan, tanpa memperhatikan arah.",
+      "14 + 5 + 12 = 31 m."
+     ],
+     "kunci": 31,
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M05"
+      }
+     ],
+     "satuan": "m"
+    }
+   ]
+  },
+  {
+   "id": "GGF-019",
+   "format": "pilihan-ganda",
+   "simpul": "DAS-02",
+   "bantuan": [
+    "Hanya bagian gaya yang searah lantai yang menarik kotak maju."
+   ],
+   "varian": [
+    {
+     "soal": "Kotak ditarik dengan tali yang membentuk sudut 60° terhadap lantai. Gaya tarik tali 20 N. Berapa bagian gaya yang menarik kotak sejajar lantai?",
+     "pembahasan": [
+      "Komponen mendatar F<sub>x</sub> = F cos θ, karena sudut diukur dari lantai.",
+      "F<sub>x</sub> = 20 × cos 60° = 20 × 0,5 = 10 N. Sisanya (komponen tegak) mengangkat kotak sedikit."
+     ],
+     "opsi": [
+      "10 N",
+      "20 N",
+      "≈ 17,3 N",
+      "40 N"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M03",
+      "2": "M03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-020",
+   "format": "bertahap",
+   "simpul": "DAS-02",
+   "gen": "gf-uraikan-tahap",
+   "bantuan": [
+    "Uraikan gaya miring dulu: F<sub>x</sub> = F cos θ dan F<sub>y</sub> = F sin θ (θ dari sumbu x).",
+    "Gaya ke kiri bertanda negatif saat dijumlahkan dengan F<sub>x</sub>."
+   ],
+   "varian": [
+    {
+     "soal": "Gaya 40 N membentuk sudut 37° terhadap sumbu x positif (sin 37° = 0,6; cos 37° = 0,8). Pada titik yang sama bekerja gaya 14 N ke arah sumbu x negatif.",
+     "p": {
+      "F": 40,
+      "sudut": 37,
+      "lain": -14
+     },
+     "pembahasan": [
+      "F<sub>x</sub> = 40 × cos 37° = 40 × 0,8 = 32 N.",
+      "F<sub>y</sub> = 40 × sin 37° = 40 × 0,6 = 24 N.",
+      "R<sub>x</sub> = 32 + (−14) = 18 N.",
+      "R = √(18² + 24²) = 30 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Komponen x gaya miring",
+       "satuan": "N",
+       "kunci": 32,
+       "salah": [
+        {
+         "nilai": 24,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Komponen y gaya miring",
+       "satuan": "N",
+       "kunci": 24,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah komponen x (kiri negatif)",
+       "satuan": "N",
+       "kunci": 18,
+       "salah": [
+        {
+         "nilai": 46,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Besar resultan",
+       "satuan": "N",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 42,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Gaya 50 N membentuk sudut 53° terhadap sumbu x positif (sin 53° = 0,8; cos 53° = 0,6). Pada titik yang sama bekerja gaya 21 N ke arah sumbu x negatif.",
+     "p": {
+      "F": 50,
+      "sudut": 53,
+      "lain": -21
+     },
+     "pembahasan": [
+      "F<sub>x</sub> = 50 × cos 53° = 50 × 0,6 = 30 N.",
+      "F<sub>y</sub> = 50 × sin 53° = 50 × 0,8 = 40 N.",
+      "R<sub>x</sub> = 30 + (−21) = 9 N.",
+      "R = √(9² + 40²) = 41 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Komponen x gaya miring",
+       "satuan": "N",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 40,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Komponen y gaya miring",
+       "satuan": "N",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 30,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah komponen x (kiri negatif)",
+       "satuan": "N",
+       "kunci": 9,
+       "salah": [
+        {
+         "nilai": 51,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Besar resultan",
+       "satuan": "N",
+       "kunci": 41,
+       "salah": [
+        {
+         "nilai": 49,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Gaya 20 N membentuk sudut 37° terhadap sumbu x positif (sin 37° = 0,6; cos 37° = 0,8). Pada titik yang sama bekerja gaya 7 N ke arah sumbu x negatif.",
+     "p": {
+      "F": 20,
+      "sudut": 37,
+      "lain": -7
+     },
+     "pembahasan": [
+      "F<sub>x</sub> = 20 × cos 37° = 20 × 0,8 = 16 N.",
+      "F<sub>y</sub> = 20 × sin 37° = 20 × 0,6 = 12 N.",
+      "R<sub>x</sub> = 16 + (−7) = 9 N.",
+      "R = √(9² + 12²) = 15 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Komponen x gaya miring",
+       "satuan": "N",
+       "kunci": 16,
+       "salah": [
+        {
+         "nilai": 12,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Komponen y gaya miring",
+       "satuan": "N",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M03"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah komponen x (kiri negatif)",
+       "satuan": "N",
+       "kunci": 9,
+       "salah": [
+        {
+         "nilai": 23,
+         "m": "M02"
+        }
+       ]
+      },
+      {
+       "teks": "Besar resultan",
+       "satuan": "N",
+       "kunci": 15,
+       "salah": [
+        {
+         "nilai": 21,
+         "m": "M01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-021",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-komponen",
+   "bantuan": [
+    "Sudut diukur dari sumbu x (horizontal): F<sub>x</sub> = F cos θ, F<sub>y</sub> = F sin θ.",
+    "cos 60° = 0,5; sin 30° = 0,5; sin 37° = 0,6; cos 37° = 0,8."
+   ],
+   "varian": [
+    {
+     "soal": "Gaya 30 N membentuk sudut 60° terhadap sumbu horizontal. Berapa komponen gaya pada sumbu x?",
+     "p": {
+      "F": 30,
+      "sudut": 60,
+      "sumbu": "x"
+     },
+     "pembahasan": [
+      "Sudut diukur dari horizontal, jadi komponen horizontal memakai cos.",
+      "30 × cos 60° = 30 × 0,5 = 15 N."
+     ],
+     "kunci": 15,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 26.1,
+       "m": "M03"
+      },
+      {
+       "nilai": 30,
+       "m": "M03"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Gaya 50 N membentuk sudut 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8). Berapa komponen vertikalnya?",
+     "p": {
+      "F": 50,
+      "sudut": 37,
+      "sumbu": "y"
+     },
+     "pembahasan": [
+      "Sudut diukur dari horizontal, jadi komponen vertikal memakai sin.",
+      "50 × sin 37° = 50 × 0,6 = 30 N."
+     ],
+     "kunci": 30,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 40,
+       "m": "M03"
+      },
+      {
+       "nilai": 50,
+       "m": "M03"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Gaya 24 N membentuk sudut 30° terhadap sumbu horizontal. Berapa komponen gaya pada sumbu y?",
+     "p": {
+      "F": 24,
+      "sudut": 30,
+      "sumbu": "y"
+     },
+     "pembahasan": [
+      "Sudut diukur dari horizontal, jadi komponen vertikal memakai sin.",
+      "24 × sin 30° = 24 × 0,5 = 12 N."
+     ],
+     "kunci": 12,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 20.88,
+       "m": "M03"
+      },
+      {
+       "nilai": 24,
+       "m": "M03"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Gaya 80 N membentuk sudut 53° terhadap horizontal (sin 53° = 0,8; cos 53° = 0,6). Berapa komponen horizontalnya?",
+     "p": {
+      "F": 80,
+      "sudut": 53,
+      "sumbu": "x"
+     },
+     "pembahasan": [
+      "Sudut diukur dari horizontal, jadi komponen horizontal memakai cos.",
+      "80 × cos 53° = 80 × 0,6 = 48 N."
+     ],
+     "kunci": 48,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 64,
+       "m": "M03"
+      },
+      {
+       "nilai": 80,
+       "m": "M03"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-022",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-resultan",
+   "bantuan": [
+    "R² = F₁² + F₂² + 2F₁F₂ cos θ, dengan θ sudut antara kedua gaya.",
+    "cos 60° = ½ dan cos 120° = −½."
+   ],
+   "varian": [
+    {
+     "soal": "Dua gaya 5 N dan 3 N membentuk sudut 60°. Berapa besar resultannya?",
+     "p": {
+      "f1": 5,
+      "f2": 3,
+      "sudut": 60
+     },
+     "pembahasan": [
+      "R² = F₁² + F₂² + 2F₁F₂ cos θ, dengan cos 60° = ½.",
+      "R² = 25 + 9 + 2 × 5 × 3 × (½) = 49.",
+      "R = √49 = 7 N."
+     ],
+     "satuan": "N",
+     "kunci": 7,
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M01"
+      },
+      {
+       "nilai": 5.83,
+       "m": "M01"
+      },
+      {
+       "nilai": 2,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Dua gaya masing-masing 6 N membentuk sudut 120°. Berapa besar resultannya?",
+     "p": {
+      "f1": 6,
+      "f2": 6,
+      "sudut": 120
+     },
+     "pembahasan": [
+      "R² = F₁² + F₂² + 2F₁F₂ cos θ, dengan cos 120° = −½.",
+      "R² = 36 + 36 + 2 × 6 × 6 × (−½) = 36.",
+      "R = √36 = 6 N."
+     ],
+     "satuan": "N",
+     "kunci": 6,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M01"
+      },
+      {
+       "nilai": 8.49,
+       "m": "M01"
+      },
+      {
+       "nilai": 0,
+       "m": "M02"
+      }
+     ]
+    },
+    {
+     "soal": "Dua gaya 8 N dan 3 N membentuk sudut 60°. Berapa besar resultannya?",
+     "p": {
+      "f1": 8,
+      "f2": 3,
+      "sudut": 60
+     },
+     "pembahasan": [
+      "R² = F₁² + F₂² + 2F₁F₂ cos θ, dengan cos 60° = ½.",
+      "R² = 64 + 9 + 2 × 8 × 3 × (½) = 97.",
+      "R = √97 ≈ 9,85 N."
+     ],
+     "satuan": "N",
+     "kunci": 9.85,
+     "salah": [
+      {
+       "nilai": 11,
+       "m": "M01"
+      },
+      {
+       "nilai": 8.54,
+       "m": "M01"
+      },
+      {
+       "nilai": 5,
+       "m": "M02"
+      }
+     ],
+     "toleransi": 0.05
+    }
+   ]
+  },
+  {
+   "id": "GGF-023",
+   "format": "isian",
+   "simpul": "DAS-02",
+   "gen": "gf-rute-miring",
+   "bantuan": [
+    "Uraikan langkah yang miring menjadi bagian timur dan bagian utara.",
+    "Jumlahkan bagian timur kedua langkah, lalu pakai Pythagoras."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah drone terbang 9 m ke timur, lalu 10 m dengan arah 53° dari timur ke utara (sin 53° = 0,8; cos 53° = 0,6). Berapa besar perpindahannya?",
+     "p": {
+      "a": 9,
+      "F": 10,
+      "sudut": 53
+     },
+     "pembahasan": [
+      "Uraikan langkah kedua: 10 × cos 53° = 6 m ke timur dan 10 × sin 53° = 8 m ke utara.",
+      "Total: 15 m ke timur dan 8 m ke utara.",
+      "Perpindahan = √(15² + 8²) = 17 m."
+     ],
+     "kunci": 17,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 19,
+       "m": "M01"
+      },
+      {
+       "nilai": 18.03,
+       "m": "M03"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Perahu bergerak 19 m ke timur, lalu 20 m dengan arah 37° dari timur ke utara (sin 37° = 0,6; cos 37° = 0,8). Berapa besar perpindahannya?",
+     "p": {
+      "a": 19,
+      "F": 20,
+      "sudut": 37
+     },
+     "pembahasan": [
+      "Uraikan langkah kedua: 20 × cos 37° = 16 m ke timur dan 20 × sin 37° = 12 m ke utara.",
+      "Total: 35 m ke timur dan 12 m ke utara.",
+      "Perpindahan = √(35² + 12²) = 37 m."
+     ],
+     "kunci": 37,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 39,
+       "m": "M01"
+      },
+      {
+       "nilai": 34.89,
+       "m": "M03"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Seorang pendaki berjalan 6 m ke timur, lalu 25 m dengan arah 53° dari timur ke utara (sin 53° = 0,8; cos 53° = 0,6). Berapa besar perpindahannya?",
+     "p": {
+      "a": 6,
+      "F": 25,
+      "sudut": 53
+     },
+     "pembahasan": [
+      "Uraikan langkah kedua: 25 × cos 53° = 15 m ke timur dan 25 × sin 53° = 20 m ke utara.",
+      "Total: 21 m ke timur dan 20 m ke utara.",
+      "Perpindahan = √(21² + 20²) = 29 m."
+     ],
+     "kunci": 29,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 31,
+       "m": "M01"
+      },
+      {
+       "nilai": 30.02,
+       "m": "M03"
+      }
+     ],
+     "satuan": "m"
+    }
+   ]
+  },
+  {
+   "id": "GGF-024",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Spidometer tidak berubah dan jalannya lurus. Apa yang terjadi pada kecepatannya?"
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah mobil melaju di jalan tol yang lurus dan spidometernya menunjuk 80 km/jam terus-menerus selama 10 menit. Berapa percepatan mobil selama itu?",
+     "pembahasan": [
+      "Kecepatan tetap (besar dan arahnya tidak berubah), jadi tidak ada perubahan kecepatan.",
+      "Percepatan = perubahan kecepatan : waktu = 0. Ini gerak lurus beraturan (GLB)."
+     ],
+     "opsi": [
+      "Nol",
+      "80 km/jam",
+      "8 km/jam tiap menit",
+      "Tidak bisa ditentukan tanpa massa mobil"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-025",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gf-papasan-tahap",
+   "bantuan": [
+    "Dua benda yang saling mendekat: jarak di antara keduanya berkurang sebesar jumlah kecepatannya setiap sekon.",
+    "Waktu = jarak awal : jumlah kecepatan."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil A dan motor B berangkat bersamaan dari dua titik yang berjarak 900 m dan saling mendekat dengan kecepatan tetap 20 m/s (A) dan 25 m/s (B).",
+     "p": {
+      "d": 900,
+      "va": 20,
+      "vb": 25
+     },
+     "pembahasan": [
+      "Saling mendekat: jaraknya berkurang 20 + 25 = 45 m setiap sekon.",
+      "t = 900 : 45 = 20 s.",
+      "Jarak tempuh A = 20 × 20 = 400 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Laju berkurangnya jarak (jumlah kecepatan)",
+       "satuan": "m/s",
+       "kunci": 45,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai berpapasan",
+       "satuan": "s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 180,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh A",
+       "satuan": "m",
+       "kunci": 400,
+       "toleransi": 0.01
+      }
+     ]
+    },
+    {
+     "soal": "Pelari A dan pesepeda B berangkat bersamaan dari dua ujung jalan lurus sepanjang 600 m dan saling mendekat dengan kecepatan tetap 12 m/s (A) dan 18 m/s (B).",
+     "p": {
+      "d": 600,
+      "va": 12,
+      "vb": 18
+     },
+     "pembahasan": [
+      "Saling mendekat: jaraknya berkurang 12 + 18 = 30 m setiap sekon.",
+      "t = 600 : 30 = 20 s.",
+      "Jarak tempuh A = 12 × 20 = 240 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Laju berkurangnya jarak (jumlah kecepatan)",
+       "satuan": "m/s",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai berpapasan",
+       "satuan": "s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 100,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh A",
+       "satuan": "m",
+       "kunci": 240,
+       "toleransi": 0.01
+      }
+     ]
+    },
+    {
+     "soal": "Kereta A dan kereta B berangkat bersamaan dari dua stasiun yang berjarak 1.200 m pada rel sejajar dan saling mendekat dengan kecepatan tetap 35 m/s (A) dan 25 m/s (B).",
+     "p": {
+      "d": 1200,
+      "va": 35,
+      "vb": 25
+     },
+     "pembahasan": [
+      "Saling mendekat: jaraknya berkurang 35 + 25 = 60 m setiap sekon.",
+      "t = 1200 : 60 = 20 s.",
+      "Jarak tempuh A = 35 × 20 = 700 m."
+     ],
+     "langkah": [
+      {
+       "teks": "Laju berkurangnya jarak (jumlah kecepatan)",
+       "satuan": "m/s",
+       "kunci": 60,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Waktu sampai berpapasan",
+       "satuan": "s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 120,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak yang ditempuh A",
+       "satuan": "m",
+       "kunci": 700,
+       "toleransi": 0.01
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-026",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "GLB: kecepatan tetap. GLBB: percepatan tetap.",
+    "Pada GLB percepatannya nol."
+   ],
+   "varian": [
+    {
+     "soal": "Gerak lurus beraturan (GLB) adalah gerak benda pada lintasan lurus yang memiliki ....",
+     "pembahasan": [
+      "Pada GLB kecepatan tidak berubah, jadi percepatannya nol.",
+      "Percepatan tetap (bukan nol) adalah ciri GLBB."
+     ],
+     "opsi": [
+      "kecepatan tetap",
+      "percepatan tetap yang tidak nol",
+      "kecepatan yang berubah secara teratur",
+      "percepatan yang terus bertambah"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14"
+     }
+    },
+    {
+     "soal": "Gerak lurus berubah beraturan (GLBB) adalah gerak lurus dengan ....",
+     "pembahasan": [
+      "Pada GLBB kecepatan bertambah atau berkurang dengan jumlah yang sama setiap sekon.",
+      "Artinya percepatannya tetap."
+     ],
+     "opsi": [
+      "kecepatan tetap",
+      "percepatan tetap",
+      "percepatan nol",
+      "arah gerak yang selalu berubah"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M14",
+      "2": "M14"
+     }
+    },
+    {
+     "soal": "Sebuah troli menempuh 2 m pada sekon pertama, 2 m pada sekon kedua, dan 2 m pada sekon ketiga di lintasan lurus. Gerak troli adalah ....",
+     "pembahasan": [
+      "Jarak yang sama dalam selang waktu yang sama berarti kecepatannya tetap (2 m/s).",
+      "Jadi geraknya GLB dengan percepatan nol."
+     ],
+     "opsi": [
+      "GLB dengan percepatan nol",
+      "GLBB dengan percepatan 2 m/s²",
+      "GLBB dipercepat",
+      "GLBB diperlambat"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M14",
+      "2": "M14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-027",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-glb",
+   "bantuan": [
+    "s = v × t; v = s : t; t = s : v.",
+    "Pastikan satuannya cocok (m dengan s, km dengan jam)."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil bergerak dengan kecepatan tetap 20 m/s selama 15 s. Berapa jarak yang ditempuh (dalam m)?",
+     "p": {
+      "tanya": "s",
+      "v": 20,
+      "t": 15
+     },
+     "pembahasan": [
+      "Kecepatan tetap: s = v × t.",
+      "s = 20 × 15 = 300."
+     ],
+     "satuan": "m",
+     "kunci": 300,
+     "salah": [
+      {
+       "nilai": 1.33,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.75,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Kendaraan menempuh 180 km dalam 3 jam. Berapa kelajuan rata-ratanya (dalam km/jam)?",
+     "p": {
+      "tanya": "v",
+      "s": 180,
+      "t": 3
+     },
+     "pembahasan": [
+      "Kelajuan = jarak : waktu.",
+      "v = 180 : 3 = 60."
+     ],
+     "satuan": "km/jam",
+     "kunci": 60,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 540,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.02,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Motor bergerak dengan kecepatan tetap 25 m/s selama 12 s. Berapa jarak yang ditempuh (dalam m)?",
+     "p": {
+      "tanya": "s",
+      "v": 25,
+      "t": 12
+     },
+     "pembahasan": [
+      "Kecepatan tetap: s = v × t.",
+      "s = 25 × 12 = 300."
+     ],
+     "satuan": "m",
+     "kunci": 300,
+     "salah": [
+      {
+       "nilai": 2.08,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.48,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Kereta bergerak dengan kecepatan tetap 15 m/s. Berapa lama waktu untuk menempuh 450 m (dalam s)?",
+     "p": {
+      "tanya": "t",
+      "s": 450,
+      "v": 15
+     },
+     "pembahasan": [
+      "Waktu = jarak : kecepatan.",
+      "t = 450 : 15 = 30."
+     ],
+     "satuan": "s",
+     "kunci": 30,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 6750,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.03,
+       "m": "M06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-028",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-papasan",
+   "bantuan": [
+    "Saling mendekat berarti kecepatan dijumlahkan.",
+    "t = jarak awal : (v₁ + v₂)."
+   ],
+   "varian": [
+    {
+     "soal": "Dua mobil saling mendekat dari jarak 500 m dengan kecepatan tetap 20 m/s dan 30 m/s. Setelah berapa sekon keduanya berpapasan?",
+     "p": {
+      "d": 500,
+      "va": 20,
+      "vb": 30
+     },
+     "pembahasan": [
+      "Saling mendekat: jarak berkurang 20 + 30 = 50 m setiap sekon.",
+      "t = 500 : 50 = 10 s."
+     ],
+     "kunci": 10,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 50,
+       "m": "M08"
+      },
+      {
+       "nilai": 25,
+       "m": "M08"
+      }
+     ],
+     "satuan": "s"
+    },
+    {
+     "soal": "Dua pelari sepeda saling mendekat dari dua ujung lintasan lurus sepanjang 1.200 m dengan kecepatan tetap 25 m/s dan 15 m/s. Setelah berapa sekon keduanya berpapasan?",
+     "p": {
+      "d": 1200,
+      "va": 25,
+      "vb": 15
+     },
+     "pembahasan": [
+      "Saling mendekat: jarak berkurang 25 + 15 = 40 m setiap sekon.",
+      "t = 1200 : 40 = 30 s."
+     ],
+     "kunci": 30,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 120,
+       "m": "M08"
+      },
+      {
+       "nilai": 48,
+       "m": "M08"
+      }
+     ],
+     "satuan": "s"
+    },
+    {
+     "soal": "Dua bus saling mendekat dari jarak 840 m dengan kecepatan tetap 16 m/s dan 12 m/s. Setelah berapa sekon keduanya berpapasan?",
+     "p": {
+      "d": 840,
+      "va": 16,
+      "vb": 12
+     },
+     "pembahasan": [
+      "Saling mendekat: jarak berkurang 16 + 12 = 28 m setiap sekon.",
+      "t = 840 : 28 = 30 s."
+     ],
+     "kunci": 30,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 210,
+       "m": "M08"
+      },
+      {
+       "nilai": 52.5,
+       "m": "M08"
+      }
+     ],
+     "satuan": "s"
+    }
+   ]
+  },
+  {
+   "id": "GGF-029",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-susul",
+   "bantuan": [
+    "Searah berarti yang mengejar hanya mendekat sebesar selisih kecepatan.",
+    "t = jarak awal : (v<sub>pengejar</sub> − v<sub>depan</sub>)."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil A berkecepatan tetap 15 m/s. Mobil B berada 100 m di depan A dan bergerak searah dengan kecepatan tetap 10 m/s. Setelah berapa sekon A menyusul B?",
+     "p": {
+      "d": 100,
+      "va": 15,
+      "vb": 10
+     },
+     "pembahasan": [
+      "Searah: jarak berkurang 15 − 10 = 5 m setiap sekon.",
+      "t = 100 : 5 = 20 s."
+     ],
+     "kunci": 20,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M09"
+      },
+      {
+       "nilai": 6.67,
+       "m": "M09"
+      }
+     ],
+     "satuan": "s"
+    },
+    {
+     "soal": "Bus berkecepatan tetap 20 m/s. Sebuah truk berada 150 m di depan bus dan melaju searah dengan kecepatan tetap 15 m/s. Setelah berapa sekon bus menyusul truk?",
+     "p": {
+      "d": 150,
+      "va": 20,
+      "vb": 15
+     },
+     "pembahasan": [
+      "Searah: jarak berkurang 20 − 15 = 5 m setiap sekon.",
+      "t = 150 : 5 = 30 s."
+     ],
+     "kunci": 30,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 4.29,
+       "m": "M09"
+      },
+      {
+       "nilai": 7.5,
+       "m": "M09"
+      }
+     ],
+     "satuan": "s"
+    },
+    {
+     "soal": "Motor A berkecepatan tetap 20 m/s. Motor B berada 200 m di depan A dan bergerak searah dengan kecepatan tetap 12 m/s. Setelah berapa sekon A menyusul B?",
+     "p": {
+      "d": 200,
+      "va": 20,
+      "vb": 12
+     },
+     "pembahasan": [
+      "Searah: jarak berkurang 20 − 12 = 8 m setiap sekon.",
+      "t = 200 : 8 = 25 s."
+     ],
+     "kunci": 25,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 6.25,
+       "m": "M09"
+      },
+      {
+       "nilai": 10,
+       "m": "M09"
+      }
+     ],
+     "satuan": "s"
+    }
+   ]
+  },
+  {
+   "id": "GGF-030",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-rata",
+   "bantuan": [
+    "Kelajuan rata-rata = jarak total : waktu total.",
+    "Hitung waktu tiap bagian dulu; jangan merata-ratakan kelajuannya."
+   ],
+   "varian": [
+    {
+     "soal": "Pesepeda menempuh 600 m pertama dengan kelajuan tetap 12 m/s, lalu 600 m berikutnya dengan kelajuan tetap 6 m/s. Berapa kelajuan rata-ratanya (dalam m/s)?",
+     "p": {
+      "s1": 600,
+      "v1": 12,
+      "s2": 600,
+      "v2": 6
+     },
+     "pembahasan": [
+      "Waktu bagian pertama 600 : 12 = 50; bagian kedua 600 : 6 = 100.",
+      "Kelajuan rata-rata = jarak total : waktu total = 1200 : 150 = 8.",
+      "Bukan (12 + 6) : 2, karena waktu kedua bagian tidak sama."
+     ],
+     "satuan": "m/s",
+     "kunci": 8,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M07"
+      }
+     ]
+    },
+    {
+     "soal": "Mobil menempuh 30 km dalam 0,5 jam, lalu 30 km berikutnya dalam 1 jam. Berapa kelajuan rata-ratanya (dalam km/jam)?",
+     "p": {
+      "s1": 30,
+      "t1": "0.5",
+      "s2": 30,
+      "t2": 1
+     },
+     "pembahasan": [
+      "Jarak total = 30 + 30 = 60; waktu total = 0,5 + 1 = 1,5.",
+      "Kelajuan rata-rata = 60 : 1,5 = 40."
+     ],
+     "satuan": "km/jam",
+     "kunci": 40,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 45,
+       "m": "M07"
+      }
+     ]
+    },
+    {
+     "soal": "Bus menempuh 120 km pertama dengan kelajuan tetap 60 km/jam, lalu 120 km berikutnya dengan kelajuan tetap 40 km/jam. Berapa kelajuan rata-ratanya (dalam km/jam)?",
+     "p": {
+      "s1": 120,
+      "v1": 60,
+      "s2": 120,
+      "v2": 40
+     },
+     "pembahasan": [
+      "Waktu bagian pertama 120 : 60 = 2; bagian kedua 120 : 40 = 3.",
+      "Kelajuan rata-rata = jarak total : waktu total = 240 : 5 = 48.",
+      "Bukan (60 + 40) : 2, karena waktu kedua bagian tidak sama."
+     ],
+     "satuan": "km/jam",
+     "kunci": 48,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 50,
+       "m": "M07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-031",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-01",
+   "bantuan": [
+    "Kecepatannya berubah dari 0 sampai 20 m/s. Apakah 20 m/s mewakili seluruh gerak?"
+   ],
+   "varian": [
+    {
+     "soal": "Motor mulai dari diam dan dipercepat tetap 2 m/s² selama 10 s sehingga kecepatannya menjadi 20 m/s. Seorang siswa menghitung jaraknya: s = v × t = 20 × 10 = 200 m. Bagaimana pendapatmu?",
+     "pembahasan": [
+      "s = v × t hanya berlaku jika kecepatannya tetap. Di sini kecepatan naik dari 0 ke 20 m/s.",
+      "s = ½ × 2 × 10² = 100 m, sama dengan luas segitiga di bawah grafik v–t (½ × 10 × 20)."
+     ],
+     "opsi": [
+      "Salah; jaraknya 100 m karena kecepatannya berubah dari 0 sampai 20 m/s.",
+      "Benar, jaraknya 200 m.",
+      "Salah; jaraknya 20 m.",
+      "Salah; jaraknya 400 m."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M11",
+      "3": "M10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-032",
+   "format": "bertahap",
+   "simpul": "MEK-01",
+   "gen": "gf-s-tahap",
+   "bantuan": [
+    "s = v₀t + ½at².",
+    "Kuadratkan t dulu, lalu kalikan dengan ½a."
+   ],
+   "varian": [
+    {
+     "soal": "Motor bergerak 5 m/s lalu dipercepat tetap 2 m/s² selama 6 s.",
+     "p": {
+      "v0": 5,
+      "a": 2,
+      "t": 6
+     },
+     "pembahasan": [
+      "v₀t = 5 × 6 = 30 m.",
+      "½at² = ½ × 2 × 6² = 36 m.",
+      "s = 30 + 36 = 66 m."
+     ],
+     "langkah": [
+      {
+       "teks": "v₀ × t",
+       "satuan": "m",
+       "kunci": 30
+      },
+      {
+       "teks": "½ × a × t²",
+       "satuan": "m",
+       "kunci": 36,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 72,
+         "m": "M10"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak s",
+       "satuan": "m",
+       "kunci": 66,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 102,
+         "m": "M11"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Mobil bergerak 10 m/s lalu dipercepat tetap 3 m/s² selama 4 s.",
+     "p": {
+      "v0": 10,
+      "a": 3,
+      "t": 4
+     },
+     "pembahasan": [
+      "v₀t = 10 × 4 = 40 m.",
+      "½at² = ½ × 3 × 4² = 24 m.",
+      "s = 40 + 24 = 64 m."
+     ],
+     "langkah": [
+      {
+       "teks": "v₀ × t",
+       "satuan": "m",
+       "kunci": 40
+      },
+      {
+       "teks": "½ × a × t²",
+       "satuan": "m",
+       "kunci": 24,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 48,
+         "m": "M10"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak s",
+       "satuan": "m",
+       "kunci": 64,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 88,
+         "m": "M11"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Sepeda bergerak 8 m/s lalu dipercepat tetap 1 m/s² selama 10 s.",
+     "p": {
+      "v0": 8,
+      "a": 1,
+      "t": 10
+     },
+     "pembahasan": [
+      "v₀t = 8 × 10 = 80 m.",
+      "½at² = ½ × 1 × 10² = 50 m.",
+      "s = 80 + 50 = 130 m."
+     ],
+     "langkah": [
+      {
+       "teks": "v₀ × t",
+       "satuan": "m",
+       "kunci": 80
+      },
+      {
+       "teks": "½ × a × t²",
+       "satuan": "m",
+       "kunci": 50,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 100,
+         "m": "M10"
+        }
+       ]
+      },
+      {
+       "teks": "Jarak s",
+       "satuan": "m",
+       "kunci": 130,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 180,
+         "m": "M11"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-033",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-v",
+   "bantuan": [
+    "v = v₀ + at.",
+    "Mula-mula diam berarti v₀ = 0."
+   ],
+   "varian": [
+    {
+     "soal": "Benda mula-mula diam lalu bergerak dengan percepatan tetap 4 m/s² selama 5 s. Berapa kecepatan akhirnya?",
+     "p": {
+      "v0": 0,
+      "a": 4,
+      "t": 5
+     },
+     "pembahasan": [
+      "v = v₀ + at.",
+      "v = 0 + 4 × 5 = 20 m/s."
+     ],
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M06"
+      }
+     ],
+     "satuan": "m/s"
+    },
+    {
+     "soal": "Sepeda motor bergerak 6 m/s lalu dipercepat tetap 3 m/s² selama 4 s. Berapa kecepatan akhirnya?",
+     "p": {
+      "v0": 6,
+      "a": 3,
+      "t": 4
+     },
+     "pembahasan": [
+      "v = v₀ + at.",
+      "v = 6 + 3 × 4 = 18 m/s."
+     ],
+     "kunci": 18,
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M13"
+      },
+      {
+       "nilai": 9,
+       "m": "M06"
+      }
+     ],
+     "satuan": "m/s"
+    },
+    {
+     "soal": "Kereta mula-mula diam lalu dipercepat tetap 2,5 m/s² selama 8 s. Berapa kecepatan akhirnya?",
+     "p": {
+      "v0": 0,
+      "a": "2.5",
+      "t": 8
+     },
+     "pembahasan": [
+      "v = v₀ + at.",
+      "v = 0 + 2,5 × 8 = 20 m/s."
+     ],
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 2.5,
+       "m": "M06"
+      }
+     ],
+     "satuan": "m/s"
+    }
+   ]
+  },
+  {
+   "id": "GGF-034",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-s",
+   "bantuan": [
+    "s = v₀t + ½at².",
+    "Jangan lupa ½ dan kuadrat pada t."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil berkecepatan awal 10 m/s mengalami percepatan tetap 2 m/s² selama 5 s. Berapa jarak yang ditempuh?",
+     "p": {
+      "v0": 10,
+      "a": 2,
+      "t": 5
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 10 × 5 + ½ × 2 × 5² = 50 + 25 = 75 m."
+     ],
+     "kunci": 75,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 100,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Motor mula-mula diam lalu dipercepat tetap 4 m/s² selama 6 s. Berapa jarak yang ditempuh?",
+     "p": {
+      "v0": 0,
+      "a": 4,
+      "t": 6
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 0 × 6 + ½ × 4 × 6² = 0 + 72 = 72 m."
+     ],
+     "kunci": 72,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 144,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Bus berkecepatan awal 6 m/s mengalami percepatan tetap 2 m/s² selama 4 s. Berapa jarak yang ditempuh?",
+     "p": {
+      "v0": 6,
+      "a": 2,
+      "t": 4
+     },
+     "pembahasan": [
+      "s = v₀t + ½at².",
+      "s = 6 × 4 + ½ × 2 × 4² = 24 + 16 = 40 m."
+     ],
+     "kunci": 40,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 56,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    }
+   ]
+  },
+  {
+   "id": "GGF-035",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-rem",
+   "bantuan": [
+    "Perlambatan = penurunan kecepatan : waktu.",
+    "Jika waktunya tidak diketahui, pakai v² = v₀² − 2as dengan v = 0."
+   ],
+   "varian": [
+    {
+     "soal": "Motor berkecepatan 25 m/s direm hingga berhenti dalam 5 s. Berapa besar perlambatannya?",
+     "p": {
+      "v0": 25,
+      "t": 5,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Kecepatan turun dari 25 m/s menjadi 0 dalam 5 s.",
+      "Perlambatan = 25 : 5 = 5 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 125,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.2,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Mobil berkecepatan 30 m/s direm hingga berhenti dalam 6 s. Berapa besar perlambatannya?",
+     "p": {
+      "v0": 30,
+      "t": 6,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Kecepatan turun dari 30 m/s menjadi 0 dalam 6 s.",
+      "Perlambatan = 30 : 6 = 5 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 180,
+       "m": "M06"
+      },
+      {
+       "nilai": 0.2,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Mobil berkecepatan 20 m/s direm dan berhenti setelah menempuh 40 m. Berapa besar perlambatannya?",
+     "p": {
+      "v0": 20,
+      "s": 40,
+      "tanya": "a_s"
+     },
+     "pembahasan": [
+      "v² = v₀² − 2as dengan v = 0, jadi a = v₀² : (2s).",
+      "a = 20² : (2 × 40) = 400 : 80 = 5 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Mobil berkecepatan 20 m/s (72 km/jam) direm dengan perlambatan 4 m/s². Berapa jarak pengeremannya sampai berhenti?",
+     "p": {
+      "v0": 20,
+      "a": 4,
+      "tanya": "s"
+     },
+     "pembahasan": [
+      "v² = v₀² − 2as dengan v = 0, jadi s = v₀² : (2a).",
+      "s = 20² : (2 × 4) = 400 : 8 = 50 m."
+     ],
+     "satuan": "m",
+     "kunci": 50,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 100,
+       "m": "M10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-036",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-jatuh",
+   "bantuan": [
+    "Jatuh bebas: v₀ = 0, a = g = 10 m/s². h = ½gt² dan v = gt.",
+    "Massa benda tidak diperlukan."
+   ],
+   "varian": [
+    {
+     "soal": "Benda jatuh bebas dari ketinggian 45 m (g = 10 m/s²). Berapa waktu sampai di tanah?",
+     "p": {
+      "tanya": "t",
+      "h": 45
+     },
+     "pembahasan": [
+      "Jatuh bebas: h = ½gt², jadi t = √(2h : g).",
+      "t = √(2 × 45 : 10) = √9 = 3 s."
+     ],
+     "satuan": "s",
+     "kunci": 3,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M12"
+      },
+      {
+       "nilai": 2.12,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Buah kelapa jatuh bebas dari ketinggian 80 m (g = 10 m/s²). Berapa waktu sampai di tanah?",
+     "p": {
+      "tanya": "t",
+      "h": 80
+     },
+     "pembahasan": [
+      "Jatuh bebas: h = ½gt², jadi t = √(2h : g).",
+      "t = √(2 × 80 : 10) = √16 = 4 s."
+     ],
+     "satuan": "s",
+     "kunci": 4,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 16,
+       "m": "M12"
+      },
+      {
+       "nilai": 2.83,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Batu jatuh bebas dari ketinggian 20 m (g = 10 m/s²). Berapa kelajuannya saat menyentuh tanah?",
+     "p": {
+      "tanya": "v",
+      "h": 20
+     },
+     "pembahasan": [
+      "v = √(2gh).",
+      "v = √(2 × 10 × 20) = √400 = 20 m/s."
+     ],
+     "satuan": "m/s",
+     "kunci": 20,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 400,
+       "m": "M12"
+      },
+      {
+       "nilai": 14.14,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Batu dijatuhkan ke dalam sumur kering dan menyentuh dasar setelah 3 s (g = 10 m/s²). Berapa kedalaman sumur?",
+     "p": {
+      "tanya": "h",
+      "t": 3
+     },
+     "pembahasan": [
+      "h = ½gt².",
+      "h = ½ × 10 × 3² = 45 m."
+     ],
+     "satuan": "m",
+     "kunci": 45,
+     "salah": [
+      {
+       "nilai": 90,
+       "m": "M10"
+      },
+      {
+       "nilai": 30,
+       "m": "M11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-037",
+   "format": "isian",
+   "simpul": "MEK-01",
+   "gen": "gf-s-rata",
+   "bantuan": [
+    "Jika v₀, v, dan t diketahui: s = ½ × (v₀ + v) × t.",
+    "Ini sama dengan luas trapesium di bawah grafik v–t."
+   ],
+   "varian": [
+    {
+     "soal": "Mobil berkecepatan 10 m/s dipercepat tetap hingga 30 m/s dalam 5 s. Berapa jarak yang ditempuh selama percepatan?",
+     "p": {
+      "v0": 10,
+      "v": 30,
+      "t": 5
+     },
+     "pembahasan": [
+      "Percepatan tetap, jadi kecepatan rata-rata = (10 + 30) : 2 = 20 m/s.",
+      "s = 20 × 5 = 100 m."
+     ],
+     "kunci": 100,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 150,
+       "m": "M11"
+      },
+      {
+       "nilai": 200,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Motor berkecepatan 8 m/s dipercepat tetap hingga 20 m/s dalam 4 s. Berapa jarak yang ditempuh selama percepatan?",
+     "p": {
+      "v0": 8,
+      "v": 20,
+      "t": 4
+     },
+     "pembahasan": [
+      "Percepatan tetap, jadi kecepatan rata-rata = (8 + 20) : 2 = 14 m/s.",
+      "s = 14 × 4 = 56 m."
+     ],
+     "kunci": 56,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 80,
+       "m": "M11"
+      },
+      {
+       "nilai": 112,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    },
+    {
+     "soal": "Sepeda berkecepatan 4 m/s dipercepat tetap hingga 16 m/s dalam 6 s. Berapa jarak yang ditempuh selama percepatan?",
+     "p": {
+      "v0": 4,
+      "v": 16,
+      "t": 6
+     },
+     "pembahasan": [
+      "Percepatan tetap, jadi kecepatan rata-rata = (4 + 16) : 2 = 10 m/s.",
+      "s = 10 × 6 = 60 m."
+     ],
+     "kunci": 60,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 96,
+       "m": "M11"
+      },
+      {
+       "nilai": 120,
+       "m": "M10"
+      }
+     ],
+     "satuan": "m"
+    }
+   ]
+  },
+  {
+   "id": "GGF-038",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "bantuan": [
+    "Di sana tidak ada gesekan udara dan tidak ada gaya lain. Perlukah gaya agar pesawat terus bergerak?"
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah wahana antariksa bergerak 1.000 m/s jauh dari planet dan bintang, sehingga tidak ada gaya yang bekerja padanya. Mesinnya kemudian dimatikan. Apa yang terjadi?",
+     "pembahasan": [
+      "Tanpa resultan gaya, kecepatan tidak berubah (Hukum I Newton).",
+      "Wahana terus bergerak lurus dengan kecepatan 1.000 m/s. Gaya diperlukan untuk mengubah gerak, bukan untuk mempertahankannya."
+     ],
+     "opsi": [
+      "Terus bergerak lurus dengan kecepatan 1.000 m/s",
+      "Melambat lalu berhenti",
+      "Langsung berhenti",
+      "Bergerak makin cepat"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "2": "M15"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-039",
+   "format": "bertahap",
+   "simpul": "MEK-03",
+   "gen": "gf-newton-tahap",
+   "bantuan": [
+    "Gaya gesek arahnya berlawanan dengan tarikan, jadi dikurangkan.",
+    "a = ΣF : m; lalu v = v₀ + at dengan v₀ = 0."
+   ],
+   "varian": [
+    {
+     "soal": "Balok 5 kg mula-mula diam di lantai, lalu ditarik gaya horizontal 40 N. Gaya gesek yang bekerja 10 N.",
+     "p": {
+      "m": 5,
+      "F": 40,
+      "f": 10,
+      "t": 3
+     },
+     "pembahasan": [
+      "Gesekan melawan tarikan: ΣF = 40 − 10 = 30 N.",
+      "a = ΣF : m = 30 : 5 = 6 m/s².",
+      "Dari diam: v = a × t = 6 × 3 = 18 m/s."
+     ],
+     "langkah": [
+      {
+       "teks": "Resultan gaya ΣF",
+       "satuan": "N",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 50,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan a",
+       "satuan": "m/s²",
+       "kunci": 6,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Kecepatan setelah waktu itu",
+       "satuan": "m/s",
+       "kunci": 18,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M13"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Balok 4 kg mula-mula diam di lantai, lalu ditarik gaya horizontal 30 N. Gaya gesek yang bekerja 10 N.",
+     "p": {
+      "m": 4,
+      "F": 30,
+      "f": 10,
+      "t": 2
+     },
+     "pembahasan": [
+      "Gesekan melawan tarikan: ΣF = 30 − 10 = 20 N.",
+      "a = ΣF : m = 20 : 4 = 5 m/s².",
+      "Dari diam: v = a × t = 5 × 2 = 10 m/s."
+     ],
+     "langkah": [
+      {
+       "teks": "Resultan gaya ΣF",
+       "satuan": "N",
+       "kunci": 20,
+       "salah": [
+        {
+         "nilai": 40,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan a",
+       "satuan": "m/s²",
+       "kunci": 5,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 7.5,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Kecepatan setelah waktu itu",
+       "satuan": "m/s",
+       "kunci": 10,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M13"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Peti 8 kg mula-mula diam di lantai, lalu didorong gaya horizontal 50 N. Gaya gesek yang bekerja 18 N.",
+     "p": {
+      "m": 8,
+      "F": 50,
+      "f": 18,
+      "t": 5
+     },
+     "pembahasan": [
+      "Gesekan melawan tarikan: ΣF = 50 − 18 = 32 N.",
+      "a = ΣF : m = 32 : 8 = 4 m/s².",
+      "Dari diam: v = a × t = 4 × 5 = 20 m/s."
+     ],
+     "langkah": [
+      {
+       "teks": "Resultan gaya ΣF",
+       "satuan": "N",
+       "kunci": 32,
+       "salah": [
+        {
+         "nilai": 68,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan a",
+       "satuan": "m/s²",
+       "kunci": 4,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 6.25,
+         "m": "M16"
+        }
+       ]
+      },
+      {
+       "teks": "Kecepatan setelah waktu itu",
+       "satuan": "m/s",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M13"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-040",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "bantuan": [
+    "Hukum I: jika resultan gaya nol, benda diam tetap diam dan benda bergerak tetap bergerak lurus beraturan.",
+    "Benda yang bergerak dengan kecepatan tetap tidak memerlukan resultan gaya."
+   ],
+   "varian": [
+    {
+     "soal": "Menurut Hukum I Newton, benda mempertahankan keadaan diam atau gerak lurus beraturan jika ....",
+     "pembahasan": [
+      "Hukum I: ΣF = 0 → diam tetap diam, bergerak tetap GLB.",
+      "Jika ada resultan gaya, benda dipercepat (Hukum II)."
+     ],
+     "opsi": [
+      "resultan gaya yang bekerja nol",
+      "ada gaya yang searah gerak",
+      "percepatannya makin besar",
+      "massanya bertambah"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15"
+     }
+    },
+    {
+     "soal": "Sebuah mobil melaju dengan kecepatan tetap 20 m/s di jalan lurus. Pernyataan yang benar tentang gaya pada mobil adalah ....",
+     "pembahasan": [
+      "Kecepatan tetap berarti percepatan nol.",
+      "ΣF = m × 0 = 0: gaya dorong mesin sama besar dengan gaya hambat."
+     ],
+     "opsi": [
+      "Resultan gayanya nol; gaya dorong mesin sama dengan gaya hambat",
+      "Gaya dorong mesin lebih besar daripada gaya hambat",
+      "Tidak ada gaya sama sekali yang bekerja",
+      "Resultan gayanya searah gerak dan sebesar 20 N"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M15",
+      "3": "M15"
+     }
+    },
+    {
+     "soal": "Saat bus direm mendadak, penumpang yang berdiri terdorong ke depan. Peristiwa ini dijelaskan oleh ....",
+     "pembahasan": [
+      "Tubuh penumpang cenderung mempertahankan geraknya (kelembaman) ketika bus melambat.",
+      "Itu isi Hukum I Newton."
+     ],
+     "opsi": [
+      "Hukum I Newton (kelembaman)",
+      "Hukum II Newton",
+      "Hukum III Newton",
+      "Hukum Pascal"
+     ],
+     "kunci": 0,
+     "salah": {
+      "2": "M22"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-041",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-newton",
+   "bantuan": [
+    "Hukum II: a = ΣF : m.",
+    "Di bidang licin tidak ada gesekan, jadi ΣF = gaya tarik."
+   ],
+   "varian": [
+    {
+     "soal": "Benda bermassa 5 kg diberi gaya 20 N pada bidang datar licin. Berapa percepatannya?",
+     "p": {
+      "m": 5,
+      "F": 20,
+      "f": 0,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "ΣF = 20 N.",
+      "a = ΣF : m = 20 : 5 = 4 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 4,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 0.25,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Troli bermassa 8 kg ditarik gaya 24 N pada lantai licin. Berapa percepatannya?",
+     "p": {
+      "m": 8,
+      "F": 24,
+      "f": 0,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "ΣF = 24 N.",
+      "a = ΣF : m = 24 : 8 = 3 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 3,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 0.33,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa gaya yang diperlukan agar benda 3 kg di lantai licin mendapat percepatan 4 m/s²?",
+     "p": {
+      "m": 3,
+      "a": 4,
+      "f": 0,
+      "tanya": "F"
+     },
+     "pembahasan": [
+      "ΣF = m × a = 3 × 4 = 12 N."
+     ],
+     "satuan": "N",
+     "kunci": 12,
+     "salah": [
+      {
+       "nilai": 0.75,
+       "m": "M06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-042",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-newton",
+   "bantuan": [
+    "Gaya gesek melawan gerak: ΣF = F − f.",
+    "Baru setelah itu a = ΣF : m."
+   ],
+   "varian": [
+    {
+     "soal": "Balok bermassa 4 kg ditarik gaya horizontal 30 N. Jika gaya gesek 10 N, berapa percepatannya?",
+     "p": {
+      "m": 4,
+      "F": 30,
+      "f": 10,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "ΣF = 30 − 10 = 20 N.",
+      "a = ΣF : m = 20 : 4 = 5 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 7.5,
+       "m": "M16"
+      },
+      {
+       "nilai": 10,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.2,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Lemari bermassa 10 kg didorong gaya horizontal 50 N. Gaya gesek yang bekerja 20 N. Berapa percepatannya?",
+     "p": {
+      "m": 10,
+      "F": 50,
+      "f": 20,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "ΣF = 50 − 20 = 30 N.",
+      "a = ΣF : m = 30 : 10 = 3 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 3,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M16"
+      },
+      {
+       "nilai": 7,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.33,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Kotak bermassa 6 kg ditarik gaya horizontal 40 N. Jika gaya gesek 16 N, berapa percepatannya?",
+     "p": {
+      "m": 6,
+      "F": 40,
+      "f": 16,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "ΣF = 40 − 16 = 24 N.",
+      "a = ΣF : m = 24 : 6 = 4 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 4,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 6.67,
+       "m": "M16"
+      },
+      {
+       "nilai": 9.33,
+       "m": "M16"
+      },
+      {
+       "nilai": 0.25,
+       "m": "M06"
+      }
+     ]
+    },
+    {
+     "soal": "Kotak 5 kg ditarik mendatar di lantai yang gaya geseknya 15 N. Berapa gaya tarik yang diperlukan agar percepatannya 2 m/s²?",
+     "p": {
+      "m": 5,
+      "a": 2,
+      "f": 15,
+      "tanya": "F"
+     },
+     "pembahasan": [
+      "ΣF = m × a = 5 × 2 = 10 N.",
+      "Tarikan harus mengatasi gesekan juga: F = 10 + 15 = 25 N."
+     ],
+     "satuan": "N",
+     "kunci": 25,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M16"
+      },
+      {
+       "nilai": 2.5,
+       "m": "M06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-043",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "bantuan": [
+    "Aksi dan reaksi sama besar, berlawanan arah, dan bekerja pada dua benda yang berbeda.",
+    "Karena bekerja pada benda berbeda, keduanya tidak saling meniadakan."
+   ],
+   "varian": [
+    {
+     "soal": "Pernyataan yang benar tentang pasangan gaya aksi–reaksi adalah ....",
+     "pembahasan": [
+      "Hukum III: F<sub>aksi</sub> = −F<sub>reaksi</sub>.",
+      "Pasangan ini bekerja pada dua benda berbeda, jadi tidak bisa saling meniadakan."
+     ],
+     "opsi": [
+      "sama besar, berlawanan arah, bekerja pada dua benda berbeda",
+      "sama besar, berlawanan arah, bekerja pada satu benda sehingga saling meniadakan",
+      "gaya aksi selalu lebih besar daripada reaksinya",
+      "hanya terjadi pada benda yang bergerak"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22",
+      "2": "M22"
+     }
+    },
+    {
+     "soal": "Saat mendayung, dayung mendorong air ke belakang dan perahu bergerak maju. Pasangan aksi–reaksinya adalah ....",
+     "pembahasan": [
+      "Aksi: dayung mendorong air ke belakang.",
+      "Reaksi: air mendorong dayung (dan perahu) ke depan. Dua gaya ini bekerja pada benda yang berbeda: air dan dayung."
+     ],
+     "opsi": [
+      "dayung mendorong air ke belakang; air mendorong dayung ke depan",
+      "berat perahu; gaya ke atas air pada perahu",
+      "dayung mendorong air ke belakang; perahu mendorong air ke bawah",
+      "gaya otot pendayung; berat pendayung"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22",
+      "3": "M22"
+     }
+    },
+    {
+     "soal": "Buku diam di atas meja. Pasangan reaksi dari gaya berat buku (gaya tarik Bumi pada buku) adalah ....",
+     "pembahasan": [
+      "Berat buku adalah tarikan Bumi pada buku. Reaksinya: buku menarik Bumi dengan gaya yang sama besar ke atas.",
+      "Gaya normal meja memang sama besar dengan berat di sini, tetapi keduanya bekerja pada benda yang sama (buku), jadi bukan pasangan aksi–reaksi."
+     ],
+     "opsi": [
+      "tarikan buku pada Bumi",
+      "gaya normal meja pada buku",
+      "gaya tekan buku pada meja",
+      "gaya gesek meja pada buku"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M22"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-044",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "bantuan": [
+    "Gaya penggerak dan massa sama-sama sebanding dengan m."
+   ],
+   "varian": [
+    {
+     "soal": "Bola 1 kg dan bola 5 kg dilepas bersamaan dari puncak bidang miring licin yang sama. Bola mana yang lebih dulu sampai di bawah?",
+     "pembahasan": [
+      "Gaya penggerak = mg sin θ, jadi a = mg sin θ : m = g sin θ.",
+      "Massa saling meniadakan: keduanya mendapat percepatan sama dan tiba bersamaan."
+     ],
+     "opsi": [
+      "Tiba bersamaan",
+      "Bola 5 kg",
+      "Bola 1 kg",
+      "Bergantung pada panjang bidang"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M18",
+      "2": "M18"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-045",
+   "format": "bertahap",
+   "simpul": "MEK-03",
+   "gen": "gf-miring-tahap",
+   "bantuan": [
+    "Uraikan berat: sejajar bidang mg sin θ (penggerak), tegak lurus bidang mg cos θ (diimbangi gaya normal).",
+    "Bidang licin: a = mg sin θ : m."
+   ],
+   "varian": [
+    {
+     "soal": "Balok 4 kg meluncur pada bidang miring licin bersudut 37° (sin 37° = 0,6; cos 37° = 0,8; g = 10 m/s²).",
+     "p": {
+      "m": 4,
+      "sudut": 37
+     },
+     "pembahasan": [
+      "w = mg = 4 × 10 = 40 N.",
+      "Gaya sejajar bidang = w sin θ = 40 × 0,6 = 24 N.",
+      "a = 24 : 4 = 6 m/s² (= g sin θ).",
+      "N = w cos θ = 40 × 0,8 = 32 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat w",
+       "satuan": "N",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya sejajar bidang",
+       "satuan": "N",
+       "kunci": 24,
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M18"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan",
+       "satuan": "m/s²",
+       "kunci": 6,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M18"
+        },
+        {
+         "nilai": 24,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya normal",
+       "satuan": "N",
+       "kunci": 32,
+       "salah": [
+        {
+         "nilai": 40,
+         "m": "M33"
+        },
+        {
+         "nilai": 24,
+         "m": "M18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Balok 5 kg meluncur pada bidang miring licin bersudut 53° (sin 53° = 0,8; cos 53° = 0,6; g = 10 m/s²).",
+     "p": {
+      "m": 5,
+      "sudut": 53
+     },
+     "pembahasan": [
+      "w = mg = 5 × 10 = 50 N.",
+      "Gaya sejajar bidang = w sin θ = 50 × 0,8 = 40 N.",
+      "a = 40 : 5 = 8 m/s² (= g sin θ).",
+      "N = w cos θ = 50 × 0,6 = 30 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat w",
+       "satuan": "N",
+       "kunci": 50,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya sejajar bidang",
+       "satuan": "N",
+       "kunci": 40,
+       "salah": [
+        {
+         "nilai": 30,
+         "m": "M18"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan",
+       "satuan": "m/s²",
+       "kunci": 8,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M18"
+        },
+        {
+         "nilai": 40,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya normal",
+       "satuan": "N",
+       "kunci": 30,
+       "salah": [
+        {
+         "nilai": 50,
+         "m": "M33"
+        },
+        {
+         "nilai": 40,
+         "m": "M18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Peti 10 kg meluncur pada papan miring licin bersudut 37° (sin 37° = 0,6; cos 37° = 0,8; g = 10 m/s²).",
+     "p": {
+      "m": 10,
+      "sudut": 37
+     },
+     "pembahasan": [
+      "w = mg = 10 × 10 = 100 N.",
+      "Gaya sejajar bidang = w sin θ = 100 × 0,6 = 60 N.",
+      "a = 60 : 10 = 6 m/s² (= g sin θ).",
+      "N = w cos θ = 100 × 0,8 = 80 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat w",
+       "satuan": "N",
+       "kunci": 100,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya sejajar bidang",
+       "satuan": "N",
+       "kunci": 60,
+       "salah": [
+        {
+         "nilai": 80,
+         "m": "M18"
+        }
+       ]
+      },
+      {
+       "teks": "Percepatan",
+       "satuan": "m/s²",
+       "kunci": 6,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M18"
+        },
+        {
+         "nilai": 60,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya normal",
+       "satuan": "N",
+       "kunci": 80,
+       "salah": [
+        {
+         "nilai": 100,
+         "m": "M33"
+        },
+        {
+         "nilai": 60,
+         "m": "M18"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-046",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-normal",
+   "bantuan": [
+    "Benda diam secara vertikal: gaya ke atas = gaya ke bawah.",
+    "Gaya normal tidak selalu mg: tarikan ke atas menguranginya, tekanan ke bawah menambahnya."
+   ],
+   "varian": [
+    {
+     "soal": "Benda bermassa 10 kg berada di lantai datar (g = 10 m/s²). Berapa gaya normal lantai?",
+     "p": {
+      "m": 10,
+      "fv": 0
+     },
+     "pembahasan": [
+      "Berat w = 10 × 10 = 100 N.",
+      "Tidak ada gaya vertikal lain dan benda diam, jadi N = w = 100 N."
+     ],
+     "kunci": 100,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M17"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Balok 5 kg di lantai datar ditekan ke bawah dengan gaya 20 N (g = 10 m/s²). Berapa gaya normal lantai?",
+     "p": {
+      "m": 5,
+      "fv": -20
+     },
+     "pembahasan": [
+      "Berat w = 5 × 10 = 50 N.",
+      "Tekanan ke bawah 20 N ikut menekan lantai: N = 50 + 20 = 70 N."
+     ],
+     "kunci": 70,
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M17"
+      },
+      {
+       "nilai": 50,
+       "m": "M33"
+      },
+      {
+       "nilai": 30,
+       "m": "M33"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Balok 6 kg di lantai datar ditarik ke atas dengan tali bergaya 20 N, tetapi tidak terangkat (g = 10 m/s²). Berapa gaya normal lantai?",
+     "p": {
+      "m": 6,
+      "fv": 20
+     },
+     "pembahasan": [
+      "Berat w = 6 × 10 = 60 N.",
+      "Tarikan ke atas 20 N ikut menahan benda: N = 60 − 20 = 40 N."
+     ],
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M17"
+      },
+      {
+       "nilai": 60,
+       "m": "M33"
+      },
+      {
+       "nilai": 80,
+       "m": "M33"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-047",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-berat",
+   "bantuan": [
+    "Berat (N) = massa (kg) × g.",
+    "Massa tidak berubah di tempat lain; beratnya yang berubah."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa berat benda bermassa 6 kg di Bulan, tempat g = 1,6 m/s²?",
+     "p": {
+      "m": 6,
+      "g": "1.6",
+      "tanya": "w"
+     },
+     "pembahasan": [
+      "Berat = massa × percepatan gravitasi.",
+      "w = 6 × 1,6 = 9,6 N. Massanya tetap 6 kg di mana pun."
+     ],
+     "satuan": "N",
+     "kunci": 9.6,
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M17"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa berat seorang siswa bermassa 60 kg di Bumi (g = 10 m/s²)?",
+     "p": {
+      "m": 60,
+      "g": 10,
+      "tanya": "w"
+     },
+     "pembahasan": [
+      "Berat = massa × percepatan gravitasi.",
+      "w = 60 × 10 = 600 N. Massanya tetap 60 kg di mana pun."
+     ],
+     "satuan": "N",
+     "kunci": 600,
+     "salah": [
+      {
+       "nilai": 60,
+       "m": "M17"
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah karung beras beratnya 250 N di Bumi (g = 10 m/s²). Berapa massanya?",
+     "p": {
+      "w": 250,
+      "g": 10,
+      "tanya": "m"
+     },
+     "pembahasan": [
+      "m = w : g.",
+      "m = 250 : 10 = 25 kg."
+     ],
+     "satuan": "kg",
+     "kunci": 25,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 250,
+       "m": "M17"
+      },
+      {
+       "nilai": 2500,
+       "m": "M17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-048",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-miring",
+   "bantuan": [
+    "Bidang miring licin: a = g sin θ.",
+    "Gaya normal di bidang miring = mg cos θ, bukan mg."
+   ],
+   "varian": [
+    {
+     "soal": "Benda bermassa 5 kg berada pada bidang miring licin bersudut 30° (g = 10 m/s²). Berapa percepatan benda menuruni bidang?",
+     "p": {
+      "sudut": 30,
+      "m": 5,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Bidang licin: gaya penggerak mg sin θ, jadi a = g sin θ (massa tidak berpengaruh).",
+      "a = 10 × sin 30° = 10 × 0,5 = 5 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 8.7,
+       "m": "M18"
+      },
+      {
+       "nilai": 10,
+       "m": "M18"
+      },
+      {
+       "nilai": 25,
+       "m": "M17"
+      }
+     ]
+    },
+    {
+     "soal": "Benda bermassa 2 kg meluncur pada bidang miring licin bersudut 37° (sin 37° = 0,6; g = 10 m/s²). Berapa percepatannya?",
+     "p": {
+      "sudut": 37,
+      "m": 2,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Bidang licin: gaya penggerak mg sin θ, jadi a = g sin θ (massa tidak berpengaruh).",
+      "a = 10 × sin 37° = 10 × 0,6 = 6 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 6,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M18"
+      },
+      {
+       "nilai": 10,
+       "m": "M18"
+      },
+      {
+       "nilai": 12,
+       "m": "M17"
+      }
+     ]
+    },
+    {
+     "soal": "Balok 4 kg berada pada bidang miring licin bersudut 53° (cos 53° = 0,6; g = 10 m/s²). Berapa gaya normal bidang pada balok?",
+     "p": {
+      "sudut": 53,
+      "m": 4,
+      "tanya": "N"
+     },
+     "pembahasan": [
+      "Tegak lurus bidang, gaya normal mengimbangi mg cos θ.",
+      "N = 4 × 10 × cos 53° = 40 × 0,6 = 24 N."
+     ],
+     "satuan": "N",
+     "kunci": 24,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 32,
+       "m": "M18"
+      },
+      {
+       "nilai": 40,
+       "m": "M33"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-049",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "bantuan": [
+    "Tali hanya menarik balok yang di belakang. Berapa gaya yang dibutuhkan balok itu?"
+   ],
+   "varian": [
+    {
+     "soal": "Balok 2 kg dan balok 3 kg dihubungkan tali di lantai licin. Balok 3 kg ditarik gaya 30 N menjauhi balok 2 kg. Seorang siswa berkata tegangan tali juga 30 N. Bagaimana pendapatmu?",
+     "pembahasan": [
+      "Seluruh sistem (5 kg) dipercepat a = 30 : 5 = 6 m/s².",
+      "Tali hanya mempercepat balok 2 kg: T = 2 × 6 = 12 N, lebih kecil dari 30 N."
+     ],
+     "opsi": [
+      "Salah; tegangannya 12 N",
+      "Benar; tegangannya 30 N",
+      "Salah; tegangannya 18 N",
+      "Salah; tegangannya 15 N"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-050",
+   "format": "bertahap",
+   "simpul": "MEK-03",
+   "gen": "gf-sistem-tahap",
+   "bantuan": [
+    "Pandang kedua balok sebagai satu sistem: a = F : (m₁ + m₂).",
+    "Tegangan tali = massa balok yang hanya ditarik tali × a."
+   ],
+   "varian": [
+    {
+     "soal": "Balok 4 kg dan 6 kg dihubungkan tali di lantai licin. Balok 6 kg ditarik gaya 30 N menjauhi balok 4 kg.",
+     "p": {
+      "m1": 6,
+      "m2": 4,
+      "F": 30
+     },
+     "pembahasan": [
+      "Massa total = 6 + 4 = 10 kg.",
+      "a = F : m<sub>total</sub> = 30 : 10 = 3 m/s².",
+      "Tali hanya menarik balok 4 kg: T = 4 × 3 = 12 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Massa total",
+       "satuan": "kg",
+       "kunci": 10
+      },
+      {
+       "teks": "Percepatan sistem",
+       "satuan": "m/s²",
+       "kunci": 3,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 5,
+         "m": "M21"
+        }
+       ]
+      },
+      {
+       "teks": "Tegangan tali",
+       "satuan": "N",
+       "kunci": 12,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 30,
+         "m": "M20"
+        },
+        {
+         "nilai": 18,
+         "m": "M20"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Balok 2 kg dan 3 kg dihubungkan tali di lantai licin. Balok 3 kg ditarik gaya 25 N menjauhi balok 2 kg.",
+     "p": {
+      "m1": 3,
+      "m2": 2,
+      "F": 25
+     },
+     "pembahasan": [
+      "Massa total = 3 + 2 = 5 kg.",
+      "a = F : m<sub>total</sub> = 25 : 5 = 5 m/s².",
+      "Tali hanya menarik balok 2 kg: T = 2 × 5 = 10 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Massa total",
+       "satuan": "kg",
+       "kunci": 5
+      },
+      {
+       "teks": "Percepatan sistem",
+       "satuan": "m/s²",
+       "kunci": 5,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 8.33,
+         "m": "M21"
+        }
+       ]
+      },
+      {
+       "teks": "Tegangan tali",
+       "satuan": "N",
+       "kunci": 10,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 25,
+         "m": "M20"
+        },
+        {
+         "nilai": 15,
+         "m": "M20"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Balok 1 kg dan 5 kg dihubungkan tali di lantai licin. Balok 1 kg ditarik gaya 24 N menjauhi balok 5 kg.",
+     "p": {
+      "m1": 1,
+      "m2": 5,
+      "F": 24
+     },
+     "pembahasan": [
+      "Massa total = 1 + 5 = 6 kg.",
+      "a = F : m<sub>total</sub> = 24 : 6 = 4 m/s².",
+      "Tali hanya menarik balok 5 kg: T = 5 × 4 = 20 N."
+     ],
+     "langkah": [
+      {
+       "teks": "Massa total",
+       "satuan": "kg",
+       "kunci": 6
+      },
+      {
+       "teks": "Percepatan sistem",
+       "satuan": "m/s²",
+       "kunci": 4,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 24,
+         "m": "M21"
+        }
+       ]
+      },
+      {
+       "teks": "Tegangan tali",
+       "satuan": "N",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 24,
+         "m": "M20"
+        },
+        {
+         "nilai": 4,
+         "m": "M20"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-051",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-tali",
+   "bantuan": [
+    "Tulis ΣF = ma dengan arah percepatan sebagai arah positif.",
+    "Dipercepat ke atas: T = m(g + a); dipercepat ke bawah: T = m(g − a)."
+   ],
+   "varian": [
+    {
+     "soal": "Benda bermassa 2 kg digantung dan ditarik ke atas dengan percepatan 3 m/s² (g = 10 m/s²). Berapa tegangan tali?",
+     "p": {
+      "m": 2,
+      "a": 3
+     },
+     "pembahasan": [
+      "Percepatan ke atas, jadi resultan gaya ke atas: T − mg = ma.",
+      "T = m(g + a) = 2 × (10 + 3) = 26 N."
+     ],
+     "kunci": 26,
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M19"
+      },
+      {
+       "nilai": 14,
+       "m": "M19"
+      },
+      {
+       "nilai": 6,
+       "m": "M19"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Ember 5 kg diturunkan dengan tali sehingga bergerak ke bawah dipercepat 2 m/s² (g = 10 m/s²). Berapa tegangan tali?",
+     "p": {
+      "m": 5,
+      "a": -2
+     },
+     "pembahasan": [
+      "Percepatan ke bawah, jadi resultan gaya ke bawah: mg − T = m × 2.",
+      "T = m(g − a) = 5 × (10 − 2) = 40 N."
+     ],
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 50,
+       "m": "M19"
+      },
+      {
+       "nilai": 60,
+       "m": "M19"
+      },
+      {
+       "nilai": 10,
+       "m": "M19"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Benda 3 kg ditarik ke atas dengan tali dan percepatannya 2 m/s² ke atas (g = 10 m/s²). Berapa tegangan tali?",
+     "p": {
+      "m": 3,
+      "a": 2
+     },
+     "pembahasan": [
+      "Percepatan ke atas, jadi resultan gaya ke atas: T − mg = ma.",
+      "T = m(g + a) = 3 × (10 + 2) = 36 N."
+     ],
+     "kunci": 36,
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M19"
+      },
+      {
+       "nilai": 24,
+       "m": "M19"
+      },
+      {
+       "nilai": 6,
+       "m": "M19"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Lampu 4 kg tergantung diam pada seutas tali (g = 10 m/s²). Berapa tegangan tali?",
+     "p": {
+      "m": 4,
+      "a": 0
+     },
+     "pembahasan": [
+      "Kecepatan tetap atau diam: a = 0, jadi T = mg.",
+      "T = 4 × 10 = 40 N."
+     ],
+     "kunci": 40,
+     "salah": [
+      {
+       "nilai": 0,
+       "m": "M19"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-052",
+   "format": "pilihan-ganda",
+   "simpul": "MEK-03",
+   "gen": "gf-sistem-pg",
+   "bantuan": [
+    "Percepatan sistem: gaya luar dibagi massa total.",
+    "Tegangan: massa balok yang ditarik tali (bukan yang ditarik gaya) × a."
+   ],
+   "varian": [
+    {
+     "soal": "Dua balok 2 kg dan 3 kg dihubungkan tali pada bidang datar licin. Balok 2 kg ditarik gaya 20 N menjauhi balok 3 kg. Percepatan sistem dan tegangan tali berturut-turut adalah ....",
+     "p": {
+      "m1": 2,
+      "m2": 3,
+      "F": 20,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "a = 20 : (2 + 3) = 4 m/s².",
+      "Tali menarik balok 3 kg: T = 3 × 4 = 12 N."
+     ],
+     "opsi": [
+      "4 m/s² dan 8 N",
+      "4 m/s² dan 12 N",
+      "4 m/s² dan 20 N",
+      "10 m/s² dan 20 N"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M20",
+      "2": "M20",
+      "3": "M21"
+     }
+    },
+    {
+     "soal": "Balok 1 kg dan 4 kg dihubungkan tali di lantai licin. Gaya 15 N menarik balok 1 kg menjauhi balok 4 kg. Percepatan sistem dan tegangan tali berturut-turut adalah ....",
+     "p": {
+      "m1": 1,
+      "m2": 4,
+      "F": 15,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "a = 15 : (1 + 4) = 3 m/s².",
+      "Tali menarik balok 4 kg: T = 4 × 3 = 12 N."
+     ],
+     "opsi": [
+      "3 m/s² dan 3 N",
+      "3 m/s² dan 15 N",
+      "3 m/s² dan 12 N",
+      "15 m/s² dan 15 N"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M20",
+      "1": "M20",
+      "3": "M21"
+     }
+    },
+    {
+     "soal": "Balok 6 kg dan 2 kg dihubungkan tali di lantai licin. Gaya 24 N menarik balok 6 kg menjauhi balok 2 kg. Percepatan sistem dan tegangan tali berturut-turut adalah ....",
+     "p": {
+      "m1": 6,
+      "m2": 2,
+      "F": 24,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "a = 24 : (6 + 2) = 3 m/s².",
+      "Tali menarik balok 2 kg: T = 2 × 3 = 6 N."
+     ],
+     "opsi": [
+      "3 m/s² dan 6 N",
+      "3 m/s² dan 18 N",
+      "3 m/s² dan 24 N",
+      "4 m/s² dan 24 N"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M20",
+      "2": "M20",
+      "3": "M21"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-053",
+   "format": "isian",
+   "simpul": "MEK-03",
+   "gen": "gf-katrol",
+   "bantuan": [
+    "Penggeraknya berat balok yang tergantung; yang dipercepat kedua balok.",
+    "a = m<sub>gantung</sub> g : (m<sub>meja</sub> + m<sub>gantung</sub>); T = m<sub>meja</sub> × a."
+   ],
+   "varian": [
+    {
+     "soal": "Balok A (2 kg) di atas meja licin dihubungkan tali melalui katrol licin dengan balok B (3 kg) yang tergantung (g = 10 m/s²). Berapa percepatan sistem?",
+     "p": {
+      "m1": 2,
+      "m2": 3,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Penggerak sistem = berat balok yang tergantung = 3 × 10 = 30 N.",
+      "a = 30 : (2 + 3) = 6 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 6,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M21"
+      },
+      {
+       "nilai": 15,
+       "m": "M21"
+      }
+     ]
+    },
+    {
+     "soal": "Balok A (3 kg) di atas meja licin dihubungkan tali melalui katrol licin dengan balok B (2 kg) yang tergantung (g = 10 m/s²). Berapa tegangan tali?",
+     "p": {
+      "m1": 3,
+      "m2": 2,
+      "tanya": "T"
+     },
+     "pembahasan": [
+      "Penggerak sistem = berat balok yang tergantung = 2 × 10 = 20 N.",
+      "a = 20 : (3 + 2) = 4 m/s².",
+      "Tali menarik balok di meja: T = 3 × 4 = 12 N."
+     ],
+     "satuan": "N",
+     "kunci": 12,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M19"
+      },
+      {
+       "nilai": 8,
+       "m": "M20"
+      }
+     ]
+    },
+    {
+     "soal": "Kereta mainan 4 kg di atas meja licin dihubungkan tali melalui katrol licin dengan beban 1 kg yang tergantung (g = 10 m/s²). Berapa percepatan sistem?",
+     "p": {
+      "m1": 4,
+      "m2": 1,
+      "tanya": "a"
+     },
+     "pembahasan": [
+      "Penggerak sistem = berat balok yang tergantung = 1 × 10 = 10 N.",
+      "a = 10 : (4 + 1) = 2 m/s²."
+     ],
+     "satuan": "m/s²",
+     "kunci": 2,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M21"
+      },
+      {
+       "nilai": 2.5,
+       "m": "M21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-054",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "bantuan": [
+    "Tekanan hidrostatis hanya bergantung pada ρ, g, dan kedalaman."
+   ],
+   "varian": [
+    {
+     "soal": "Tiga wadah berbeda bentuk (tabung lurus, corong melebar ke atas, dan botol menyempit ke atas) diisi air sampai ketinggian 30 cm. Di dasar wadah mana tekanan hidrostatisnya paling besar?",
+     "pembahasan": [
+      "P<sub>h</sub> = ρgh. Ketiganya berisi air (ρ sama) dengan kedalaman sama, 30 cm.",
+      "Jadi tekanan di dasar ketiganya sama besar, walaupun jumlah airnya berbeda."
+     ],
+     "opsi": [
+      "Sama besar",
+      "Corong melebar ke atas, karena airnya paling banyak",
+      "Botol menyempit ke atas, karena airnya terkumpul",
+      "Tabung lurus, karena dindingnya tegak"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M25",
+      "2": "M25",
+      "3": "M25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-055",
+   "format": "bertahap",
+   "simpul": "FLT-01",
+   "gen": "gf-ph-tahap",
+   "bantuan": [
+    "h pada ρgh adalah jarak dari permukaan zat cair ke titik itu.",
+    "Kurangkan tinggi titik dari dasar terhadap kedalaman kolam."
+   ],
+   "varian": [
+    {
+     "soal": "Kolam berisi air sedalam 2,5 m (ρ = 1.000 kg/m³, g = 10 m/s²). Seekor ikan berada 1 m di atas dasar kolam.",
+     "p": {
+      "H": "2.5",
+      "dasar": 1,
+      "rho": 1000
+     },
+     "pembahasan": [
+      "Kedalaman diukur dari permukaan: h = 2,5 − 1 = 1,5 m.",
+      "P<sub>h</sub> = ρgh = 1000 × 10 × 1,5 = 15000 Pa."
+     ],
+     "langkah": [
+      {
+       "teks": "Kedalaman titik dari permukaan",
+       "satuan": "m",
+       "kunci": 1.5,
+       "salah": [
+        {
+         "nilai": 1,
+         "m": "M24"
+        }
+       ]
+      },
+      {
+       "teks": "Tekanan hidrostatis",
+       "satuan": "Pa",
+       "kunci": 15000,
+       "salah": [
+        {
+         "nilai": 10000,
+         "m": "M24"
+        },
+        {
+         "nilai": 1500,
+         "m": "M23"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Bak air sedalam 3 m (ρ = 1.000 kg/m³, g = 10 m/s²). Sebuah keran berada 0,5 m di atas dasar bak.",
+     "p": {
+      "H": 3,
+      "dasar": "0.5",
+      "rho": 1000
+     },
+     "pembahasan": [
+      "Kedalaman diukur dari permukaan: h = 3 − 0,5 = 2,5 m.",
+      "P<sub>h</sub> = ρgh = 1000 × 10 × 2,5 = 25000 Pa."
+     ],
+     "langkah": [
+      {
+       "teks": "Kedalaman titik dari permukaan",
+       "satuan": "m",
+       "kunci": 2.5,
+       "salah": [
+        {
+         "nilai": 0.5,
+         "m": "M24"
+        }
+       ]
+      },
+      {
+       "teks": "Tekanan hidrostatis",
+       "satuan": "Pa",
+       "kunci": 25000,
+       "salah": [
+        {
+         "nilai": 5000,
+         "m": "M24"
+        },
+        {
+         "nilai": 2500,
+         "m": "M23"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Tangki berisi minyak sedalam 4 m (ρ = 800 kg/m³, g = 10 m/s²). Sebuah sensor dipasang 1,5 m di atas dasar tangki.",
+     "p": {
+      "H": 4,
+      "dasar": "1.5",
+      "rho": 800
+     },
+     "pembahasan": [
+      "Kedalaman diukur dari permukaan: h = 4 − 1,5 = 2,5 m.",
+      "P<sub>h</sub> = ρgh = 800 × 10 × 2,5 = 20000 Pa."
+     ],
+     "langkah": [
+      {
+       "teks": "Kedalaman titik dari permukaan",
+       "satuan": "m",
+       "kunci": 2.5,
+       "salah": [
+        {
+         "nilai": 1.5,
+         "m": "M24"
+        }
+       ]
+      },
+      {
+       "teks": "Tekanan hidrostatis",
+       "satuan": "Pa",
+       "kunci": 20000,
+       "salah": [
+        {
+         "nilai": 12000,
+         "m": "M24"
+        },
+        {
+         "nilai": 2000,
+         "m": "M23"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-056",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-ph",
+   "bantuan": [
+    "P<sub>h</sub> = ρgh, dengan ρ air = 1.000 kg/m³ dan g = 10 m/s².",
+    "Ketiganya dikalikan; jangan lupa g."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa tekanan hidrostatis pada kedalaman 2 m di dalam air (ρ = 1.000 kg/m³, g = 10 m/s²)?",
+     "p": {
+      "h": 2,
+      "rho": 1000
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = ρ × g × h.",
+      "P<sub>h</sub> = 1000 × 10 × 2 = 20000 Pa."
+     ],
+     "kunci": 20000,
+     "salah": [
+      {
+       "nilai": 2000,
+       "m": "M23"
+      },
+      {
+       "nilai": 20,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    },
+    {
+     "soal": "Seorang penyelam berada pada kedalaman 5 m di laut (ρ = 1.025 kg/m³, g = 10 m/s²). Berapa tekanan hidrostatis yang dialaminya?",
+     "p": {
+      "h": 5,
+      "rho": 1025
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = ρ × g × h.",
+      "P<sub>h</sub> = 1025 × 10 × 5 = 51250 Pa."
+     ],
+     "kunci": 51250,
+     "salah": [
+      {
+       "nilai": 5125,
+       "m": "M23"
+      },
+      {
+       "nilai": 50,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    },
+    {
+     "soal": "Berapa tekanan hidrostatis di dasar gelas berisi minyak setinggi 0,3 m (ρ = 800 kg/m³, g = 10 m/s²)?",
+     "p": {
+      "h": "0.3",
+      "rho": 800
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = ρ × g × h.",
+      "P<sub>h</sub> = 800 × 10 × 0,3 = 2400 Pa."
+     ],
+     "kunci": 2400,
+     "salah": [
+      {
+       "nilai": 240,
+       "m": "M23"
+      },
+      {
+       "nilai": 3,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    }
+   ]
+  },
+  {
+   "id": "GGF-057",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "bantuan": [
+    "Lihat rumusnya: P<sub>h</sub> = ρgh.",
+    "Besaran yang tidak ada di rumus tidak memengaruhi tekanan hidrostatis."
+   ],
+   "varian": [
+    {
+     "soal": "Tekanan hidrostatis dipengaruhi oleh faktor-faktor berikut, <b>kecuali</b> ....",
+     "pembahasan": [
+      "P<sub>h</sub> = ρgh: bergantung pada massa jenis zat cair, percepatan gravitasi, dan kedalaman (tinggi kolom di atas titik).",
+      "Bentuk wadah tidak ada dalam rumus."
+     ],
+     "opsi": [
+      "bentuk wadah",
+      "massa jenis zat cair",
+      "percepatan gravitasi",
+      "kedalaman titik dari permukaan"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M25",
+      "2": "M25",
+      "3": "M25"
+     }
+    },
+    {
+     "soal": "Agar tekanan hidrostatis di dasar sebuah tangki menjadi dua kali semula, yang dapat dilakukan adalah ....",
+     "pembahasan": [
+      "P<sub>h</sub> sebanding dengan h.",
+      "Menggandakan tinggi zat cair menggandakan tekanannya; luas alas tidak berpengaruh."
+     ],
+     "opsi": [
+      "menggandakan tinggi zat cair di dalam tangki",
+      "menggandakan luas alas tangki dengan tinggi zat cair tetap",
+      "mengganti tangki dengan yang bentuknya kerucut",
+      "memindahkan sensor ke dinding tangki pada kedalaman yang sama"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M25",
+      "2": "M25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-058",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-ph-mutlak",
+   "bantuan": [
+    "Tekanan mutlak = tekanan udara di permukaan + tekanan hidrostatis.",
+    "P₀ = 1,0 × 10⁵ Pa = 100.000 Pa."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa tekanan mutlak pada kedalaman 10 m di danau (ρ = 1.000 kg/m³, g = 10 m/s², P₀ = 1,0 × 10⁵ Pa)?",
+     "p": {
+      "h": 10,
+      "rho": 1000
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = 1000 × 10 × 10 = 100000 Pa.",
+      "Tekanan mutlak = P₀ + P<sub>h</sub> = 100.000 + 100000 = 200000 Pa."
+     ],
+     "kunci": 200000,
+     "salah": [
+      {
+       "nilai": 100000,
+       "m": "M32"
+      },
+      {
+       "nilai": 110000,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    },
+    {
+     "soal": "Seorang penyelam berada pada kedalaman 20 m di laut (ρ = 1.025 kg/m³, g = 10 m/s², P₀ = 1,0 × 10⁵ Pa). Berapa tekanan mutlak yang dialaminya?",
+     "p": {
+      "h": 20,
+      "rho": 1025
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = 1025 × 10 × 20 = 205000 Pa.",
+      "Tekanan mutlak = P₀ + P<sub>h</sub> = 100.000 + 205000 = 305000 Pa."
+     ],
+     "kunci": 305000,
+     "salah": [
+      {
+       "nilai": 205000,
+       "m": "M32"
+      },
+      {
+       "nilai": 120500,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    },
+    {
+     "soal": "Berapa tekanan mutlak di dasar kolam renang sedalam 4 m (ρ = 1.000 kg/m³, g = 10 m/s², P₀ = 1,0 × 10⁵ Pa)?",
+     "p": {
+      "h": 4,
+      "rho": 1000
+     },
+     "pembahasan": [
+      "P<sub>h</sub> = 1000 × 10 × 4 = 40000 Pa.",
+      "Tekanan mutlak = P₀ + P<sub>h</sub> = 100.000 + 40000 = 140000 Pa."
+     ],
+     "kunci": 140000,
+     "salah": [
+      {
+       "nilai": 40000,
+       "m": "M32"
+      },
+      {
+       "nilai": 104000,
+       "m": "M23"
+      }
+     ],
+     "satuan": "Pa"
+    }
+   ]
+  },
+  {
+   "id": "GGF-059",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "bantuan": [
+    "Tekanan di kedua penampang sama, tetapi luasnya berbeda."
+   ],
+   "varian": [
+    {
+     "soal": "Seorang montir mengangkat mobil 1 ton hanya dengan menekan tuas dongkrak hidrolik. Penjelasan yang paling tepat adalah ....",
+     "pembahasan": [
+      "Tekanan pada minyak diteruskan sama besar ke segala arah (Hukum Pascal): F₁/A₁ = F₂/A₂.",
+      "Karena penampang besar jauh lebih luas, gaya di sana jauh lebih besar daripada gaya tekan montir."
+     ],
+     "opsi": [
+      "Tekanan diteruskan sama besar, sehingga gaya pada penampang besar berlipat sebanyak perbandingan luasnya",
+      "Minyak memperbesar tekanan yang diberikan montir",
+      "Gaya diteruskan sama besar ke penampang besar",
+      "Udara di dalam dongkrak ikut mendorong mobil"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M26",
+      "2": "M26"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-060",
+   "format": "bertahap",
+   "simpul": "FLT-01",
+   "gen": "gf-pascal-tahap",
+   "bantuan": [
+    "F₁/A₁ = F₂/A₂: gaya kecil pada penampang kecil.",
+    "F₁ = F₂ × A₁ : A₂."
+   ],
+   "varian": [
+    {
+     "soal": "Dongkrak hidrolik mempunyai penampang kecil 10 cm² dan penampang besar 500 cm². Mobil 1.000 kg akan diangkat (g = 10 m/s²).",
+     "p": {
+      "m": 1000,
+      "a1": 10,
+      "a2": 500
+     },
+     "pembahasan": [
+      "Berat beban = 1000 × 10 = 10000 N.",
+      "Perbandingan luas A₂ : A₁ = 500 : 10 = 50.",
+      "F₁ = 10000 : 50 = 200 N. Satuan cm² boleh dipakai karena yang dipakai perbandingannya."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat beban",
+       "satuan": "N",
+       "kunci": 10000,
+       "salah": [
+        {
+         "nilai": 1000,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Perbandingan luas A₂ : A₁",
+       "kunci": 50,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.02,
+         "m": "M26"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya minimum pada penampang kecil",
+       "satuan": "N",
+       "kunci": 200,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 500000,
+         "m": "M26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Pengangkat hidrolik mempunyai penampang kecil 20 cm² dan penampang besar 400 cm². Mobil 800 kg akan diangkat (g = 10 m/s²).",
+     "p": {
+      "m": 800,
+      "a1": 20,
+      "a2": 400
+     },
+     "pembahasan": [
+      "Berat beban = 800 × 10 = 8000 N.",
+      "Perbandingan luas A₂ : A₁ = 400 : 20 = 20.",
+      "F₁ = 8000 : 20 = 400 N. Satuan cm² boleh dipakai karena yang dipakai perbandingannya."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat beban",
+       "satuan": "N",
+       "kunci": 8000,
+       "salah": [
+        {
+         "nilai": 800,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Perbandingan luas A₂ : A₁",
+       "kunci": 20,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.05,
+         "m": "M26"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya minimum pada penampang kecil",
+       "satuan": "N",
+       "kunci": 400,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 160000,
+         "m": "M26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Pengangkat hidrolik bengkel mempunyai penampang kecil 5 cm² dan penampang besar 250 cm². Mobil 1.500 kg akan diangkat (g = 10 m/s²).",
+     "p": {
+      "m": 1500,
+      "a1": 5,
+      "a2": 250
+     },
+     "pembahasan": [
+      "Berat beban = 1500 × 10 = 15000 N.",
+      "Perbandingan luas A₂ : A₁ = 250 : 5 = 50.",
+      "F₁ = 15000 : 50 = 300 N. Satuan cm² boleh dipakai karena yang dipakai perbandingannya."
+     ],
+     "langkah": [
+      {
+       "teks": "Berat beban",
+       "satuan": "N",
+       "kunci": 15000,
+       "salah": [
+        {
+         "nilai": 1500,
+         "m": "M17"
+        }
+       ]
+      },
+      {
+       "teks": "Perbandingan luas A₂ : A₁",
+       "kunci": 50,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.02,
+         "m": "M26"
+        }
+       ]
+      },
+      {
+       "teks": "Gaya minimum pada penampang kecil",
+       "satuan": "N",
+       "kunci": 300,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 750000,
+         "m": "M26"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-061",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "bantuan": [
+    "Hukum Pascal: tekanan pada zat cair dalam ruang tertutup diteruskan sama besar ke segala arah.",
+    "Alat yang memakai Pascal punya dua penampang berbeda luas yang dihubungkan zat cair tertutup."
+   ],
+   "varian": [
+    {
+     "soal": "Hukum Pascal menyatakan bahwa tekanan yang diberikan pada zat cair dalam ruang tertutup akan ....",
+     "pembahasan": [
+      "Tekanan diteruskan sama besar ke segala arah.",
+      "Yang sama adalah tekanannya, bukan gayanya."
+     ],
+     "opsi": [
+      "diteruskan sama besar ke segala arah",
+      "berkurang ke segala arah",
+      "hanya diteruskan ke bawah",
+      "diteruskan dengan gaya yang sama besar"
+     ],
+     "kunci": 0,
+     "salah": {
+      "3": "M26"
+     }
+    },
+    {
+     "soal": "Alat berikut yang bekerja berdasarkan Hukum Pascal adalah ....",
+     "pembahasan": [
+      "Rem hidrolik: tekanan pada minyak rem diteruskan ke semua roda.",
+      "Kapal selam, hidrometer, dan balon udara memakai Hukum Archimedes."
+     ],
+     "opsi": [
+      "rem hidrolik",
+      "kapal selam",
+      "hidrometer",
+      "balon udara"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M28",
+      "2": "M28",
+      "3": "M28"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-062",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-pascal",
+   "bantuan": [
+    "F₁/A₁ = F₂/A₂.",
+    "Penampang besar → gaya besar; penampang kecil → gaya kecil."
+   ],
+   "varian": [
+    {
+     "soal": "Alat hidrolik memiliki luas penampang kecil 5 cm² dan besar 100 cm². Jika gaya pada penampang kecil 20 N, berapa gaya pada penampang besar?",
+     "p": {
+      "a1": 5,
+      "a2": 100,
+      "F1": 20,
+      "tanya": "F2"
+     },
+     "pembahasan": [
+      "F₁/A₁ = F₂/A₂, jadi F₂ = F₁ × A₂ : A₁.",
+      "F₂ = 20 × 100 : 5 = 400 N."
+     ],
+     "kunci": 400,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Penampang kecil alat hidrolik 4 cm² dan penampang besar 200 cm². Beban 6.000 N diletakkan di penampang besar. Berapa gaya minimum pada penampang kecil?",
+     "p": {
+      "a1": 4,
+      "a2": 200,
+      "F2": 6000,
+      "tanya": "F1"
+     },
+     "pembahasan": [
+      "F₁ = F₂ × A₁ : A₂.",
+      "F₁ = 6000 × 4 : 200 = 120 N."
+     ],
+     "kunci": 120,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 300000,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Penampang kecil alat hidrolik 2 cm² dan penampang besar 50 cm². Jika penampang kecil ditekan 30 N, berapa gaya pada penampang besar?",
+     "p": {
+      "a1": 2,
+      "a2": 50,
+      "F1": 30,
+      "tanya": "F2"
+     },
+     "pembahasan": [
+      "F₁/A₁ = F₂/A₂, jadi F₂ = F₁ × A₂ : A₁.",
+      "F₂ = 30 × 50 : 2 = 750 N."
+     ],
+     "kunci": 750,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 1.2,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Pengangkat hidrolik mempunyai penampang kecil 25 cm² dan penampang besar 1.000 cm². Berapa gaya minimum pada penampang kecil untuk mengangkat mobil 1.200 kg (g = 10 m/s²)?",
+     "p": {
+      "a1": 25,
+      "a2": 1000,
+      "m": 1200,
+      "tanya": "F1"
+     },
+     "pembahasan": [
+      "Berat beban = 1200 × 10 = 12000 N.",
+      "F₁ = F₂ × A₁ : A₂.",
+      "F₁ = 12000 × 25 : 1000 = 300 N."
+     ],
+     "kunci": 300,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 480000,
+       "m": "M26"
+      },
+      {
+       "nilai": 30,
+       "m": "M17"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-063",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-pascal-d",
+   "bantuan": [
+    "Yang diketahui diameter, padahal Pascal memakai luas.",
+    "A ∝ d², jadi perbandingan luas = (d₂ : d₁)²."
+   ],
+   "varian": [
+    {
+     "soal": "Piston kecil alat hidrolik berdiameter 2 cm dan piston besar 10 cm. Jika piston kecil ditekan 50 N, berapa gaya pada piston besar?",
+     "p": {
+      "d1": 2,
+      "d2": 10,
+      "F1": 50,
+      "tanya": "F2"
+     },
+     "pembahasan": [
+      "Luas lingkaran sebanding dengan kuadrat diameter: A₂ : A₁ = (10 : 2)² = 25.",
+      "F₂ = 50 × 25 = 1250 N."
+     ],
+     "kunci": 1250,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 250,
+       "m": "M27"
+      },
+      {
+       "nilai": 2,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Piston kecil dongkrak berdiameter 4 cm dan piston besar 20 cm. Berapa gaya minimum pada piston kecil untuk mengangkat mobil seberat 15.000 N?",
+     "p": {
+      "d1": 4,
+      "d2": 20,
+      "F2": 15000,
+      "tanya": "F1"
+     },
+     "pembahasan": [
+      "Luas lingkaran sebanding dengan kuadrat diameter: A₂ : A₁ = (20 : 4)² = 25.",
+      "F₁ = 15000 : 25 = 600 N."
+     ],
+     "kunci": 600,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 3000,
+       "m": "M27"
+      },
+      {
+       "nilai": 375000,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Piston kecil alat hidrolik berdiameter 3 cm dan piston besar 12 cm. Jika piston kecil ditekan 40 N, berapa gaya pada piston besar?",
+     "p": {
+      "d1": 3,
+      "d2": 12,
+      "F1": 40,
+      "tanya": "F2"
+     },
+     "pembahasan": [
+      "Luas lingkaran sebanding dengan kuadrat diameter: A₂ : A₁ = (12 : 3)² = 16.",
+      "F₂ = 40 × 16 = 640 N."
+     ],
+     "kunci": 640,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 160,
+       "m": "M27"
+      },
+      {
+       "nilai": 2.5,
+       "m": "M26"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-064",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "bantuan": [
+    "Di dalam air ada gaya tambahan yang bekerja pada batu. Ke mana arahnya?"
+   ],
+   "varian": [
+    {
+     "soal": "Batu yang sama terasa lebih ringan saat diangkat di dalam air daripada di udara. Penjelasan yang paling tepat adalah ....",
+     "pembahasan": [
+      "Air memberi gaya ke atas (gaya Archimedes) sebesar berat air yang dipindahkan batu.",
+      "Massa dan berat batu tidak berubah; yang berkurang hanya gaya yang perlu kita berikan."
+     ],
+     "opsi": [
+      "Air memberi gaya ke atas sebesar berat air yang dipindahkan batu",
+      "Massa batu berkurang di dalam air",
+      "Gravitasi tidak bekerja di dalam air",
+      "Tekanan air menekan batu ke bawah lebih kuat"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M17",
+      "2": "M17"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-065",
+   "format": "bertahap",
+   "simpul": "FLT-01",
+   "gen": "gf-arch-tahap",
+   "bantuan": [
+    "Selisih berat di udara dan di air adalah gaya ke atas.",
+    "V = F<sub>A</sub> : (1.000 × 10); 1 liter = 0,001 m³; massa = berat : 10."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah batu ditimbang dengan neraca pegas: 30 N di udara dan 18 N saat tercelup seluruhnya dalam air (ρ air = 1.000 kg/m³, g = 10 m/s²).",
+     "p": {
+      "w": 30,
+      "ws": 18
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = berat di udara − berat di air = 30 − 18 = 12 N.",
+      "V = F<sub>A</sub> : (ρ<sub>air</sub> g) = 12 : 10.000 = 0,0012 m³ = 1,2 liter.",
+      "ρ = m : V = 3 kg : 0,0012 m³ = 2500 kg/m³."
+     ],
+     "langkah": [
+      {
+       "teks": "Gaya ke atas",
+       "satuan": "N",
+       "kunci": 12,
+       "salah": [
+        {
+         "nilai": 18,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Volume benda",
+       "satuan": "liter",
+       "kunci": 1.2,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 1.8,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Massa jenis benda",
+       "satuan": "kg/m³",
+       "kunci": 2500,
+       "salah": [
+        {
+         "nilai": 25000,
+         "m": "M17"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah patung logam kecil ditimbang: 54 N di udara dan 34 N saat tercelup seluruhnya dalam air (ρ air = 1.000 kg/m³, g = 10 m/s²).",
+     "p": {
+      "w": 54,
+      "ws": 34
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = berat di udara − berat di air = 54 − 34 = 20 N.",
+      "V = F<sub>A</sub> : (ρ<sub>air</sub> g) = 20 : 10.000 = 0,002 m³ = 2 liter.",
+      "ρ = m : V = 5,4 kg : 0,002 m³ = 2700 kg/m³."
+     ],
+     "langkah": [
+      {
+       "teks": "Gaya ke atas",
+       "satuan": "N",
+       "kunci": 20,
+       "salah": [
+        {
+         "nilai": 34,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Volume benda",
+       "satuan": "liter",
+       "kunci": 2,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 3.4,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Massa jenis benda",
+       "satuan": "kg/m³",
+       "kunci": 2700,
+       "salah": [
+        {
+         "nilai": 27000,
+         "m": "M17"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "soal": "Sebongkah batu ditimbang: 16 N di udara dan 6 N saat tercelup seluruhnya dalam air (ρ air = 1.000 kg/m³, g = 10 m/s²).",
+     "p": {
+      "w": 16,
+      "ws": 6
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = berat di udara − berat di air = 16 − 6 = 10 N.",
+      "V = F<sub>A</sub> : (ρ<sub>air</sub> g) = 10 : 10.000 = 0,001 m³ = 1 liter.",
+      "ρ = m : V = 1,6 kg : 0,001 m³ = 1600 kg/m³."
+     ],
+     "langkah": [
+      {
+       "teks": "Gaya ke atas",
+       "satuan": "N",
+       "kunci": 10,
+       "salah": [
+        {
+         "nilai": 6,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Volume benda",
+       "satuan": "liter",
+       "kunci": 1,
+       "toleransi": 0.01,
+       "salah": [
+        {
+         "nilai": 0.6,
+         "m": "M30"
+        }
+       ]
+      },
+      {
+       "teks": "Massa jenis benda",
+       "satuan": "kg/m³",
+       "kunci": 1600,
+       "salah": [
+        {
+         "nilai": 16000,
+         "m": "M17"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-066",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-fa",
+   "bantuan": [
+    "F<sub>A</sub> = ρ<sub>fluida</sub> g V<sub>celup</sub>.",
+    "Pakai massa jenis zat cair, bukan massa jenis benda; volume dalam m³."
+   ],
+   "varian": [
+    {
+     "soal": "Benda bervolume 0,002 m³ dicelupkan seluruhnya ke dalam air (ρ = 1.000 kg/m³, g = 10 m/s²). Berapa gaya ke atas yang dialaminya?",
+     "p": {
+      "V": "0.002",
+      "rho_f": 1000
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = ρ<sub>fluida</sub> × g × V<sub>celup</sub>.",
+      "F<sub>A</sub> = 1000 × 10 × 0,002 = 20 N."
+     ],
+     "kunci": 20,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M23"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Balok aluminium (ρ = 2.700 kg/m³) bervolume 0,002 m³ dicelupkan seluruhnya ke dalam minyak (ρ = 800 kg/m³, g = 10 m/s²). Berapa gaya ke atasnya?",
+     "p": {
+      "V": "0.002",
+      "rho_f": 800,
+      "rho_b": 2700
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = ρ<sub>fluida</sub> × g × V<sub>celup</sub> (massa jenis benda tidak dipakai).",
+      "F<sub>A</sub> = 800 × 10 × 0,002 = 16 N."
+     ],
+     "kunci": 16,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 1.6,
+       "m": "M23"
+      },
+      {
+       "nilai": 54,
+       "m": "M28"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Batu bervolume 500 cm³ tercelup seluruhnya dalam air (ρ = 1.000 kg/m³, g = 10 m/s²). Berapa gaya ke atasnya?",
+     "p": {
+      "cm3": 500,
+      "rho_f": 1000
+     },
+     "pembahasan": [
+      "Ubah volume: 500 cm³ = 0,0005 m³.",
+      "F<sub>A</sub> = ρ<sub>fluida</sub> g V = 1000 × 10 × 0,0005 = 5 N."
+     ],
+     "kunci": 5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 5000000,
+       "m": "M29"
+      },
+      {
+       "nilai": 0.5,
+       "m": "M23"
+      }
+     ],
+     "satuan": "N"
+    },
+    {
+     "soal": "Jangkar baja (ρ = 7.800 kg/m³) bervolume 0,004 m³ tercelup seluruhnya di laut (ρ = 1.025 kg/m³, g = 10 m/s²). Berapa gaya ke atasnya?",
+     "p": {
+      "V": "0.004",
+      "rho_f": 1025,
+      "rho_b": 7800
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = ρ<sub>fluida</sub> × g × V<sub>celup</sub> (massa jenis benda tidak dipakai).",
+      "F<sub>A</sub> = 1025 × 10 × 0,004 = 41 N."
+     ],
+     "kunci": 41,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 4.1,
+       "m": "M23"
+      },
+      {
+       "nilai": 312,
+       "m": "M28"
+      }
+     ],
+     "satuan": "N"
+    }
+   ]
+  },
+  {
+   "id": "GGF-067",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-semu",
+   "bantuan": [
+    "Gaya ke atas = berat di udara − berat di dalam air.",
+    "Berat semu (di air) bukan gaya ke atas."
+   ],
+   "varian": [
+    {
+     "soal": "Berat benda di udara 50 N. Saat dicelupkan seluruhnya ke air, berat semunya 30 N. Berapa gaya Archimedes pada benda?",
+     "p": {
+      "w": 50,
+      "ws": 30,
+      "tanya": "FA"
+     },
+     "pembahasan": [
+      "Berat di air lebih kecil karena ada gaya ke atas.",
+      "F<sub>A</sub> = 50 − 30 = 20 N."
+     ],
+     "satuan": "N",
+     "kunci": 20,
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M30"
+      },
+      {
+       "nilai": 80,
+       "m": "M30"
+      }
+     ]
+    },
+    {
+     "soal": "Benda ditimbang 40 N di udara dan 25 N saat tercelup seluruhnya dalam air. Berapa gaya ke atasnya?",
+     "p": {
+      "w": 40,
+      "ws": 25,
+      "tanya": "FA"
+     },
+     "pembahasan": [
+      "Berat di air lebih kecil karena ada gaya ke atas.",
+      "F<sub>A</sub> = 40 − 25 = 15 N."
+     ],
+     "satuan": "N",
+     "kunci": 15,
+     "salah": [
+      {
+       "nilai": 25,
+       "m": "M30"
+      },
+      {
+       "nilai": 65,
+       "m": "M30"
+      }
+     ]
+    },
+    {
+     "soal": "Benda yang beratnya 72 N di udara mendapat gaya ke atas 18 N saat tercelup seluruhnya dalam air. Berapa angka neraca pegas saat itu (berat semu)?",
+     "p": {
+      "w": 72,
+      "fa": 18,
+      "tanya": "ws"
+     },
+     "pembahasan": [
+      "Berat semu = berat di udara − gaya ke atas.",
+      "w' = 72 − 18 = 54 N."
+     ],
+     "satuan": "N",
+     "kunci": 54,
+     "salah": [
+      {
+       "nilai": 18,
+       "m": "M30"
+      },
+      {
+       "nilai": 90,
+       "m": "M30"
+      }
+     ]
+    },
+    {
+     "soal": "Benda ditimbang 60 N di udara dan 45 N saat tercelup seluruhnya dalam air (ρ = 1.000 kg/m³, g = 10 m/s²). Berapa volume benda, dalam liter?",
+     "p": {
+      "w": 60,
+      "ws": 45,
+      "tanya": "V"
+     },
+     "pembahasan": [
+      "F<sub>A</sub> = 60 − 45 = 15 N.",
+      "V = F<sub>A</sub> : (ρ g) = 15 : 10.000 = 0,0015 m³ = 1,5 liter."
+     ],
+     "satuan": "liter",
+     "kunci": 1.5,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 4.5,
+       "m": "M30"
+      },
+      {
+       "nilai": 0.0015,
+       "m": "M29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-068",
+   "format": "isian",
+   "simpul": "FLT-01",
+   "gen": "gf-apung",
+   "bantuan": [
+    "Benda terapung: gaya ke atas = berat.",
+    "Bagian tercelup = ρ<sub>benda</sub> : ρ<sub>fluida</sub>."
+   ],
+   "varian": [
+    {
+     "soal": "Balok kayu dengan massa jenis 600 kg/m³ terapung di air (ρ = 1.000 kg/m³). Berapa persen volume balok yang tercelup?",
+     "p": {
+      "rho_b": 600,
+      "rho_f": 1000,
+      "tanya": "celup"
+     },
+     "pembahasan": [
+      "Benda terapung diam: F<sub>A</sub> = berat, sehingga ρ<sub>f</sub> V<sub>celup</sub> = ρ<sub>b</sub> V.",
+      "V<sub>celup</sub> : V = 600 : 1000 = 60%."
+     ],
+     "kunci": 60,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 166.67,
+       "m": "M28"
+      }
+     ],
+     "satuan": "%"
+    },
+    {
+     "soal": "Gabus dengan massa jenis 250 kg/m³ terapung di air (ρ = 1.000 kg/m³). Berapa persen volume gabus yang berada di atas permukaan air?",
+     "p": {
+      "rho_b": 250,
+      "rho_f": 1000,
+      "tanya": "atas"
+     },
+     "pembahasan": [
+      "Benda terapung diam: F<sub>A</sub> = berat, sehingga ρ<sub>f</sub> V<sub>celup</sub> = ρ<sub>b</sub> V.",
+      "V<sub>celup</sub> : V = 250 : 1000 = 25%.",
+      "Bagian di atas permukaan = 100% − 25% = 75%."
+     ],
+     "kunci": 75,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 25,
+       "m": "M28"
+      }
+     ],
+     "satuan": "%"
+    },
+    {
+     "soal": "Bongkahan es (ρ = 920 kg/m³) terapung di air tawar (ρ = 1.000 kg/m³). Berapa persen volume es yang berada di atas permukaan air?",
+     "p": {
+      "rho_b": 920,
+      "rho_f": 1000,
+      "tanya": "atas"
+     },
+     "pembahasan": [
+      "Benda terapung diam: F<sub>A</sub> = berat, sehingga ρ<sub>f</sub> V<sub>celup</sub> = ρ<sub>b</sub> V.",
+      "V<sub>celup</sub> : V = 920 : 1000 = 92%.",
+      "Bagian di atas permukaan = 100% − 92% = 8%."
+     ],
+     "kunci": 8,
+     "toleransi": 0.01,
+     "salah": [
+      {
+       "nilai": 92,
+       "m": "M28"
+      }
+     ],
+     "satuan": "%"
+    }
+   ]
+  },
+  {
+   "id": "GGF-069",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "gen": "gf-tka-dongkrak",
+   "tka": {
+    "tipe": "FIS-HITUNG",
+    "acuan": [
+     "FIS25-012"
+    ]
+   },
+   "bantuan": [
+    "Ubah massa menjadi berat, lalu pakai perbandingan luas.",
+    "Diameter 5 kali lebih besar berarti luasnya 25 kali lebih besar."
+   ],
+   "varian": [
+    {
+     "soal": "Pengangkat mobil di bengkel memakai piston kecil berdiameter 5 cm dan piston besar berdiameter 25 cm. Massa mobil beserta papan penyangganya 1.500 kg (g = 10 m/s²). Gaya minimum yang harus diberikan pada piston kecil adalah ....",
+     "p": {
+      "m": 1500,
+      "d1": 5,
+      "d2": 25,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "Berat = 1500 × 10 = 15000 N.",
+      "Perbandingan luas = (25 : 5)² = 25 (luas sebanding dengan kuadrat diameter).",
+      "F₁ = 15000 : 25 = 600 N."
+     ],
+     "opsi": [
+      "3000 N",
+      "600 N",
+      "60 N",
+      "375000 N",
+      "15000 N"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M27",
+      "2": "M17",
+      "3": "M26",
+      "4": "M26"
+     }
+    },
+    {
+     "soal": "Dongkrak hidrolik sebuah truk memakai piston kecil berdiameter 4 cm dan piston besar berdiameter 40 cm. Bagian truk yang diangkat bermassa 2.000 kg (g = 10 m/s²). Gaya minimum pada piston kecil adalah ....",
+     "p": {
+      "m": 2000,
+      "d1": 4,
+      "d2": 40,
+      "posisi": 3
+     },
+     "pembahasan": [
+      "Berat = 2000 × 10 = 20000 N.",
+      "Perbandingan luas = (40 : 4)² = 100 (luas sebanding dengan kuadrat diameter).",
+      "F₁ = 20000 : 100 = 200 N."
+     ],
+     "opsi": [
+      "2000 N",
+      "20 N",
+      "2000000 N",
+      "200 N",
+      "20000 N"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M27",
+      "1": "M17",
+      "2": "M26",
+      "4": "M26"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-070",
+   "format": "benar-salah",
+   "simpul": "MEK-03",
+   "gen": "gf-tka-rem",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "FIS-STRATEGI",
+    "acuan": [
+     "FIS25-017"
+    ]
+   },
+   "bantuan": [
+    "Percepatan rem = gaya rem : massa (Hukum II). Jarak henti = v₀ × waktu reaksi + v₀² : (2a).",
+    "Bandingkan setiap jarak henti dengan jarak ke pohon."
+   ],
+   "varian": [
+    {
+     "soal": "Truk bermassa 4.000 kg melaju di jalan datar ketika sopirnya melihat pohon tumbang 45 m di depan. Gaya rem maksimum truk 20.000 N. Tentukan apakah truk pada setiap keadaan berikut dapat berhenti sebelum mencapai pohon.",
+     "p": {
+      "jarak": 45,
+      "pilihan": [
+       [
+        20,
+        "0.5",
+        20000,
+        4000
+       ],
+       [
+        15,
+        "0.5",
+        20000,
+        4000
+       ],
+       [
+        20,
+        "0.2",
+        20000,
+        4000
+       ],
+       [
+        20,
+        "0.5",
+        20000,
+        5000
+       ]
+      ]
+     },
+     "pembahasan": [
+      "v₀ = 20 m/s, reaksi 0,5 s, a = 20000 : 4000 = 5 m/s²: 10 + 400 : 10 = 50 m. Tidak Tepat.",
+      "v₀ = 15 m/s, reaksi 0,5 s, a = 20000 : 4000 = 5 m/s²: 7,5 + 225 : 10 = 30 m. Tepat.",
+      "v₀ = 20 m/s, reaksi 0,2 s, a = 20000 : 4000 = 5 m/s²: 4 + 400 : 10 = 44 m. Tepat.",
+      "v₀ = 20 m/s, reaksi 0,5 s, a = 20000 : 5000 = 4 m/s²: 10 + 400 : 8 = 60 m. Tidak Tepat."
+     ],
+     "opsi": [
+      "Truk melaju 20 m/s; sopir mengerem penuh setelah waktu reaksi 0,5 s.",
+      "Seandainya truk melaju 15 m/s, pengereman penuh setelah waktu reaksi 0,5 s.",
+      "Seandainya waktu reaksi sopir hanya 0,2 s, pengereman penuh dari 20 m/s.",
+      "Truk melaju 20 m/s dengan tambahan muatan 1.000 kg (massa 5.000 kg), waktu reaksi 0,5 s, gaya rem sama."
+     ],
+     "kunci": [
+      false,
+      true,
+      true,
+      false
+     ]
+    },
+    {
+     "soal": "Mobil bermassa 1.500 kg melaju di jalan datar. Pengemudinya melihat anak menyeberang 40 m di depan. Tentukan apakah mobil pada setiap keadaan berikut dapat berhenti sebelum mencapai anak itu.",
+     "p": {
+      "jarak": 40,
+      "pilihan": [
+       [
+        20,
+        "0.5",
+        9000,
+        1500
+       ],
+       [
+        20,
+        1,
+        9000,
+        1500
+       ],
+       [
+        15,
+        1,
+        6000,
+        1500
+       ],
+       [
+        25,
+        "0.4",
+        9000,
+        1500
+       ]
+      ]
+     },
+     "pembahasan": [
+      "v₀ = 20 m/s, reaksi 0,5 s, a = 9000 : 1500 = 6 m/s²: 10 + 400 : 12 = 43,33333333333333333333333333 m. Tidak Tepat.",
+      "v₀ = 20 m/s, reaksi 1 s, a = 9000 : 1500 = 6 m/s²: 20 + 400 : 12 = 53,33333333333333333333333333 m. Tidak Tepat.",
+      "v₀ = 15 m/s, reaksi 1 s, a = 6000 : 1500 = 4 m/s²: 15 + 225 : 8 = 43,125 m. Tidak Tepat.",
+      "v₀ = 25 m/s, reaksi 0,4 s, a = 9000 : 1500 = 6 m/s²: 10 + 625 : 12 = 62,08333333333333333333333333 m. Tidak Tepat."
+     ],
+     "opsi": [
+      "Mobil melaju 20 m/s; pengemudi bereaksi dalam 0,5 s, lalu mengerem dengan gaya 9.000 N.",
+      "Mobil melaju 20 m/s; pengemudi mengantuk dan baru bereaksi setelah 1 s, gaya rem 9.000 N.",
+      "Mobil melaju 15 m/s; reaksi 1 s; rem yang aus hanya memberi 6.000 N.",
+      "Mobil melaju 25 m/s; reaksi 0,4 s; gaya rem 9.000 N."
+     ],
+     "kunci": [
+      false,
+      false,
+      false,
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GGF-071",
+   "format": "pilihan-ganda",
+   "simpul": "FLT-01",
+   "gen": "gf-tka-kapal",
+   "tka": {
+    "tipe": "FIS-ANALISIS",
+    "acuan": [
+     "FIS25-009"
+    ]
+   },
+   "bantuan": [
+    "Selama terapung, gaya ke atas selalu sama dengan berat kapal.",
+    "F<sub>A</sub> = ρ g V<sub>celup</sub> tetap; jika ρ mengecil, V<sub>celup</sub> harus membesar."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah kapal berlayar dari laut (ρ = 1.025 kg/m³) masuk ke sungai (ρ = 1.000 kg/m³). Muatan kapal tidak berubah. Kondisi yang terjadi pada kapal adalah ....",
+     "p": {
+      "rho1": 1025,
+      "rho2": 1000,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Kapal tetap terapung, jadi gaya ke atas selalu sama dengan beratnya (muatan tetap).",
+      "ρ × V<sub>celup</sub> tetap: V<sub>baru</sub> : V<sub>lama</sub> = 1025 : 1000, bertambah 2,5%.",
+      "Air yang kurang rapat harus dipindahkan lebih banyak, jadi kapal tenggelam sedikit lebih dalam."
+     ],
+     "opsi": [
+      "Gaya ke atas berkurang, sehingga kapal tenggelam.",
+      "Gaya ke atas tetap sama, dan volume bagian yang tercelup berkurang 2,5%.",
+      "Gaya ke atas tetap sama, tetapi volume bagian kapal yang tercelup bertambah 2,5%.",
+      "Gaya ke atas berkurang, tetapi volume bagian yang tercelup tetap."
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M28",
+      "1": "M28",
+      "3": "M28"
+     }
+    },
+    {
+     "soal": "Perahu karet berpindah dari danau yang sangat asin (ρ = 1.200 kg/m³) ke danau air tawar (ρ = 1.000 kg/m³). Penumpang dan muatannya tetap. Kondisi yang terjadi pada perahu adalah ....",
+     "p": {
+      "rho1": 1200,
+      "rho2": 1000,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Kapal tetap terapung, jadi gaya ke atas selalu sama dengan beratnya (muatan tetap).",
+      "ρ × V<sub>celup</sub> tetap: V<sub>baru</sub> : V<sub>lama</sub> = 1200 : 1000, bertambah 20%.",
+      "Air yang kurang rapat harus dipindahkan lebih banyak, jadi kapal tenggelam sedikit lebih dalam."
+     ],
+     "opsi": [
+      "Gaya ke atas tetap sama, tetapi volume bagian kapal yang tercelup bertambah 20%.",
+      "Gaya ke atas berkurang, sehingga kapal tenggelam.",
+      "Gaya ke atas tetap sama, dan volume bagian yang tercelup berkurang 20%.",
+      "Gaya ke atas berkurang, tetapi volume bagian yang tercelup tetap."
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M28",
+      "2": "M28",
+      "3": "M28"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GGF-072",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "MEK-03",
+   "tka": {
+    "tipe": "FIS-KONSEP",
+    "acuan": [
+     "FIS25-008"
+    ]
+   },
+   "bantuan": [
+    "Hukum III: benda A memberi gaya pada benda B, dan B memberi gaya balik yang sama besar dan berlawanan arah pada A.",
+    "Kelembaman adalah Hukum I; a = F/m adalah Hukum II."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan peristiwa berikut. Peristiwa yang menerapkan Hukum III Newton adalah .... (Jawaban benar lebih dari satu.)",
+     "pembahasan": [
+      "Roket mendorong gas ke bawah, gas mendorong roket ke atas; perenang mendorong dinding, dinding mendorong perenang; senapan mendorong peluru, peluru mendorong senapan ke belakang: Hukum III.",
+      "Penumpang terdorong saat bus mengerem adalah kelembaman (Hukum I). Troli kosong lebih mudah dipercepat adalah a = F/m (Hukum II)."
+     ],
+     "opsi": [
+      "Roket menyemburkan gas ke bawah dan terdorong ke atas.",
+      "Penumpang terdorong ke depan saat bus mengerem.",
+      "Perenang mendorong dinding kolam lalu meluncur menjauhi dinding.",
+      "Troli kosong lebih mudah dipercepat daripada troli penuh belanjaan.",
+      "Senapan terdorong ke belakang saat peluru ditembakkan."
+     ],
+     "kunci": [
+      0,
+      2,
+      4
+     ],
+     "salah": {
+      "1": "M22",
+      "3": "M22"
+     }
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Fisika kelas XI: tiga paket (vektor dan gerak lurus; Hukum Newton; fluida statis), lalu ujian akhir.",
+    "Simpul peta: DAS-02 (vektor), MEK-01 (gerak lurus), MEK-03 (Hukum Newton), FLT-01 (fluida statis). Di peta, vektor, gerak lurus, dan Hukum Newton tercatat Kelas X; di sekolah ini ketiganya diujikan lagi di kelas XI bersama fluida statis."
+   ]
+  },
+  {
+   "judul": "Asal soal",
+   "items": [
+    "Disusun dari 30 soal naskah Fisika kelas XI yang diberikan guru (vektor, GLB, GLBB, Hukum Newton, fluida statis). Setiap soal itu punya keluarga soal yang setara di sini dengan bilangan atau konteks baru; kunci dan pengecoh dihitung ulang oleh generator di scripts/jalur.py.",
+    "Soal nomor 6 naskah (12 m ke timur, 5 m ke barat, lalu 9 m ke utara) menghasilkan √130 ≈ 11,4 m, yang tidak ada di pilihannya (10, 12, 15, 16, 20 m). Keluarga GGF-018 memakai angka yang hasilnya bulat; naskah perlu diperbaiki sebelum dipakai."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah. Paket 1 (empat unit) lebih panjang dari dua paket lainnya."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "g = 10 m/s², ρ air = 1.000 kg/m³, P₀ = 1,0 × 10⁵ Pa (nilai baku 1,013 × 10⁵ Pa), seperti pada naskah dan TKA 2025.",
+    "Sudut diukur dari horizontal (sumbu x). sin 37° ≈ 0,6 dan cos 37° ≈ 0,8 adalah pembulatan yang selalu ditulis di soal.",
+    "Tali dan katrol ringan dan licin; perlambatan ditulis sebagai bilangan positif."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Gaya gesek statis dan koefisien gesek, gerak vertikal ke atas, serta fluida dinamis belum dilatih.",
+    "Angka dalam cerita (kendaraan, gaya rem, kapal) adalah angka contoh; jarak henti nyata bergantung pada ban, jalan, dan rem.",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Fisika 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}

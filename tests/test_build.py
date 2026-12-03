@@ -786,6 +786,23 @@ class PathsTest(unittest.TestCase):
         self.assertEqual(g["inv-nilai"]({"a": 2, "b": 3, "c": 5, "y": 3})["kunci"], 6)
         self.assertEqual(g["fn-bagi"]({"f": [-9, 0, 1], "g": [3, 1], "pos": 0})["opsi"][0], "x − 3")
 
+    def test_force_and_fluid_generators(self):
+        """Gaya-fluida path: vector, Newton and fluid keys are recomputed; inexact roots and stopping ties are refused."""
+        g = build.jalur.GEN
+        res = g["gf-resultan"]({"f1": 5, "f2": 3, "sudut": 60})
+        self.assertEqual(res["kunci"], 7)
+        self.assertIn({"nilai": 8, "m": "M01"}, res["salah"])  # added like plain numbers
+        with self.assertRaises(ValueError):
+            g["gf-uraikan-tahap"]({"F": 50, "sudut": 53, "lain": -6})  # √2176 is not exact
+        self.assertEqual([s["kunci"] for s in g["gf-sistem-tahap"]({"m1": 6, "m2": 4, "F": 30})["langkah"]], [10, 3, 12])
+        self.assertEqual(g["gf-miring"]({"sudut": 30, "m": 5, "tanya": "a"})["kunci"], 5)
+        diam = g["gf-pascal-d"]({"d1": 2, "d2": 10, "F1": 50, "tanya": "F2"})
+        self.assertEqual((diam["kunci"], diam["salah"][0]["m"]), (1250, "M27"))  # diameter not squared gives 250
+        self.assertEqual(g["gf-semu"]({"w": 60, "ws": 45, "tanya": "V"})["kunci"], 1.5)  # liter
+        self.assertEqual(g["gf-tka-rem"]({"jarak": 45, "pilihan": [[20, "0.5", 20000, 4000], [15, "0.5", 20000, 4000]]})["kunci"], [False, True])
+        with self.assertRaises(ValueError):
+            g["gf-tka-rem"]({"jarak": 50, "pilihan": [[20, "0.5", 20000, 4000]]})  # stops exactly at the obstacle
+
     def test_english_generators_and_stepped_choice(self):
         """Inggris-xi path: verb forms follow subject and time; bertahap-pg steps are validated like choices."""
         g, j = build.jalur.GEN, build.jalur

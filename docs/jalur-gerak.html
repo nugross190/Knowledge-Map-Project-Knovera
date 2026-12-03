@@ -1454,6 +1454,193 @@ WIDGET["komposisi"] = (el, d) => {
   draw();
 };
 
+// ---------- forces and static fluids (Jalur Gerak, Gaya, dan Fluida Statis) ----------
+const ni = v => r2(v).toLocaleString("id-ID", {maximumFractionDigits: 2});
+const pickRow = (list, key, label) => '<div class="row pick">' + list.map((v, i) => '<button class="btn small" type="button" data-' + key + '="' + i + '">' + label(v) + "</button>").join("") + "</div>";
+const pressAll = (el, key, cur) => $$("[data-" + key + "]", el).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset[key] === cur)));
+function arrowSvg(x1, y1, x2, y2, color, w){
+  const L = Math.hypot(x2 - x1, y2 - y1);
+  if(L < 2) return "";
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 10;
+  return LINE(x1, y1, x2 - ux * h * 0.8, y2 - uy * h * 0.8, w || 3, color) +
+    '<polygon points="' + [x2, y2, x2 - ux * h - uy * h * 0.5, y2 - uy * h + ux * h * 0.5, x2 - ux * h + uy * h * 0.5, y2 - uy * h - ux * h * 0.5].map(v => v.toFixed(1)).join(" ") + '" fill="' + color + '"/>';
+}
+
+// Block on a floor: pulling force F, friction f, resultant and acceleration. d {kasus[{nama, m, F, f}]}.
+WIDGET["newton"] = (el, d) => {
+  const K = d.kasus;
+  let cur = 0, F = K[0].F;
+  el.innerHTML = '<div class="w-title">Ubah gaya tarik dan lihat resultan serta percepatannya</div>' + pickRow(K, "r", k => esc(k.nama)) +
+    '<div class="row"><span>F = <b data-v></b> N</span><button class="btn small" type="button" data-s="-5">− 5 N</button><button class="btn small" type="button" data-s="5">+ 5 N</button></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const k = K[cur], f = Math.min(k.f, F), net = F - f, a = net / k.m, W = 520, sc = 160 / Math.max(60, F, k.f);
+    let g = LINE(20, 120, W - 20, 120, 2) + '<rect x="210" y="70" width="100" height="50" rx="4" fill="#E8F1FA" stroke="' + C1 + '" stroke-width="2"/>' + TXT(260, 101, nf(k.m) + " kg", 15, "middle", ' font-weight="800"');
+    g += arrowSvg(310, 95, 310 + F * sc, 95, C1) + (F ? TXT(314 + F * sc, 88, "F = " + nf(F) + " N", 13, "start", ' font-weight="800" fill="' + C1 + '"') : "");
+    g += arrowSvg(210, 112, 210 - f * sc, 112, C2) + (f ? TXT(206 - f * sc, 106, "f = " + nf(f) + " N", 13, "end", ' font-weight="800" fill="' + C2 + '"') : "");
+    g += arrowSvg(260, 40, 260 + net * sc, 40, C3) + TXT(260, 28, "ΣF = " + nf(net) + " N", 13, net ? "start" : "middle", ' font-weight="800" fill="' + C3 + '"');
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 140" role="img" aria-label="Gaya pada balok" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "ΣF = F − f = " + nf(F) + " − " + nf(f) + " = " + nf(net) + " N · a = ΣF : m = " + nf(net) + " : " + nf(k.m) + " = <b>" + n2(a) + " m/s²</b><br>" +
+      (net ? "Resultan tidak nol: kecepatan balok berubah (Hukum II)." : "Resultan nol: balok diam tetap diam, atau yang sedang bergerak tetap bergerak dengan kecepatan tetap (Hukum I).") +
+      (F < k.f ? "<br>Tarikan lebih kecil dari gesekan maksimum, jadi gesekan hanya sebesar tarikan dan balok tetap diam." : "");
+    $("[data-v]", el).textContent = nf(F);
+    pressAll(el, "r", cur);
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; F = K[cur].F; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ F = Math.max(0, Math.min(100, F + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
+// Smooth incline: weight split into mg sin θ along the slope and mg cos θ into it. d {sudut[], m[]}.
+const SINCOS = {30: [0.5, 0.87], 37: [0.6, 0.8], 45: [0.71, 0.71], 53: [0.8, 0.6], 60: [0.87, 0.5]};
+WIDGET["bidang-miring"] = (el, d) => {
+  const A = d.sudut, M = d.m;
+  let ai = 0, mi = 0;
+  el.innerHTML = '<div class="w-title">Pilih sudut dan massa, lalu bandingkan komponen beratnya</div>' + pickRow(A, "a", v => v + "°") + pickRow(M, "m", v => nf(v) + " kg") + '<div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const th = A[ai], m = M[mi], [s, c] = SINCOS[th], w = m * 10, W = 520, H = 260, rad = th * Math.PI / 180;
+    const L = Math.min(400, 175 / Math.sin(rad)), x0 = Math.max(160, (W - L * Math.cos(rad)) / 2), y0 = 240, x1 = x0 + L * Math.cos(rad), y1 = y0 - L * Math.sin(rad);
+    const ux = Math.cos(rad), uy = -Math.sin(rad), nx = -uy, ny = ux;
+    const bx = x0 + ux * L * 0.5, by = y0 + uy * L * 0.5, cx = bx - nx * 20, cy = by - ny * 20;
+    const sc = 70 / w;  // w is always drawn 70 long; the readout carries the values
+    let g = '<polygon points="' + [x0, y0, x1, y0, x1, y1].map(v => v.toFixed(1)).join(" ") + '" fill="#F2F4F7" stroke="currentColor" stroke-width="2"/>';
+    g += TXT(x0 + 36, y0 - 8, th + "°", 14, "start", ' font-weight="800"');
+    const corner = (px, py) => (cx + (px * ux + py * nx) * 20).toFixed(1) + "," + (cy + (px * uy + py * ny) * 20).toFixed(1);
+    g += '<polygon points="' + [corner(-1, -1), corner(1, -1), corner(1, 1), corner(-1, 1)].join(" ") + '" fill="#E8F1FA" stroke="' + C1 + '" stroke-width="2"/>';
+    g += arrowSvg(cx, cy, cx, cy + w * sc, "currentColor") + TXT(cx - 8, cy + w * sc + 4, "w = " + nf(w) + " N", 13, "end", ' font-weight="800"');
+    g += arrowSvg(cx, cy, cx - ux * w * s * sc, cy - uy * w * s * sc, C2) + TXT(cx - ux * w * s * sc - 6, cy - uy * w * s * sc + 4, "w sin θ = " + ni(w * s) + " N", 13, "end", ' font-weight="800" fill="' + C2 + '"');
+    g += arrowSvg(cx, cy, cx + nx * w * c * sc, cy + ny * w * c * sc, C1) + TXT(cx + nx * w * c * sc + 8, cy + ny * w * c * sc + 6, "w cos θ = " + ni(w * c) + " N", 13, "start", ' font-weight="800" fill="' + C1 + '"');
+    g += arrowSvg(cx, cy, cx - nx * w * c * sc, cy - ny * w * c * sc, C3) + TXT(cx - nx * w * c * sc, cy - ny * w * c * sc - 6, "N", 14, "middle", ' font-weight="800" fill="' + C3 + '"');
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Balok pada bidang miring" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "w = " + nf(m) + " × 10 = " + nf(w) + " N · sin " + th + "° ≈ " + nf(s) + ", cos " + th + "° ≈ " + nf(c) +
+      "<br>Sejajar bidang: " + ni(w * s) + " N → a = " + ni(w * s) + " : " + nf(m) + " = <b>" + ni(10 * s) + " m/s²</b> (= g sin θ, sama untuk semua massa)" +
+      "<br>Tegak lurus bidang: N = w cos θ = <b>" + ni(w * c) + " N</b>, lebih kecil dari w = " + nf(w) + " N.";
+    pressAll(el, "a", ai); pressAll(el, "m", mi);
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-a]"); if(b){ ai = +b.dataset.a; draw(); return; }
+    const s = e.target.closest("[data-m]"); if(s){ mi = +s.dataset.m; draw(); }
+  });
+  draw();
+};
+
+// Two blocks joined by a string on a smooth floor; F pulls block m1, the string pulls block m2. d {kasus[{nama, m1, m2, F}]}.
+WIDGET["dua-balok"] = (el, d) => {
+  const K = d.kasus;
+  let cur = 0, F = K[0].F;
+  el.innerHTML = '<div class="w-title">Gaya F menarik balok kanan; tali menarik balok kiri</div>' + pickRow(K, "r", k => esc(k.nama)) +
+    '<div class="row"><span>F = <b data-v></b> N</span><button class="btn small" type="button" data-s="-5">− 5 N</button><button class="btn small" type="button" data-s="5">+ 5 N</button></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const k = K[cur], a = F / (k.m1 + k.m2), T = k.m2 * a, W = 560, sc = 110 / Math.max(40, F);
+    let g = LINE(10, 110, W - 10, 110, 2);
+    g += '<rect x="60" y="60" width="100" height="50" rx="4" fill="#FDEDE3" stroke="' + C2 + '" stroke-width="2"/>' + TXT(110, 91, nf(k.m2) + " kg", 15, "middle", ' font-weight="800"');
+    g += LINE(160, 85, 260, 85, 2, "#667085");
+    g += '<rect x="260" y="60" width="100" height="50" rx="4" fill="#E8F1FA" stroke="' + C1 + '" stroke-width="2"/>' + TXT(310, 91, nf(k.m1) + " kg", 15, "middle", ' font-weight="800"');
+    g += arrowSvg(360, 85, 360 + F * sc, 85, C1) + TXT(364 + F * sc, 78, "F = " + nf(F) + " N", 13, "start", ' font-weight="800" fill="' + C1 + '"');
+    g += arrowSvg(160, 72, 160 + T * sc, 72, C3, 2.5) + TXT(162, 52, "T = " + n2(T) + " N", 13, "start", ' font-weight="800" fill="' + C3 + '"');
+    g += arrowSvg(260, 98, 260 - T * sc, 98, C3, 2.5);
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 130" role="img" aria-label="Dua balok dihubungkan tali" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "a = F : (m₁ + m₂) = " + nf(F) + " : " + nf(k.m1 + k.m2) + " = <b>" + n2(a) + " m/s²</b> (kedua balok)" +
+      "<br>Tali hanya menarik balok " + nf(k.m2) + " kg: T = " + nf(k.m2) + " × " + n2(a) + " = <b>" + n2(T) + " N</b>" +
+      "<br>Cek balok " + nf(k.m1) + " kg: F − T = " + n2(F - T) + " N = " + nf(k.m1) + " × " + n2(a) + ". Tegangan selalu lebih kecil dari F.";
+    $("[data-v]", el).textContent = nf(F);
+    pressAll(el, "r", cur);
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; F = K[cur].F; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ F = Math.max(0, Math.min(80, F + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
+// Hydrostatic pressure at a depth in three containers of different shape. d {zat[{nama, rho}], hmax}.
+WIDGET["hidrostatis"] = (el, d) => {
+  const Z = d.zat, HM = d.hmax || 10;
+  let zi = 0, h = 2;
+  el.innerHTML = '<div class="w-title">Pilih zat cair dan kedalaman; bentuk wadah tidak mengubah tekanannya</div>' + pickRow(Z, "z", z => esc(z.nama)) +
+    '<div class="row"><span>h = <b data-v></b> m</span><button class="btn small" type="button" data-s="-1">− 1 m</button><button class="btn small" type="button" data-s="1">+ 1 m</button></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const z = Z[zi], ph = z.rho * 10 * h, W = 540, top = 30, bot = 200, Y = top + (bot - top) * h / HM;
+    const shapes = [[60, 140, 60, 140], [190, 330, 230, 290], [400, 520, 440, 480]].map(([a, b, c, dd], i) => {
+      const pts = i === 1 ? [a, top, b, top, dd, bot, c, bot] : i === 2 ? [c, top, dd, top, b, bot, a, bot] : [a, top, b, top, dd, bot, c, bot];
+      const mid = (pts[0] + pts[2]) / 2;
+      return '<polygon points="' + pts.join(" ") + '" fill="#DCEBFA" stroke="currentColor" stroke-width="2"/>' + LINE(mid - 30, Y, mid + 30, Y, 1, C2, ' stroke-dasharray="4 3"') + '<circle cx="' + mid + '" cy="' + Y.toFixed(1) + '" r="5" fill="' + C2 + '"/>';
+    }).join("");
+    let g = shapes + LINE(20, top, 20, Y, 2, C1) + TXT(26, (top + Y) / 2 + 4, "h", 14, "start", ' font-weight="800" fill="' + C1 + '"');
+    g += TXT(W / 2, 222, "Ketiga titik merah: kedalaman sama → tekanan hidrostatis sama", 13, "middle", ' fill="var(--muted)"');
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 230" role="img" aria-label="Tiga wadah berbeda bentuk" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "P<sub>h</sub> = ρgh = " + ni(z.rho) + " × 10 × " + nf(h) + " = <b>" + ni(ph) + " Pa</b>" +
+      "<br>Tekanan mutlak = P₀ + P<sub>h</sub> = 100.000 + " + ni(ph) + " = " + ni(100000 + ph) + " Pa";
+    $("[data-v]", el).textContent = nf(h);
+    pressAll(el, "z", zi);
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-z]"); if(b){ zi = +b.dataset.z; draw(); return; }
+    const s = e.target.closest("[data-s]"); if(s){ h = Math.max(0, Math.min(HM, h + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
+// Hydraulic press: same pressure under both pistons, F2 = F1 × A2 : A1. d {a1[], a2[], F1[]} (areas in cm²).
+WIDGET["hidrolik"] = (el, d) => {
+  let i1 = 0, i2 = 0, iF = 0;
+  el.innerHTML = '<div class="w-title">Pilih luas kedua penampang dan gaya tekan</div>' + pickRow(d.a1, "p", v => "A₁ = " + nf(v) + " cm²") + pickRow(d.a2, "q", v => "A₂ = " + nf(v) + " cm²") +
+    pickRow(d.F1, "f", v => "F₁ = " + nf(v) + " N") + '<div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const A1 = d.a1[i1], A2 = d.a2[i2], F1 = d.F1[iF], P = F1 / A1, F2 = P * A2, W = 520;
+    const w1 = Math.max(16, 200 * Math.sqrt(A1 / Math.max(...d.a2))), w2 = 200 * Math.sqrt(A2 / Math.max(...d.a2));
+    const x1 = 110, x2 = 360;
+    let g = '<path d="M' + (x1 - w1 / 2) + " 70 V170 H" + (x2 + w2 / 2) + " V70 H" + (x2 - w2 / 2) + " V150 H" + (x1 + w1 / 2) + ' V70 Z" fill="#FCE9C8" stroke="currentColor" stroke-width="2"/>';
+    g += '<rect x="' + (x1 - w1 / 2) + '" y="62" width="' + w1 + '" height="10" fill="' + C1 + '"/><rect x="' + (x2 - w2 / 2) + '" y="62" width="' + w2 + '" height="10" fill="' + C2 + '"/>';
+    g += arrowSvg(x1, 14, x1, 60, C1) + TXT(x1 + 8, 24, "F₁ = " + nf(F1) + " N", 13, "start", ' font-weight="800" fill="' + C1 + '"');
+    g += arrowSvg(x2, 60, x2, 14, C2) + TXT(x2 + 8, 24, "F₂ = " + ni(F2) + " N", 13, "start", ' font-weight="800" fill="' + C2 + '"');
+    g += TXT((x1 + x2) / 2, 192, "Tekanan sama di seluruh zat cair: " + ni(P) + " N/cm²", 13, "middle", ' fill="var(--muted)"');
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 200" role="img" aria-label="Alat hidrolik" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "F₁/A₁ = F₂/A₂ → F₂ = F₁ × A₂ : A₁ = " + nf(F1) + " × " + nf(A2) + " : " + nf(A1) + " = <b>" + ni(F2) + " N</b>" +
+      "<br>Penampang " + ni(A2 / A1) + " kali lebih luas → gaya " + ni(A2 / A1) + " kali lebih besar. Yang diteruskan sama besar adalah tekanannya.";
+    pressAll(el, "p", i1); pressAll(el, "q", i2); pressAll(el, "f", iF);
+  }
+  el.addEventListener("click", e => {
+    const t = e.target.closest("[data-p],[data-q],[data-f]"); if(!t) return;
+    if(t.dataset.p !== undefined) i1 = +t.dataset.p; else if(t.dataset.q !== undefined) i2 = +t.dataset.q; else iF = +t.dataset.f;
+    draw();
+  });
+  draw();
+};
+
+// Archimedes: buoyant force, apparent weight, floating fraction. d {benda[{nama, rho, V (liter)}], zat[{nama, rho}]}.
+WIDGET["archimedes"] = (el, d) => {
+  const B = d.benda, Z = d.zat;
+  let bi = 0, zi = 0;
+  el.innerHTML = '<div class="w-title">Masukkan benda ke zat cair</div>' + pickRow(B, "b", b => esc(b.nama)) + pickRow(Z, "z", z => esc(z.nama)) + '<div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const b = B[bi], z = Z[zi], Vm = b.V / 1000, vm = nf(+Vm.toFixed(6)), w = b.rho * Vm * 10, faMax = z.rho * 10 * Vm, W = 520;
+    const floats = b.rho < z.rho, frac = floats ? b.rho / z.rho : 1, fa = floats ? w : faMax;
+    const side = 70, surf = 70, bot = 220, top = floats ? surf - side * (1 - frac) : bot - side - 2;
+    let g = '<rect x="40" y="' + surf + '" width="260" height="' + (bot - surf) + '" fill="#DCEBFA"/>' + '<path d="M40 20 V' + bot + ' H300 V20" fill="none" stroke="currentColor" stroke-width="2"/>';
+    g += '<rect x="135" y="' + top.toFixed(1) + '" width="' + side + '" height="' + side + '" rx="4" fill="' + (floats ? "#F4E1C1" : "#C9CED6") + '" stroke="currentColor" stroke-width="2"/>';
+    g += LINE(40, surf, 300, surf, 2, C1) + (floats ? TXT(212, surf + 18, ni(frac * 100) + "% tercelup", 12, "start", ' font-weight="800"') : "");
+    const big = Math.max(...B.flatMap(o => Z.map(q => Math.max(o.rho, q.rho) * o.V / 100))), sc = 80 / big, fx = 420, fy = 120;
+    g += TXT(fx, 22, "Gaya pada benda", 13, "middle", ' fill="var(--muted)"') + '<rect x="' + (fx - 14) + '" y="' + (fy - 14) + '" width="28" height="28" rx="3" fill="' + (floats ? "#F4E1C1" : "#C9CED6") + '" stroke="currentColor" stroke-width="1.5"/>';
+    g += arrowSvg(fx, fy + 14, fx, fy + 14 + w * sc, "currentColor") + TXT(fx + 10, fy + 14 + w * sc, "w = " + ni(w) + " N", 13, "start", ' font-weight="800"');
+    g += arrowSvg(fx, fy - 14, fx, fy - 14 - fa * sc, C3) + TXT(fx + 10, fy - 4 - fa * sc, "F<tspan font-size=\"10\" dy=\"3\">A</tspan><tspan dy=\"-3\"> = " + ni(fa) + " N</tspan>", 13, "start", ' font-weight="800" fill="' + C3 + '"');
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + W + ' 230" role="img" aria-label="Benda di dalam zat cair" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    let r = esc(b.nama) + ": ρ = " + ni(b.rho) + " kg/m³, V = " + nf(b.V) + " liter = " + vm + " m³, w = " + ni(w) + " N · " + esc(z.nama) + ": ρ = " + ni(z.rho) + " kg/m³<br>";
+    r += floats
+      ? "ρ<sub>benda</sub> < ρ<sub>zat cair</sub>: <b>terapung</b>. F<sub>A</sub> = w = " + ni(w) + " N; bagian tercelup = " + ni(b.rho) + " : " + ni(z.rho) + " = <b>" + ni(frac * 100) + "%</b>."
+      : (b.rho === z.rho ? "Massa jenis sama: <b>melayang</b>. " : "ρ<sub>benda</sub> > ρ<sub>zat cair</sub>: <b>tenggelam</b>. ") +
+        "F<sub>A</sub> = ρgV = " + ni(z.rho) + " × 10 × " + vm + " = <b>" + ni(faMax) + " N</b>; berat semu = " + ni(w) + " − " + ni(faMax) + " = <b>" + ni(w - faMax) + " N</b>.";
+    $(".readout", el).innerHTML = r;
+    pressAll(el, "b", bi); pressAll(el, "z", zi);
+  }
+  el.addEventListener("click", e => {
+    const b = e.target.closest("[data-b]"); if(b){ bi = +b.dataset.b; draw(); return; }
+    const z = e.target.closest("[data-z]"); if(z){ zi = +z.dataset.z; draw(); }
+  });
+  draw();
+};
+
 // ---------- items ----------
 function parseNum(raw){
   let s = String(raw).trim().replace(/\s+/g, "").replace(/−/g, "-").replace(/[a-zA-Zμ²³°/]+$/, "");
