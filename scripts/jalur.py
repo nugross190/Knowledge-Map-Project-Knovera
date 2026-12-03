@@ -21,7 +21,8 @@ STATUSES = ("pilot", "draf")  # draf: written, not yet tried with students; pilo
 BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
            "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi",
-           "pangkat", "akar", "logaritma", "daerah", "barisan", "komposisi")
+           "pangkat", "akar", "logaritma", "daerah", "barisan", "komposisi",
+           "newton", "bidang-miring", "dua-balok", "hidrostatis", "hidrolik", "archimedes")
 FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik", "daerah")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -2433,6 +2434,561 @@ def g_en_setelah_bantu(p):
 
 GEN.update({k: _tidy(fn) for k, fn in {
     "en-kata-kerja": g_en_kata_kerja, "en-bantu": g_en_bantu, "en-be": g_en_be, "en-setelah-bantu": g_en_setelah_bantu,
+}.items()})
+
+
+# ---------- Fisika XI: vektor, gerak lurus, Hukum Newton, fluida statis (data/jalur/gaya-fluida.json) ----------
+# Misconception ids are those of gaya-fluida.json. g = 10 m/s², ρ air = 1.000 kg/m³, P₀ = 1,0 × 10⁵ Pa. Angles are measured
+# from the horizontal (x axis); only angles whose sine or cosine is a clean decimal are used where that value is needed.
+
+GF_G = Decimal(10)
+GF_P0 = Decimal(100000)
+TOL_GF = 0.01
+_TRIG = {0: ("0", "1"), 30: ("0.5", None), 37: ("0.6", "0.8"), 53: ("0.8", "0.6"), 60: (None, "0.5"), 90: ("1", "0")}
+_COS = {0: Decimal(1), 60: Decimal("0.5"), 90: Decimal(0), 120: Decimal("-0.5"), 180: Decimal(-1)}
+
+
+def _trig(sudut, fungsi, exact=True):
+    """sin or cos of a table angle; with exact=False an irrational value (sin 60°, cos 30°) is rounded to two decimals."""
+    s, c = _TRIG[int(sudut)]
+    v = s if fungsi == "sin" else c
+    if v is None:
+        if exact:
+            raise ValueError(f"{fungsi} {sudut}° is not a clean decimal")
+        return (Decimal(3).sqrt() / 2).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return Decimal(v)
+
+
+def _gf_root(x):
+    """(value, exact): the root when exact within two decimals, else rounded to two decimals."""
+    x = D(x)
+    r = x.sqrt()
+    q = r.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if q * q == x:
+        return (q.to_integral_value() if q == q.to_integral_value() else q.normalize()), True
+    return q, False
+
+
+def _gf_num(x, what):
+    return _exact(D(x), what)
+
+
+def g_gf_pyth(p):
+    """Pythagoras: √(a² + b²), or with p.c the other leg √(c² − a²)."""
+    if "c" in p:
+        c, a = D(p["c"]), D(p["a"])
+        key = _root(c * c - a * a, "leg")
+        return {"kunci": num(key), "salah": _salah((c - a, "M01"), (c * c - a * a, "M12"), avoid=[key])}
+    a, b = D(p["a"]), D(p["b"])
+    key = _root(a * a + b * b, "hypotenuse")
+    return {"kunci": num(key), "salah": _salah((a + b, "M01"), (a * a + b * b, "M12"), avoid=[key])}
+
+
+def g_gf_trig(p):
+    """k × sin or cos of a table angle; the swapped function is keyed to M03."""
+    k, sudut, f = D(p["k"]), int(p["sudut"]), p["fungsi"]
+    key = k * _trig(sudut, f)
+    other = k * _trig(sudut, "cos" if f == "sin" else "sin", exact=False)
+    return {"kunci": num(key), "salah": _salah((other, "M03"), avoid=[key])}
+
+
+def g_gf_kmjam(p):
+    """Speed conversion: p.ke 'ms' (km/jam to m/s, : 3,6) or 'kmjam' (× 3,6). The wrong direction is M29."""
+    v = D(p["v"])
+    key, wrong = (_gf_num(v / D("3.6"), "m/s"), v * D("3.6")) if p["ke"] == "ms" else (v * D("3.6"), _quot(v, D("3.6")))
+    return {"kunci": num(key), "salah": _salah((wrong, "M29"), avoid=[key])}
+
+
+def g_gf_luas(p):
+    """Area p.nilai cm² in m² (× 10⁻⁴); × 10⁻² is M29."""
+    v = D(p["nilai"])
+    key = v * Decimal("0.0001")
+    return {"kunci": num(key), "salah": _salah((v * Decimal("0.01"), "M29"), avoid=[key])}
+
+
+def g_gf_linear(p):
+    """Solve m·a = F − f for a. Wrong: F : m − f (operations in the wrong order), (F + f) : m (sign flipped)."""
+    m, F, f = D(p["m"]), D(p["F"]), D(p["f"])
+    key = _gf_num((F - f) / m, "a")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(F, m) - f, "M31"), (_quot(F + f, m), "M31"), avoid=[key])}
+
+
+def _gf_net(legs):
+    x = sum(D(l[0]) for l in legs)
+    y = sum(D(l[1]) for l in legs)
+    dist = sum(abs(D(l[0])) + abs(D(l[1])) for l in legs)
+    absx = sum(abs(D(l[0])) for l in legs)
+    absy = sum(abs(D(l[1])) for l in legs)
+    return x, y, dist, absx, absy
+
+
+def g_gf_rute(p):
+    """Route of east/north legs: p.tanya 'perpindahan' (magnitude, exact) or 'jarak'."""
+    x, y, dist, ax, ay = _gf_net(p["legs"])
+    if p["tanya"] == "jarak":
+        mag = _root(x * x + y * y, "displacement")
+        return {"kunci": num(dist), "salah": _salah((mag, "M05"), avoid=[dist])}
+    key = _root(x * x + y * y, "displacement")
+    sal = [(dist, "M05"), (abs(x) + abs(y), "M01")]
+    if (ax, ay) != (abs(x), abs(y)):
+        m2, _ = _gf_root(ax * ax + ay * ay)
+        sal.append((m2, "M02"))
+    return {"kunci": num(key), "salah": _salah(*sal, avoid=[key])}
+
+
+def g_gf_rute_tahap(p):
+    """Steps: net east displacement (signed), net north displacement (signed), magnitude."""
+    x, y, dist, ax, ay = _gf_net(p["legs"])
+    key = _root(x * x + y * y, "displacement")
+    return {"langkah": [{"kunci": num(x), "salah": _salah((ax, "M02"), avoid=[x])},
+                        {"kunci": num(y), "salah": _salah((ay, "M02"), avoid=[y])},
+                        {"kunci": num(key), "salah": _salah((dist, "M05"), (abs(x) + abs(y), "M01"), avoid=[key])}]}
+
+
+def g_gf_resultan(p):
+    """Two forces f1, f2 with angle p.sudut between them (0, 60, 90, 120 or 180°): R² = f1² + f2² + 2 f1 f2 cos θ."""
+    f1, f2, th = D(p["f1"]), D(p["f2"]), int(p["sudut"])
+    key, exact = _gf_root(f1 * f1 + f2 * f2 + 2 * f1 * f2 * _COS[th])
+    sal = []
+    if th != 0:
+        sal.append((f1 + f2, "M02" if th == 180 else "M01"))
+    if th not in (0, 90, 180):
+        sal.append((_gf_root(f1 * f1 + f2 * f2)[0], "M01"))
+    if th != 180:
+        sal.append((abs(f1 - f2), "M02"))
+    out = {"kunci": num(key), "salah": _salah(*sal, avoid=[key])}
+    if not exact:
+        out["toleransi"] = 0.05
+    return out
+
+
+def g_gf_komponen(p):
+    """Component of force F at p.sudut above the horizontal along p.sumbu ('x' = F cos θ, 'y' = F sin θ)."""
+    F, th = D(p["F"]), int(p["sudut"])
+    f, g_ = ("cos", "sin") if p["sumbu"] == "x" else ("sin", "cos")
+    key = F * _trig(th, f)
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((F * _trig(th, g_, exact=False), "M03"), (F, "M03"), avoid=[key])}
+
+
+def g_gf_uraikan_tahap(p):
+    """Force F at p.sudut (37° or 53°) plus a horizontal force p.lain (signed): Fx, Fy, Rx, R."""
+    F, th, lain = D(p["F"]), int(p["sudut"]), D(p["lain"])
+    fx, fy = F * _trig(th, "cos"), F * _trig(th, "sin")
+    rx = fx + lain
+    key = _root(rx * rx + fy * fy, "resultant")
+    return {"langkah": [{"kunci": num(fx), "salah": _salah((fy, "M03"), avoid=[fx])},
+                        {"kunci": num(fy), "salah": _salah((fx, "M03"), avoid=[fy])},
+                        {"kunci": num(rx), "salah": _salah((fx + abs(lain), "M02"), avoid=[rx])},
+                        {"kunci": num(key), "salah": _salah((abs(rx) + fy, "M01"), avoid=[key])}]}
+
+
+def g_gf_rute_miring(p):
+    """p.a east, then p.F at p.sudut from east toward north: magnitude of the displacement."""
+    a, F, th = D(p["a"]), D(p["F"]), int(p["sudut"])
+    x, y = a + F * _trig(th, "cos"), F * _trig(th, "sin")
+    key = _root(x * x + y * y, "displacement")
+    xs, ys = a + F * _trig(th, "sin"), F * _trig(th, "cos")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((a + F, "M01"), (_gf_root(xs * xs + ys * ys)[0], "M03"), avoid=[key])}
+
+
+def g_gf_glb(p):
+    """GLB: p.tanya 's' (from v, t), 'v' (from s, t) or 't' (from s, v)."""
+    q = p["tanya"]
+    if q == "s":
+        v, t = D(p["v"]), D(p["t"])
+        return {"kunci": num(v * t), "salah": _salah((_quot(v, t), "M06"), (_quot(t, v), "M06"), avoid=[v * t])}
+    if q == "v":
+        s, t = D(p["s"]), D(p["t"])
+        key = _gf_num(s / t, "v")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((s * t, "M06"), (_quot(t, s), "M06"), avoid=[key])}
+    s, v = D(p["s"]), D(p["v"])
+    key = _gf_num(s / v, "t")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((s * v, "M06"), (_quot(v, s), "M06"), avoid=[key])}
+
+
+def g_gf_papasan(p):
+    """Two objects d apart approach each other at va and vb: meeting time."""
+    d, va, vb = D(p["d"]), D(p["va"]), D(p["vb"])
+    key = _gf_num(d / (va + vb), "meeting time")
+    sal = [(_quot(d, abs(va - vb)), "M08")] if va != vb else []
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(*sal, (_quot(d, va), "M08"), avoid=[key])}
+
+
+def g_gf_papasan_tahap(p):
+    """Steps: closing speed, meeting time, distance covered by A."""
+    d, va, vb = D(p["d"]), D(p["va"]), D(p["vb"])
+    t = _gf_num(d / (va + vb), "meeting time")
+    sal = [(_quot(d, abs(va - vb)), "M08")] if va != vb else []
+    return {"langkah": [{"kunci": num(va + vb), "salah": _salah((abs(va - vb), "M08"), avoid=[va + vb])},
+                        {"kunci": num(t), "toleransi": TOL_GF, "salah": _salah(*sal, avoid=[t])},
+                        {"kunci": num(va * t), "toleransi": TOL_GF}]}
+
+
+def g_gf_susul(p):
+    """A is d behind B, same direction, va > vb: time for A to catch B."""
+    d, va, vb = D(p["d"]), D(p["va"]), D(p["vb"])
+    if va <= vb:
+        raise ValueError("the chaser must be faster")
+    key = _gf_num(d / (va - vb), "overtaking time")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(d, va + vb), "M09"), (_quot(d, va), "M09"), avoid=[key])}
+
+
+def g_gf_rata(p):
+    """Average speed of two parts: {s1, v1, s2, v2} or {s1, t1, s2, t2}. The mean of the two speeds is M07."""
+    s1, s2 = D(p["s1"]), D(p["s2"])
+    if "v1" in p:
+        v1, v2 = D(p["v1"]), D(p["v2"])
+        t1, t2 = s1 / v1, s2 / v2
+    else:
+        t1, t2 = D(p["t1"]), D(p["t2"])
+        v1, v2 = s1 / t1, s2 / t2
+    key = _gf_num((s1 + s2) / (t1 + t2), "average speed")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(v1 + v2, 2), "M07"), avoid=[key])}
+
+
+def g_gf_v(p):
+    """GLBB v = v0 + a·t. Leaving out v0 is M13."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    key = v0 + a * t
+    return {"kunci": num(key), "salah": _salah((a * t, "M13"), (v0 + a, "M06"), avoid=[key])}
+
+
+def g_gf_s(p):
+    """GLBB s = v0·t + ½·a·t². Wrong: the ½ dropped (M10), final speed × time (M11)."""
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    key = v0 * t + a * t * t / 2
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((v0 * t + a * t * t, "M10"), ((v0 + a * t) * t, "M11"), avoid=[key])}
+
+
+def g_gf_s_tahap(p):
+    v0, a, t = D(p["v0"]), D(p["a"]), D(p["t"])
+    key = v0 * t + a * t * t / 2
+    return {"langkah": [{"kunci": num(v0 * t)},
+                        {"kunci": num(a * t * t / 2), "toleransi": TOL_GF, "salah": _salah((a * t * t, "M10"), avoid=[a * t * t / 2])},
+                        {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(((v0 + a * t) * t, "M11"), avoid=[key])}]}
+
+
+def g_gf_rem(p):
+    """Braking from v0 to rest (deceleration as a positive number): p.tanya 'a' from t, 'a_s' from distance s, 's' from a."""
+    v0, q = D(p["v0"]), p["tanya"]
+    if q == "a":
+        t = D(p["t"])
+        key = _gf_num(v0 / t, "deceleration")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((v0 * t, "M06"), (_quot(t, v0), "M06"), avoid=[key])}
+    if q == "a_s":
+        s = D(p["s"])
+        key = _gf_num(v0 * v0 / (2 * s), "deceleration")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(v0 * v0, s), "M10"), avoid=[key])}
+    a = D(p["a"])
+    key = _gf_num(v0 * v0 / (2 * a), "braking distance")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(v0 * v0, a), "M10"), avoid=[key])}
+
+
+def g_gf_jatuh(p):
+    """Free fall from rest: p.tanya 't' (from h), 'v' (from h) or 'h' (from t)."""
+    q = p["tanya"]
+    if q == "h":
+        t = D(p["t"])
+        key = GF_G * t * t / 2
+        return {"kunci": num(key), "salah": _salah((GF_G * t * t, "M10"), (GF_G * t, "M11"), avoid=[key])}
+    h = D(p["h"])
+    if q == "t":
+        key = _root(2 * h / GF_G, "fall time")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((2 * h / GF_G, "M12"), (_gf_root(h / GF_G)[0], "M10"), avoid=[key])}
+    key = _root(2 * GF_G * h, "landing speed")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((2 * GF_G * h, "M12"), (_gf_root(GF_G * h)[0], "M10"), avoid=[key])}
+
+
+def g_gf_s_rata(p):
+    """Constant acceleration from v0 to v in t: s = ½(v0 + v)·t."""
+    v0, v, t = D(p["v0"]), D(p["v"]), D(p["t"])
+    key = (v0 + v) * t / 2
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((v * t, "M11"), ((v0 + v) * t, "M10"), avoid=[key])}
+
+
+def g_gf_newton(p):
+    """ΣF = m·a with a pull F and an opposing friction f: p.tanya 'a', or 'F' (the pull needed for acceleration p.a)."""
+    m, f = D(p["m"]), D(p.get("f", 0))
+    if p["tanya"] == "F":
+        a = D(p["a"])
+        key = m * a + f
+        sal = [(m * a, "M16")] if f else []
+        return {"kunci": num(key), "salah": _salah(*sal, (_quot(m, a), "M06"), avoid=[key])}
+    F = D(p["F"])
+    key = _gf_num((F - f) / m, "a")
+    sal = [(_quot(F, m), "M16"), (_quot(F + f, m), "M16")] if f else []
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(*sal, (_quot(m, F - f), "M06"), avoid=[key])}
+
+
+def g_gf_newton_tahap(p):
+    """Steps: resultant force, acceleration, speed after p.t seconds from rest."""
+    m, F, f, t = D(p["m"]), D(p["F"]), D(p["f"]), D(p["t"])
+    a = _gf_num((F - f) / m, "a")
+    return {"langkah": [{"kunci": num(F - f), "salah": _salah((F + f, "M16"), avoid=[F - f])},
+                        {"kunci": num(a), "toleransi": TOL_GF, "salah": _salah((_quot(F, m), "M16"), avoid=[a])},
+                        {"kunci": num(a * t), "toleransi": TOL_GF, "salah": _salah((a, "M13"), avoid=[a * t])}]}
+
+
+def g_gf_berat(p):
+    """Weight w = m·g on a body with gravity p.g: p.tanya 'w' or 'm' (from w)."""
+    g_ = D(p["g"])
+    if p["tanya"] == "w":
+        m = D(p["m"])
+        return {"kunci": num(m * g_), "salah": _salah((m, "M17"), avoid=[m * g_])}
+    w = D(p["w"])
+    key = _gf_num(w / g_, "mass")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((w, "M17"), (w * g_, "M17"), avoid=[key])}
+
+
+def g_gf_normal(p):
+    """Normal force on a floor: weight m·g and a vertical force p.fv (positive = pulling up, negative = pushing down)."""
+    m, fv = D(p["m"]), D(p.get("fv", 0))
+    key = m * GF_G - fv
+    sal = [(m, "M17")]
+    if fv:
+        sal += [(m * GF_G, "M33"), (m * GF_G + fv, "M33")]
+    return {"kunci": num(key), "salah": _salah(*sal, avoid=[key])}
+
+
+def g_gf_miring(p):
+    """Smooth incline at p.sudut: p.tanya 'a' (g sin θ), 'N' (m g cos θ) or 'F' (m g sin θ, the force along the slope)."""
+    th, q = int(p["sudut"]), p["tanya"]
+    s, c = _trig(th, "sin"), _trig(th, "cos", exact=(q == "N"))
+    if q == "a":
+        key = GF_G * s
+        sal = [(GF_G * _trig(th, "cos", exact=False), "M18"), (GF_G, "M18")]
+        if "m" in p:
+            sal.append((D(p["m"]) * GF_G * s, "M17"))
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(*sal, avoid=[key])}
+    m = D(p["m"])
+    if q == "N":
+        key = m * GF_G * c
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((m * GF_G * s, "M18"), (m * GF_G, "M33"), avoid=[key])}
+    key = m * GF_G * s
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((m * GF_G * _trig(th, "cos", exact=False), "M18"), (m * GF_G, "M18"), avoid=[key])}
+
+
+def g_gf_miring_tahap(p):
+    """Steps on a smooth incline (37° or 53°): weight, force along the slope, acceleration, normal force."""
+    m, th = D(p["m"]), int(p["sudut"])
+    s, c = _trig(th, "sin"), _trig(th, "cos")
+    w = m * GF_G
+    return {"langkah": [{"kunci": num(w), "salah": _salah((m, "M17"), avoid=[w])},
+                        {"kunci": num(w * s), "salah": _salah((w * c, "M18"), avoid=[w * s])},
+                        {"kunci": num(GF_G * s), "toleransi": TOL_GF, "salah": _salah((GF_G, "M18"), (w * s, "M17"), avoid=[GF_G * s])},
+                        {"kunci": num(w * c), "salah": _salah((w, "M33"), (w * s, "M18"), avoid=[w * c])}]}
+
+
+def g_gf_tali(p):
+    """Tension in a vertical string holding mass m with acceleration p.a (positive = upward): T = m(g + a)."""
+    m, a = D(p["m"]), D(p["a"])
+    key = m * (GF_G + a)
+    return {"kunci": num(key), "salah": _salah((m * GF_G, "M19"), (m * (GF_G - a), "M19"), (m * abs(a), "M19"), avoid=[key])}
+
+
+def _gf_sistem(p):
+    m1, m2, F = D(p["m1"]), D(p["m2"]), D(p["F"])   # m1 is pulled by F, m2 only by the string
+    a = _gf_num(F / (m1 + m2), "a")
+    return m1, m2, F, a
+
+
+def g_gf_sistem_tahap(p):
+    """Two blocks on a smooth floor, F pulls block 1, the string pulls block 2: total mass, a, T = m2·a."""
+    m1, m2, F, a = _gf_sistem(p)
+    return {"langkah": [{"kunci": num(m1 + m2)},
+                        {"kunci": num(a), "toleransi": TOL_GF, "salah": _salah((_quot(F, m1), "M21"), avoid=[a])},
+                        {"kunci": num(m2 * a), "toleransi": TOL_GF, "salah": _salah((F, "M20"), (m1 * a, "M20"), avoid=[m2 * a])}]}
+
+
+def g_gf_sistem_pg(p):
+    """The same system as a choice of 'a and T'."""
+    m1, m2, F, a = _gf_sistem(p)
+    pair = lambda x, y: f"{fmt(_quot(x, 1))} m/s² dan {fmt(_quot(y, 1))} N"
+    entries = [(pair(a, m2 * a), None), (pair(a, m1 * a), "M20"), (pair(a, F), "M20"), (pair(F / m1, F), "M21")]
+    return _choice(entries, int(p["posisi"]))
+
+
+def g_gf_katrol(p):
+    """Block m1 on a smooth table pulled over a pulley by hanging block m2: p.tanya 'a' or 'T'."""
+    m1, m2 = D(p["m1"]), D(p["m2"])
+    a = _gf_num(m2 * GF_G / (m1 + m2), "a")
+    if p["tanya"] == "a":
+        return {"kunci": num(a), "toleransi": TOL_GF, "salah": _salah((GF_G, "M21"), (_quot(m2 * GF_G, m1), "M21"), avoid=[a])}
+    key = m1 * a
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((m2 * GF_G, "M19"), (m2 * a, "M20"), avoid=[key])}
+
+
+def g_gf_ph(p):
+    """Hydrostatic pressure ρ·g·h. Leaving out g (or ρ) is M23."""
+    h, rho = D(p["h"]), D(p["rho"])
+    key = rho * GF_G * h
+    return {"kunci": num(key), "salah": _salah((rho * h, "M23"), (GF_G * h, "M23"), avoid=[key])}
+
+
+def g_gf_ph_tahap(p):
+    """A point p.dasar above the bottom of a pool p.H deep: depth, then ρ·g·h."""
+    H, b, rho = D(p["H"]), D(p["dasar"]), D(p["rho"])
+    h = H - b
+    return {"langkah": [{"kunci": num(h), "salah": _salah((b, "M24"), avoid=[h])},
+                        {"kunci": num(rho * GF_G * h), "salah": _salah((rho * GF_G * b, "M24"), (rho * h, "M23"), avoid=[rho * GF_G * h])}]}
+
+
+def g_gf_ph_mutlak(p):
+    """Absolute pressure P₀ + ρ·g·h with P₀ = 100.000 Pa."""
+    h, rho = D(p["h"]), D(p["rho"])
+    key = GF_P0 + rho * GF_G * h
+    return {"kunci": num(key), "salah": _salah((rho * GF_G * h, "M32"), (GF_P0 + rho * h, "M23"), avoid=[key])}
+
+
+def g_gf_pascal(p):
+    """Hydraulic press with areas a1 (small) and a2 (large): p.tanya 'F2' (from p.F1) or 'F1' (from the load p.F2,
+    or from a mass p.m with weight m·g)."""
+    a1, a2 = D(p["a1"]), D(p["a2"])
+    if p["tanya"] == "F2":
+        F1 = D(p["F1"])
+        key = _gf_num(F1 * a2 / a1, "F2")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(F1 * a1, a2), "M26"), avoid=[key])}
+    sal = []
+    if "m" in p:
+        m = D(p["m"])
+        F2 = m * GF_G
+        sal.append((_quot(m * a1, a2), "M17"))
+    else:
+        F2 = D(p["F2"])
+    key = _gf_num(F2 * a1 / a2, "F1")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(F2 * a2, a1), "M26"), *sal, avoid=[key])}
+
+
+def g_gf_pascal_d(p):
+    """Hydraulic press with piston diameters d1 (small) and d2 (large): p.tanya 'F2' (from F1) or 'F1' (from F2)."""
+    d1, d2 = D(p["d1"]), D(p["d2"])
+    r = (d2 / d1) ** 2
+    if p["tanya"] == "F2":
+        F1 = D(p["F1"])
+        key = _gf_num(F1 * r, "F2")
+        return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(F1 * d2, d1), "M27"), (_quot(F1, r), "M26"), avoid=[key])}
+    F2 = D(p["F2"])
+    key = _gf_num(F2 / r, "F1")
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((_quot(F2 * d1, d2), "M27"), (_quot(F2 * r, 1), "M26"), avoid=[key])}
+
+
+def g_gf_pascal_tahap(p):
+    """Lifting mass m on area a2 by pushing area a1: weight, area ratio a2 : a1, the push F1."""
+    m, a1, a2 = D(p["m"]), D(p["a1"]), D(p["a2"])
+    w = m * GF_G
+    r = _gf_num(a2 / a1, "ratio")
+    key = _gf_num(w / r, "F1")
+    return {"langkah": [{"kunci": num(w), "salah": _salah((m, "M17"), avoid=[w])},
+                        {"kunci": num(r), "toleransi": TOL_GF, "salah": _salah((_quot(a1, a2), "M26"), avoid=[r])},
+                        {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((w * r, "M26"), avoid=[key])}]}
+
+
+def g_gf_fa(p):
+    """Buoyant force ρf·g·V on a fully submerged body. p.V in m³, or p.cm3 in cm³ (× 10⁻⁶). With p.rho_b the body's
+    density is given as a distractor (M28)."""
+    rho = D(p["rho_f"])
+    sal = []
+    if "cm3" in p:
+        Vc = D(p["cm3"])
+        V = Vc * Decimal("0.000001")
+        sal.append((rho * GF_G * Vc, "M29"))
+    else:
+        V = D(p["V"])
+    key = _gf_num(rho * GF_G * V, "buoyant force")
+    sal.append((_quot(rho * V, 1), "M23"))
+    if "rho_b" in p:
+        sal.append((_quot(D(p["rho_b"]) * GF_G * V, 1), "M28"))
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(*sal, avoid=[key])}
+
+
+def g_gf_semu(p):
+    """Weight in air p.w and apparent weight in water p.ws: p.tanya 'FA', 'ws' (from w and p.fa) or 'V' (in liter)."""
+    q, w = p["tanya"], D(p["w"])
+    if q == "ws":
+        fa = D(p["fa"])
+        key = w - fa
+        return {"kunci": num(key), "salah": _salah((fa, "M30"), (w + fa, "M30"), avoid=[key])}
+    ws = D(p["ws"])
+    fa = w - ws
+    if q == "FA":
+        return {"kunci": num(fa), "salah": _salah((ws, "M30"), (w + ws, "M30"), avoid=[fa])}
+    rho = D(p.get("rho_f", 1000))
+    key = _gf_num(fa / (rho * GF_G) * 1000, "volume")   # in liter (1 liter = 10⁻³ m³)
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah((ws / (rho * GF_G) * 1000, "M30"), (fa / (rho * GF_G), "M29"), avoid=[key])}
+
+
+def g_gf_arch_tahap(p):
+    """Spring scale in air p.w and fully in water p.ws: buoyant force, volume (in liter), density of the body."""
+    w, ws = D(p["w"]), D(p["ws"])
+    fa = w - ws
+    V = fa / (1000 * GF_G)                 # m³
+    liter = V * 1000
+    rho = _gf_num((w / GF_G) / V, "density")
+    return {"langkah": [{"kunci": num(fa), "salah": _salah((ws, "M30"), avoid=[fa])},
+                        {"kunci": num(liter), "toleransi": TOL_GF, "salah": _salah((ws / GF_G, "M30"), avoid=[liter])},
+                        {"kunci": num(rho), "salah": _salah((_quot(w / V, 1), "M17"), avoid=[rho])}]}
+
+
+def g_gf_apung(p):
+    """Floating body: percent of its volume p.tanya 'celup' (under the surface) or 'atas' (above)."""
+    rb, rf = D(p["rho_b"]), D(p["rho_f"])
+    celup = _gf_num(rb / rf * 100, "percent")
+    key = celup if p["tanya"] == "celup" else 100 - celup
+    inv = _quot(rf / rb * 100, 1)
+    sal = [(inv, "M28")] if p["tanya"] == "celup" else [(celup, "M28")]
+    return {"kunci": num(key), "toleransi": TOL_GF, "salah": _salah(*sal, avoid=[key])}
+
+
+def g_gf_tka_dongkrak(p):
+    """Smallest push on the small piston (diameter d1) to lift mass m on the large piston (diameter d2), as a choice."""
+    m, d1, d2 = D(p["m"]), D(p["d1"]), D(p["d2"])
+    w = m * GF_G
+    r = (d2 / d1) ** 2
+    N = lambda x: fmt(_quot(x, 1)) + " N"
+    entries = [(N(w / r), None), (N(w * d1 / d2), "M27"), (N(m / r), "M17"), (N(w * r), "M26"), (N(w), "M26")]
+    return _choice(entries, int(p["posisi"]))
+
+
+def g_gf_tka_rem(p):
+    """Tepat / Tidak Tepat: does each case [v0, reaction time, braking force, mass] stop within p.jarak?
+    Stopping distance = v0·t + v0² : (2·F/m)."""
+    lim = D(p["jarak"])
+    out = []
+    for v0, tr, F, m in p["pilihan"]:
+        v0, tr, F, m = D(v0), D(tr), D(F), D(m)
+        d = v0 * tr + v0 * v0 * m / (2 * F)
+        if d == lim:
+            raise ValueError("a stopping distance equal to the limit is ambiguous")
+        out.append(d < lim)
+    return {"kunci": out}
+
+
+def g_gf_tka_kapal(p):
+    """A ship sails from water of density rho1 into water of density rho2 (less dense): what changes, as a choice."""
+    r1, r2 = D(p["rho1"]), D(p["rho2"])
+    if r2 >= r1:
+        raise ValueError("the second water must be less dense")
+    pct = _gf_num((r1 / r2 - 1) * 100, "percent")
+    entries = [(f"Gaya ke atas tetap sama, tetapi volume bagian kapal yang tercelup bertambah {fmt(pct)}%.", None),
+               ("Gaya ke atas berkurang, sehingga kapal tenggelam.", "M28"),
+               (f"Gaya ke atas tetap sama, dan volume bagian yang tercelup berkurang {fmt(pct)}%.", "M28"),
+               ("Gaya ke atas berkurang, tetapi volume bagian yang tercelup tetap.", "M28")]
+    return _choice(entries, int(p["posisi"]))
+
+
+GEN.update({k: _tidy(fn) for k, fn in {
+    "gf-pyth": g_gf_pyth, "gf-trig": g_gf_trig, "gf-kmjam": g_gf_kmjam, "gf-luas": g_gf_luas, "gf-linear": g_gf_linear,
+    "gf-rute": g_gf_rute, "gf-rute-tahap": g_gf_rute_tahap, "gf-resultan": g_gf_resultan, "gf-komponen": g_gf_komponen,
+    "gf-uraikan-tahap": g_gf_uraikan_tahap, "gf-rute-miring": g_gf_rute_miring,
+    "gf-glb": g_gf_glb, "gf-papasan": g_gf_papasan, "gf-papasan-tahap": g_gf_papasan_tahap, "gf-susul": g_gf_susul, "gf-rata": g_gf_rata,
+    "gf-v": g_gf_v, "gf-s": g_gf_s, "gf-s-tahap": g_gf_s_tahap, "gf-rem": g_gf_rem, "gf-jatuh": g_gf_jatuh, "gf-s-rata": g_gf_s_rata,
+    "gf-newton": g_gf_newton, "gf-newton-tahap": g_gf_newton_tahap, "gf-berat": g_gf_berat, "gf-normal": g_gf_normal,
+    "gf-miring": g_gf_miring, "gf-miring-tahap": g_gf_miring_tahap, "gf-tali": g_gf_tali,
+    "gf-sistem-tahap": g_gf_sistem_tahap, "gf-sistem-pg": g_gf_sistem_pg, "gf-katrol": g_gf_katrol,
+    "gf-ph": g_gf_ph, "gf-ph-tahap": g_gf_ph_tahap, "gf-ph-mutlak": g_gf_ph_mutlak,
+    "gf-pascal": g_gf_pascal, "gf-pascal-d": g_gf_pascal_d, "gf-pascal-tahap": g_gf_pascal_tahap,
+    "gf-fa": g_gf_fa, "gf-semu": g_gf_semu, "gf-arch-tahap": g_gf_arch_tahap, "gf-apung": g_gf_apung,
+    "gf-tka-dongkrak": g_gf_tka_dongkrak, "gf-tka-rem": g_gf_tka_rem, "gf-tka-kapal": g_gf_tka_kapal,
 }.items()})
 
 
