@@ -825,6 +825,27 @@ class PathsTest(unittest.TestCase):
         self.assertIn("langkah 1 kunci must be the index of one option", errors)
         self.assertIn("langkah 2 salah must map wrong option indexes", errors)
 
+    def test_chemistry_generators(self):
+        """Atom-periodik path: Aufbau order, last-electron quantum numbers (first electron +½), golongan and periode."""
+        g, j = build.jalur.GEN, build.jalur
+        self.assertEqual(j.km_text(j.km_konfig(19)), "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹")  # 4s before 3d
+        self.assertEqual(j.km_kulit(35), [2, 8, 18, 7])
+        self.assertEqual(j.km_qn(28), (3, 2, 0, -1))  # 3d⁸: five up, then three down
+        self.assertEqual(j.km_dari_qn(2, 1, -1, -1), 8)  # 2p⁴
+        self.assertEqual(j.km_dari_qn(4, 1, 0, -1), 35)  # 4p⁵
+        self.assertEqual(j.km_letak(26)[:3], (8, "B", 4))
+        self.assertEqual(j.km_letak(2)[:3], (8, "A", 1))  # helium sits in VIIIA
+        with self.assertRaises(ValueError):
+            j.km_konfig(24)  # chromium breaks Aufbau and is refused
+        ion = g["km-partikel"]({"Z": 12, "A": 24, "q": 2, "tanya": "e"})
+        self.assertEqual((ion["kunci"], ion["salah"][0]["m"]), (10, "M09"))
+        self.assertEqual(g["km-atom-rumus"]({"rumus": "Al2(SO4)3", "unsur": "O"})["kunci"], 12)
+        k = g["km-kulit"]({"Z": 19, "tanya": "valensi"})
+        self.assertEqual(k["kunci"], 1)
+        self.assertIn({"nilai": 9, "m": "M15"}, k["salah"])  # 2 8 9 instead of 2 8 8 1
+        letak = g["km-letak"]({"Z": 13, "posisi": 0})
+        self.assertEqual(letak["opsi"][letak["kunci"]], "golongan IIIA, periode 3")
+
     def test_path_pages_render_and_link(self):
         pages = build.path_pages(self.paths, self.maps, {})
         home = build.render_site(site(), {})["index.html"]

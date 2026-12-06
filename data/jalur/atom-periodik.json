@@ -1,0 +1,6541 @@
+{
+ "id": "atom-periodik",
+ "kode": "KAP",
+ "status": "draf",
+ "subject": "Kimia",
+ "map": "kimia",
+ "src": "Kelas X",
+ "title": "Jalur Materi, Struktur Atom, dan Sistem Periodik",
+ "lead": "Belajar mandiri Kimia kelas X dalam kartu pendek: materi dan perubahannya, unsur, senyawa, dan campuran, partikel penyusun atom, konfigurasi elektron dan bilangan kuantum, letak unsur, serta sifat keperiodikan.",
+ "blurb": "Draf jalur belajar mandiri Kimia kelas X: materi, struktur atom, konfigurasi elektron, bilangan kuantum, dan sistem periodik.",
+ "sesi_menit": 15,
+ "ulang_hari": [
+  1,
+  3,
+  7,
+  21
+ ],
+ "prasyarat": [
+  {
+   "id": "P1",
+   "judul": "Indeks dan koefisien rumus kimia",
+   "kenapa": "Unsur, senyawa, dan jumlah atom dibaca dari rumus kimia.",
+   "untuk": [
+    "U2"
+   ],
+   "cek": [
+    "KAP-001",
+    "KAP-002"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Indeks (angka kecil di kanan bawah lambang) = jumlah atom unsur itu dalam satu molekul. H₂O: 2 atom H, 1 atom O.",
+       "Koefisien (angka di depan rumus) = jumlah molekul. 3H₂O: tiga molekul air, berisi 6 atom H dan 3 atom O."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Berapa atom O dalam 2CO₂?",
+       "langkah": [
+        "Satu CO₂ berisi 2 atom O.",
+        "2 molekul: 2 × 2 = 4 atom O."
+       ]
+      }
+     }
+    ],
+    "soal": "KAP-003"
+   }
+  },
+  {
+   "id": "P2",
+   "judul": "Muatan positif dan negatif",
+   "kenapa": "Atom netral karena proton sama banyak dengan elektron; ion terbentuk saat elektron dilepas atau diterima.",
+   "untuk": [
+    "U5"
+   ],
+   "cek": [
+    "KAP-004",
+    "KAP-005"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "Muatan positif dan negatif yang sama banyak saling menetralkan.",
+       "Muatan total = jumlah muatan positif − jumlah muatan negatif.",
+       "Kehilangan muatan negatif → muatan menjadi positif; menerima muatan negatif → muatan menjadi negatif."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "11 muatan positif dan 10 muatan negatif: berapa muatan totalnya?",
+       "langkah": [
+        "11 − 10 = 1.",
+        "Positif lebih banyak: muatan +1."
+       ]
+      }
+     }
+    ],
+    "soal": "KAP-006"
+   }
+  },
+  {
+   "id": "P3",
+   "judul": "Kuadrat dan urutan hitung",
+   "kenapa": "Daya tampung kulit (2n²) dan subkulit (2 × (2l + 1)) memakai kuadrat dan kurung.",
+   "untuk": [
+    "U6",
+    "U7"
+   ],
+   "cek": [
+    "KAP-007",
+    "KAP-008"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "li": [
+       "n² = n × n: 3² = 9, 4² = 16.",
+       "Urutan hitung: kurung dulu, lalu pangkat, lalu kali, lalu tambah. 2 × 3² = 2 × 9 = 18, bukan 6² = 36."
+      ]
+     },
+     {
+      "contoh": {
+       "soal": "Hitung 2 × (2 × 3 + 1).",
+       "langkah": [
+        "Kurung: 2 × 3 + 1 = 7.",
+        "2 × 7 = 14."
+       ]
+      }
+     }
+    ],
+    "soal": "KAP-009"
+   }
+  },
+  {
+   "id": "P4",
+   "judul": "Angka Romawi I sampai VIII",
+   "kenapa": "Golongan unsur ditulis dengan angka Romawi (IA, VIIA, VIIIB).",
+   "untuk": [
+    "U9"
+   ],
+   "cek": [
+    "KAP-010",
+    "KAP-011"
+   ],
+   "jembatan": {
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "rows": [
+        [
+         "I",
+         "II",
+         "III",
+         "IV",
+         "V",
+         "VI",
+         "VII",
+         "VIII"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "I di kanan V berarti ditambah (VI = 6); I di kiri V berarti dikurangi (IV = 4)."
+      ]
+     }
+    ],
+    "soal": "KAP-012"
+   }
+  }
+ ],
+ "paket": [
+  {
+   "id": "K1",
+   "judul": "Materi",
+   "unit": [
+    "U1",
+    "U2",
+    "U3"
+   ]
+  },
+  {
+   "id": "K2",
+   "judul": "Struktur atom",
+   "unit": [
+    "U4",
+    "U5",
+    "U6"
+   ]
+  },
+  {
+   "id": "K3",
+   "judul": "Konfigurasi elektron dan bilangan kuantum",
+   "unit": [
+    "U7",
+    "U8"
+   ]
+  },
+  {
+   "id": "K4",
+   "judul": "Sistem periodik",
+   "unit": [
+    "U9",
+    "U10"
+   ]
+  }
+ ],
+ "unit": [
+  {
+   "id": "U1",
+   "judul": "Ilmu kimia dan materi",
+   "simpul": [
+    "STR-01"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Balon yang ditiup menggembung, padahal udara di dalamnya tidak terlihat. Apa saja yang termasuk materi, dan apa yang dipelajari ilmu kimia tentang materi?",
+    "soal": "KAP-013"
+   },
+   "media": {
+    "judul": "Materi dan kajian ilmu kimia",
+    "alat": [],
+    "isi": [
+     {
+      "li": [
+       "Ilmu kimia mempelajari susunan (komposisi), struktur, sifat, dan perubahan materi, serta energi yang menyertai perubahan itu.",
+       "Materi: segala sesuatu yang mempunyai massa dan menempati ruang. Padat, cair, dan gas semuanya materi: kayu, air, udara, uap, asap.",
+       "Bukan materi: cahaya, bunyi, panas, listrik, bayangan. Semuanya tidak bermassa.",
+       "Kimia dipakai sehari-hari: obat, pupuk, bahan bakar, sabun, pengawetan makanan, bahan bangunan."
+      ]
+     },
+     {
+      "jebakan": [
+       "Udara dan uap tidak terlihat, tetapi tetap materi.",
+       "Gerak benda (fisika), makhluk hidup (biologi), dan sejarah bukan kajian materi dalam ilmu kimia."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Mana yang termasuk materi: asap, cahaya lampu, air hujan, bunyi bel?",
+    "langkah": [
+     "Uji setiap benda: apakah bermassa dan menempati ruang?",
+     "Asap dan air hujan bermassa dan menempati ruang: materi.",
+     "Cahaya lampu dan bunyi bel adalah energi, tidak bermassa: bukan materi."
+    ]
+   },
+   "bersama": "KAP-014",
+   "sendiri": [
+    "KAP-015",
+    "KAP-016",
+    "KAP-017"
+   ],
+   "ringkas": [
+    "Materi: bermassa dan menempati ruang (termasuk gas).",
+    "Cahaya, bunyi, panas: bukan materi.",
+    "Kimia: susunan, struktur, sifat, perubahan materi, dan energinya."
+   ],
+   "lanjut": "Materi ada yang murni dan ada yang campuran. Bagaimana membedakan unsur, senyawa, dan campuran?"
+  },
+  {
+   "id": "U2",
+   "judul": "Unsur, senyawa, dan campuran",
+   "simpul": [
+    "STR-01",
+    "STO-01"
+   ],
+   "butuh": [
+    "P1"
+   ],
+   "kait": {
+    "teks": "Air dapat diuraikan dengan arus listrik menjadi gas hidrogen dan oksigen. Emas tidak dapat diuraikan lagi. Apa bedanya?",
+    "soal": "KAP-018"
+   },
+   "media": {
+    "judul": "Zat tunggal dan campuran",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Jenis",
+        "Ciri",
+        "Contoh"
+       ],
+       "rows": [
+        [
+         "Unsur",
+         "Zat tunggal dari satu jenis atom; tidak dapat diuraikan lagi dengan reaksi kimia",
+         "besi (Fe), emas (Au), karbon (C), oksigen (O₂)"
+        ],
+        [
+         "Senyawa",
+         "Zat tunggal dari dua unsur atau lebih yang bergabung melalui reaksi kimia dengan perbandingan tetap; dapat diuraikan lagi secara kimia",
+         "air (H₂O), garam dapur (NaCl), CO₂"
+        ],
+        [
+         "Campuran homogen",
+         "Dua zat atau lebih bercampur tanpa reaksi; tampak satu bagian (larutan)",
+         "air gula, air garam, udara"
+        ],
+        [
+         "Campuran heterogen",
+         "Tanpa reaksi; tampak batas antarkomponen",
+         "air dan minyak, air dan pasir, air dan tanah"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Molekul unsur: gabungan atom sejenis (O₂, N₂, O₃). Molekul senyawa: gabungan atom berbeda jenis (H₂O, NH₃).",
+       "Rumus kimia: indeks = jumlah atom; indeks di luar kurung mengalikan isi kurung. Al₂(SO₄)₃ berisi 2 Al, 3 S, dan 12 O.",
+       "Koefisien di depan rumus = jumlah molekul: 3H₂O berisi 6 atom H."
+      ]
+     },
+     {
+      "jebakan": [
+       "O₂ terdiri atas dua atom, tetapi sejenis: molekul unsur, bukan senyawa.",
+       "Air garam bukan senyawa: garam dan air bercampur tanpa reaksi dan bisa dipisahkan dengan penguapan."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Kelompokkan: N₂, CO₂, air laut, besi.",
+    "langkah": [
+     "N₂: satu jenis atom → unsur (molekul unsur).",
+     "CO₂: atom C dan O terikat → senyawa (molekul senyawa).",
+     "Air laut: air, garam, dan zat lain tanpa reaksi → campuran homogen.",
+     "Besi (Fe): satu jenis atom → unsur."
+    ]
+   },
+   "bersama": "KAP-019",
+   "sendiri": [
+    "KAP-020",
+    "KAP-021",
+    "KAP-022",
+    "KAP-023"
+   ],
+   "ringkas": [
+    "Unsur: satu jenis atom. Senyawa: beberapa jenis atom terikat secara kimia.",
+    "Campuran: tanpa reaksi; homogen atau heterogen.",
+    "Indeks di luar kurung mengalikan isi kurung."
+   ],
+   "lanjut": "Bagaimana membedakan perubahan yang menghasilkan zat baru dari perubahan yang tidak?"
+  },
+  {
+   "id": "U3",
+   "judul": "Perubahan fisika dan perubahan kimia",
+   "simpul": [
+    "STR-01"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Kertas yang dirobek tetap kertas. Kertas yang dibakar menjadi abu dan asap.",
+    "soal": "KAP-024"
+   },
+   "media": {
+    "judul": "Zat baru atau bukan",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "",
+        "Perubahan fisika",
+        "Perubahan kimia"
+       ],
+       "rows": [
+        [
+         "Zat baru",
+         "tidak terbentuk",
+         "terbentuk"
+        ],
+        [
+         "Tanda",
+         "wujud, bentuk, atau ukuran berubah",
+         "warna berubah, timbul gas, endapan, perubahan suhu, atau bau"
+        ],
+        [
+         "Contoh",
+         "es mencair, air menguap, gula larut, kayu dipotong, lilin meleleh, besi ditempa",
+         "kertas dan lilin dibakar, besi berkarat, makanan basi, buah membusuk, singkong menjadi tapai"
+        ]
+       ]
+      }
+     },
+     {
+      "jebakan": [
+       "Lilin meleleh: fisika. Lilin terbakar: kimia (menghasilkan CO₂ dan uap air).",
+       "Memanaskan tidak selalu perubahan kimia: timah atau besi yang dipanaskan sampai meleleh hanya berubah wujud."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Paku besi berkarat: perubahan fisika atau kimia?",
+    "langkah": [
+     "Karat berwarna cokelat kemerahan dan rapuh, sifatnya berbeda dari besi.",
+     "Terbentuk zat baru (besi oksida).",
+     "Jadi perkaratan adalah perubahan kimia."
+    ]
+   },
+   "bersama": "KAP-025",
+   "sendiri": [
+    "KAP-026",
+    "KAP-027",
+    "KAP-028"
+   ],
+   "ringkas": [
+    "Perubahan kimia: terbentuk zat baru.",
+    "Perubahan fisika: wujud, bentuk, atau ukuran saja yang berubah.",
+    "Terbakar, berkarat, membusuk, basi, fermentasi: kimia."
+   ],
+   "lanjut": "Materi tersusun atas atom. Apa yang ada di dalam atom?"
+  },
+  {
+   "id": "U4",
+   "judul": "Partikel penyusun atom",
+   "simpul": [
+    "STR-02"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Atom sangat kecil, tetapi di dalamnya masih ada partikel yang lebih kecil: ada yang bermuatan positif, negatif, dan netral.",
+    "soal": "KAP-029"
+   },
+   "media": {
+    "judul": "Proton, neutron, dan elektron",
+    "alat": [
+     "atom"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "Z": 1,
+       "A": 1
+      },
+      {
+       "Z": 6,
+       "A": 12
+      },
+      {
+       "Z": 11,
+       "A": 23
+      },
+      {
+       "Z": 17,
+       "A": 35
+      }
+     ],
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Partikel",
+        "Muatan",
+        "Letak",
+        "Penemu"
+       ],
+       "rows": [
+        [
+         "Elektron (e⁻)",
+         "−1",
+         "kulit, di luar inti",
+         "J.J. Thomson (1897), percobaan sinar katode"
+        ],
+        [
+         "Proton (p⁺)",
+         "+1",
+         "inti",
+         "Goldstein menemukan sinar terusan (1886); Rutherford menunjukkan inti atom positif"
+        ],
+        [
+         "Neutron (n⁰)",
+         "0",
+         "inti",
+         "James Chadwick (1932)"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Inti atom (proton + neutron) bermuatan positif dan hampir seluruh massa atom ada di sana. Rutherford menyimpulkannya dari penembakan lempeng emas tipis dengan sinar alfa (model atom 1911).",
+       "Perkembangan model atom: Dalton (bola pejal) → Thomson (roti kismis) → Rutherford (inti di tengah) → Bohr (kulit berenergi tertentu) → mekanika kuantum (orbital)."
+      ]
+     },
+     {
+      "jebakan": [
+       "Inti atom bukan partikel dasar: di dalamnya ada proton dan neutron.",
+       "Dalton mengemukakan teori atom, bukan menemukan partikel."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Siapa penemu neutron, dan mengapa neutron ditemukan paling akhir?",
+    "langkah": [
+     "Neutron ditemukan James Chadwick (1932).",
+     "Neutron tidak bermuatan, sehingga tidak dibelokkan medan listrik atau medan magnet.",
+     "Karena itu neutron lebih sulit dideteksi daripada elektron dan proton."
+    ]
+   },
+   "bersama": "KAP-030",
+   "sendiri": [
+    "KAP-031",
+    "KAP-032",
+    "KAP-033"
+   ],
+   "ringkas": [
+    "Proton (+) dan neutron (0) di inti; elektron (−) di kulit.",
+    "Thomson: elektron. Chadwick: neutron. Rutherford: inti atom.",
+    "Dalton → Thomson → Rutherford → Bohr → mekanika kuantum."
+   ],
+   "lanjut": "Bagaimana menghitung jumlah proton, neutron, dan elektron sebuah atom atau ion?"
+  },
+  {
+   "id": "U5",
+   "judul": "Nomor atom, nomor massa, dan ion",
+   "simpul": [
+    "STR-02"
+   ],
+   "butuh": [
+    "P2"
+   ],
+   "kait": {
+    "teks": "Notasi ²³₁₁Na menyimpan jumlah proton, neutron, dan elektron atom natrium.",
+    "soal": "KAP-034"
+   },
+   "media": {
+    "judul": "Membaca notasi atom",
+    "alat": [
+     "atom"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "Z": 11,
+       "A": 23
+      },
+      {
+       "Z": 11,
+       "A": 23,
+       "q": 1
+      },
+      {
+       "Z": 12,
+       "A": 24,
+       "q": 2
+      },
+      {
+       "Z": 8,
+       "A": 16,
+       "q": -2
+      },
+      {
+       "Z": 13,
+       "A": 27,
+       "q": 3
+      }
+     ],
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Notasi ²³₁₁Na: angka bawah = nomor atom Z (jumlah proton); angka atas = nomor massa A (proton + neutron).",
+       "Jumlah neutron = A − Z.",
+       "Atom netral: jumlah elektron = jumlah proton = Z.",
+       "Ion positif Xⁿ⁺ melepas n elektron: elektron = Z − n. Ion negatif Xⁿ⁻ menerima n elektron: elektron = Z + n.",
+       "Isotop: nomor atom sama (¹²C dan ¹⁴C). Isobar: nomor massa sama. Isoton: jumlah neutron sama."
+      ]
+     },
+     {
+      "jebakan": [
+       "Na⁺ punya 10 elektron, bukan 11 atau 12.",
+       "Muatan ion tidak mengubah proton dan neutron; yang berubah hanya elektron."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Hitung proton, neutron, dan elektron dalam ion ²⁷₁₃Al³⁺.",
+    "langkah": [
+     "Proton = Z = 13.",
+     "Neutron = 27 − 13 = 14.",
+     "Muatan +3: melepas 3 elektron, 13 − 3 = 10 elektron."
+    ]
+   },
+   "bersama": "KAP-035",
+   "sendiri": [
+    "KAP-036",
+    "KAP-037",
+    "KAP-038",
+    "KAP-039"
+   ],
+   "ringkas": [
+    "Z = proton; A = proton + neutron; n = A − Z.",
+    "Netral: elektron = Z. Ion positif: Z − muatan; ion negatif: Z + muatan.",
+    "Isotop (Z sama), isobar (A sama), isoton (n sama)."
+   ],
+   "lanjut": "Elektron tersusun dalam kulit-kulit. Berapa elektron di setiap kulit?"
+  },
+  {
+   "id": "U6",
+   "judul": "Konfigurasi elektron per kulit",
+   "simpul": [
+    "STR-02"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Elektron menempati kulit K, L, M, N dari dalam ke luar. Setiap kulit punya daya tampung.",
+    "soal": "KAP-040"
+   },
+   "media": {
+    "judul": "Kulit dan elektron valensi",
+    "alat": [
+     "atom"
+    ],
+    "data": {
+     "kasus": [
+      {
+       "Z": 11,
+       "A": 23
+      },
+      {
+       "Z": 17,
+       "A": 35
+      },
+      {
+       "Z": 19,
+       "A": 39
+      },
+      {
+       "Z": 20,
+       "A": 40
+      },
+      {
+       "Z": 35,
+       "A": 79
+      }
+     ],
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Kulit ke-n menampung paling banyak 2n² elektron: K (n = 1) 2, L (n = 2) 8, M (n = 3) 18, N (n = 4) 32.",
+       "Untuk unsur golongan utama, isi dari kulit K. Kulit terluar paling banyak 8 elektron: bila sisa elektron 9–17, kulit itu diisi 8 dan sisanya ke kulit berikutnya; bila sisa 18 atau lebih, diisi 18.",
+       "Elektron valensi = elektron di kulit terluar. Elektron valensi menentukan sifat kimia dan golongan."
+      ]
+     },
+     {
+      "jebakan": [
+       "Kalium (19): 2 8 8 1, bukan 2 8 9.",
+       "Bromin (35): 2 8 18 7. Kulit M boleh berisi 18 karena bukan kulit terluar."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Susun elektron ³⁵₁₇Cl per kulit dan tentukan elektron valensinya.",
+    "langkah": [
+     "Cl punya 17 elektron.",
+     "K = 2 (sisa 15), L = 8 (sisa 7), M = 7.",
+     "Konfigurasi 2 8 7; elektron valensi 7."
+    ]
+   },
+   "bersama": "KAP-041",
+   "sendiri": [
+    "KAP-042",
+    "KAP-043",
+    "KAP-044",
+    "KAP-045"
+   ],
+   "ringkas": [
+    "Daya tampung kulit: 2n² (2, 8, 18, 32).",
+    "Kulit terluar paling banyak 8 elektron.",
+    "Elektron valensi = isi kulit terluar."
+   ],
+   "lanjut": "Kulit ternyata terbagi lagi menjadi subkulit. Bagaimana urutan pengisiannya?"
+  },
+  {
+   "id": "U7",
+   "judul": "Subkulit, orbital, dan aturan Aufbau",
+   "simpul": [
+    "STR-03"
+   ],
+   "butuh": [
+    "P3"
+   ],
+   "kait": {
+    "teks": "Setiap kulit terbagi menjadi subkulit s, p, d, f, dan setiap subkulit terdiri atas orbital.",
+    "soal": "KAP-046"
+   },
+   "media": {
+    "judul": "Urutan pengisian subkulit",
+    "alat": [
+     "konfigurasi"
+    ],
+    "data": {
+     "mulai": 19,
+     "kecuali": {
+      "24": "Konfigurasi kromium yang sebenarnya [Ar] 3d⁵ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau.",
+      "29": "Konfigurasi tembaga yang sebenarnya [Ar] 3d¹⁰ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau."
+     },
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Subkulit",
+        "l",
+        "Jumlah orbital",
+        "Elektron maksimum"
+       ],
+       "rows": [
+        [
+         "s",
+         "0",
+         "1",
+         "2"
+        ],
+        [
+         "p",
+         "1",
+         "3",
+         "6"
+        ],
+        [
+         "d",
+         "2",
+         "5",
+         "10"
+        ],
+        [
+         "f",
+         "3",
+         "7",
+         "14"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Kulit ke-n punya n subkulit: n = 1: 1s; n = 2: 2s 2p; n = 3: 3s 3p 3d; n = 4: 4s 4p 4d 4f.",
+       "Aturan Aufbau: elektron mengisi subkulit dari energi terendah: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p.",
+       "Cek: jumlah semua pangkat = jumlah elektron.",
+       "Pengecualian: kromium (24) [Ar] 3d⁵ 4s¹ dan tembaga (29) [Ar] 3d¹⁰ 4s¹. Soal di jalur ini tidak memakai keduanya."
+      ]
+     },
+     {
+      "jebakan": [
+       "4s diisi sebelum 3d.",
+       "Subkulit p paling banyak 6 elektron, bukan 8; tidak ada subkulit 2d."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tulis konfigurasi elektron ⁵⁶₂₆Fe.",
+    "langkah": [
+     "Fe punya 26 elektron.",
+     "Isi berurutan: 1s² (2) 2s² (4) 2p⁶ (10) 3s² (12) 3p⁶ (18) 4s² (20) 3d⁶ (26).",
+     "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶; jumlah pangkat 26."
+    ]
+   },
+   "bersama": "KAP-047",
+   "sendiri": [
+    "KAP-048",
+    "KAP-049",
+    "KAP-050",
+    "KAP-051"
+   ],
+   "ringkas": [
+    "Orbital: s 1, p 3, d 5, f 7; tiap orbital 2 elektron.",
+    "Urutan: 1s 2s 2p 3s 3p 4s 3d 4p.",
+    "Jumlah pangkat = jumlah elektron."
+   ],
+   "lanjut": "Bagaimana menyatakan letak satu elektron tertentu, misalnya elektron terakhir?"
+  },
+  {
+   "id": "U8",
+   "judul": "Bilangan kuantum",
+   "simpul": [
+    "STR-03"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Setiap elektron punya alamat yang terdiri atas empat bilangan kuantum: kulit, subkulit, orbital, dan arah putar.",
+    "soal": "KAP-052"
+   },
+   "media": {
+    "judul": "Empat bilangan kuantum",
+    "alat": [
+     "konfigurasi"
+    ],
+    "data": {
+     "mulai": 8,
+     "kecuali": {
+      "24": "Konfigurasi kromium yang sebenarnya [Ar] 3d⁵ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau.",
+      "29": "Konfigurasi tembaga yang sebenarnya [Ar] 3d¹⁰ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau."
+     },
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Bilangan kuantum",
+        "Lambang",
+        "Menyatakan",
+        "Nilai"
+       ],
+       "rows": [
+        [
+         "Utama",
+         "n",
+         "kulit",
+         "1, 2, 3, …"
+        ],
+        [
+         "Azimut",
+         "l",
+         "subkulit (s = 0, p = 1, d = 2, f = 3)",
+         "0 sampai n − 1"
+        ],
+        [
+         "Magnetik",
+         "m",
+         "orbital",
+         "−l sampai +l"
+        ],
+        [
+         "Spin",
+         "s",
+         "arah putar elektron",
+         "+½ atau −½"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Diagram orbital: setiap orbital digambar sebagai kotak, diberi m dari −l (kiri) sampai +l (kanan).",
+       "Aturan Hund: isi setiap kotak dengan satu elektron (↑) dulu, baru elektron kedua (↓). Pauli: satu kotak paling banyak 2 elektron dengan spin berlawanan.",
+       "Kesepakatan di jalur ini: ↑ = +½, ↓ = −½. Sebagian buku memakai kesepakatan sebaliknya; soal di sini selalu menyebut kesepakatannya.",
+       "Elektron terakhir: ambil subkulit terakhir, gambar kotaknya, lalu baca kotak tempat elektron terakhir."
+      ]
+     },
+     {
+      "jebakan": [
+       "Elektron di 3d berada di kulit ke-3: n = 3, bukan 4.",
+       "Elektron kedua dalam satu kotak ber-spin −½."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan bilangan kuantum elektron terakhir pada konfigurasi …4s² 3d⁸ (elektron pertama dalam setiap orbital ber-spin +½).",
+    "langkah": [
+     "Subkulit terakhir 3d⁸: n = 3, l = 2.",
+     "Lima kotak m = −2, −1, 0, +1, +2. Lima elektron pertama ↑ mengisi semua kotak.",
+     "Tiga elektron berikutnya ↓ di m = −2, −1, 0.",
+     "Elektron terakhir: n = 3, l = 2, m = 0, s = −½."
+    ]
+   },
+   "bersama": "KAP-053",
+   "sendiri": [
+    "KAP-054",
+    "KAP-055",
+    "KAP-056",
+    "KAP-057"
+   ],
+   "ringkas": [
+    "n kulit, l subkulit, m orbital, s spin.",
+    "Isi kotak dari kiri: ↑ semua dulu, baru ↓.",
+    "l < n; m dari −l sampai +l."
+   ],
+   "lanjut": "Dari konfigurasi elektron, bagaimana menentukan letak unsur dalam sistem periodik?"
+  },
+  {
+   "id": "U9",
+   "judul": "Letak unsur dalam sistem periodik",
+   "simpul": [
+    "STR-03",
+    "STR-04"
+   ],
+   "butuh": [
+    "P4"
+   ],
+   "kait": {
+    "teks": "Golongan dan periode sebuah unsur dapat dibaca dari konfigurasi elektronnya, tanpa melihat tabel periodik.",
+    "soal": "KAP-058"
+   },
+   "media": {
+    "judul": "Golongan, periode, dan blok",
+    "alat": [
+     "konfigurasi"
+    ],
+    "data": {
+     "mulai": 13,
+     "kecuali": {
+      "24": "Konfigurasi kromium yang sebenarnya [Ar] 3d⁵ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau.",
+      "29": "Konfigurasi tembaga yang sebenarnya [Ar] 3d¹⁰ 4s¹ (pengecualian aturan Aufbau); kotak di atas mengikuti aturan Aufbau."
+     },
+     "lambang": [
+      "H",
+      "He",
+      "Li",
+      "Be",
+      "B",
+      "C",
+      "N",
+      "O",
+      "F",
+      "Ne",
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "P",
+      "S",
+      "Cl",
+      "Ar",
+      "K",
+      "Ca",
+      "Sc",
+      "Ti",
+      "V",
+      "Cr",
+      "Mn",
+      "Fe",
+      "Co",
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ga",
+      "Ge",
+      "As",
+      "Se",
+      "Br",
+      "Kr"
+     ],
+     "nama": [
+      "hidrogen",
+      "helium",
+      "litium",
+      "berilium",
+      "boron",
+      "karbon",
+      "nitrogen",
+      "oksigen",
+      "fluorin",
+      "neon",
+      "natrium",
+      "magnesium",
+      "aluminium",
+      "silikon",
+      "fosforus",
+      "belerang",
+      "klorin",
+      "argon",
+      "kalium",
+      "kalsium",
+      "skandium",
+      "titanium",
+      "vanadium",
+      "kromium",
+      "mangan",
+      "besi",
+      "kobalt",
+      "nikel",
+      "tembaga",
+      "seng",
+      "galium",
+      "germanium",
+      "arsen",
+      "selenium",
+      "bromin",
+      "kripton"
+     ]
+    },
+    "isi": [
+     {
+      "li": [
+       "Periode = nomor kulit terbesar (jumlah kulit). Sistem periodik modern punya 7 periode dan 18 golongan.",
+       "Konfigurasi berakhir di s atau p → golongan A. Nomor golongan = jumlah elektron di kulit terluar (ns + np).",
+       "Berakhir di d → golongan B. Jumlah elektron ns + (n−1)d: 3–7 → IIIB–VIIB, 8–10 → VIIIB, 11 → IB, 12 → IIB.",
+       "Blok = subkulit terakhir: s (IA, IIA), p (IIIA–VIIIA), d (golongan B). Helium (1s²) ditempatkan di VIIIA.",
+       "Nama golongan: IA alkali (kecuali hidrogen), IIA alkali tanah, VIIA halogen, VIIIA gas mulia."
+      ]
+     },
+     {
+      "jebakan": [
+       "Unsur segolongan: elektron valensi sama dan sifat mirip. Unsur seperiode: jumlah kulit sama.",
+       "Besi (…4s² 3d⁶) di periode 4, golongan VIIIB, bukan periode 3."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Tentukan letak ²⁷₁₃Al dalam sistem periodik.",
+    "langkah": [
+     "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p¹.",
+     "Kulit terbesar n = 3 → periode 3.",
+     "Berakhir di p → golongan A; elektron kulit ke-3 = 2 + 1 = 3 → golongan IIIA."
+    ]
+   },
+   "bersama": "KAP-059",
+   "sendiri": [
+    "KAP-060",
+    "KAP-061",
+    "KAP-062",
+    "KAP-063"
+   ],
+   "ringkas": [
+    "Periode = kulit terbesar.",
+    "s/p → golongan A (elektron kulit terluar); d → golongan B (ns + (n−1)d).",
+    "IA alkali, IIA alkali tanah, VIIA halogen, VIIIA gas mulia."
+   ],
+   "lanjut": "Mengapa sifat unsur berubah secara teratur dalam satu golongan dan satu periode?"
+  },
+  {
+   "id": "U10",
+   "judul": "Sifat keperiodikan unsur",
+   "simpul": [
+    "STR-04"
+   ],
+   "butuh": [],
+   "kait": {
+    "teks": "Natrium sangat mudah melepas elektron, sedangkan neon hampir tidak bereaksi. Penyebabnya ada pada jari-jari atom dan tarikan inti.",
+    "soal": "KAP-064"
+   },
+   "media": {
+    "judul": "Kecenderungan dalam tabel periodik",
+    "alat": [],
+    "isi": [
+     {
+      "tabel": {
+       "cols": [
+        "Sifat",
+        "Satu golongan (atas → bawah)",
+        "Satu periode (kiri → kanan)"
+       ],
+       "rows": [
+        [
+         "Jari-jari atom",
+         "bertambah",
+         "berkurang"
+        ],
+        [
+         "Energi ionisasi",
+         "berkurang",
+         "cenderung bertambah"
+        ],
+        [
+         "Afinitas elektron",
+         "cenderung berkurang",
+         "cenderung bertambah"
+        ],
+        [
+         "Keelektronegatifan",
+         "berkurang",
+         "bertambah"
+        ],
+        [
+         "Sifat logam",
+         "bertambah",
+         "berkurang"
+        ]
+       ]
+      }
+     },
+     {
+      "li": [
+       "Jari-jari atom: jarak inti ke kulit terluar. Energi ionisasi: energi minimum untuk melepas satu elektron terluar dari atom netral wujud gas. Afinitas elektron: energi yang menyertai penerimaan satu elektron oleh atom netral wujud gas. Keelektronegatifan: kemampuan atom menarik pasangan elektron ikatan; tertinggi fluorin.",
+       "Ke bawah: kulit bertambah, elektron terluar makin jauh dari inti. Ke kanan: kulit tetap, proton bertambah, tarikan inti makin kuat.",
+       "Gas mulia punya energi ionisasi terbesar dalam periodenya; helium yang terbesar dari semua unsur."
+      ]
+     },
+     {
+      "jebakan": [
+       "Nomor atom besar tidak berarti jari-jari besar: dalam satu periode jari-jari justru mengecil.",
+       "Energi ionisasi dalam satu periode punya penyimpangan kecil (misalnya Mg lebih besar daripada Al); soal di jalur ini memakai kecenderungan umum."
+      ]
+     }
+    ]
+   },
+   "lihat": {
+    "soal": "Urutkan jari-jari atom ₁₁Na, ₁₂Mg, ₁₇Cl, lalu ₃Li, ₁₁Na, ₁₉K.",
+    "langkah": [
+     "Na, Mg, Cl seperiode (3 kulit); ke kanan proton bertambah dan tarikan inti makin kuat: Na > Mg > Cl.",
+     "Li, Na, K segolongan (IA); ke bawah kulit bertambah: K > Na > Li."
+    ]
+   },
+   "bersama": "KAP-065",
+   "sendiri": [
+    "KAP-066",
+    "KAP-067",
+    "KAP-068",
+    "KAP-069"
+   ],
+   "ringkas": [
+    "Jari-jari: naik ke bawah, turun ke kanan.",
+    "Energi ionisasi, afinitas elektron, keelektronegatifan: kebalikannya.",
+    "Gas mulia: energi ionisasi terbesar dalam periodenya."
+   ],
+   "lanjut": "Ujian akhir: semua paket dicampur, termasuk soal setara TKA."
+  }
+ ],
+ "akhir": {
+  "judul": "Ujian akhir",
+  "teks": "Soal dari keempat paket diacak, termasuk tiga soal setara TKA (data unsur, energi ionisasi, dan ion). Setiap soal dikerjakan sekali, tanpa bantuan. Kartu materi boleh dibuka; jumlah pembukaannya dicatat untuk guru.",
+  "soal": [
+   "KAP-017",
+   "KAP-021",
+   "KAP-023",
+   "KAP-027",
+   "KAP-031",
+   "KAP-037",
+   "KAP-038",
+   "KAP-042",
+   "KAP-043",
+   "KAP-048",
+   "KAP-051",
+   "KAP-054",
+   "KAP-055",
+   "KAP-060",
+   "KAP-061",
+   "KAP-067",
+   "KAP-068",
+   "KAP-070",
+   "KAP-071",
+   "KAP-072"
+  ]
+ },
+ "miskonsepsi": {
+  "M01": {
+   "judul": "Materi dikira hanya benda yang terlihat atau padat",
+   "teks": "Udara, uap, dan asap juga materi karena bermassa dan menempati ruang. Cahaya, bunyi, panas, dan bayangan bukan materi."
+  },
+  "M02": {
+   "judul": "Unsur dan senyawa tertukar",
+   "teks": "Unsur dan molekul unsur tersusun atas atom sejenis (Fe, O₂, O₃). Senyawa dan molekul senyawa tersusun atas atom berbeda jenis (H₂O, NH₃). Yang menentukan adalah jenis atomnya, bukan jumlahnya."
+  },
+  "M03": {
+   "judul": "Larutan dikira senyawa",
+   "teks": "Air garam dan air gula adalah campuran homogen: komponennya bercampur tanpa reaksi dan bisa dipisahkan secara fisika. Senyawa terbentuk melalui reaksi kimia dengan perbandingan tetap."
+  },
+  "M04": {
+   "judul": "Perubahan wujud atau bentuk dikira perubahan kimia",
+   "teks": "Mencair, membeku, menguap, melarut, dipotong, dan ditempa tidak menghasilkan zat baru: perubahan fisika."
+  },
+  "M05": {
+   "judul": "Zat baru tidak dikenali",
+   "teks": "Pembakaran, perkaratan, pembusukan, basi, dan fermentasi menghasilkan zat baru: perubahan kimia. Tandanya warna, gas, endapan, suhu, atau bau berubah."
+  },
+  "M06": {
+   "judul": "Partikel atom atau penemunya tertukar",
+   "teks": "Elektron (−1, di kulit): J.J. Thomson (1897). Proton (+1, di inti): sinar terusan Goldstein; inti atom positif ditunjukkan Rutherford. Neutron (0, di inti): James Chadwick (1932)."
+  },
+  "M07": {
+   "judul": "Nomor massa dikira jumlah neutron",
+   "teks": "Nomor massa A = proton + neutron. Jumlah neutron = A − Z."
+  },
+  "M08": {
+   "judul": "Hubungan A = Z + n dibalik",
+   "teks": "Nomor massa adalah bilangan terbesar: A = Z + n, jadi n = A − Z dan Z = A − n."
+  },
+  "M09": {
+   "judul": "Muatan ion diabaikan",
+   "teks": "Jumlah elektron sama dengan jumlah proton hanya pada atom netral. Ion Xⁿ⁺ punya Z − n elektron; Xⁿ⁻ punya Z + n elektron."
+  },
+  "M10": {
+   "judul": "Tanda muatan ion terbalik",
+   "teks": "Muatan positif berarti elektron berkurang (proton lebih banyak); muatan negatif berarti elektron bertambah."
+  },
+  "M11": {
+   "judul": "Nomor atom dan nomor massa tertukar",
+   "teks": "Pada notasi ²³₁₁Na, angka atas (lebih besar) adalah nomor massa; angka bawah adalah nomor atom = jumlah proton."
+  },
+  "M12": {
+   "judul": "Proton atau elektron disamakan dengan neutron",
+   "teks": "Jumlah neutron tidak harus sama dengan jumlah proton; neutron dihitung dari A − Z."
+  },
+  "M13": {
+   "judul": "Daya tampung kulit salah",
+   "teks": "Kulit ke-n menampung paling banyak 2n² elektron: K 2, L 8, M 18, N 32. Angka 8 adalah batas kulit terluar, bukan batas setiap kulit."
+  },
+  "M14": {
+   "judul": "Elektron valensi tertukar dengan jumlah kulit",
+   "teks": "Elektron valensi = isi kulit terluar. Jumlah kulit menunjukkan periode."
+  },
+  "M15": {
+   "judul": "Kulit terluar diisi lebih dari 8",
+   "teks": "Pada pengisian per kulit, kulit terluar paling banyak 8 elektron. Kalium (19): 2 8 8 1, bukan 2 8 9."
+  },
+  "M16": {
+   "judul": "3d diisi sebelum 4s",
+   "teks": "Menurut aturan Aufbau, 4s berenergi lebih rendah dan diisi lebih dulu: … 3p⁶ 4s² 3d¹ …"
+  },
+  "M17": {
+   "judul": "Jumlah elektron dalam konfigurasi tidak sama dengan Z",
+   "teks": "Jumlah semua pangkat (atau isi semua kulit) harus sama dengan jumlah elektron. Selalu jumlahkan untuk mengecek."
+  },
+  "M18": {
+   "judul": "Daya tampung subkulit salah",
+   "teks": "s paling banyak 2 elektron, p 6, d 10, f 14. Kulit ke-2 hanya punya 2s dan 2p."
+  },
+  "M19": {
+   "judul": "Spin elektron kedua dalam orbital ditulis +½",
+   "teks": "Di jalur ini elektron pertama dalam orbital (↑) ber-spin +½ dan elektron kedua (↓) −½. Semua kotak diisi ↑ dulu (aturan Hund) sebelum ada ↓."
+  },
+  "M20": {
+   "judul": "m dihitung dari kanan",
+   "teks": "Kotak orbital diberi m dari −l (kiri) sampai +l (kanan) dan diisi dari kiri."
+  },
+  "M21": {
+   "judul": "n untuk 3d ditulis 4",
+   "teks": "Elektron di 3d berada di kulit ke-3 (n = 3), walaupun 3d diisi sesudah 4s."
+  },
+  "M22": {
+   "judul": "Nilai l atau subkulit keliru",
+   "teks": "l menyatakan subkulit: s = 0, p = 1, d = 2, f = 3, dan selalu lebih kecil dari n (tidak ada 2d)."
+  },
+  "M23": {
+   "judul": "Jumlah orbital tertukar dengan jumlah elektron",
+   "teks": "Satu orbital berisi paling banyak 2 elektron. s: 1 orbital (2 elektron), p: 3 (6), d: 5 (10), f: 7 (14)."
+  },
+  "M24": {
+   "judul": "Golongan dan periode tertukar",
+   "teks": "Periode = jumlah kulit. Golongan A = jumlah elektron valensi. Unsur segolongan punya elektron valensi sama; unsur seperiode punya jumlah kulit sama."
+  },
+  "M25": {
+   "judul": "Golongan A dan B tertukar",
+   "teks": "Konfigurasi yang berakhir di s atau p termasuk golongan A; yang berakhir di d termasuk golongan B (transisi)."
+  },
+  "M26": {
+   "judul": "Golongan dari sebagian elektron valensi",
+   "teks": "Golongan A dihitung dari semua elektron kulit terluar (s + p), bukan hanya p. Golongan B dari ns + (n−1)d, bukan hanya s."
+  },
+  "M27": {
+   "judul": "Indeks di luar kurung atau koefisien tidak dikalikan",
+   "teks": "Indeks di luar kurung mengalikan semua atom di dalam kurung: (SO₄)₃ berisi 3 S dan 12 O. Koefisien di depan rumus mengalikan seluruh rumus."
+  },
+  "M28": {
+   "judul": "Jari-jari atom dikira bertambah ke kanan",
+   "teks": "Dalam satu periode jumlah kulit tetap tetapi proton bertambah, sehingga elektron ditarik lebih kuat dan jari-jari mengecil."
+  },
+  "M29": {
+   "judul": "Energi ionisasi dikira bertambah ke bawah",
+   "teks": "Dalam satu golongan, ke bawah kulit bertambah dan elektron terluar makin jauh dari inti, sehingga makin mudah dilepas: energi ionisasi berkurang."
+  },
+  "M30": {
+   "judul": "Periode unsur transisi dari kulit 3d",
+   "teks": "Periode = kulit terbesar yang terisi. Fe (… 4s² 3d⁶) di periode 4, bukan 3."
+  },
+  "M31": {
+   "judul": "Sifat periodik tertukar",
+   "teks": "Energi ionisasi (melepas elektron), afinitas elektron (menerima elektron), dan keelektronegatifan (menarik elektron ikatan) berbeda arti, tetapi kecenderungannya sama: bertambah ke kanan, berkurang ke bawah, berkebalikan dengan jari-jari."
+  },
+  "M32": {
+   "judul": "Kajian ilmu kimia terlalu luas",
+   "teks": "Kimia mempelajari susunan, struktur, sifat, dan perubahan materi serta energinya. Gerak benda dikaji fisika, makhluk hidup biologi, dan peristiwa masa lalu sejarah."
+  },
+  "M33": {
+   "judul": "Isotop, isobar, dan isoton tertukar",
+   "teks": "Isotop: nomor atom sama. Isobar: nomor massa sama. Isoton: jumlah neutron sama."
+  }
+ },
+ "soal": [
+  {
+   "id": "KAP-001",
+   "format": "isian",
+   "simpul": "STO-01",
+   "gen": "km-atom-rumus",
+   "bantuan": [
+    "Indeks (angka kecil di kanan bawah) menunjukkan jumlah atom unsur di depannya.",
+    "Tanpa indeks berarti 1 atom."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah atom O dalam satu molekul H₂SO₄?",
+     "p": {
+      "rumus": "H2SO4",
+      "unsur": "O"
+     },
+     "pembahasan": [
+      "Indeks O dalam H₂SO₄ adalah 4.",
+      "Jadi ada 4 atom O."
+     ],
+     "kunci": 4,
+     "satuan": "atom"
+    },
+    {
+     "soal": "Berapa jumlah atom H dalam satu molekul NH₃?",
+     "p": {
+      "rumus": "NH3",
+      "unsur": "H"
+     },
+     "pembahasan": [
+      "Indeks H dalam NH₃ adalah 3.",
+      "Jadi ada 3 atom H."
+     ],
+     "kunci": 3,
+     "satuan": "atom"
+    }
+   ]
+  },
+  {
+   "id": "KAP-002",
+   "format": "pilihan-ganda",
+   "simpul": "STO-01",
+   "bantuan": [
+    "Koefisien (angka besar di depan rumus) menyatakan jumlah molekul.",
+    "Indeks di dalam rumus tidak berubah."
+   ],
+   "varian": [
+    {
+     "soal": "Penulisan yang menyatakan 3 molekul air adalah ...",
+     "opsi": [
+      "3H₂O",
+      "H₂O₃",
+      "H₃O",
+      "3H₃O"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M27"
+     },
+     "pembahasan": [
+      "Jumlah molekul ditulis sebagai koefisien di depan rumus.",
+      "Rumus air tetap H₂O, jadi 3 molekul air = 3H₂O."
+     ]
+    },
+    {
+     "soal": "Penulisan yang menyatakan 2 molekul gas oksigen (O₂) adalah ...",
+     "opsi": [
+      "O₄",
+      "2O",
+      "2O₂",
+      "O₂²"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M27"
+     },
+     "pembahasan": [
+      "Molekul oksigen O₂; jumlah molekul ditulis di depan.",
+      "2 molekul = 2O₂. O₄ adalah zat lain dengan rumus berbeda."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-003",
+   "format": "isian",
+   "simpul": "STO-01",
+   "gen": "km-atom-rumus",
+   "bantuan": [
+    "Koefisien mengalikan seluruh atom dalam rumus.",
+    "Hitung atom dalam satu molekul dulu, lalu kalikan koefisiennya."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah atom H dalam 2H₂O?",
+     "p": {
+      "rumus": "H2O",
+      "unsur": "H",
+      "koef": 2
+     },
+     "pembahasan": [
+      "Satu molekul H₂O berisi 2 atom H.",
+      "2 molekul: 2 × 2 = 4 atom H."
+     ],
+     "kunci": 4,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M27"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah atom O dalam 3CO₂?",
+     "p": {
+      "rumus": "CO2",
+      "unsur": "O",
+      "koef": 3
+     },
+     "pembahasan": [
+      "Satu molekul CO₂ berisi 2 atom O.",
+      "3 molekul: 3 × 2 = 6 atom O."
+     ],
+     "kunci": 6,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-004",
+   "format": "isian",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Muatan positif dan negatif yang sama banyak saling menetralkan.",
+    "Muatan total = jumlah positif − jumlah negatif."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah partikel memiliki 12 muatan positif dan 10 muatan negatif. Berapa muatan totalnya? (tulis + atau −)",
+     "pembahasan": [
+      "12 positif − 10 negatif = 2.",
+      "Positif lebih banyak, jadi muatan +2."
+     ],
+     "kunci": 2,
+     "satuan": "(muatan)",
+     "salah": [
+      {
+       "nilai": -2,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Sebuah partikel memiliki 8 muatan positif dan 10 muatan negatif. Berapa muatan totalnya? (tulis + atau −)",
+     "pembahasan": [
+      "8 positif − 10 negatif = −2.",
+      "Negatif lebih banyak, jadi muatan −2."
+     ],
+     "kunci": -2,
+     "satuan": "(muatan)",
+     "salah": [
+      {
+       "nilai": 2,
+       "m": "M10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-005",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Benda netral: positif = negatif.",
+    "Kehilangan muatan negatif membuat muatan positif lebih banyak."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah benda netral melepaskan 2 partikel bermuatan negatif. Muatan benda itu menjadi ...",
+     "opsi": [
+      "−2",
+      "+2",
+      "0",
+      "+4"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M10"
+     },
+     "pembahasan": [
+      "Sebelumnya positif = negatif.",
+      "Negatif berkurang 2, jadi positif lebih banyak 2: muatan +2."
+     ]
+    },
+    {
+     "soal": "Sebuah benda netral menerima 3 partikel bermuatan negatif. Muatan benda itu menjadi ...",
+     "opsi": [
+      "−3",
+      "+3",
+      "0",
+      "−6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10"
+     },
+     "pembahasan": [
+      "Sebelumnya positif = negatif.",
+      "Negatif bertambah 3: muatan −3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-006",
+   "format": "isian",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Netral berarti muatan positif = muatan negatif.",
+    "Cari bilangan yang membuat selisihnya nol."
+   ],
+   "varian": [
+    {
+     "soal": "Sebuah partikel netral memiliki 17 muatan positif. Berapa muatan negatifnya?",
+     "pembahasan": [
+      "Netral: positif = negatif.",
+      "Jadi muatan negatifnya 17."
+     ],
+     "kunci": 17,
+     "satuan": "(muatan)"
+    },
+    {
+     "soal": "Sebuah partikel bermuatan +1 memiliki 11 muatan positif. Berapa muatan negatifnya?",
+     "pembahasan": [
+      "Muatan +1 berarti positif lebih banyak 1 daripada negatif.",
+      "11 − 1 = 10 muatan negatif."
+     ],
+     "kunci": 10,
+     "satuan": "(muatan)",
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M10"
+      },
+      {
+       "nilai": 11,
+       "m": "M09"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-007",
+   "format": "isian",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Kuadratkan dulu, baru kalikan.",
+    "3² = 3 × 3 = 9."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 2 × 3².",
+     "pembahasan": [
+      "3² = 9.",
+      "2 × 9 = 18."
+     ],
+     "kunci": 18,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    },
+    {
+     "soal": "Hitung 2 × 4².",
+     "pembahasan": [
+      "4² = 16.",
+      "2 × 16 = 32."
+     ],
+     "kunci": 32,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    }
+   ]
+  },
+  {
+   "id": "KAP-008",
+   "format": "isian",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Kerjakan yang di dalam kurung dulu.",
+    "2 × 2 + 1 = 5."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 2 × (2 × 2 + 1).",
+     "pembahasan": [
+      "Di dalam kurung: 2 × 2 + 1 = 5.",
+      "2 × 5 = 10."
+     ],
+     "kunci": 10,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    },
+    {
+     "soal": "Hitung 2 × (2 × 1 + 1).",
+     "pembahasan": [
+      "Di dalam kurung: 2 × 1 + 1 = 3.",
+      "2 × 3 = 6."
+     ],
+     "kunci": 6,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    }
+   ]
+  },
+  {
+   "id": "KAP-009",
+   "format": "isian",
+   "simpul": "STR-02",
+   "bantuan": [
+    "n² berarti n × n.",
+    "Kuadratkan, lalu kalikan 2."
+   ],
+   "varian": [
+    {
+     "soal": "Hitung 2 × 2².",
+     "pembahasan": [
+      "2² = 4.",
+      "2 × 4 = 8."
+     ],
+     "kunci": 8,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    },
+    {
+     "soal": "Hitung 2 × 1².",
+     "pembahasan": [
+      "1² = 1.",
+      "2 × 1 = 2."
+     ],
+     "kunci": 2,
+     "satuan": "(tanpa satuan)",
+     "salah": []
+    }
+   ]
+  },
+  {
+   "id": "KAP-010",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "I = 1, V = 5. I di kiri V berarti dikurangi, di kanan berarti ditambah.",
+    "VI = 5 + 1; IV = 5 − 1."
+   ],
+   "varian": [
+    {
+     "soal": "Angka Romawi VII sama dengan ...",
+     "opsi": [
+      "7",
+      "3",
+      "6",
+      "12"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "V = 5, II = 2.",
+      "VII = 5 + 2 = 7."
+     ]
+    },
+    {
+     "soal": "Angka Romawi IV sama dengan ...",
+     "opsi": [
+      "6",
+      "5",
+      "4",
+      "3"
+     ],
+     "kunci": 2,
+     "pembahasan": [
+      "I di kiri V berarti dikurangi.",
+      "IV = 5 − 1 = 4."
+     ]
+    },
+    {
+     "soal": "Angka Romawi VIII sama dengan ...",
+     "opsi": [
+      "3",
+      "8",
+      "7",
+      "13"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "V = 5, III = 3.",
+      "VIII = 5 + 3 = 8."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-011",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Tulis 1 sampai 3 dengan I, II, III; 5 dengan V.",
+    "4 = IV (5 − 1); 6 = VI (5 + 1)."
+   ],
+   "varian": [
+    {
+     "soal": "Angka 6 ditulis dalam angka Romawi ...",
+     "opsi": [
+      "IV",
+      "VI",
+      "IIIIII",
+      "VII"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "6 = 5 + 1.",
+      "Ditulis VI (I di kanan V)."
+     ]
+    },
+    {
+     "soal": "Angka 3 ditulis dalam angka Romawi ...",
+     "opsi": [
+      "IV",
+      "VIII",
+      "IIV",
+      "III"
+     ],
+     "kunci": 3,
+     "pembahasan": [
+      "3 = 1 + 1 + 1.",
+      "Ditulis III."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-012",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Golongan ditulis dengan angka Romawi dan huruf A atau B.",
+    "VA berarti golongan 5 A."
+   ],
+   "varian": [
+    {
+     "soal": "Unsur golongan VA mempunyai berapa elektron valensi?",
+     "opsi": [
+      "5",
+      "4",
+      "6",
+      "15"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "V = 5.",
+      "Golongan A: nomor golongan = jumlah elektron valensi = 5."
+     ]
+    },
+    {
+     "soal": "Unsur golongan IIIA mempunyai berapa elektron valensi?",
+     "opsi": [
+      "2",
+      "3",
+      "4",
+      "13"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "III = 3.",
+      "Golongan A: elektron valensi = 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-013",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Materi: punya massa dan menempati ruang.",
+    "Benda tidak harus terlihat untuk menjadi materi."
+   ],
+   "varian": [
+    {
+     "soal": "Balon yang ditiup menggembung karena berisi udara. Udara di dalam balon termasuk ...",
+     "opsi": [
+      "materi, karena bermassa dan menempati ruang",
+      "bukan materi, karena tidak terlihat",
+      "bukan materi, karena bukan benda padat",
+      "energi"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01",
+      "2": "M01",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Udara mengisi ruang di dalam balon dan mempunyai massa.",
+      "Jadi udara adalah materi walaupun tidak terlihat."
+     ]
+    },
+    {
+     "soal": "Uap yang keluar dari panci berisi air mendidih termasuk ...",
+     "opsi": [
+      "bukan materi, karena berupa gas",
+      "energi panas",
+      "materi",
+      "bukan materi, karena cepat hilang"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M01",
+      "1": "M01",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Uap air adalah air dalam wujud gas: bermassa dan menempati ruang.",
+      "Jadi uap adalah materi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-014",
+   "format": "bertahap-pg",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Uji dua syarat: punya massa? menempati ruang?",
+    "Keduanya harus terpenuhi agar disebut materi."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: Apakah asap pembakaran sampah termasuk materi?",
+     "langkah": [
+      {
+       "teks": "Apakah asap mempunyai massa?",
+       "opsi": [
+        "ya, asap tersusun atas partikel dan gas",
+        "tidak"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M01"
+       }
+      },
+      {
+       "teks": "Apakah asap menempati ruang?",
+       "opsi": [
+        "ya",
+        "tidak"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M01"
+       }
+      },
+      {
+       "teks": "Jadi asap termasuk ...",
+       "opsi": [
+        "materi",
+        "bukan materi"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M01"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Asap berisi partikel padat halus dan gas: bermassa.",
+      "Asap menyebar mengisi ruang.",
+      "Jadi asap adalah materi."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Apakah cahaya matahari termasuk materi?",
+     "langkah": [
+      {
+       "teks": "Apakah cahaya mempunyai massa?",
+       "opsi": [
+        "tidak",
+        "ya"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Cahaya termasuk ...",
+       "opsi": [
+        "energi",
+        "zat"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Jadi cahaya termasuk ...",
+       "opsi": [
+        "bukan materi",
+        "materi"
+       ],
+       "kunci": 0
+      }
+     ],
+     "pembahasan": [
+      "Cahaya tidak bermassa dan tidak bisa ditimbang.",
+      "Cahaya adalah bentuk energi.",
+      "Jadi cahaya bukan materi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-015",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Cari yang bermassa dan bervolume.",
+    "Gas juga materi."
+   ],
+   "varian": [
+    {
+     "soal": "Kelompok berikut yang semuanya materi adalah ...",
+     "opsi": [
+      "air, udara, kayu",
+      "air, cahaya, kayu",
+      "bunyi, udara, batu",
+      "panas, air, besi"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "Air, udara, dan kayu bermassa dan menempati ruang.",
+      "Cahaya, bunyi, dan panas adalah energi, bukan materi."
+     ]
+    },
+    {
+     "soal": "Kelompok berikut yang semuanya materi adalah ...",
+     "opsi": [
+      "gas oksigen, bunyi, garam",
+      "bayangan, minyak, garam",
+      "listrik, minyak, garam",
+      "gas oksigen, minyak, garam"
+     ],
+     "kunci": 3,
+     "pembahasan": [
+      "Gas oksigen, minyak, dan garam bermassa dan menempati ruang.",
+      "Bunyi, bayangan, dan listrik bukan zat yang bermassa."
+     ]
+    },
+    {
+     "soal": "Kelompok berikut yang semuanya materi adalah ...",
+     "opsi": [
+      "asap, sinar, pasir",
+      "asap, embun, pasir",
+      "asap, embun, suara",
+      "kalor, embun, pasir"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "Asap, embun, dan pasir bermassa dan menempati ruang.",
+      "Sinar, suara, dan kalor adalah energi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-016",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Bukan materi: tidak bermassa.",
+    "Contohnya energi seperti cahaya, bunyi, dan panas."
+   ],
+   "varian": [
+    {
+     "soal": "Berikut yang bukan materi adalah ...",
+     "opsi": [
+      "udara",
+      "uap air",
+      "bunyi",
+      "debu"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M01",
+      "1": "M01",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Udara, uap air, dan debu bermassa dan menempati ruang.",
+      "Bunyi adalah getaran (energi), tidak bermassa: bukan materi."
+     ]
+    },
+    {
+     "soal": "Berikut yang bukan materi adalah ...",
+     "opsi": [
+      "bayangan pohon",
+      "gas karbon dioksida",
+      "air hujan",
+      "asap"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M01",
+      "2": "M01",
+      "3": "M01"
+     },
+     "pembahasan": [
+      "Gas CO₂, air hujan, dan asap bermassa.",
+      "Bayangan hanya daerah yang tidak terkena cahaya: bukan materi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-017",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Kimia mempelajari susunan, struktur, sifat, dan perubahan materi serta energinya.",
+    "Gerak benda dikaji fisika; sejarah bukan kajian materi."
+   ],
+   "varian": [
+    {
+     "soal": "Kajian berikut yang tidak dipelajari dalam ilmu kimia adalah ...",
+     "opsi": [
+      "susunan materi",
+      "sifat materi",
+      "perubahan materi",
+      "energi yang menyertai perubahan materi",
+      "kecepatan bola yang menggelinding"
+     ],
+     "kunci": 4,
+     "salah": {
+      "0": "M32",
+      "1": "M32",
+      "2": "M32",
+      "3": "M32"
+     },
+     "pembahasan": [
+      "Kimia mempelajari susunan, struktur, sifat, dan perubahan materi serta energi yang menyertainya.",
+      "Kecepatan bola menggelinding adalah kajian fisika (gerak)."
+     ]
+    },
+    {
+     "soal": "Pertanyaan berikut yang dijawab oleh ilmu kimia adalah ...",
+     "opsi": [
+      "Berapa kecepatan mobil yang direm?",
+      "Mengapa besi berkarat bila terkena air dan udara?",
+      "Kapan kerajaan Majapahit berdiri?",
+      "Bagaimana tumbuhan berkembang biak?"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M32",
+      "2": "M32",
+      "3": "M32"
+     },
+     "pembahasan": [
+      "Perkaratan adalah perubahan materi: kajian kimia.",
+      "Gerak mobil (fisika), sejarah kerajaan (sejarah), dan perkembangbiakan (biologi) bukan kajian kimia."
+     ]
+    },
+    {
+     "soal": "Ilmu kimia mempelajari hal-hal berikut, kecuali ...",
+     "opsi": [
+      "gaya gravitasi antarplanet",
+      "komposisi zat penyusun garam dapur",
+      "perubahan kayu saat dibakar",
+      "kalor yang dilepas saat bensin terbakar"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M32",
+      "2": "M32",
+      "3": "M32"
+     },
+     "pembahasan": [
+      "Komposisi zat, perubahan kayu, dan kalor reaksi adalah kajian kimia.",
+      "Gaya gravitasi antarplanet dikaji fisika."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-018",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Unsur tidak dapat diuraikan lagi menjadi zat lain dengan reaksi kimia biasa.",
+    "Emas hanya tersusun atas atom emas."
+   ],
+   "varian": [
+    {
+     "soal": "Air dapat diuraikan dengan listrik menjadi gas hidrogen dan gas oksigen, sedangkan emas tidak dapat diuraikan lagi. Emas termasuk ...",
+     "opsi": [
+      "senyawa",
+      "unsur",
+      "campuran",
+      "molekul senyawa"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M02",
+      "2": "M03",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Emas tersusun atas satu jenis atom (Au) dan tidak dapat diuraikan lagi.",
+      "Jadi emas adalah unsur; air (H₂O) adalah senyawa."
+     ]
+    },
+    {
+     "soal": "Gula dapat diuraikan dengan pemanasan menjadi karbon dan air, sedangkan karbon tidak dapat diuraikan lagi. Karbon termasuk ...",
+     "opsi": [
+      "senyawa",
+      "campuran",
+      "unsur",
+      "larutan"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M02",
+      "1": "M03",
+      "3": "M03"
+     },
+     "pembahasan": [
+      "Karbon (C) tersusun atas satu jenis atom.",
+      "Jadi karbon adalah unsur; gula adalah senyawa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-019",
+   "format": "bertahap-pg",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Lihat lambang unsur dalam rumusnya: satu jenis atau lebih?",
+    "Atom sejenis → unsur; atom berbeda yang terikat → senyawa."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: Tentukan jenis zat amonia, NH₃.",
+     "langkah": [
+      {
+       "teks": "NH₃ tersusun atas berapa jenis atom?",
+       "opsi": [
+        "2 jenis (N dan H)",
+        "1 jenis",
+        "4 jenis"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02"
+       }
+      },
+      {
+       "teks": "Jadi NH₃ termasuk ...",
+       "opsi": [
+        "senyawa",
+        "unsur",
+        "campuran"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02",
+        "2": "M03"
+       }
+      },
+      {
+       "teks": "Satu partikel NH₃ disebut ...",
+       "opsi": [
+        "molekul senyawa",
+        "molekul unsur",
+        "atom"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02"
+       }
+      }
+     ],
+     "pembahasan": [
+      "NH₃ berisi atom N dan atom H: 2 jenis.",
+      "Atom berbeda yang terikat secara kimia → senyawa.",
+      "Partikelnya molekul senyawa."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Tentukan jenis zat ozon, O₃.",
+     "langkah": [
+      {
+       "teks": "O₃ tersusun atas berapa jenis atom?",
+       "opsi": [
+        "1 jenis (O)",
+        "3 jenis",
+        "2 jenis"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Jadi O₃ termasuk ...",
+       "opsi": [
+        "unsur",
+        "senyawa",
+        "campuran"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02",
+        "2": "M03"
+       }
+      },
+      {
+       "teks": "Satu partikel O₃ disebut ...",
+       "opsi": [
+        "molekul unsur",
+        "molekul senyawa",
+        "atom"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M02"
+       }
+      }
+     ],
+     "pembahasan": [
+      "O₃ hanya berisi atom O: 1 jenis.",
+      "Atom sejenis → unsur.",
+      "Tiga atom O yang bergabung membentuk molekul unsur."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-020",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Molekul unsur: atom sejenis. Molekul senyawa: atom berbeda jenis.",
+    "Senyawa terbentuk melalui reaksi kimia dan dapat diuraikan lagi secara kimia."
+   ],
+   "varian": [
+    {
+     "soal": "Gabungan dua atom atau lebih yang sejenis disebut ...",
+     "opsi": [
+      "molekul unsur",
+      "molekul senyawa",
+      "campuran",
+      "ion"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M02",
+      "2": "M03"
+     },
+     "pembahasan": [
+      "Atom sejenis yang bergabung, misalnya O₂ atau N₂.",
+      "Disebut molekul unsur."
+     ]
+    },
+    {
+     "soal": "Gabungan dua atom atau lebih yang berbeda jenis, misalnya H₂O, disebut ...",
+     "opsi": [
+      "molekul unsur",
+      "campuran",
+      "atom",
+      "molekul senyawa"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M02",
+      "1": "M03"
+     },
+     "pembahasan": [
+      "H₂O berisi atom H dan atom O yang terikat.",
+      "Disebut molekul senyawa."
+     ]
+    },
+    {
+     "soal": "Zat tunggal yang terbentuk dari dua unsur atau lebih melalui reaksi kimia, dan dapat diuraikan lagi menjadi unsur-unsurnya melalui reaksi kimia, disebut ...",
+     "opsi": [
+      "unsur",
+      "campuran",
+      "senyawa",
+      "molekul unsur"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M02",
+      "1": "M03",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Dua unsur atau lebih yang bergabung secara kimia dengan perbandingan tetap.",
+      "Itulah senyawa, misalnya air dan garam dapur."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-021",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Unsur: satu jenis atom, ditulis dengan satu lambang.",
+    "Air (H₂O), garam (NaCl), dan gula adalah senyawa."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan zat berikut.\n(1) besi\n(2) garam dapur\n(3) oksigen\n(4) air\nZat yang tergolong unsur adalah ...",
+     "opsi": [
+      "(1) dan (3)",
+      "(1) dan (2)",
+      "(2) dan (4)",
+      "(3) dan (4)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M02",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Besi (Fe) dan oksigen (O₂) tersusun atas satu jenis atom: unsur.",
+      "Garam dapur (NaCl) dan air (H₂O) adalah senyawa."
+     ]
+    },
+    {
+     "soal": "Perhatikan zat berikut.\n(1) karbon dioksida\n(2) belerang\n(3) gula\n(4) tembaga\nZat yang tergolong unsur adalah ...",
+     "opsi": [
+      "(1) dan (2)",
+      "(1) dan (3)",
+      "(2) dan (4)",
+      "(3) dan (4)"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M02",
+      "3": "M02"
+     },
+     "pembahasan": [
+      "Belerang (S) dan tembaga (Cu): satu jenis atom, unsur.",
+      "CO₂ dan gula tersusun atas beberapa jenis atom: senyawa."
+     ]
+    },
+    {
+     "soal": "Perhatikan zat berikut.\n(1) nitrogen (N₂)\n(2) amonia (NH₃)\n(3) perak\n(4) cuka\nZat yang tergolong unsur adalah ...",
+     "opsi": [
+      "(1) dan (2)",
+      "(2) dan (3)",
+      "(3) dan (4)",
+      "(1) dan (3)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M02",
+      "1": "M02"
+     },
+     "pembahasan": [
+      "N₂ (atom N saja) dan perak (Ag) adalah unsur.",
+      "NH₃ adalah senyawa; cuka adalah larutan asam asetat dalam air (campuran)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-022",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Campuran: tanpa reaksi, bisa dipisahkan secara fisika.",
+    "Homogen tampak satu bagian; heterogen tampak batas antarkomponen."
+   ],
+   "varian": [
+    {
+     "soal": "Perhatikan pasangan zat berikut.\n(1) air dan minyak\n(2) air dan sirop\n(3) air dan garam\n(4) air dan pasir\nPasangan yang membentuk campuran heterogen adalah ...",
+     "opsi": [
+      "(1) dan (4)",
+      "(2) dan (3)",
+      "(1) dan (3)",
+      "(2) dan (4)"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M03"
+     },
+     "pembahasan": [
+      "Minyak dan pasir tidak larut: tampak batas → heterogen.",
+      "Sirop dan garam larut merata dalam air → campuran homogen (larutan)."
+     ]
+    },
+    {
+     "soal": "Perhatikan pasangan zat berikut.\n(1) air dan gula\n(2) air dan tanah\n(3) air dan alkohol\n(4) air dan minyak\nPasangan yang membentuk campuran homogen adalah ...",
+     "opsi": [
+      "(2) dan (4)",
+      "(1) dan (3)",
+      "(1) dan (2)",
+      "(3) dan (4)"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "Gula dan alkohol larut merata dalam air → homogen.",
+      "Tanah dan minyak tidak larut → heterogen."
+     ]
+    },
+    {
+     "soal": "Air garam termasuk ...",
+     "opsi": [
+      "senyawa",
+      "unsur",
+      "campuran homogen",
+      "campuran heterogen"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M03",
+      "1": "M02"
+     },
+     "pembahasan": [
+      "Garam larut merata dalam air tanpa reaksi, dan bisa dipisahkan lagi dengan penguapan.",
+      "Jadi air garam adalah campuran homogen (larutan), bukan senyawa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-023",
+   "format": "isian",
+   "simpul": "STO-01",
+   "gen": "km-atom-rumus",
+   "bantuan": [
+    "Indeks di luar kurung mengalikan semua indeks di dalam kurung.",
+    "Koefisien di depan mengalikan seluruh rumus."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah atom O dalam satu molekul Fe₂(SO₄)₃?",
+     "p": {
+      "rumus": "Fe2(SO4)3",
+      "unsur": "O"
+     },
+     "pembahasan": [
+      "Di dalam kurung SO₄ ada 4 atom O.",
+      "Indeks di luar kurung 3: 4 × 3 = 12 atom O."
+     ],
+     "kunci": 12,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M27"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah atom O dalam satu molekul Ca₃(PO₄)₂?",
+     "p": {
+      "rumus": "Ca3(PO4)2",
+      "unsur": "O"
+     },
+     "pembahasan": [
+      "Di dalam kurung PO₄ ada 4 atom O.",
+      "Indeks di luar kurung 2: 4 × 2 = 8 atom O."
+     ],
+     "kunci": 8,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M27"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah atom H dalam satu molekul Ca(OH)₂?",
+     "p": {
+      "rumus": "Ca(OH)2",
+      "unsur": "H"
+     },
+     "pembahasan": [
+      "Di dalam kurung OH ada 1 atom H.",
+      "Indeks di luar kurung 2: 1 × 2 = 2 atom H."
+     ],
+     "kunci": 2,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M27"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah atom O dalam 2Mg(NO₃)₂?",
+     "p": {
+      "rumus": "Mg(NO3)2",
+      "unsur": "O",
+      "koef": 2
+     },
+     "pembahasan": [
+      "Satu molekul: NO₃ berisi 3 O, dikali indeks 2 = 6 atom O.",
+      "Koefisien 2: 2 × 6 = 12 atom O."
+     ],
+     "kunci": 12,
+     "satuan": "atom",
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-024",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Perubahan kimia menghasilkan zat baru.",
+    "Abu dan asap adalah zat yang berbeda dari kertas."
+   ],
+   "varian": [
+    {
+     "soal": "Kertas yang dirobek tetap kertas. Kertas yang dibakar menjadi abu dan asap. Pembakaran kertas termasuk perubahan ...",
+     "opsi": [
+      "kimia",
+      "fisika",
+      "wujud",
+      "bentuk"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05",
+      "2": "M04",
+      "3": "M04"
+     },
+     "pembahasan": [
+      "Pembakaran menghasilkan zat baru (abu, CO₂, uap air).",
+      "Jadi termasuk perubahan kimia."
+     ]
+    },
+    {
+     "soal": "Lilin yang meleleh dapat membeku lagi menjadi lilin. Lilin yang meleleh termasuk perubahan ...",
+     "opsi": [
+      "kimia",
+      "fisika",
+      "zat baru",
+      "reaksi"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M04"
+     },
+     "pembahasan": [
+      "Meleleh hanya mengubah wujud padat menjadi cair; zatnya tetap lilin.",
+      "Jadi perubahan fisika."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-025",
+   "format": "bertahap-pg",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Tanyakan: apakah terbentuk zat baru dengan sifat berbeda?",
+    "Tanda zat baru: warna, gas, endapan, suhu, atau bau berubah."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: Paku besi berkarat setelah lama terkena hujan.",
+     "langkah": [
+      {
+       "teks": "Apakah terbentuk zat baru?",
+       "opsi": [
+        "ya, karat berwarna cokelat dan rapuh",
+        "tidak, tetap besi"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M05"
+       }
+      },
+      {
+       "teks": "Jadi besi berkarat termasuk perubahan ...",
+       "opsi": [
+        "kimia",
+        "fisika"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Karat (besi oksida) adalah zat baru dengan sifat berbeda dari besi.",
+      "Jadi perkaratan adalah perubahan kimia."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Es batu mencair di dalam gelas.",
+     "langkah": [
+      {
+       "teks": "Apakah terbentuk zat baru?",
+       "opsi": [
+        "tidak, tetap air",
+        "ya, terbentuk air"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M04"
+       }
+      },
+      {
+       "teks": "Jadi es mencair termasuk perubahan ...",
+       "opsi": [
+        "fisika",
+        "kimia"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M04"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Es dan air cair sama-sama air (H₂O); hanya wujudnya berubah.",
+      "Jadi perubahan fisika."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Susu yang dibiarkan semalam menjadi basi dan berbau asam.",
+     "langkah": [
+      {
+       "teks": "Apakah terbentuk zat baru?",
+       "opsi": [
+        "ya, timbul bau dan rasa asam",
+        "tidak, tetap susu"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M05"
+       }
+      },
+      {
+       "teks": "Jadi susu basi termasuk perubahan ...",
+       "opsi": [
+        "kimia",
+        "fisika"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M05"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Bakteri mengubah zat dalam susu menjadi asam: zat baru, bau berubah.",
+      "Jadi perubahan kimia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-026",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Cari peristiwa yang menghasilkan zat baru.",
+    "Mencair, menguap, melarut, dan dipotong tidak menghasilkan zat baru."
+   ],
+   "varian": [
+    {
+     "soal": "Peristiwa berikut yang merupakan perubahan kimia adalah ...",
+     "opsi": [
+      "gula larut dalam air",
+      "air menguap",
+      "kaca pecah",
+      "kayu dibakar"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M04",
+      "1": "M04",
+      "2": "M04"
+     },
+     "pembahasan": [
+      "Kayu yang dibakar menjadi arang, abu, dan gas: zat baru.",
+      "Melarut, menguap, dan pecah hanya perubahan fisika."
+     ]
+    },
+    {
+     "soal": "Peristiwa berikut yang merupakan perubahan kimia adalah ...",
+     "opsi": [
+      "mentega meleleh",
+      "singkong difermentasi menjadi tapai",
+      "garam dihaluskan",
+      "air membeku"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M04",
+      "2": "M04",
+      "3": "M04"
+     },
+     "pembahasan": [
+      "Fermentasi mengubah pati menjadi gula dan alkohol: zat baru, bau berubah.",
+      "Meleleh, dihaluskan, dan membeku hanya perubahan fisika."
+     ]
+    },
+    {
+     "soal": "Peristiwa berikut yang merupakan perubahan kimia adalah ...",
+     "opsi": [
+      "buah apel membusuk",
+      "kapur barus menyublim",
+      "kawat dibengkokkan",
+      "timah dipanaskan sampai meleleh"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M04",
+      "2": "M04",
+      "3": "M04"
+     },
+     "pembahasan": [
+      "Pembusukan menghasilkan zat baru (bau dan warna berubah).",
+      "Menyublim, dibengkokkan, dan meleleh tidak menghasilkan zat baru."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-027",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Periksa setiap peristiwa: adakah zat baru?",
+    "Pembakaran dan perkaratan selalu perubahan kimia."
+   ],
+   "varian": [
+    {
+     "soal": "Peristiwa mana saja yang merupakan perubahan kimia?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "es mencair",
+      "lilin dibakar",
+      "timah dipanaskan sampai meleleh",
+      "kertas dibakar",
+      "besi berkarat"
+     ],
+     "kunci": [
+      1,
+      3,
+      4
+     ],
+     "salah": {
+      "0": "M04",
+      "2": "M04"
+     },
+     "pembahasan": [
+      "Es mencair: wujud berubah, tetap air (fisika).",
+      "Lilin dibakar: menghasilkan CO₂ dan uap air (kimia).",
+      "Timah meleleh: wujud berubah (fisika).",
+      "Kertas dibakar: abu dan asap (kimia).",
+      "Besi berkarat: terbentuk karat (kimia)."
+     ]
+    },
+    {
+     "soal": "Peristiwa mana saja yang merupakan perubahan kimia?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "nasi basi",
+      "air dididihkan",
+      "bensin terbakar",
+      "gula dilarutkan dalam teh",
+      "telur digoreng"
+     ],
+     "kunci": [
+      0,
+      2,
+      4
+     ],
+     "salah": {
+      "1": "M04",
+      "3": "M04"
+     },
+     "pembahasan": [
+      "Nasi basi: bau dan rasa berubah karena zat baru (kimia).",
+      "Air mendidih: wujud berubah (fisika).",
+      "Bensin terbakar: menghasilkan gas baru dan panas (kimia).",
+      "Gula larut: tetap gula (fisika).",
+      "Telur digoreng: protein berubah dan tidak bisa kembali (kimia)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-028",
+   "format": "pilihan-ganda",
+   "simpul": "STR-01",
+   "bantuan": [
+    "Perubahan fisika: zatnya tetap, yang berubah wujud, bentuk, atau ukuran.",
+    "Jangan terkecoh oleh panas: memanaskan tidak selalu menghasilkan zat baru."
+   ],
+   "varian": [
+    {
+     "soal": "Peristiwa berikut yang merupakan perubahan fisika adalah ...",
+     "opsi": [
+      "besi berkarat",
+      "kayu lapuk",
+      "besi dipanaskan sampai membara lalu ditempa menjadi pisau",
+      "daun membusuk"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M05",
+      "1": "M05",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Besi yang dipanaskan dan ditempa tetap besi; bentuknya saja yang berubah.",
+      "Berkarat, lapuk, dan membusuk menghasilkan zat baru (kimia)."
+     ]
+    },
+    {
+     "soal": "Peristiwa berikut yang merupakan perubahan fisika adalah ...",
+     "opsi": [
+      "air laut diuapkan sehingga tersisa garam",
+      "kembang api meledak",
+      "roti dipanggang sampai gosong",
+      "nasi dicerna di dalam tubuh"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M05",
+      "2": "M05",
+      "3": "M05"
+     },
+     "pembahasan": [
+      "Penguapan memisahkan air dari garam; tidak ada zat baru.",
+      "Meledak, gosong, dan dicerna menghasilkan zat baru (kimia)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-029",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Elektron bermuatan negatif dan bergerak di luar inti.",
+    "Proton positif, neutron netral; keduanya di dalam inti."
+   ],
+   "varian": [
+    {
+     "soal": "Partikel bermuatan negatif yang bergerak mengelilingi inti atom adalah ...",
+     "opsi": [
+      "proton",
+      "elektron",
+      "neutron",
+      "inti atom"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M06",
+      "2": "M06"
+     },
+     "pembahasan": [
+      "Elektron bermuatan −1 dan berada di kulit atom.",
+      "Proton (+1) dan neutron (0) berada di inti."
+     ]
+    },
+    {
+     "soal": "Partikel bermuatan positif yang terdapat di dalam inti atom adalah ...",
+     "opsi": [
+      "proton",
+      "elektron",
+      "neutron",
+      "inti atom"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M06",
+      "2": "M06"
+     },
+     "pembahasan": [
+      "Proton bermuatan +1 dan berada di inti.",
+      "Inti atom bukan partikel tunggal: berisi proton dan neutron."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-030",
+   "format": "bertahap-pg",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Tentukan dulu letaknya (inti atau kulit), lalu muatannya.",
+    "Di inti: proton (+) dan neutron (0). Di kulit: elektron (−)."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: Partikel X berada di inti atom dan tidak bermuatan.",
+     "langkah": [
+      {
+       "teks": "Partikel di dalam inti adalah ...",
+       "opsi": [
+        "proton dan neutron",
+        "elektron dan proton",
+        "elektron saja"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06",
+        "2": "M06"
+       }
+      },
+      {
+       "teks": "Yang tidak bermuatan adalah ...",
+       "opsi": [
+        "neutron",
+        "proton"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06"
+       }
+      },
+      {
+       "teks": "Penemu partikel X adalah ...",
+       "opsi": [
+        "James Chadwick",
+        "J.J. Thomson",
+        "Eugen Goldstein"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06",
+        "2": "M06"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Inti berisi proton dan neutron.",
+      "Neutron bermuatan 0.",
+      "Neutron ditemukan James Chadwick (1932)."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: Partikel Y berada di luar inti dan bermuatan negatif.",
+     "langkah": [
+      {
+       "teks": "Partikel di luar inti adalah ...",
+       "opsi": [
+        "elektron",
+        "proton",
+        "neutron"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06",
+        "2": "M06"
+       }
+      },
+      {
+       "teks": "Muatannya ...",
+       "opsi": [
+        "−1",
+        "+1",
+        "0"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06",
+        "2": "M06"
+       }
+      },
+      {
+       "teks": "Penemu partikel Y adalah ...",
+       "opsi": [
+        "J.J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M06",
+        "2": "M06"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Di luar inti hanya ada elektron.",
+      "Elektron bermuatan −1.",
+      "Elektron ditemukan J.J. Thomson (1897) lewat percobaan sinar katode."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-031",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Elektron: Thomson (sinar katode). Neutron: Chadwick. Inti atom: Rutherford (hamburan sinar alfa).",
+    "Dalton mengemukakan teori atom bola pejal, bukan menemukan partikel."
+   ],
+   "varian": [
+    {
+     "soal": "Penemu partikel elektron adalah ...",
+     "opsi": [
+      "James Chadwick",
+      "Ernest Rutherford",
+      "J.J. Thomson",
+      "John Dalton"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M06",
+      "1": "M06",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "Thomson menemukan elektron (1897) dari percobaan sinar katode.",
+      "Chadwick menemukan neutron; Rutherford menemukan inti atom; Dalton mengemukakan model bola pejal."
+     ]
+    },
+    {
+     "soal": "Penemu partikel neutron adalah ...",
+     "opsi": [
+      "James Chadwick",
+      "J.J. Thomson",
+      "Eugen Goldstein",
+      "John Dalton"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M06",
+      "2": "M06",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "Neutron ditemukan James Chadwick (1932).",
+      "Neutron tidak bermuatan, sehingga paling sulit dideteksi dan ditemukan paling akhir."
+     ]
+    },
+    {
+     "soal": "Percobaan penembakan lempeng emas tipis dengan sinar alfa menunjukkan bahwa atom memiliki inti kecil bermuatan positif. Tokoh yang mengemukakan kesimpulan ini adalah ...",
+     "opsi": [
+      "J.J. Thomson",
+      "James Chadwick",
+      "Niels Bohr",
+      "Ernest Rutherford"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M06",
+      "1": "M06"
+     },
+     "pembahasan": [
+      "Sebagian kecil sinar alfa dipantulkan balik: ada inti kecil, padat, dan positif.",
+      "Kesimpulan ini dikemukakan Rutherford (model atom 1911)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-032",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Proton: +1, di inti. Neutron: 0, di inti. Elektron: −1, di kulit.",
+    "Massa proton ≈ massa neutron; massa elektron jauh lebih kecil."
+   ],
+   "varian": [
+    {
+     "soal": "Pasangan partikel dan muatan yang benar adalah ...",
+     "opsi": [
+      "proton, negatif",
+      "neutron, tidak bermuatan",
+      "elektron, positif",
+      "neutron, positif"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M06",
+      "2": "M06",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "Proton positif, elektron negatif.",
+      "Neutron tidak bermuatan."
+     ]
+    },
+    {
+     "soal": "Partikel yang menentukan massa atom (nomor massa) adalah ...",
+     "opsi": [
+      "proton dan neutron",
+      "proton dan elektron",
+      "elektron dan neutron",
+      "elektron saja"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M07",
+      "2": "M07"
+     },
+     "pembahasan": [
+      "Massa elektron sangat kecil (sekitar 1/1836 massa proton).",
+      "Massa atom hampir seluruhnya dari proton dan neutron di inti."
+     ]
+    },
+    {
+     "soal": "Partikel yang terdapat di dalam inti atom adalah ...",
+     "opsi": [
+      "proton dan elektron",
+      "elektron dan neutron",
+      "proton dan neutron",
+      "elektron saja"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M06",
+      "1": "M06",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "Inti atom berisi proton dan neutron.",
+      "Elektron bergerak di kulit, di luar inti."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-033",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Dalton: bola pejal. Thomson: roti kismis. Rutherford: inti di tengah. Bohr: elektron di kulit berenergi tertentu.",
+    "Model modern: elektron di orbital (mekanika kuantum)."
+   ],
+   "varian": [
+    {
+     "soal": "Model atom yang menggambarkan atom sebagai bola bermuatan positif dengan elektron tersebar di dalamnya seperti kismis dalam roti dikemukakan oleh ...",
+     "opsi": [
+      "J.J. Thomson",
+      "John Dalton",
+      "Ernest Rutherford",
+      "Niels Bohr"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M06",
+      "2": "M06",
+      "3": "M06"
+     },
+     "pembahasan": [
+      "Model roti kismis dikemukakan Thomson setelah menemukan elektron.",
+      "Dalton: bola pejal; Rutherford: inti; Bohr: kulit."
+     ]
+    },
+    {
+     "soal": "Model atom yang menyatakan elektron bergerak pada lintasan (kulit) dengan tingkat energi tertentu dikemukakan oleh ...",
+     "opsi": [
+      "John Dalton",
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M06",
+      "1": "M06",
+      "2": "M06"
+     },
+     "pembahasan": [
+      "Bohr (1913) menambahkan tingkat energi pada model Rutherford.",
+      "Elektron berpindah kulit dengan menyerap atau melepas energi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-034",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-partikel",
+   "bantuan": [
+    "Angka kecil di bawah: nomor atom Z (proton). Angka di atas: nomor massa A.",
+    "Neutron = A − Z."
+   ],
+   "varian": [
+    {
+     "soal": "Atom natrium ditulis ²³₁₁Na. Berapa jumlah neutronnya?",
+     "p": {
+      "Z": 11,
+      "A": 23,
+      "tanya": "n"
+     },
+     "pembahasan": [
+      "A = 23, Z = 11.",
+      "Neutron = 23 − 11 = 12."
+     ],
+     "kunci": 12,
+     "satuan": "neutron",
+     "salah": [
+      {
+       "nilai": 23,
+       "m": "M07"
+      },
+      {
+       "nilai": 34,
+       "m": "M08"
+      }
+     ]
+    },
+    {
+     "soal": "Atom fluorin ditulis ¹⁹₉F. Berapa jumlah neutronnya?",
+     "p": {
+      "Z": 9,
+      "A": 19,
+      "tanya": "n"
+     },
+     "pembahasan": [
+      "A = 19, Z = 9.",
+      "Neutron = 19 − 9 = 10."
+     ],
+     "kunci": 10,
+     "satuan": "neutron",
+     "salah": [
+      {
+       "nilai": 19,
+       "m": "M07"
+      },
+      {
+       "nilai": 28,
+       "m": "M08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-035",
+   "format": "bertahap",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Proton = Z; neutron = A − Z.",
+    "Ion positif melepas elektron; ion negatif menerima elektron."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: hitung partikel dalam ion ³²₁₆S²⁻.",
+     "langkah": [
+      {
+       "teks": "Jumlah proton",
+       "kunci": 16,
+       "satuan": "proton",
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah neutron",
+       "kunci": 16,
+       "satuan": "neutron",
+       "salah": [
+        {
+         "nilai": 32,
+         "m": "M07"
+        },
+        {
+         "nilai": 48,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah elektron",
+       "kunci": 18,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 16,
+         "m": "M09"
+        },
+        {
+         "nilai": 14,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Proton = Z = 16.",
+      "Neutron = A − Z = 32 − 16 = 16.",
+      "Muatan −2: menerima 2 elektron, 16 + 2 = 18."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: hitung partikel dalam ion ⁴⁰₂₀Ca²⁺.",
+     "langkah": [
+      {
+       "teks": "Jumlah proton",
+       "kunci": 20,
+       "satuan": "proton",
+       "salah": [
+        {
+         "nilai": 40,
+         "m": "M11"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah neutron",
+       "kunci": 20,
+       "satuan": "neutron",
+       "salah": [
+        {
+         "nilai": 40,
+         "m": "M07"
+        },
+        {
+         "nilai": 60,
+         "m": "M08"
+        }
+       ]
+      },
+      {
+       "teks": "Jumlah elektron",
+       "kunci": 18,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 20,
+         "m": "M09"
+        },
+        {
+         "nilai": 22,
+         "m": "M10"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "Proton = Z = 20.",
+      "Neutron = A − Z = 40 − 20 = 20.",
+      "Muatan +2: melepas 2 elektron, 20 − 2 = 18."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-036",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-partikel",
+   "bantuan": [
+    "Neutron = nomor massa − nomor atom.",
+    "Nomor massa adalah angka yang lebih besar."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah neutron dalam atom ³¹₁₅P?",
+     "p": {
+      "Z": 15,
+      "A": 31,
+      "tanya": "n"
+     },
+     "pembahasan": [
+      "A = 31, Z = 15.",
+      "Neutron = 31 − 15 = 16."
+     ],
+     "kunci": 16,
+     "satuan": "neutron",
+     "salah": [
+      {
+       "nilai": 31,
+       "m": "M07"
+      },
+      {
+       "nilai": 46,
+       "m": "M08"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah neutron dalam atom ⁵⁶₂₆Fe?",
+     "p": {
+      "Z": 26,
+      "A": 56,
+      "tanya": "n"
+     },
+     "pembahasan": [
+      "A = 56, Z = 26.",
+      "Neutron = 56 − 26 = 30."
+     ],
+     "kunci": 30,
+     "satuan": "neutron",
+     "salah": [
+      {
+       "nilai": 56,
+       "m": "M07"
+      },
+      {
+       "nilai": 82,
+       "m": "M08"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah neutron dalam ion ²⁷₁₃Al³⁺?",
+     "p": {
+      "Z": 13,
+      "A": 27,
+      "q": 3,
+      "tanya": "n"
+     },
+     "pembahasan": [
+      "Muatan ion tidak mengubah inti.",
+      "Neutron = 27 − 13 = 14."
+     ],
+     "kunci": 14,
+     "satuan": "neutron",
+     "salah": [
+      {
+       "nilai": 27,
+       "m": "M07"
+      },
+      {
+       "nilai": 40,
+       "m": "M08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-037",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-partikel",
+   "bantuan": [
+    "Mulai dari Z elektron pada atom netral.",
+    "Muatan positif: kurangi; muatan negatif: tambah."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah elektron dalam ion ²⁴₁₂Mg²⁺?",
+     "p": {
+      "Z": 12,
+      "A": 24,
+      "q": 2,
+      "tanya": "e"
+     },
+     "pembahasan": [
+      "Proton = Z = 12; atom netral punya 12 elektron.",
+      "Muatan +2: melepas 2 elektron → 12 − 2 = 10 elektron."
+     ],
+     "kunci": 10,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 12,
+       "m": "M09"
+      },
+      {
+       "nilai": 14,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron dalam ion ³⁵₁₇Cl⁻?",
+     "p": {
+      "Z": 17,
+      "A": 35,
+      "q": -1,
+      "tanya": "e"
+     },
+     "pembahasan": [
+      "Proton = Z = 17; atom netral punya 17 elektron.",
+      "Muatan −1: menerima 1 elektron → 17 + 1 = 18 elektron."
+     ],
+     "kunci": 18,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 17,
+       "m": "M09"
+      },
+      {
+       "nilai": 16,
+       "m": "M10"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron dalam ion ⁵⁶₂₆Fe³⁺?",
+     "p": {
+      "Z": 26,
+      "A": 56,
+      "q": 3,
+      "tanya": "e"
+     },
+     "pembahasan": [
+      "Proton = Z = 26; atom netral punya 26 elektron.",
+      "Muatan +3: melepas 3 elektron → 26 − 3 = 23 elektron."
+     ],
+     "kunci": 23,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 26,
+       "m": "M09"
+      },
+      {
+       "nilai": 29,
+       "m": "M10"
+      },
+      {
+       "nilai": 30,
+       "m": "M12"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron dalam ion ¹⁶₈O²⁻?",
+     "p": {
+      "Z": 8,
+      "A": 16,
+      "q": -2,
+      "tanya": "e"
+     },
+     "pembahasan": [
+      "Proton = Z = 8; atom netral punya 8 elektron.",
+      "Muatan −2: menerima 2 elektron → 8 + 2 = 10 elektron."
+     ],
+     "kunci": 10,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 8,
+       "m": "M09"
+      },
+      {
+       "nilai": 6,
+       "m": "M10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-038",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-partikel",
+   "bantuan": [
+    "Atom netral: jumlah proton = jumlah elektron.",
+    "Nomor massa = proton + neutron."
+   ],
+   "varian": [
+    {
+     "soal": "Atom netral suatu unsur mengandung 30 neutron dan 26 elektron. Berapa nomor massanya?",
+     "p": {
+      "Z": 26,
+      "A": 56,
+      "tanya": "A"
+     },
+     "pembahasan": [
+      "Netral: proton = elektron = 26.",
+      "A = 26 + 30 = 56."
+     ],
+     "kunci": 56,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M07"
+      },
+      {
+       "nilai": 4,
+       "m": "M08"
+      }
+     ]
+    },
+    {
+     "soal": "Atom netral suatu unsur mengandung 20 neutron dan 19 elektron. Berapa nomor massanya?",
+     "p": {
+      "Z": 19,
+      "A": 39,
+      "tanya": "A"
+     },
+     "pembahasan": [
+      "Netral: proton = elektron = 19.",
+      "A = 19 + 20 = 39."
+     ],
+     "kunci": 39,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M07"
+      },
+      {
+       "nilai": 1,
+       "m": "M08"
+      }
+     ]
+    },
+    {
+     "soal": "Ion X²⁺ mengandung 12 neutron dan 10 elektron. Berapa nomor massa X?",
+     "p": {
+      "Z": 12,
+      "A": 24,
+      "q": 2,
+      "tanya": "A"
+     },
+     "pembahasan": [
+      "Muatan +2: proton 2 lebih banyak dari elektron, 10 + 2 = 12.",
+      "A = 12 + 12 = 24."
+     ],
+     "kunci": 24,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 22,
+       "m": "M09"
+      },
+      {
+       "nilai": 12,
+       "m": "M07"
+      },
+      {
+       "nilai": 0,
+       "m": "M08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-039",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Nomor atom = jumlah proton = jumlah elektron atom netral.",
+    "Isotop: nomor atom sama; isobar: nomor massa sama; isoton: neutron sama."
+   ],
+   "varian": [
+    {
+     "soal": "Jumlah elektron dalam atom netral ditunjukkan oleh ...",
+     "opsi": [
+      "nomor massa",
+      "nomor atom",
+      "jumlah neutron",
+      "massa molekul"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M11",
+      "2": "M12"
+     },
+     "pembahasan": [
+      "Nomor atom = jumlah proton.",
+      "Atom netral: elektron = proton, jadi jumlah elektron = nomor atom."
+     ]
+    },
+    {
+     "soal": "Atom ¹²₆C dan ¹⁴₆C merupakan ...",
+     "opsi": [
+      "isotop",
+      "isobar",
+      "isoton",
+      "ion"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M33",
+      "2": "M33"
+     },
+     "pembahasan": [
+      "Nomor atom keduanya 6, nomor massa berbeda.",
+      "Nomor atom sama → isotop."
+     ]
+    },
+    {
+     "soal": "Atom ¹⁴₆C dan ¹⁴₇N merupakan ...",
+     "opsi": [
+      "isotop",
+      "isoton",
+      "isobar",
+      "ion"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M33",
+      "1": "M33"
+     },
+     "pembahasan": [
+      "Nomor massa keduanya 14, nomor atom berbeda.",
+      "Nomor massa sama → isobar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-040",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-kapasitas",
+   "bantuan": [
+    "Kulit ke-n menampung paling banyak 2n² elektron.",
+    "K: n = 1, L: n = 2, M: n = 3, N: n = 4."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah elektron maksimum pada kulit L (n = 2)?",
+     "p": {
+      "tanya": "kulit",
+      "n": 2
+     },
+     "pembahasan": [
+      "2n² = 2 × 2² = 8.",
+      "Kulit L menampung paling banyak 8 elektron."
+     ],
+     "kunci": 8,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M13"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron maksimum pada kulit M (n = 3)?",
+     "p": {
+      "tanya": "kulit",
+      "n": 3
+     },
+     "pembahasan": [
+      "2n² = 2 × 3² = 18.",
+      "Kulit M menampung paling banyak 18 elektron."
+     ],
+     "kunci": 18,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M13"
+      },
+      {
+       "nilai": 6,
+       "m": "M13"
+      },
+      {
+       "nilai": 8,
+       "m": "M13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-041",
+   "format": "bertahap",
+   "simpul": "STR-02",
+   "bantuan": [
+    "Isi dari kulit K: 2, lalu L: 8, lalu kulit berikutnya.",
+    "Kulit terluar paling banyak 8; jika sisa 9–17, isi 8 dulu."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: susun elektron kalsium (Ca), Z = 20, per kulit.",
+     "langkah": [
+      {
+       "teks": "Elektron di kulit K",
+       "kunci": 2,
+       "satuan": "elektron"
+      },
+      {
+       "teks": "Elektron di kulit L",
+       "kunci": 8,
+       "satuan": "elektron"
+      },
+      {
+       "teks": "Elektron di kulit M",
+       "kunci": 8,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 10,
+         "m": "M15"
+        }
+       ]
+      },
+      {
+       "teks": "Elektron di kulit N",
+       "kunci": 2,
+       "satuan": "elektron"
+      },
+      {
+       "teks": "Elektron valensi",
+       "kunci": 2,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M14"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "kalsium (Ca) mempunyai 20 elektron.",
+      "Per kulit: K = 2, L = 8, M = 8, N = 2 → 2 8 8 2.",
+      "Kulit terluar (N) berisi 2 elektron: elektron valensi = 2."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: susun elektron bromin (Br), Z = 35, per kulit.",
+     "langkah": [
+      {
+       "teks": "Elektron di kulit K",
+       "kunci": 2,
+       "satuan": "elektron"
+      },
+      {
+       "teks": "Elektron di kulit L",
+       "kunci": 8,
+       "satuan": "elektron"
+      },
+      {
+       "teks": "Elektron di kulit M",
+       "kunci": 18,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Elektron di kulit N",
+       "kunci": 7,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 8,
+         "m": "M13"
+        }
+       ]
+      },
+      {
+       "teks": "Elektron valensi",
+       "kunci": 7,
+       "satuan": "elektron",
+       "salah": [
+        {
+         "nilai": 4,
+         "m": "M14"
+        }
+       ]
+      }
+     ],
+     "pembahasan": [
+      "bromin (Br) mempunyai 35 elektron.",
+      "Per kulit: K = 2, L = 8, M = 18, N = 7 → 2 8 18 7.",
+      "Kulit terluar (N) berisi 7 elektron: elektron valensi = 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-042",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-kulit",
+   "bantuan": [
+    "Susun elektron per kulit dulu.",
+    "Elektron valensi = isi kulit terluar."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa elektron valensi aluminium (Al), Z = 13?",
+     "p": {
+      "Z": 13,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "aluminium (Al) mempunyai 13 elektron.",
+      "Per kulit: K = 2, L = 8, M = 3 → 2 8 3.",
+      "Kulit terluar (M) berisi 3 elektron: elektron valensi = 3."
+     ],
+     "kunci": 3,
+     "satuan": "elektron"
+    },
+    {
+     "soal": "Berapa elektron valensi kalium (K), Z = 19?",
+     "p": {
+      "Z": 19,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "kalium (K) mempunyai 19 elektron.",
+      "Per kulit: K = 2, L = 8, M = 8, N = 1 → 2 8 8 1.",
+      "Kulit terluar (N) berisi 1 elektron: elektron valensi = 1."
+     ],
+     "kunci": 1,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M14"
+      },
+      {
+       "nilai": 9,
+       "m": "M15"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa elektron valensi selenium (Se), Z = 34?",
+     "p": {
+      "Z": 34,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "selenium (Se) mempunyai 34 elektron.",
+      "Per kulit: K = 2, L = 8, M = 18, N = 6 → 2 8 18 6.",
+      "Kulit terluar (N) berisi 6 elektron: elektron valensi = 6."
+     ],
+     "kunci": 6,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M14"
+      },
+      {
+       "nilai": 8,
+       "m": "M13"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa elektron valensi belerang (S), Z = 16?",
+     "p": {
+      "Z": 16,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "belerang (S) mempunyai 16 elektron.",
+      "Per kulit: K = 2, L = 8, M = 6 → 2 8 6.",
+      "Kulit terluar (M) berisi 6 elektron: elektron valensi = 6."
+     ],
+     "kunci": 6,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-043",
+   "format": "pilihan-ganda",
+   "simpul": "STR-02",
+   "gen": "km-kulit-pg",
+   "bantuan": [
+    "Kulit terluar tidak boleh lebih dari 8 elektron.",
+    "Kulit yang bukan terluar boleh berisi sampai 2n²."
+   ],
+   "varian": [
+    {
+     "soal": "Konfigurasi elektron per kulit kalium (K), Z = 19, adalah ...",
+     "p": {
+      "Z": 19,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "kalium (K) mempunyai 19 elektron.",
+      "Per kulit: K = 2, L = 8, M = 8, N = 1 → 2 8 8 1.",
+      "Kulit terluar (N) berisi 1 elektron: elektron valensi = 1."
+     ],
+     "opsi": [
+      "2 8 9",
+      "2 8 8 1",
+      "2 8 8 2",
+      "2 8 8"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M15",
+      "2": "M17",
+      "3": "M17"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron per kulit klorin (Cl), Z = 17, adalah ...",
+     "p": {
+      "Z": 17,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "klorin (Cl) mempunyai 17 elektron.",
+      "Per kulit: K = 2, L = 8, M = 7 → 2 8 7.",
+      "Kulit terluar (M) berisi 7 elektron: elektron valensi = 7."
+     ],
+     "opsi": [
+      "2 8 7",
+      "2 8 8",
+      "2 8 6"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M17",
+      "2": "M17"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron per kulit bromin (Br), Z = 35, adalah ...",
+     "p": {
+      "Z": 35,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "bromin (Br) mempunyai 35 elektron.",
+      "Per kulit: K = 2, L = 8, M = 18, N = 7 → 2 8 18 7.",
+      "Kulit terluar (N) berisi 7 elektron: elektron valensi = 7."
+     ],
+     "opsi": [
+      "2 8 8 8 8 1",
+      "2 8 18 8",
+      "2 8 18 7",
+      "2 8 18 6"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M13",
+      "1": "M17",
+      "3": "M17"
+     }
+    }
+   ]
+  },
+  {
+   "id": "KAP-044",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-kulit",
+   "bantuan": [
+    "Hitung nomor atom dulu: Z = A − neutron.",
+    "Lalu susun per kulit dan baca kulit terluar."
+   ],
+   "varian": [
+    {
+     "soal": "Suatu atom mempunyai nomor massa 24 dan di dalam intinya terdapat 12 neutron. Berapa elektron pada kulit terluarnya?",
+     "p": {
+      "Z": 12,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "Proton = A − neutron = 24 − 12 = 12; atom netral punya 12 elektron.",
+      "Per kulit: K = 2, L = 8, M = 2 → 2 8 2.",
+      "Kulit terluar (M) berisi 2 elektron: elektron valensi = 2."
+     ],
+     "kunci": 2,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M14"
+      }
+     ]
+    },
+    {
+     "soal": "Suatu atom mempunyai nomor massa 31 dan di dalam intinya terdapat 16 neutron. Berapa elektron pada kulit terluarnya?",
+     "p": {
+      "Z": 15,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "Proton = A − neutron = 31 − 16 = 15; atom netral punya 15 elektron.",
+      "Per kulit: K = 2, L = 8, M = 5 → 2 8 5.",
+      "Kulit terluar (M) berisi 5 elektron: elektron valensi = 5."
+     ],
+     "kunci": 5,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M14"
+      }
+     ]
+    },
+    {
+     "soal": "Suatu atom mempunyai nomor massa 40 dan di dalam intinya terdapat 20 neutron. Berapa elektron pada kulit terluarnya?",
+     "p": {
+      "Z": 20,
+      "tanya": "valensi"
+     },
+     "pembahasan": [
+      "Proton = A − neutron = 40 − 20 = 20; atom netral punya 20 elektron.",
+      "Per kulit: K = 2, L = 8, M = 8, N = 2 → 2 8 8 2.",
+      "Kulit terluar (N) berisi 2 elektron: elektron valensi = 2."
+     ],
+     "kunci": 2,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 4,
+       "m": "M14"
+      },
+      {
+       "nilai": 10,
+       "m": "M15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-045",
+   "format": "isian",
+   "simpul": "STR-02",
+   "gen": "km-kapasitas",
+   "bantuan": [
+    "Kulit ke-n: 2n².",
+    "Kuadratkan n dulu, baru kalikan 2."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah elektron maksimum pada kulit N (n = 4)?",
+     "p": {
+      "tanya": "kulit",
+      "n": 4
+     },
+     "pembahasan": [
+      "2n² = 2 × 4² = 32.",
+      "Kulit N menampung paling banyak 32 elektron."
+     ],
+     "kunci": 32,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 16,
+       "m": "M13"
+      },
+      {
+       "nilai": 8,
+       "m": "M13"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron maksimum pada kulit K (n = 1)?",
+     "p": {
+      "tanya": "kulit",
+      "n": 1
+     },
+     "pembahasan": [
+      "2n² = 2 × 1² = 2.",
+      "Kulit K menampung paling banyak 2 elektron."
+     ],
+     "kunci": 2,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 1,
+       "m": "M13"
+      },
+      {
+       "nilai": 8,
+       "m": "M13"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron maksimum pada kulit M (n = 3)?",
+     "p": {
+      "tanya": "kulit",
+      "n": 3
+     },
+     "pembahasan": [
+      "2n² = 2 × 3² = 18.",
+      "Kulit M menampung paling banyak 18 elektron (8 hanya jika M kulit terluar)."
+     ],
+     "kunci": 18,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M13"
+      },
+      {
+       "nilai": 6,
+       "m": "M13"
+      },
+      {
+       "nilai": 8,
+       "m": "M13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-046",
+   "format": "isian",
+   "simpul": "STR-03",
+   "gen": "km-kapasitas",
+   "bantuan": [
+    "s = 0, p = 1, d = 2, f = 3.",
+    "Jumlah orbital = 2l + 1."
+   ],
+   "varian": [
+    {
+     "soal": "Subkulit p (l = 1) mempunyai berapa orbital?",
+     "p": {
+      "tanya": "orbital",
+      "l": 1
+     },
+     "pembahasan": [
+      "2l + 1 = 2 × 1 + 1 = 3 orbital.",
+      "Satu orbital berisi paling banyak 2 elektron, jadi p menampung 6."
+     ],
+     "kunci": 3,
+     "satuan": "orbital",
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M23"
+      }
+     ]
+    },
+    {
+     "soal": "Subkulit d (l = 2) mempunyai berapa orbital?",
+     "p": {
+      "tanya": "orbital",
+      "l": 2
+     },
+     "pembahasan": [
+      "2l + 1 = 2 × 2 + 1 = 5 orbital.",
+      "Subkulit d menampung paling banyak 10 elektron."
+     ],
+     "kunci": 5,
+     "satuan": "orbital",
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-047",
+   "format": "bertahap-pg",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Ingat urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p.",
+    "4s diisi sebelum 3d."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: konfigurasi elektron kalium (K), Z = 19. Sampai 3p⁶ sudah terisi 18 elektron.",
+     "langkah": [
+      {
+       "teks": "Subkulit berikutnya setelah 3p adalah ...",
+       "opsi": [
+        "4s",
+        "3d",
+        "4p"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16"
+       }
+      },
+      {
+       "teks": "Sisa elektron 1; berapa yang masuk 4s?",
+       "opsi": [
+        "1",
+        "2",
+        "0"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Konfigurasi lengkapnya ...",
+       "opsi": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16",
+        "2": "M17",
+        "3": "M17"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Urutan Aufbau: ... 3p 4s 3d 4p. Sesudah 3p diisi 4s.",
+      "Sisa 1 elektron: 4s menampung paling banyak 2, jadi 4s¹.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: konfigurasi elektron titanium (Ti), Z = 22. Sampai 3p⁶ sudah terisi 18 elektron.",
+     "langkah": [
+      {
+       "teks": "Subkulit berikutnya setelah 3p adalah ...",
+       "opsi": [
+        "4s",
+        "3d",
+        "4p"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16"
+       }
+      },
+      {
+       "teks": "Sisa elektron 4; berapa yang masuk 4s?",
+       "opsi": [
+        "2",
+        "4",
+        "1"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Konfigurasi lengkapnya ...",
+       "opsi": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁴",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M16",
+        "2": "M17",
+        "3": "M17"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Urutan Aufbau: ... 3p 4s 3d 4p. Sesudah 3p diisi 4s.",
+      "Sisa 4 elektron: 4s menampung paling banyak 2, jadi 4s², sisanya 2 ke 3d.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d²."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-048",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "gen": "km-konfig",
+   "bantuan": [
+    "Ikuti urutan 1s 2s 2p 3s 3p 4s 3d 4p.",
+    "Cek: jumlah semua pangkat = Z."
+   ],
+   "varian": [
+    {
+     "soal": "Konfigurasi elektron ³⁹₁₉K yang tepat adalah ...",
+     "p": {
+      "Z": 19,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "kalium (K) mempunyai 19 elektron. Isi menurut urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p.",
+      "Jumlah elektron berjalan: 1s² (2), 2s² (4), 2p⁶ (10), 3s² (12), 3p⁶ (18), 4s¹ (19).",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹; jumlah pangkat = 19."
+     ],
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁶"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M17",
+      "3": "M17"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron fosforus (P), Z = 15, adalah ...",
+     "p": {
+      "Z": 15,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "fosforus (P) mempunyai 15 elektron. Isi menurut urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p.",
+      "Jumlah elektron berjalan: 1s² (2), 2s² (4), 2p⁶ (10), 3s² (12), 3p³ (15).",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p³; jumlah pangkat = 15."
+     ],
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p³",
+      "1s² 2s² 2p⁶ 3s² 3p⁴",
+      "1s² 2s² 2p⁶ 3s² 3p²",
+      "1s² 2s² 2p⁶ 3s² 3p⁵"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M17",
+      "2": "M17",
+      "3": "M17"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron besi (Fe), Z = 26, adalah ...",
+     "p": {
+      "Z": 26,
+      "posisi": 3
+     },
+     "pembahasan": [
+      "besi (Fe) mempunyai 26 elektron. Isi menurut urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p.",
+      "Jumlah elektron berjalan: 1s² (2), 2s² (4), 2p⁶ (10), 3s² (12), 3p⁶ (18), 4s² (20), 3d⁶ (26).",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶; jumlah pangkat = 26."
+     ],
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M16",
+      "1": "M17",
+      "2": "M17"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron arsen (As), Z = 33, adalah ...",
+     "p": {
+      "Z": 33,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "arsen (As) mempunyai 33 elektron. Isi menurut urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p.",
+      "Jumlah elektron berjalan: 1s² (2), 2s² (4), 2p⁶ (10), 3s² (12), 3p⁶ (18), 4s² (20), 3d¹⁰ (30), 4p³ (33).",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³; jumlah pangkat = 33."
+     ],
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁴",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p²"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M16",
+      "2": "M17",
+      "3": "M17"
+     }
+    }
+   ]
+  },
+  {
+   "id": "KAP-049",
+   "format": "isian",
+   "simpul": "STR-03",
+   "gen": "km-kapasitas",
+   "bantuan": [
+    "Jumlah orbital = 2l + 1; elektron maksimum = 2 × jumlah orbital.",
+    "s = 0, p = 1, d = 2, f = 3."
+   ],
+   "varian": [
+    {
+     "soal": "Berapa jumlah orbital pada subkulit dengan l = 2?",
+     "p": {
+      "tanya": "orbital",
+      "l": 2
+     },
+     "pembahasan": [
+      "l = 2 adalah subkulit d.",
+      "2l + 1 = 5 orbital."
+     ],
+     "kunci": 5,
+     "satuan": "orbital",
+     "salah": [
+      {
+       "nilai": 10,
+       "m": "M23"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron maksimum pada subkulit p?",
+     "p": {
+      "tanya": "elektron",
+      "l": 1
+     },
+     "pembahasan": [
+      "Subkulit p (l = 1) punya 3 orbital.",
+      "3 × 2 = 6 elektron."
+     ],
+     "kunci": 6,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 3,
+       "m": "M23"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah orbital pada subkulit f (l = 3)?",
+     "p": {
+      "tanya": "orbital",
+      "l": 3
+     },
+     "pembahasan": [
+      "2l + 1 = 2 × 3 + 1 = 7 orbital.",
+      "Subkulit f menampung 14 elektron."
+     ],
+     "kunci": 7,
+     "satuan": "orbital",
+     "salah": [
+      {
+       "nilai": 14,
+       "m": "M23"
+      }
+     ]
+    },
+    {
+     "soal": "Berapa jumlah elektron maksimum pada subkulit d?",
+     "p": {
+      "tanya": "elektron",
+      "l": 2
+     },
+     "pembahasan": [
+      "Subkulit d (l = 2) punya 5 orbital.",
+      "5 × 2 = 10 elektron."
+     ],
+     "kunci": 10,
+     "satuan": "elektron",
+     "salah": [
+      {
+       "nilai": 5,
+       "m": "M23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-050",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Kapasitas: s 2, p 6, d 10.",
+    "4s diisi sebelum 3d; jumlah pangkat harus sama dengan jumlah elektron."
+   ],
+   "varian": [
+    {
+     "soal": "Penulisan konfigurasi elektron magnesium (Mg), Z = 12, yang benar adalah ...",
+     "opsi": [
+      "1s² 2s² 2p⁸",
+      "1s² 2s² 2p⁶ 3s²",
+      "1s² 2s² 2p⁶ 3p²",
+      "1s² 2s² 2p⁶ 2d²"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M18",
+      "2": "M16",
+      "3": "M22"
+     },
+     "pembahasan": [
+      "Subkulit 2p paling banyak 6 elektron, dan 3s diisi sebelum 3p.",
+      "Kulit ke-2 hanya punya 2s dan 2p (tidak ada 2d).",
+      "Jadi 1s² 2s² 2p⁶ 3s²."
+     ]
+    },
+    {
+     "soal": "Penulisan konfigurasi elektron skandium (Sc), Z = 21, yang benar adalah ...",
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s³",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4d¹"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M16",
+      "1": "M18",
+      "3": "M21"
+     },
+     "pembahasan": [
+      "Sesudah 3p⁶ (18 elektron) diisi 4s² (20), lalu 3d¹ (21).",
+      "4s paling banyak 2 elektron; subkulit d sesudah 4s adalah 3d, bukan 4d."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-051",
+   "format": "isian",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Jumlahkan semua pangkat.",
+    "Pada atom netral, jumlah elektron = nomor atom."
+   ],
+   "varian": [
+    {
+     "soal": "Suatu atom netral mempunyai konfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³. Berapa nomor atomnya?",
+     "pembahasan": [
+      "2 + 2 + 6 + 2 + 6 + 2 + 3 = 23.",
+      "Nomor atom = 23 (vanadium)."
+     ],
+     "kunci": 23,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 20,
+       "m": "M17"
+      }
+     ]
+    },
+    {
+     "soal": "Suatu atom netral mempunyai konfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p². Berapa nomor atomnya?",
+     "pembahasan": [
+      "2 + 2 + 6 + 2 + 6 + 2 + 10 + 2 = 32.",
+      "Nomor atom = 32 (germanium)."
+     ],
+     "kunci": 32,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 22,
+       "m": "M17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-052",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "bantuan": [
+    "n: kulit; l: subkulit; m: orbital; s: arah putar.",
+    "Azimut = l."
+   ],
+   "varian": [
+    {
+     "soal": "Bilangan kuantum yang menyatakan subkulit tempat elektron berada adalah ...",
+     "opsi": [
+      "bilangan kuantum utama (n)",
+      "bilangan kuantum azimut (l)",
+      "bilangan kuantum magnetik (m)",
+      "bilangan kuantum spin (s)"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M22"
+     },
+     "pembahasan": [
+      "n menyatakan kulit; l menyatakan subkulit (s, p, d, f).",
+      "Jadi bilangan kuantum azimut."
+     ]
+    },
+    {
+     "soal": "Bilangan kuantum yang menyatakan orbital tempat elektron berada adalah ...",
+     "opsi": [
+      "bilangan kuantum utama (n)",
+      "bilangan kuantum azimut (l)",
+      "bilangan kuantum spin (s)",
+      "bilangan kuantum magnetik (m)"
+     ],
+     "kunci": 3,
+     "salah": {
+      "1": "M22"
+     },
+     "pembahasan": [
+      "m menyatakan orbital (kotak) di dalam subkulit, dari −l sampai +l.",
+      "Jadi bilangan kuantum magnetik."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-053",
+   "format": "bertahap-pg",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Ambil subkulit terakhir: angkanya n, hurufnya l.",
+    "Gambar kotak m = −l ... +l; isi ↑ semua dulu, baru ↓."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: bilangan kuantum elektron terakhir oksigen (O) (subkulit terakhir 2p⁴; elektron pertama dalam setiap orbital ber-spin +½).",
+     "langkah": [
+      {
+       "teks": "n = ...",
+       "opsi": [
+        "2",
+        "3",
+        "1"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "l = ...",
+       "opsi": [
+        "1",
+        "2",
+        "0"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22",
+        "2": "M22"
+       }
+      },
+      {
+       "teks": "m = ...",
+       "opsi": [
+        "−1",
+        "0",
+        "1"
+       ],
+       "kunci": 0,
+       "salah": {
+        "2": "M20"
+       }
+      },
+      {
+       "teks": "s = ...",
+       "opsi": [
+        "−½",
+        "+½"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M19"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Konfigurasi oksigen (O): 1s² 2s² 2p⁴. Subkulit terakhir 2p⁴: n = 2, l = 1.",
+      "Subkulit p punya 3 kotak dengan m = −1, 0, 1. 3 elektron ↑ mengisi semua kotak, lalu 1 elektron ↓ (s = −½) mulai dari kiri; elektron terakhir di kotak ke-1.",
+      "Jadi n = 2, l = 1, m = −1, s = −½."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: bilangan kuantum elektron terakhir klorin (Cl) (subkulit terakhir 3p⁵; elektron pertama dalam setiap orbital ber-spin +½).",
+     "langkah": [
+      {
+       "teks": "n = ...",
+       "opsi": [
+        "3",
+        "4",
+        "2"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "l = ...",
+       "opsi": [
+        "1",
+        "3",
+        "0"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M22",
+        "2": "M22"
+       }
+      },
+      {
+       "teks": "m = ...",
+       "opsi": [
+        "0",
+        "−1",
+        "1"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "s = ...",
+       "opsi": [
+        "−½",
+        "+½"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M19"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Konfigurasi klorin (Cl): 1s² 2s² 2p⁶ 3s² 3p⁵. Subkulit terakhir 3p⁵: n = 3, l = 1.",
+      "Subkulit p punya 3 kotak dengan m = −1, 0, 1. 3 elektron ↑ mengisi semua kotak, lalu 2 elektron ↓ (s = −½) mulai dari kiri; elektron terakhir di kotak ke-2.",
+      "Jadi n = 3, l = 1, m = 0, s = −½."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-054",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "gen": "km-kuantum",
+   "bantuan": [
+    "Tulis konfigurasi, ambil subkulit terakhir.",
+    "Isi kotak dari kiri: ↑ semua dulu (+½), lalu ↓ (−½); elektron pertama dalam setiap orbital ber-spin +½."
+   ],
+   "varian": [
+    {
+     "soal": "Konfigurasi elektron mangan (Mn) adalah 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵. Bilangan kuantum elektron terakhirnya adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "Z": 25,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Konfigurasi mangan (Mn): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵. Subkulit terakhir 3d⁵: n = 3, l = 2.",
+      "Subkulit d punya 5 kotak dengan m = −2, −1, 0, 1, 2. 5 elektron mengisi kotak satu per satu (↑, s = +½); elektron terakhir di kotak ke-5.",
+      "Jadi n = 3, l = 2, m = 2, s = +½."
+     ],
+     "opsi": [
+      "n = 3, l = 2, m = 2, s = −½",
+      "n = 3, l = 2, m = −2, s = +½",
+      "n = 3, l = 2, m = 2, s = +½",
+      "n = 4, l = 2, m = 2, s = +½"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M19",
+      "1": "M20",
+      "3": "M21"
+     }
+    },
+    {
+     "soal": "Bilangan kuantum elektron terakhir klorin (Cl), Z = 17, adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "Z": 17,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Konfigurasi klorin (Cl): 1s² 2s² 2p⁶ 3s² 3p⁵. Subkulit terakhir 3p⁵: n = 3, l = 1.",
+      "Subkulit p punya 3 kotak dengan m = −1, 0, 1. 3 elektron ↑ mengisi semua kotak, lalu 2 elektron ↓ (s = −½) mulai dari kiri; elektron terakhir di kotak ke-2.",
+      "Jadi n = 3, l = 1, m = 0, s = −½."
+     ],
+     "opsi": [
+      "n = 3, l = 1, m = 0, s = −½",
+      "n = 3, l = 1, m = 0, s = +½",
+      "n = 3, l = 3, m = 0, s = −½"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M19",
+      "2": "M22"
+     }
+    },
+    {
+     "soal": "Konfigurasi elektron seng (Zn) adalah 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰. Bilangan kuantum elektron terakhirnya adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "Z": 30,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "Konfigurasi seng (Zn): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰. Subkulit terakhir 3d¹⁰: n = 3, l = 2.",
+      "Subkulit d punya 5 kotak dengan m = −2, −1, 0, 1, 2. 5 elektron ↑ mengisi semua kotak, lalu 5 elektron ↓ (s = −½) mulai dari kiri; elektron terakhir di kotak ke-5.",
+      "Jadi n = 3, l = 2, m = 2, s = −½."
+     ],
+     "opsi": [
+      "n = 3, l = 2, m = 2, s = +½",
+      "n = 3, l = 2, m = 2, s = −½",
+      "n = 3, l = 2, m = −2, s = −½",
+      "n = 4, l = 2, m = 2, s = −½"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M19",
+      "2": "M20",
+      "3": "M21"
+     }
+    },
+    {
+     "soal": "Bilangan kuantum elektron terakhir aluminium (Al), Z = 13, adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "Z": 13,
+      "posisi": 3
+     },
+     "pembahasan": [
+      "Konfigurasi aluminium (Al): 1s² 2s² 2p⁶ 3s² 3p¹. Subkulit terakhir 3p¹: n = 3, l = 1.",
+      "Subkulit p punya 3 kotak dengan m = −1, 0, 1. 1 elektron mengisi kotak satu per satu (↑, s = +½); elektron terakhir di kotak ke-1.",
+      "Jadi n = 3, l = 1, m = −1, s = +½."
+     ],
+     "opsi": [
+      "n = 3, l = 1, m = −1, s = −½",
+      "n = 3, l = 1, m = 1, s = +½",
+      "n = 3, l = 3, m = −1, s = +½",
+      "n = 3, l = 1, m = −1, s = +½"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M19",
+      "1": "M20",
+      "2": "M22"
+     }
+    }
+   ]
+  },
+  {
+   "id": "KAP-055",
+   "format": "isian",
+   "simpul": "STR-03",
+   "gen": "km-dari-kuantum",
+   "bantuan": [
+    "Dari n dan l tentukan subkulitnya; dari m dan s tentukan isinya.",
+    "Lalu tulis konfigurasi sampai subkulit itu dan jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai n = 2, l = 1, m = 0, s = +½. Berapa nomor atomnya? (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "n": 2,
+      "l": 1,
+      "m": 0,
+      "s": 1
+     },
+     "pembahasan": [
+      "n = 2, l = 1 → subkulit 2p. Kotak m = −1, 0, 1; m = 0 adalah kotak ke-2.",
+      "s = +½: elektron ↑ pertama di kotak itu → subkulit berisi 2 elektron: 2p².",
+      "Elektron sebelum 2p = 4. Jumlah elektron = 4 + 2 = 6: karbon (C)."
+     ],
+     "kunci": 6,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 9,
+       "m": "M19"
+      }
+     ]
+    },
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai n = 3, l = 1, m = +1, s = −½. Berapa nomor atomnya? (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "n": 3,
+      "l": 1,
+      "m": 1,
+      "s": -1
+     },
+     "pembahasan": [
+      "n = 3, l = 1 → subkulit 3p. Kotak m = −1, 0, 1; m = 1 adalah kotak ke-3.",
+      "s = −½: semua 3 kotak sudah berisi ↑, lalu ↓ sampai kotak ke-3 → 3p⁶.",
+      "Elektron sebelum 3p = 12. Jumlah elektron = 12 + 6 = 18: argon (Ar)."
+     ],
+     "kunci": 18,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 15,
+       "m": "M19"
+      },
+      {
+       "nilai": 16,
+       "m": "M20"
+      }
+     ]
+    },
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai n = 4, l = 1, m = −1, s = −½. Berapa nomor atomnya? (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "n": 4,
+      "l": 1,
+      "m": -1,
+      "s": -1
+     },
+     "pembahasan": [
+      "n = 4, l = 1 → subkulit 4p. Kotak m = −1, 0, 1; m = −1 adalah kotak ke-1.",
+      "s = −½: semua 3 kotak sudah berisi ↑, lalu ↓ sampai kotak ke-1 → 4p⁴.",
+      "Elektron sebelum 4p = 30. Jumlah elektron = 30 + 4 = 34: selenium (Se)."
+     ],
+     "kunci": 34,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 31,
+       "m": "M19"
+      },
+      {
+       "nilai": 36,
+       "m": "M20"
+      }
+     ]
+    },
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai n = 3, l = 2, m = +2, s = +½. Berapa nomor atomnya? (elektron pertama dalam setiap orbital ber-spin +½)",
+     "p": {
+      "n": 3,
+      "l": 2,
+      "m": 2,
+      "s": 1
+     },
+     "pembahasan": [
+      "n = 3, l = 2 → subkulit 3d. Kotak m = −2, −1, 0, 1, 2; m = 2 adalah kotak ke-5.",
+      "s = +½: elektron ↑ pertama di kotak itu → subkulit berisi 5 elektron: 3d⁵.",
+      "Elektron sebelum 3d = 20. Jumlah elektron = 20 + 5 = 25: mangan (Mn)."
+     ],
+     "kunci": 25,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 30,
+       "m": "M19"
+      },
+      {
+       "nilai": 21,
+       "m": "M20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-056",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "bantuan": [
+    "Ubah bilangan kuantum menjadi subkulit dan jumlah elektronnya.",
+    "s = −½ berarti semua kotak subkulit itu sudah berisi ↑."
+   ],
+   "varian": [
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai bilangan kuantum n = 2, l = 1, m = 1, s = −½. Konfigurasi elektron atom tersebut adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "opsi": [
+      "1s² 2s² 2p³",
+      "1s² 2s² 2p⁴",
+      "1s² 2s² 2p⁶ 3s²",
+      "1s² 2s² 2p⁶"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M19",
+      "1": "M20"
+     },
+     "pembahasan": [
+      "n = 2, l = 1 → subkulit 2p. Kotak m = −1, 0, 1; m = 1 adalah kotak ke-3.",
+      "s = −½: semua 3 kotak sudah berisi ↑, lalu ↓ sampai kotak ke-3 → 2p⁶.",
+      "Konfigurasi: 1s² 2s² 2p⁶."
+     ]
+    },
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai bilangan kuantum n = 3, l = 1, m = 0, s = +½. Konfigurasi elektron atom tersebut adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p²",
+      "1s² 2s² 2p⁶ 3s² 3p⁵",
+      "1s² 2s² 2p⁶ 3s² 3p³",
+      "1s² 2s² 2p⁶ 3s² 3p⁴"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M19"
+     },
+     "pembahasan": [
+      "n = 3, l = 1 → subkulit 3p. Kotak m = −1, 0, 1; m = 0 adalah kotak ke-2.",
+      "s = +½: elektron ↑ pertama di kotak itu → subkulit berisi 2 elektron: 3p².",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p²."
+     ]
+    },
+    {
+     "soal": "Elektron terakhir suatu atom mempunyai bilangan kuantum n = 3, l = 1, m = −1, s = −½. Konfigurasi elektron atom tersebut adalah ... (elektron pertama dalam setiap orbital ber-spin +½)",
+     "opsi": [
+      "1s² 2s² 2p⁶ 3s² 3p¹",
+      "1s² 2s² 2p⁶ 3s² 3p⁶",
+      "1s² 2s² 2p⁶ 3s² 3p⁴",
+      "1s² 2s² 2p⁶ 3s² 3p²"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M19",
+      "1": "M20"
+     },
+     "pembahasan": [
+      "n = 3, l = 1 → subkulit 3p. Kotak m = −1, 0, 1; m = −1 adalah kotak ke-1.",
+      "s = −½: semua 3 kotak sudah berisi ↑, lalu ↓ sampai kotak ke-1 → 3p⁴.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁴."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-057",
+   "format": "pilihan-ganda",
+   "simpul": "STR-03",
+   "bantuan": [
+    "l harus lebih kecil dari n; m dari −l sampai +l.",
+    "s hanya +½ atau −½."
+   ],
+   "varian": [
+    {
+     "soal": "Harga bilangan kuantum berikut yang tidak mungkin dimiliki sebuah elektron adalah ...",
+     "opsi": [
+      "n = 2, l = 1, m = −1, s = +½",
+      "n = 3, l = 2, m = +2, s = −½",
+      "n = 2, l = 2, m = 0, s = +½",
+      "n = 1, l = 0, m = 0, s = −½"
+     ],
+     "kunci": 2,
+     "pembahasan": [
+      "Untuk n = 2, l hanya boleh 0 atau 1.",
+      "Jadi n = 2, l = 2 tidak mungkin."
+     ]
+    },
+    {
+     "soal": "Harga bilangan kuantum berikut yang tidak mungkin dimiliki sebuah elektron adalah ...",
+     "opsi": [
+      "n = 3, l = 1, m = +2, s = +½",
+      "n = 3, l = 1, m = +1, s = −½",
+      "n = 4, l = 0, m = 0, s = +½",
+      "n = 3, l = 2, m = −2, s = +½"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "Untuk l = 1, m hanya −1, 0, atau +1.",
+      "Jadi m = +2 dengan l = 1 tidak mungkin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-058",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "gen": "km-letak",
+   "bantuan": [
+    "Periode = kulit terbesar.",
+    "Berakhir di s atau p → golongan A; nomornya = elektron kulit terluar."
+   ],
+   "varian": [
+    {
+     "soal": "Unsur ²³₁₁Na terletak pada ...",
+     "p": {
+      "Z": 11,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Konfigurasi natrium (Na): 1s² 2s² 2p⁶ 3s¹.",
+      "Kulit terbesar n = 3 → periode 3; berakhir di subkulit s → golongan A; elektron kulit ke-3 = 1.",
+      "Jadi golongan IA, periode 3."
+     ],
+     "opsi": [
+      "golongan IA, periode 3",
+      "golongan IB, periode 3",
+      "golongan IIIA, periode 1",
+      "golongan IA, periode 4"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M25",
+      "2": "M24"
+     }
+    },
+    {
+     "soal": "Unsur ¹⁶₈O terletak pada ...",
+     "p": {
+      "Z": 8,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Konfigurasi oksigen (O): 1s² 2s² 2p⁴.",
+      "Kulit terbesar n = 2 → periode 2; berakhir di subkulit p → golongan A; elektron kulit ke-2 = 6.",
+      "Jadi golongan VIA, periode 2."
+     ],
+     "opsi": [
+      "golongan VIB, periode 2",
+      "golongan IIA, periode 6",
+      "golongan VIA, periode 2",
+      "golongan IVA, periode 2"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M25",
+      "1": "M24",
+      "3": "M26"
+     }
+    }
+   ]
+  },
+  {
+   "id": "KAP-059",
+   "format": "bertahap-pg",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Lihat subkulit terakhir: s/p → A, d → B.",
+    "Periode = kulit terbesar, termasuk 4s pada unsur transisi."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: letak selenium (Se) (1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁴) dalam sistem periodik.",
+     "langkah": [
+      {
+       "teks": "Konfigurasi berakhir di subkulit ...",
+       "opsi": [
+        "p",
+        "s",
+        "d"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M25"
+       }
+      },
+      {
+       "teks": "Jumlah elektron kulit ke-4 (4s + 4p) = ...",
+       "opsi": [
+        "6",
+        "4",
+        "34"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M26"
+       }
+      },
+      {
+       "teks": "Periode = ...",
+       "opsi": [
+        "4",
+        "3",
+        "5"
+       ],
+       "kunci": 0
+      },
+      {
+       "teks": "Letaknya ...",
+       "opsi": [
+        "golongan VIA, periode 4",
+        "golongan VIB, periode 4",
+        "golongan IVA, periode 6"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M25",
+        "2": "M24"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Konfigurasi selenium (Se): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁴.",
+      "Kulit terbesar n = 4 → periode 4; berakhir di subkulit p → golongan A; elektron kulit ke-4 = 6.",
+      "Jadi golongan VIA, periode 4."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: letak mangan (Mn) (1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵) dalam sistem periodik.",
+     "langkah": [
+      {
+       "teks": "Konfigurasi berakhir di subkulit ...",
+       "opsi": [
+        "d",
+        "s",
+        "p"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M25"
+       }
+      },
+      {
+       "teks": "Jumlah elektron 4s + 3d = ...",
+       "opsi": [
+        "7",
+        "2",
+        "5"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M26"
+       }
+      },
+      {
+       "teks": "Periode = ...",
+       "opsi": [
+        "4",
+        "3",
+        "5"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M30"
+       }
+      },
+      {
+       "teks": "Letaknya ...",
+       "opsi": [
+        "golongan VIIB, periode 4",
+        "golongan VIIA, periode 4",
+        "golongan IVB, periode 7"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M25",
+        "2": "M24"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Konfigurasi mangan (Mn): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵.",
+      "Kulit terbesar n = 4 → periode 4; berakhir di subkulit d → golongan B; elektron 4s + 3d = 7.",
+      "Jadi golongan VIIB, periode 4."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-060",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "gen": "km-letak",
+   "bantuan": [
+    "Tulis konfigurasinya dulu.",
+    "Golongan B: hitung ns + (n−1)d."
+   ],
+   "varian": [
+    {
+     "soal": "Dalam sistem periodik, ²⁷₁₃Al terletak pada ...",
+     "p": {
+      "Z": 13,
+      "posisi": 2
+     },
+     "pembahasan": [
+      "Konfigurasi aluminium (Al): 1s² 2s² 2p⁶ 3s² 3p¹.",
+      "Kulit terbesar n = 3 → periode 3; berakhir di subkulit p → golongan A; elektron kulit ke-3 = 3.",
+      "Jadi golongan IIIA, periode 3."
+     ],
+     "opsi": [
+      "golongan IIIB, periode 3",
+      "golongan IA, periode 3",
+      "golongan IIIA, periode 3",
+      "golongan IIIA, periode 4"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M25",
+      "1": "M26"
+     }
+    },
+    {
+     "soal": "Unsur dengan konfigurasi elektron 1s² 2s² 2p⁶ 3s² 3p⁵ terletak pada ...",
+     "p": {
+      "Z": 17,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "Konfigurasi klorin (Cl): 1s² 2s² 2p⁶ 3s² 3p⁵.",
+      "Kulit terbesar n = 3 → periode 3; berakhir di subkulit p → golongan A; elektron kulit ke-3 = 7.",
+      "Jadi golongan VIIA, periode 3."
+     ],
+     "opsi": [
+      "golongan VIIB, periode 3",
+      "golongan VIIA, periode 3",
+      "golongan IIIA, periode 7",
+      "golongan VA, periode 3"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M25",
+      "2": "M24",
+      "3": "M26"
+     }
+    },
+    {
+     "soal": "Unsur ⁵⁶₂₆Fe terletak pada ...",
+     "p": {
+      "Z": 26,
+      "posisi": 0
+     },
+     "pembahasan": [
+      "Konfigurasi besi (Fe): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶.",
+      "Kulit terbesar n = 4 → periode 4; berakhir di subkulit d → golongan B; elektron 4s + 3d = 8.",
+      "Jadi golongan VIIIB, periode 4."
+     ],
+     "opsi": [
+      "golongan VIIIB, periode 4",
+      "golongan VIIIA, periode 4",
+      "golongan IIA, periode 4",
+      "golongan VIIIB, periode 3"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M25",
+      "2": "M26",
+      "3": "M30"
+     }
+    },
+    {
+     "soal": "Unsur ⁷⁵₃₃As terletak pada ...",
+     "p": {
+      "Z": 33,
+      "posisi": 3
+     },
+     "pembahasan": [
+      "Konfigurasi arsen (As): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³.",
+      "Kulit terbesar n = 4 → periode 4; berakhir di subkulit p → golongan A; elektron kulit ke-4 = 5.",
+      "Jadi golongan VA, periode 4."
+     ],
+     "opsi": [
+      "golongan VB, periode 4",
+      "golongan IVA, periode 5",
+      "golongan IIIA, periode 4",
+      "golongan VA, periode 4"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M25",
+      "1": "M24",
+      "2": "M26"
+     }
+    },
+    {
+     "soal": "Unsur ⁶⁵₃₀Zn terletak pada ...",
+     "p": {
+      "Z": 30,
+      "posisi": 1
+     },
+     "pembahasan": [
+      "Konfigurasi seng (Zn): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰.",
+      "Kulit terbesar n = 4 → periode 4; berakhir di subkulit d → golongan B; elektron 4s + 3d = 12.",
+      "Jadi golongan IIB, periode 4."
+     ],
+     "opsi": [
+      "golongan IIA, periode 4",
+      "golongan IIB, periode 4",
+      "golongan IVB, periode 2",
+      "golongan IIB, periode 3"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M25",
+      "2": "M24",
+      "3": "M30"
+     }
+    }
+   ]
+  },
+  {
+   "id": "KAP-061",
+   "format": "isian",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Periode n: kulit terluar ke-n. Golongan A: jumlah elektron di kulit itu.",
+    "Tulis konfigurasi sampai kulit terluar terisi sesuai golongan, lalu jumlahkan."
+   ],
+   "varian": [
+    {
+     "soal": "Unsur golongan IIA periode 4 mempunyai nomor atom ...",
+     "pembahasan": [
+      "Periode 4: kulit terbesar n = 4. Golongan IIA: 2 elektron di kulit itu.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s².",
+      "Jumlah elektron = 20: kalsium (Ca)."
+     ],
+     "kunci": 20,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 6,
+       "m": "M24"
+      }
+     ]
+    },
+    {
+     "soal": "Unsur golongan VIIA periode 3 mempunyai nomor atom ...",
+     "pembahasan": [
+      "Periode 3: kulit terbesar n = 3. Golongan VIIA: 7 elektron di kulit itu.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁵.",
+      "Jumlah elektron = 17: klorin (Cl)."
+     ],
+     "kunci": 17,
+     "satuan": "(tanpa satuan)"
+    },
+    {
+     "soal": "Unsur golongan IIIA periode 4 mempunyai nomor atom ...",
+     "pembahasan": [
+      "Periode 4: kulit terbesar n = 4. Golongan IIIA: 3 elektron di kulit itu.",
+      "Konfigurasi: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p¹.",
+      "Jumlah elektron = 31: galium (Ga)."
+     ],
+     "kunci": 31,
+     "satuan": "(tanpa satuan)",
+     "salah": [
+      {
+       "nilai": 14,
+       "m": "M24"
+      }
+     ]
+    },
+    {
+     "soal": "Unsur golongan VA periode 2 mempunyai nomor atom ...",
+     "pembahasan": [
+      "Periode 2: kulit terbesar n = 2. Golongan VA: 5 elektron di kulit itu.",
+      "Konfigurasi: 1s² 2s² 2p³.",
+      "Jumlah elektron = 7: nitrogen (N)."
+     ],
+     "kunci": 7,
+     "satuan": "(tanpa satuan)"
+    }
+   ]
+  },
+  {
+   "id": "KAP-062",
+   "format": "pilihan-ganda-kompleks",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Halogen = golongan VIIA (7 elektron valensi).",
+    "Hitung elektron valensi setiap unsur."
+   ],
+   "varian": [
+    {
+     "soal": "Unsur mana saja yang termasuk golongan halogen?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "₉F",
+      "₁₇Cl",
+      "₁₃Al",
+      "₁₂Mg",
+      "₃₅Br"
+     ],
+     "kunci": [
+      0,
+      1,
+      4
+     ],
+     "pembahasan": [
+      "F: 2 7; Cl: 2 8 7; Br: 2 8 18 7 → 7 elektron valensi, golongan VIIA (halogen).",
+      "Al: 2 8 3 (IIIA).",
+      "Mg: 2 8 2 (IIA, alkali tanah)."
+     ]
+    },
+    {
+     "soal": "Unsur mana saja yang termasuk golongan alkali (IA, kecuali hidrogen)?\nJawaban benar lebih dari satu.",
+     "opsi": [
+      "₃Li",
+      "₂₀Ca",
+      "₁₉K",
+      "₁₁Na",
+      "₁₆S"
+     ],
+     "kunci": [
+      0,
+      2,
+      3
+     ],
+     "pembahasan": [
+      "Li: 2 1; K: 2 8 8 1; Na: 2 8 1 → 1 elektron valensi, golongan IA.",
+      "Ca: 2 8 8 2 (IIA).",
+      "S: 2 8 6 (VIA)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-063",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Satu golongan: elektron valensi sama, sehingga sifat kimianya mirip.",
+    "Satu periode: jumlah kulit sama."
+   ],
+   "varian": [
+    {
+     "soal": "Unsur-unsur ditempatkan dalam satu golongan karena mempunyai ...",
+     "opsi": [
+      "jumlah kulit yang sama",
+      "nomor atom yang sama",
+      "jari-jari atom yang sama",
+      "jumlah elektron valensi yang sama"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M24"
+     },
+     "pembahasan": [
+      "Unsur segolongan mempunyai elektron valensi sama, sehingga sifatnya mirip.",
+      "Jumlah kulit yang sama menandai unsur seperiode."
+     ]
+    },
+    {
+     "soal": "Unsur-unsur ditempatkan dalam satu periode karena mempunyai ...",
+     "opsi": [
+      "jumlah elektron valensi yang sama",
+      "jumlah kulit yang sama",
+      "sifat kimia yang mirip",
+      "nomor massa yang sama"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M24",
+      "2": "M24"
+     },
+     "pembahasan": [
+      "Periode = jumlah kulit elektron.",
+      "Elektron valensi dan sifat yang mirip menandai unsur segolongan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-064",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Energi ionisasi: energi untuk melepas elektron.",
+    "Afinitas elektron: energi saat menerima elektron."
+   ],
+   "varian": [
+    {
+     "soal": "Energi minimum yang diperlukan atom netral dalam wujud gas untuk melepaskan satu elektron terluarnya disebut ...",
+     "opsi": [
+      "energi ionisasi",
+      "afinitas elektron",
+      "keelektronegatifan",
+      "energi aktivasi"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M31",
+      "2": "M31"
+     },
+     "pembahasan": [
+      "Melepas elektron dari atom gas → energi ionisasi.",
+      "Afinitas elektron: menerima elektron; keelektronegatifan: menarik elektron ikatan."
+     ]
+    },
+    {
+     "soal": "Kemampuan suatu atom untuk menarik pasangan elektron ikatan disebut ...",
+     "opsi": [
+      "energi ionisasi",
+      "afinitas elektron",
+      "keelektronegatifan",
+      "jari-jari atom"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M31",
+      "1": "M31"
+     },
+     "pembahasan": [
+      "Menarik elektron dalam ikatan → keelektronegatifan.",
+      "Keelektronegatifan terbesar dimiliki fluorin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-065",
+   "format": "bertahap-pg",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Tentukan dulu: seperiode atau segolongan?",
+    "Jari-jari besar → elektron terluar jauh → mudah dilepas → energi ionisasi kecil."
+   ],
+   "varian": [
+    {
+     "soal": "Kerjakan bertahap: bandingkan ₁₁Na (2 8 1) dan ₁₇Cl (2 8 7).",
+     "langkah": [
+      {
+       "teks": "Na dan Cl ...",
+       "opsi": [
+        "seperiode (3 kulit)",
+        "segolongan"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M24"
+       }
+      },
+      {
+       "teks": "Jari-jari atom yang lebih besar ...",
+       "opsi": [
+        "Na",
+        "Cl"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M28"
+       }
+      },
+      {
+       "teks": "Energi ionisasi yang lebih besar ...",
+       "opsi": [
+        "Cl",
+        "Na"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M31"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keduanya punya 3 kulit: periode 3.",
+      "Ke kanan proton bertambah, tarikan inti lebih kuat: jari-jari Na lebih besar.",
+      "Cl lebih kecil, elektronnya ditarik kuat: energi ionisasi Cl lebih besar."
+     ]
+    },
+    {
+     "soal": "Kerjakan bertahap: bandingkan ₃Li (2 1) dan ₁₉K (2 8 8 1).",
+     "langkah": [
+      {
+       "teks": "Li dan K ...",
+       "opsi": [
+        "segolongan (IA)",
+        "seperiode"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M24"
+       }
+      },
+      {
+       "teks": "Jari-jari atom yang lebih besar ...",
+       "opsi": [
+        "K",
+        "Li"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M28"
+       }
+      },
+      {
+       "teks": "Energi ionisasi yang lebih besar ...",
+       "opsi": [
+        "Li",
+        "K"
+       ],
+       "kunci": 0,
+       "salah": {
+        "1": "M29"
+       }
+      }
+     ],
+     "pembahasan": [
+      "Keduanya punya 1 elektron valensi: golongan IA.",
+      "K punya 4 kulit, Li 2 kulit: jari-jari K lebih besar.",
+      "Elektron terluar Li lebih dekat ke inti: energi ionisasi Li lebih besar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-066",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Ke bawah: jari-jari bertambah. Ke kanan: jari-jari berkurang.",
+    "Kiri bawah paling besar."
+   ],
+   "varian": [
+    {
+     "soal": "Di antara unsur periode 3 berikut, yang jari-jari atomnya paling besar adalah ...",
+     "opsi": [
+      "₁₃Al",
+      "₁₅P",
+      "₁₇Cl",
+      "₁₁Na"
+     ],
+     "kunci": 3,
+     "salah": {
+      "2": "M28"
+     },
+     "pembahasan": [
+      "Dalam satu periode, ke kanan proton bertambah dan kulit tetap.",
+      "Tarikan inti makin kuat, jadi Na (paling kiri) paling besar."
+     ]
+    },
+    {
+     "soal": "Di antara unsur golongan IA berikut, yang jari-jari atomnya paling besar adalah ...",
+     "opsi": [
+      "₃Li",
+      "₁₉K",
+      "₁₁Na",
+      "₁H"
+     ],
+     "kunci": 1,
+     "pembahasan": [
+      "Dalam satu golongan, ke bawah jumlah kulit bertambah.",
+      "K (4 kulit) paling besar."
+     ]
+    },
+    {
+     "soal": "Di antara unsur berikut, yang jari-jari atomnya paling kecil adalah ...",
+     "opsi": [
+      "₃Li",
+      "₁₁Na",
+      "₉F",
+      "₁₉K"
+     ],
+     "kunci": 2,
+     "salah": {
+      "3": "M28"
+     },
+     "pembahasan": [
+      "F berada di periode 2 dan paling kanan di antara pilihan.",
+      "Kulit sedikit dan tarikan inti kuat: jari-jari F paling kecil."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-067",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Energi ionisasi: bertambah ke kanan, berkurang ke bawah.",
+    "Gas mulia paling kanan: energi ionisasinya terbesar dalam periodenya."
+   ],
+   "varian": [
+    {
+     "soal": "Di antara unsur berikut, yang energi ionisasinya paling besar adalah ...",
+     "opsi": [
+      "₃Li",
+      "₁₀Ne",
+      "₄Be",
+      "₉F"
+     ],
+     "kunci": 1,
+     "salah": {
+      "3": "M31"
+     },
+     "pembahasan": [
+      "Keempatnya di periode 2; energi ionisasi cenderung bertambah ke kanan.",
+      "Ne (gas mulia, kulit penuh) paling besar."
+     ]
+    },
+    {
+     "soal": "Di antara unsur berikut, yang energi ionisasinya paling besar adalah ...",
+     "opsi": [
+      "₁₁Na",
+      "₁₉K",
+      "₃₇Rb",
+      "₃Li"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M29",
+      "1": "M29",
+      "2": "M29"
+     },
+     "pembahasan": [
+      "Keempatnya golongan IA; ke bawah kulit bertambah dan elektron terluar makin mudah dilepas.",
+      "Li (paling atas) paling besar."
+     ]
+    },
+    {
+     "soal": "Di antara unsur berikut, yang energi ionisasinya paling besar adalah ...",
+     "opsi": [
+      "₁₈Ar",
+      "₁₁Na",
+      "₁₂Mg",
+      "₁₆S"
+     ],
+     "kunci": 0,
+     "salah": {
+      "3": "M31"
+     },
+     "pembahasan": [
+      "Keempatnya di periode 3; energi ionisasi cenderung bertambah ke kanan.",
+      "Ar (gas mulia) paling besar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-068",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Periksa setiap pernyataan dengan arah kecenderungan: jari-jari berlawanan dengan tiga sifat lainnya.",
+    "Ke kanan: jari-jari turun; energi ionisasi, afinitas, keelektronegatifan naik."
+   ],
+   "varian": [
+    {
+     "soal": "Pernyataan yang tidak tepat tentang sifat keperiodikan unsur adalah ...",
+     "opsi": [
+      "dalam satu golongan, dari atas ke bawah jari-jari atom makin besar",
+      "dalam satu periode, dari kiri ke kanan keelektronegatifan cenderung makin besar",
+      "dalam satu periode, dari kiri ke kanan jari-jari atom makin besar",
+      "dalam satu golongan, dari atas ke bawah energi ionisasi makin kecil"
+     ],
+     "kunci": 2,
+     "pembahasan": [
+      "Dalam satu periode jari-jari justru makin kecil ke kanan (tarikan inti makin kuat).",
+      "Tiga pernyataan lain sesuai kecenderungan."
+     ]
+    },
+    {
+     "soal": "Pernyataan yang tidak tepat tentang sifat keperiodikan unsur adalah ...",
+     "opsi": [
+      "dalam satu golongan, dari atas ke bawah energi ionisasi makin besar",
+      "dalam satu periode, dari kiri ke kanan energi ionisasi cenderung makin besar",
+      "dalam satu golongan, dari atas ke bawah keelektronegatifan makin kecil",
+      "dalam satu periode, dari kiri ke kanan jari-jari atom makin kecil"
+     ],
+     "kunci": 0,
+     "pembahasan": [
+      "Ke bawah kulit bertambah, elektron terluar makin mudah dilepas: energi ionisasi makin kecil.",
+      "Tiga pernyataan lain sesuai kecenderungan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-069",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "bantuan": [
+    "Keelektronegatifan: bertambah ke kanan, berkurang ke bawah (tanpa gas mulia).",
+    "Fluorin paling elektronegatif."
+   ],
+   "varian": [
+    {
+     "soal": "Di antara unsur berikut, yang keelektronegatifannya paling besar adalah ...",
+     "opsi": [
+      "₇N",
+      "₈O",
+      "₁₇Cl",
+      "₉F"
+     ],
+     "kunci": 3,
+     "pembahasan": [
+      "F paling kanan di periode 2 (tanpa gas mulia) dan paling atas di golongan VIIA.",
+      "F adalah unsur paling elektronegatif."
+     ]
+    },
+    {
+     "soal": "Di antara unsur berikut, yang keelektronegatifannya paling besar adalah ...",
+     "opsi": [
+      "₁₁Na",
+      "₁₇Cl",
+      "₁₆S",
+      "₃₅Br"
+     ],
+     "kunci": 1,
+     "salah": {
+      "3": "M29"
+     },
+     "pembahasan": [
+      "Cl lebih ke kanan daripada Na dan S dalam periode 3.",
+      "Cl lebih atas daripada Br dalam golongan VIIA. Jadi Cl paling besar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-070",
+   "format": "benar-salah",
+   "simpul": "STR-04",
+   "kolom": [
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "tka": {
+    "tipe": "KIM-ANALISIS",
+    "acuan": [
+     "KIM25-008"
+    ]
+   },
+   "bantuan": [
+    "Tentukan golongan dan periode setiap unsur dari nomor atomnya.",
+    "Lalu pakai kecenderungan: ke kanan jari-jari turun, ke bawah energi ionisasi turun."
+   ],
+   "varian": [
+    {
+     "soal": "Data empat unsur (bukan lambang sebenarnya):\nQ: nomor atom 11\nR: nomor atom 17\nT: nomor atom 19\nX: nomor atom 16\nTentukan apakah setiap pernyataan berikut Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Q dan T terletak dalam satu golongan.",
+      "Jari-jari atom R lebih besar daripada jari-jari atom Q.",
+      "Ion X²⁻ memiliki jumlah elektron yang sama dengan atom argon (Z = 18).",
+      "Energi ionisasi T lebih besar daripada energi ionisasi Q."
+     ],
+     "kunci": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "pembahasan": [
+      "Q: 2 8 1 dan T: 2 8 8 1 → keduanya golongan IA. Tepat.",
+      "Q (2 8 1) dan R (2 8 7) seperiode; R di kanan, jari-jarinya lebih kecil. Tidak Tepat.",
+      "X punya 16 elektron; X²⁻ menerima 2 → 18 elektron, sama dengan argon. Tepat.",
+      "T di bawah Q dalam golongan IA; energi ionisasi T lebih kecil. Tidak Tepat."
+     ]
+    },
+    {
+     "soal": "Data empat unsur (bukan lambang sebenarnya):\nQ: nomor atom 20\nR: nomor atom 12\nT: nomor atom 35\nX: nomor atom 8\nTentukan apakah setiap pernyataan berikut Tepat atau Tidak Tepat.",
+     "opsi": [
+      "Q dan R terletak dalam satu golongan.",
+      "Energi ionisasi Q lebih besar daripada energi ionisasi R.",
+      "T terletak pada golongan VIIA periode 4.",
+      "Ion X²⁻ memiliki 6 elektron."
+     ],
+     "kunci": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "pembahasan": [
+      "Q: 2 8 8 2 dan R: 2 8 2 → keduanya golongan IIA. Tepat.",
+      "Q di bawah R dalam golongan IIA; energi ionisasi Q lebih kecil. Tidak Tepat.",
+      "T: 2 8 18 7 → 4 kulit, 7 elektron valensi: golongan VIIA periode 4. Tepat.",
+      "X punya 8 elektron; X²⁻ menerima 2 → 10 elektron, bukan 6. Tidak Tepat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-071",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "tka": {
+    "tipe": "KIM-DATA",
+    "acuan": [
+     "KIM25-007"
+    ]
+   },
+   "bantuan": [
+    "Dalam satu golongan, energi ionisasi makin kecil dari atas ke bawah.",
+    "Urutkan dari energi ionisasi terbesar ke terkecil."
+   ],
+   "varian": [
+    {
+     "soal": "Energi ionisasi pertama empat unsur segolongan (golongan IA) adalah sebagai berikut (bukan lambang sebenarnya).\nQ: 496 kJ/mol\nR: 419 kJ/mol\nT: 520 kJ/mol\nX: 403 kJ/mol\nUrutan letak unsur dalam golongan itu dari atas ke bawah adalah ...",
+     "opsi": [
+      "X, R, Q, T",
+      "T, Q, R, X",
+      "Q, R, T, X",
+      "T, X, Q, R"
+     ],
+     "kunci": 1,
+     "salah": {
+      "0": "M29"
+     },
+     "pembahasan": [
+      "Dari atas ke bawah kulit bertambah, elektron terluar makin mudah dilepas: energi ionisasi makin kecil.",
+      "Urutkan dari terbesar: T (520), Q (496), R (419), X (403).",
+      "Data ini sesuai dengan Li, Na, K, dan Rb."
+     ]
+    },
+    {
+     "soal": "Energi ionisasi pertama empat unsur segolongan (golongan VIIA) adalah sebagai berikut (bukan lambang sebenarnya).\nQ: 1251 kJ/mol\nR: 1008 kJ/mol\nT: 1681 kJ/mol\nX: 1140 kJ/mol\nUrutan letak unsur dalam golongan itu dari atas ke bawah adalah ...",
+     "opsi": [
+      "R, X, Q, T",
+      "Q, R, T, X",
+      "T, Q, X, R",
+      "T, R, X, Q"
+     ],
+     "kunci": 2,
+     "salah": {
+      "0": "M29"
+     },
+     "pembahasan": [
+      "Dari atas ke bawah energi ionisasi makin kecil.",
+      "Urutkan dari terbesar: T (1681), Q (1251), X (1140), R (1008).",
+      "Data ini sesuai dengan F, Cl, Br, dan I."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KAP-072",
+   "format": "pilihan-ganda",
+   "simpul": "STR-04",
+   "tka": {
+    "tipe": "KIM-KONSEP",
+    "acuan": [
+     "KIM25-010"
+    ]
+   },
+   "bantuan": [
+    "Hitung proton dari elektron dan muatan ion dulu.",
+    "Ion positif: proton lebih banyak dari elektron."
+   ],
+   "varian": [
+    {
+     "soal": "Ion X²⁺ memiliki 18 elektron dan 20 neutron. Letak unsur X dalam sistem periodik dan nomor massanya adalah ...",
+     "opsi": [
+      "golongan VIA, periode 3; nomor massa 36",
+      "golongan VIIIA, periode 3; nomor massa 38",
+      "golongan IIB, periode 4; nomor massa 40",
+      "golongan IIA, periode 4; nomor massa 40"
+     ],
+     "kunci": 3,
+     "salah": {
+      "0": "M10",
+      "1": "M09",
+      "2": "M25"
+     },
+     "pembahasan": [
+      "Muatan +2: proton = 18 + 2 = 20; nomor massa = 20 + 20 = 40.",
+      "Konfigurasi atom X (Z = 20): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s².",
+      "Jadi golongan IIA, periode 4; X adalah kalsium."
+     ]
+    },
+    {
+     "soal": "Ion X³⁻ memiliki 10 elektron dan 7 neutron. Letak unsur X dalam sistem periodik dan nomor massanya adalah ...",
+     "opsi": [
+      "golongan VA, periode 2; nomor massa 14",
+      "golongan IIIA, periode 3; nomor massa 20",
+      "golongan VIIIA, periode 2; nomor massa 17",
+      "golongan VB, periode 2; nomor massa 14"
+     ],
+     "kunci": 0,
+     "salah": {
+      "1": "M10",
+      "2": "M09",
+      "3": "M25"
+     },
+     "pembahasan": [
+      "Muatan −3: proton = 10 − 3 = 7; nomor massa = 7 + 7 = 14.",
+      "Konfigurasi atom X (Z = 7): 1s² 2s² 2p³.",
+      "Jadi golongan VA, periode 2; X adalah nitrogen."
+     ]
+    }
+   ]
+  }
+ ],
+ "catatan": [
+  {
+   "judul": "Untuk siapa",
+   "items": [
+    "Jalur mandiri Kimia kelas X: materi dan perubahannya, struktur atom, konfigurasi elektron, bilangan kuantum, dan sistem periodik, ditutup ujian akhir.",
+    "Simpul peta: STR-01 (hakikat ilmu kimia; di sini juga klasifikasi materi dan perubahan materi), STR-02 (struktur atom), STR-03 (konfigurasi elektron dan bilangan kuantum), STR-04 (sistem periodik), STO-01 (rumus kimia)."
+   ]
+  },
+  {
+   "judul": "Asal soal",
+   "items": [
+    "Disusun dari 30 soal PSAS Kimia kelas X 2026/2027 sekolah. Soal sekolah tidak disalin: setiap soal punya keluarga soal setara dengan unsur, angka, atau konteks baru.",
+    "Kunci soal sekolah diperiksa ulang; nomor 5, 21, 26, dan 27 pada kunci asli keliru dan nomor 7 (semua pasangan adalah campuran) diubah menjadi campuran heterogen.",
+    "Contoh \"nasi menjadi bubur\" dari soal sekolah tidak dipakai, karena sumber berbeda pendapat apakah itu perubahan fisika atau kimia."
+   ]
+  },
+  {
+   "judul": "Status",
+   "items": [
+    "Draf: belum diuji siswa dan belum ditinjau guru. Urutan, jumlah soal, dan target waktu per paket masih bisa berubah."
+   ]
+  },
+  {
+   "judul": "Konvensi",
+   "items": [
+    "Spin: elektron pertama dalam orbital (↑) +½, elektron kedua (↓) −½, sama dengan kunci soal sekolah. Sebagian buku memakai kebalikannya; setiap soal bilangan kuantum menyebut kesepakatannya.",
+    "Kotak orbital diberi m dari −l (kiri) sampai +l (kanan). Konfigurasi ditulis dalam urutan pengisian (4s² 3d⁶).",
+    "Unsur yang menyimpang dari aturan Aufbau (Cr, Cu) tidak dipakai dalam soal; pengisian per kulit hanya untuk unsur golongan utama."
+   ]
+  },
+  {
+   "judul": "Batas draf",
+   "items": [
+    "Peta Kimia belum punya topik tersendiri untuk klasifikasi materi dan perubahan materi; soal itu ditautkan ke STR-01.",
+    "Peta Kimia menempatkan bilangan kuantum (STR-03) di kelas XI, tetapi PSAS kelas X sekolah mengujinya, jadi jalur ini memuatnya.",
+    "Ikatan kimia, tata nama, dan stoikiometri belum dilatih. Belum ada buku panduan guru (PDF).",
+    "Soal setara TKA dibuat untuk jalur ini mengikuti pola tipe soal TKA Kimia 2025; bukan soal resmi."
+   ]
+  }
+ ]
+}
