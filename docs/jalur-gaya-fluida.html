@@ -1641,6 +1641,112 @@ WIDGET["archimedes"] = (el, d) => {
   draw();
 };
 
+// Chemistry: electrons fill subshells in Aufbau order; m runs from −l (left box) to +l, spin +½ first (Hund), then −½.
+const KM_ORDER = [[1, 0], [2, 0], [2, 1], [3, 0], [3, 1], [4, 0], [3, 2], [4, 1], [5, 0], [4, 2], [5, 1]];
+const KM_ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
+const kmSup = n => "<sup>" + n + "</sup>";
+function kmFill(e){
+  const out = []; let left = e;
+  for(const [n, l] of KM_ORDER){ if(left <= 0) break; const c = Math.min(left, 2 * (2 * l + 1)); out.push([n, l, c]); left -= c; }
+  return out;
+}
+function kmShells(cfg){
+  const s = []; cfg.forEach(([n, , c]) => { while(s.length < n) s.push(0); s[n - 1] += c; }); return s;
+}
+const kmText = cfg => cfg.map(([n, l, c]) => n + "spdf"[l] + kmSup(c)).join(" ");
+
+// Build an atom or ion from protons, neutrons and electrons. d {kasus[{Z, A, q}], lambang[], nama[]} (lambang/nama by Z − 1).
+WIDGET["atom"] = (el, d) => {
+  const K = d.kasus, L = d.lambang, N = d.nama, ZM = L.length;
+  let cur = 0, p, n, e;
+  const set = k => { p = k.Z; n = k.A - k.Z; e = k.Z - (k.q || 0); };
+  set(K[0]);
+  const step = (key, lab) => '<div class="row"><span>' + lab + ' = <b data-v="' + key + '"></b></span><button class="btn small" type="button" data-s="' + key + ':-1">− 1</button><button class="btn small" type="button" data-s="' + key + ':1">+ 1</button></div>';
+  el.innerHTML = '<div class="w-title">Susun atom: ubah jumlah proton, neutron, dan elektron</div>' +
+    pickRow(K, "r", k => esc(L[k.Z - 1]) + (k.q ? (Math.abs(k.q) > 1 ? String(Math.abs(k.q)).replace(/\d/g, c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[c]) : "") + (k.q > 0 ? "⁺" : "⁻") : "") + " (A = " + k.A + ")") +
+    step("p", "Proton") + step("n", "Neutron") + step("e", "Elektron") + '<div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const sh = kmShells(kmFill(e)), q = p - e, W = 520, cx = 150, cy = 150;
+    let g = '<circle cx="' + cx + '" cy="' + cy + '" r="34" fill="#FDEDE3" stroke="' + C2 + '" stroke-width="2"/>';
+    g += TXT(cx, cy - 4, p + " p⁺", 14, "middle", ' font-weight="800" fill="' + C2 + '"') + TXT(cx, cy + 15, n + " n⁰", 14, "middle", ' font-weight="800"');
+    sh.forEach((c, i) => {
+      const r = 52 + i * 24;
+      g += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="var(--muted)" stroke-width="1"/>';
+      for(let k = 0; k < c; k++){
+        const a = -Math.PI / 2 + 2 * Math.PI * k / c;
+        g += '<circle cx="' + (cx + r * Math.cos(a)).toFixed(1) + '" cy="' + (cy + r * Math.sin(a)).toFixed(1) + '" r="4.5" fill="' + C1 + '"/>';
+      }
+      g += TXT(cx + r * 0.71 + 6, cy - r * 0.71 - 4, "KLMNO"[i], 12, "start", ' font-weight="800" fill="var(--muted)"');
+    });
+    const sym = L[p - 1], chg = q === 0 ? "" : (Math.abs(q) > 1 ? Math.abs(q) : "") + (q > 0 ? "+" : "−");
+    g += TXT(376, 128, String(p + n), 17, "end") + TXT(376, 168, String(p), 17, "end");
+    g += TXT(380, 162, esc(sym) + '<tspan font-size="18" dy="-30">' + chg + "</tspan>", 46, "start", ' font-weight="800"');
+    g += TXT(420, 200, esc(N[p - 1]), 15, "middle", ' fill="var(--muted)"');
+    $(".w-fig", el).innerHTML = '<svg style="max-width:640px" viewBox="0 0 ' + W + ' ' + Math.max(260, 2 * (52 + sh.length * 24) + 20) + '" role="img" aria-label="Model atom" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    $(".readout", el).innerHTML = "Nomor atom Z = jumlah proton = <b>" + p + "</b> → " + esc(N[p - 1]) + " (" + esc(sym) + ")" +
+      "<br>Nomor massa A = proton + neutron = " + p + " + " + n + " = <b>" + (p + n) + "</b>" +
+      "<br>Muatan = proton − elektron = " + p + " − " + e + " = <b>" + (q > 0 ? "+" : "") + nf(q) + "</b>" + (q === 0 ? " (atom netral)" : q > 0 ? " (ion positif: melepas " + q + " elektron)" : " (ion negatif: menerima " + (-q) + " elektron)") +
+      "<br>Elektron per kulit: <b>" + sh.join(" ") + "</b>";
+    ["p", "n", "e"].forEach(k => { $('[data-v="' + k + '"]', el).textContent = {p, n, e}[k]; });
+    pressAll(el, "r", cur);
+  }
+  el.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-r]"); if(b){ cur = +b.dataset.r; set(K[cur]); draw(); return; }
+    const s = ev.target.closest("[data-s]"); if(!s) return;
+    const [k, dv] = s.dataset.s.split(":"); cur = -1;
+    if(k === "p") p = Math.max(1, Math.min(ZM, p + +dv)); else if(k === "n") n = Math.max(0, Math.min(60, n + +dv)); else e = Math.max(0, Math.min(ZM, e + +dv));
+    draw();
+  });
+  draw();
+};
+
+// Electron configuration of Z = 1 ... lambang.length: subshells, orbital boxes, shells, last electron, golongan and periode.
+// d {lambang[], nama[], mulai (Z), kecuali {Z: text}} (real configurations that break Aufbau, shown as a note).
+WIDGET["konfigurasi"] = (el, d) => {
+  const L = d.lambang, N = d.nama, ZM = L.length;
+  let z = d.mulai || 11;
+  el.innerHTML = '<div class="w-title">Pilih nomor atom; elektron mengisi orbital menurut aturan Aufbau dan Hund</div>' +
+    '<div class="row"><span>Z = <b data-v></b></span><button class="btn small" type="button" data-s="-1">− 1</button><button class="btn small" type="button" data-s="1">+ 1</button></div><div class="w-fig"></div><p class="readout"></p>';
+  function draw(){
+    const cfg = kmFill(z), sh = kmShells(cfg), top = sh.length, [ln, ll, lc] = cfg[cfg.length - 1];
+    const BW = 26, GAP = 14; let x = 10, g = "", lastX = 0;
+    cfg.forEach(([n, l, c], idx) => {
+      const k = 2 * l + 1, last = idx === cfg.length - 1;
+      for(let o = 0; o < k; o++){
+        const up = c > o, down = c > k + o, isLast = last && ((lc <= k && o === lc - 1) || (lc > k && o === lc - k - 1));
+        g += '<rect x="' + x + '" y="30" width="' + BW + '" height="30" fill="' + (isLast ? "#FDEDE3" : "none") + '" stroke="currentColor" stroke-width="1.5"/>';
+        if(up) g += TXT(x + (down ? 8 : 13), 52, "↑", 17, "middle", ' font-weight="800" fill="' + (isLast && lc <= k ? C2 : C1) + '"');
+        if(down) g += TXT(x + 18, 52, "↓", 17, "middle", ' font-weight="800" fill="' + (isLast ? C2 : C1) + '"');
+        if(last && l > 0) g += TXT(x + BW / 2, 22, nf(o - l), 10, "middle", ' fill="var(--muted)"');
+        if(isLast) lastX = x;
+        x += BW;
+      }
+      g += TXT(x - k * BW / 2, 78, n + "spdf"[l], 13, "middle", ' font-weight="800"');
+      x += GAP;
+    });
+    $(".w-fig", el).innerHTML = '<svg viewBox="0 0 ' + Math.max(300, x) + ' 90" role="img" aria-label="Diagram orbital" font-family="Lato,system-ui,sans-serif">' + g + "</svg>";
+    const k = 2 * ll + 1, m = lc <= k ? -ll + lc - 1 : -ll + lc - k - 1, s = lc <= k ? "+½" : "−½";
+    let gol;
+    if(ll === 2){
+      const ev = cfg.filter(([n, l]) => (n === top && l === 0) || (n === ln && l === 2)).reduce((a, c) => a + c[2], 0);
+      gol = (ev === 11 ? "I" : ev === 12 ? "II" : KM_ROMAN[Math.min(ev, 8)]) + "B (elektron ns + (n−1)d = " + ev + ")";
+    } else {
+      gol = (z === 2 ? "VIII" : KM_ROMAN[sh[top - 1]]) + "A (elektron valensi = " + sh[top - 1] + ")";
+    }
+    let r = esc(N[z - 1]) + " (" + esc(L[z - 1]) + "), Z = " + z + "<br>Konfigurasi: <b>" + kmText(cfg) + "</b>" +
+      "<br>Elektron per kulit: <b>" + sh.join(" ") + "</b>" +
+      "<br>Elektron terakhir (kotak oranye): " + ln + "spdf"[ll] + " → <b>n = " + ln + ", l = " + ll + ", m = " + nf(m) + ", s = " + s + "</b>" +
+      "<br>Golongan <b>" + gol + "</b>, periode <b>" + top + "</b> (kulit terbesar), blok <b>" + "spdf"[ll] + "</b>";
+    if(d.kecuali && d.kecuali[z]) r += "<br><i>" + esc(d.kecuali[z]) + "</i>";
+    $(".readout", el).innerHTML = r;
+    $("[data-v]", el).textContent = z;
+  }
+  el.addEventListener("click", ev => {
+    const s = ev.target.closest("[data-s]"); if(s){ z = Math.max(1, Math.min(ZM, z + +s.dataset.s)); draw(); }
+  });
+  draw();
+};
+
 // ---------- items ----------
 function parseNum(raw){
   let s = String(raw).trim().replace(/\s+/g, "").replace(/−/g, "-").replace(/[a-zA-Zμ²³°/]+$/, "");

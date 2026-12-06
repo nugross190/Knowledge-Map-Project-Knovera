@@ -22,7 +22,8 @@ BLOCKS = ("p", "li", "tabel", "contoh", "jebakan")
 WIDGETS = ("satuan", "mistar", "jangka-sorong", "mikrometer", "angka-penting", "hitung-ap", "geser-koma", "awalan", "dimensi",
            "panah", "jumlah-vektor", "rute", "acuan", "lintasan", "jejak", "grafik", "dua-benda", "konversi",
            "pangkat", "akar", "logaritma", "daerah", "barisan", "komposisi",
-           "newton", "bidang-miring", "dua-balok", "hidrostatis", "hidrolik", "archimedes")
+           "newton", "bidang-miring", "dua-balok", "hidrostatis", "hidrolik", "archimedes",
+           "atom", "konfigurasi")
 FIGURES = ("mistar", "jangka-sorong", "mikrometer", "vektor", "garis", "grafik", "daerah")
 CHECKED = ("kunci", "opsi", "salah", "cek_ap", "satuan", "toleransi")
 SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
@@ -2989,6 +2990,279 @@ GEN.update({k: _tidy(fn) for k, fn in {
     "gf-pascal": g_gf_pascal, "gf-pascal-d": g_gf_pascal_d, "gf-pascal-tahap": g_gf_pascal_tahap,
     "gf-fa": g_gf_fa, "gf-semu": g_gf_semu, "gf-arch-tahap": g_gf_arch_tahap, "gf-apung": g_gf_apung,
     "gf-tka-dongkrak": g_gf_tka_dongkrak, "gf-tka-rem": g_gf_tka_rem, "gf-tka-kapal": g_gf_tka_kapal,
+}.items()})
+
+
+# ---------- chemistry: atoms, configurations, periodic table (data/jalur/atom-periodik.json) ----------
+# Electrons fill subshells in Aufbau order (1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p). In an orbital box diagram m runs from
+# −l (left) to +l (right); Hund: one electron per orbital first, spin +½, then the second electron of each orbital, spin −½.
+# Atoms whose real configuration breaks Aufbau (Cr, Cu and some of period 5) are refused, so no key depends on an exception.
+
+KM_ORDER = ((1, 0), (2, 0), (2, 1), (3, 0), (3, 1), (4, 0), (3, 2), (4, 1), (5, 0), (4, 2), (5, 1))
+KM_SUB = "spdf"
+KM_EXCEPT = {24, 29, 41, 42, 44, 45, 46, 47}
+KM_ROMAN = ("", "I", "II", "III", "IV", "V", "VI", "VII", "VIII")
+HALF = "½"
+
+
+def _km_fill(z, order=KM_ORDER, cap=None):
+    """[(n, l, electrons)] for z electrons filled in the given subshell order."""
+    if not 1 <= z <= 54:
+        raise ValueError(f"atomic number {z} out of range 1-54")
+    out, left = [], z
+    for n, l in order:
+        if left <= 0:
+            break
+        c = min(left, 2 * (2 * l + 1))
+        out.append((n, l, c))
+        left -= c
+    return out
+
+
+def _km_check(z):
+    if z in KM_EXCEPT:
+        raise ValueError(f"Z = {z} breaks the Aufbau order; not used")
+
+
+def km_text(cfg):
+    """'1s² 2s² 2p⁶' from [(n, l, c)]."""
+    return " ".join(f"{n}{KM_SUB[l]}{str(c).translate(SUP)}" for n, l, c in cfg)
+
+
+def km_konfig(z):
+    _km_check(z)
+    return _km_fill(z)
+
+
+def km_kulit(z):
+    """Electrons per shell (K, L, M, ...) from the subshell configuration."""
+    cfg = km_konfig(z)
+    shells = [0] * max(n for n, _, _ in cfg)
+    for n, _, c in cfg:
+        shells[n - 1] += c
+    return shells
+
+
+def km_letak(z):
+    """(golongan number, 'A' or 'B', periode, blok)."""
+    cfg = km_konfig(z)
+    top = max(n for n, _, _ in cfg)
+    n, l, _ = cfg[-1]
+    if l == 2:
+        e = sum(c for nn, ll, c in cfg if (nn == top and ll == 0) or (nn == n and ll == 2))
+        num = {11: 1, 12: 2}.get(e, min(e, 8))
+        return num, "B", top, "d"
+    e = sum(c for nn, _, c in cfg if nn == top)
+    return (8 if z == 2 else e), "A", top, KM_SUB[l]
+
+
+def km_gol_text(num, ab, per):
+    return f"golongan {KM_ROMAN[num]}{ab}, periode {per}"
+
+
+def km_qn(z):
+    """Quantum numbers (n, l, m, s) of the last electron; s is +1 for +½ and −1 for −½."""
+    n, l, c = km_konfig(z)[-1]
+    k = 2 * l + 1
+    return (n, l, -l + c - 1, 1) if c <= k else (n, l, -l + c - k - 1, -1)
+
+
+def km_qn_text(n, l, m, s):
+    return f"n = {n}, l = {l}, m = {fmt(m)}, s = {'+' if s > 0 else '−'}{HALF}"
+
+
+def km_dari_qn(n, l, m, s, check=True):
+    """Atomic number whose last electron has (n, l, m, s); check=False allows an Aufbau exception (for distractors)."""
+    if not (n >= 1 and 0 <= l < n and -l <= m <= l and s in (1, -1)):
+        raise ValueError(f"impossible quantum numbers {(n, l, m, s)}")
+    before = 0
+    for nn, ll in KM_ORDER:
+        if (nn, ll) == (n, l):
+            z = before + (m + l + 1) + (0 if s > 0 else 2 * l + 1)
+            if check:
+                _km_check(z)
+            return z
+        before += 2 * (2 * ll + 1)
+    raise ValueError(f"subshell {n}{KM_SUB[l]} not in the Aufbau list")
+
+
+def g_km_partikel(p):
+    """Particles of an atom or ion ^A_Z X^q: p {Z, A, q (default 0), tanya: p | n | e | A}.
+    For tanya A the stem gives the neutrons and electrons, so the proton count comes from e + q."""
+    z, a, q, t = int(p["Z"]), int(p["A"]), int(p.get("q", 0)), p["tanya"]
+    n, e = a - z, z - q
+    if n < 0 or e < 0:
+        raise ValueError("negative particle count")
+    if t == "p":
+        return {"kunci": z, "satuan": "proton", "salah": _salah((a, "M11"), (n, "M12"), avoid=[z])}
+    if t == "n":
+        return {"kunci": n, "satuan": "neutron", "salah": _salah((a, "M07"), (a + z, "M08"), avoid=[n])}
+    if t == "e":
+        pairs = [(z, "M09"), (z + q, "M10")] if q else []
+        return {"kunci": e, "satuan": "elektron", "salah": _salah(*pairs, (n, "M12"), avoid=[e])}
+    if t == "A":
+        pairs = [(n + e, "M09")] if q else []
+        return {"kunci": a, "satuan": "(tanpa satuan)", "salah": _salah(*pairs, (n, "M07"), (abs(n - z), "M08"), avoid=[a])}
+    raise ValueError(f"unknown tanya {t}")
+
+
+def _km_naive(z, cap):
+    """Shell filling a student might use: every shell takes up to cap(n) electrons in turn."""
+    out, left, n = [], z, 1
+    while left > 0:
+        c = min(left, cap(n))
+        out.append(c)
+        left -= c
+        n += 1
+    return out
+
+
+def g_km_kulit(p):
+    """Electrons per shell of a main-group atom: p {Z, tanya: valensi | kulit}."""
+    z = int(p["Z"])
+    if km_letak(z)[1] != "A":
+        raise ValueError("valence electrons are asked for main-group atoms only")
+    shells = km_kulit(z)
+    val = 2 if z == 2 else shells[-1]
+    m15 = _km_naive(z, lambda n: 2 * n * n)[-1]
+    m13 = _km_naive(z, lambda n: 2 if n == 1 else 8)[-1]
+    if p["tanya"] == "valensi":
+        return {"kunci": val, "satuan": "elektron", "salah": _salah((len(shells), "M14"), (m15, "M15"), (m13, "M13"), avoid=[val])}
+    if p["tanya"] == "kulit":
+        return {"kunci": len(shells), "satuan": "kulit", "salah": _salah((val, "M14"), avoid=[len(shells)])}
+    raise ValueError(f"unknown tanya {p['tanya']}")
+
+
+def g_km_kulit_pg(p):
+    """Shell configuration as a choice: p {Z, posisi}. Wrong: filling shell M to 18 first, capping every shell at 8,
+    one electron too many."""
+    z = int(p["Z"])
+    show = lambda s: " ".join(map(str, s))
+    entries = [(show(km_kulit(z)), None)]
+    for s, m in ((_km_naive(z, lambda n: 2 * n * n), "M15"), (_km_naive(z, lambda n: 2 if n == 1 else 8), "M13"),
+                 (km_kulit(z + 1) if z + 1 not in KM_EXCEPT else km_kulit(z - 1), "M17"), (km_kulit(z - 1), "M17")):
+        if show(s) not in [t for t, _ in entries] and len(entries) < 4:
+            entries.append((show(s), m))
+    return _choice(entries, p["posisi"])
+
+
+def g_km_kapasitas(p):
+    """Capacity: p {tanya: kulit (n) | orbital (l) | elektron (l)}."""
+    t = p["tanya"]
+    if t == "kulit":
+        n = int(p["n"])
+        return {"kunci": 2 * n * n, "satuan": "elektron", "salah": _salah((n * n, "M13"), (2 * n, "M13"), (8, "M13"), avoid=[2 * n * n])}
+    l = int(p["l"])
+    if t == "orbital":
+        return {"kunci": 2 * l + 1, "satuan": "orbital", "salah": _salah((2 * (2 * l + 1), "M23"), avoid=[2 * l + 1])}
+    if t == "elektron":
+        return {"kunci": 2 * (2 * l + 1), "satuan": "elektron", "salah": _salah((2 * l + 1, "M23"), avoid=[2 * (2 * l + 1)])}
+    raise ValueError(f"unknown tanya {t}")
+
+
+def g_km_konfig(p):
+    """Subshell configuration as a choice: p {Z, posisi}. Wrong: 3d filled before 4s, one electron more or less."""
+    z = int(p["Z"])
+    entries = [(km_text(km_konfig(z)), None)]
+    norder = sorted(KM_ORDER, key=lambda nl: nl)
+    cands = [(km_text(_km_fill(z, norder)), "M16"), (km_text(_km_fill(z + 1)), "M17"), (km_text(_km_fill(z - 1)), "M17"),
+             (km_text(_km_fill(z + 2)), "M17")]
+    for t, m in cands:
+        if t not in [e for e, _ in entries] and len(entries) < 4:
+            entries.append((t, m))
+    return _choice(entries, p["posisi"])
+
+
+def g_km_kuantum(p):
+    """Quantum numbers of the last electron as a choice: p {Z, posisi}."""
+    n, l, m, s = km_qn(int(p["Z"]))
+    entries = [(km_qn_text(n, l, m, s), None)]
+    cands = [((n, l, m, -s), "M19")]
+    if m:
+        cands.append(((n, l, -m, s), "M20"))
+    if l == 2:
+        cands.append(((n + 1, l, m, s), "M21"))
+    cands.append(((n, n, m, s), "M22"))
+    for q, mid in cands:
+        t = km_qn_text(*q)
+        if t not in [e for e, _ in entries] and len(entries) < 4:
+            entries.append((t, mid))
+    return _choice(entries, p["posisi"])
+
+
+def g_km_dari_kuantum(p):
+    """Atomic number from the last electron's quantum numbers: p {n, l, m, s (1 or −1)}."""
+    n, l, m, s = int(p["n"]), int(p["l"]), int(p["m"]), int(p["s"])
+    z = km_dari_qn(n, l, m, s)
+    pairs = [(km_dari_qn(n, l, m, -s, False), "M19")]
+    if m:
+        pairs.append((km_dari_qn(n, l, -m, s, False), "M20"))
+    return {"kunci": z, "satuan": "(tanpa satuan)", "salah": _salah(*pairs, avoid=[z])}
+
+
+def g_km_letak(p):
+    """Golongan and periode as a choice: p {Z, posisi}."""
+    num, ab, per, _ = km_letak(int(p["Z"]))
+    entries = [(km_gol_text(num, ab, per), None)]
+    other = "B" if ab == "A" else "A"
+    cands = [(km_gol_text(num, other, per), "M25")]
+    if num != per and num <= 7:
+        cands.append((km_gol_text(per, ab, num), "M24"))
+    if ab == "B":
+        cands.append((km_gol_text(2, "A", per), "M26"))
+        cands.append((km_gol_text(num, ab, per - 1), "M30"))
+    else:
+        cfg = km_konfig(int(p["Z"]))
+        if cfg[-1][1] == 1 and cfg[-1][2] != num:
+            cands.append((km_gol_text(cfg[-1][2], "A", per), "M26"))
+        cands.append((km_gol_text(num, ab, per + 1), None))
+    for t, m in cands:
+        if t not in [e for e, _ in entries] and len(entries) < 4:
+            entries.append((t, m))
+    return _choice(entries, p["posisi"])
+
+
+def _km_atoms(formula):
+    """Atom counts of a formula with parentheses: 'Al2(SO4)3' -> {'Al': 2, 'S': 3, 'O': 12}."""
+    stack, i = [{}], 0
+    while i < len(formula):
+        ch = formula[i]
+        if ch == "(":
+            stack.append({})
+            i += 1
+        elif ch == ")":
+            j = i + 1
+            while j < len(formula) and formula[j].isdigit():
+                j += 1
+            k = int(formula[i + 1:j] or 1)
+            inner = stack.pop()
+            for el, c in inner.items():
+                stack[-1][el] = stack[-1].get(el, 0) + c * k
+            i = j
+        else:
+            m = re.match(r"([A-Z][a-z]?)(\d*)", formula[i:])
+            if not m:
+                raise ValueError(f"cannot read formula {formula}")
+            stack[-1][m.group(1)] = stack[-1].get(m.group(1), 0) + int(m.group(2) or 1)
+            i += len(m.group(0))
+    if len(stack) != 1:
+        raise ValueError(f"unbalanced parentheses in {formula}")
+    return stack[0]
+
+
+def g_km_atom_rumus(p):
+    """Atoms of one element in koef × formula: p {rumus, unsur, koef (default 1)}. Wrong: an index outside the
+    parentheses or the coefficient left out."""
+    f, el, k = p["rumus"], p["unsur"], int(p.get("koef", 1))
+    full = _km_atoms(f)[el] * k
+    flat = _km_atoms(re.sub(r"\)\d+", ")", f)).get(el, 0) * k
+    return {"kunci": full, "satuan": "atom", "salah": _salah((flat, "M27"), (full // k, "M27"), avoid=[full])}
+
+
+GEN.update({k: _tidy(fn) for k, fn in {
+    "km-partikel": g_km_partikel, "km-kulit": g_km_kulit, "km-kulit-pg": g_km_kulit_pg, "km-kapasitas": g_km_kapasitas,
+    "km-konfig": g_km_konfig, "km-kuantum": g_km_kuantum, "km-dari-kuantum": g_km_dari_kuantum, "km-letak": g_km_letak,
+    "km-atom-rumus": g_km_atom_rumus,
 }.items()})
 
 
