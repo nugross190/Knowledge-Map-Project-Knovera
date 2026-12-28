@@ -1,0 +1,224 @@
+{
+ "items": [
+  {
+   "no": 1,
+   "node_id": "NUM-A-001",
+   "template": "T1",
+   "type": "mcq",
+   "stem": "4 + 3 = ...",
+   "options": {
+    "A": "6",
+    "B": "7",
+    "C": "1",
+    "D": "4"
+   },
+   "key": "B",
+   "distractor_tags": {
+    "A": "count-all-from-first",
+    "C": "subtracts-instead",
+    "D": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 2,
+   "node_id": "NUM-A-001",
+   "template": "T1",
+   "type": "mcq",
+   "stem": "2 + 6 = ...",
+   "options": {
+    "A": "7",
+    "B": "4",
+    "C": "6",
+    "D": "8"
+   },
+   "key": "D",
+   "distractor_tags": {
+    "A": "count-all-from-first",
+    "B": "subtracts-instead",
+    "C": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 3,
+   "node_id": "NUM-A-001",
+   "template": "T1",
+   "type": "mcq",
+   "stem": "5 + 4 = ...",
+   "options": {
+    "A": "9",
+    "B": "8",
+    "C": "1",
+    "D": "5"
+   },
+   "key": "A",
+   "distractor_tags": {
+    "B": "count-all-from-first",
+    "C": "subtracts-instead",
+    "D": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 4,
+   "node_id": "NUM-A-001",
+   "template": "T1",
+   "type": "mcq",
+   "stem": "2 + 7 = ...",
+   "options": {
+    "A": "8",
+    "B": "5",
+    "C": "9",
+    "D": "7"
+   },
+   "key": "C",
+   "distractor_tags": {
+    "A": "count-all-from-first",
+    "B": "subtracts-instead",
+    "D": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 5,
+   "node_id": "NUM-A-001",
+   "template": "T2",
+   "type": "mcq",
+   "stem": "Siti punya 5 jeruk. Ibu memberi 3 jeruk lagi. Berapa jeruk Siti sekarang?",
+   "options": {
+    "A": "8",
+    "B": "7",
+    "C": "2",
+    "D": "5"
+   },
+   "key": "A",
+   "distractor_tags": {
+    "B": "count-all-from-first",
+    "C": "subtracts-instead",
+    "D": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": [
+     "reading load: 3 sentences for Fase A; needs audio"
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "node_id": "NUM-A-001",
+   "template": "T2",
+   "type": "mcq",
+   "stem": "Budi punya 2 kelereng. Ibu memberi 4 kelereng lagi. Berapa kelereng Budi sekarang?",
+   "options": {
+    "A": "5",
+    "B": "2",
+    "C": "6",
+    "D": "4"
+   },
+   "key": "C",
+   "distractor_tags": {
+    "A": "count-all-from-first",
+    "B": "subtracts-instead",
+    "D": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": [
+     "reading load: 3 sentences for Fase A; needs audio"
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "node_id": "NUM-A-001",
+   "template": "T2",
+   "type": "mcq",
+   "stem": "Nining punya 6 bunga. Ibu memberi 3 bunga lagi. Berapa bunga Nining sekarang?",
+   "options": {
+    "A": "8",
+    "B": "3",
+    "C": "6",
+    "D": "9"
+   },
+   "key": "D",
+   "distractor_tags": {
+    "A": "count-all-from-first",
+    "B": "subtracts-instead",
+    "C": "copies-larger-addend"
+   },
+   "check": {
+    "blocking": [],
+    "warnings": [
+     "reading load: 3 sentences for Fase A; needs audio"
+    ]
+   }
+  },
+  {
+   "no": 8,
+   "node_id": "NUM-A-001",
+   "template": "T3",
+   "type": "isian",
+   "stem": "4 + 2 = ____",
+   "key": [
+    "6",
+    "enam"
+   ],
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 9,
+   "node_id": "NUM-A-001",
+   "template": "T3",
+   "type": "isian",
+   "stem": "3 + 5 = ____",
+   "key": [
+    "8",
+    "delapan"
+   ],
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  },
+  {
+   "no": 10,
+   "node_id": "NUM-A-001",
+   "template": "T3",
+   "type": "isian",
+   "stem": "7 + 2 = ____",
+   "key": [
+    "9",
+    "sembilan"
+   ],
+   "check": {
+    "blocking": [],
+    "warnings": []
+   }
+  }
+ ],
+ "summary": {
+  "mcq_key_positions": {
+   "A": 2,
+   "B": 1,
+   "C": 2,
+   "D": 2
+  }
+ }
+}
