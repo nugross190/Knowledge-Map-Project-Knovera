@@ -22,6 +22,7 @@ Content is in Indonesian. Code, specs, commits and pull requests are in English.
 | Maps (`data/maps/`) | `specs/map-spec.md` |
 | Modules (`data/modules/`, `print/`) | `specs/module-spec.md`, `print/README.md` |
 | Learning paths (`data/jalur/`) | `specs/jalur-spec.md` |
+| The grade X science app (extends the physics paths) | `CONTEXT.md`, then `specs/jalur-spec.md` |
 | Questions (`data/questions.csv`, `data/questions/`) | `specs/question-spec.md` |
 | TKA banks (`data/tka/`) | `specs/tka-spec.md` |
 | Generating TKA items (`data/tka-generated/`) | `specs/tka-generation.md`, `specs/tka-item-types.md`, `specs/tka-templates/<subject>.md` |
